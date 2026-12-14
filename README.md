@@ -16,7 +16,7 @@
 | 文件 | 说明 |
 |---|---|
 | [Surge_v2.md](Surge_v2.md) | 设计文档 v2（网页阅读版），含候选数学形式、在线学习规则、验证器机制与最小可证伪实验设计 |
-| [docs/Surge_v2.docx](docs/Surge_v2.docx) | 原稿（Word 版） |
+| [docs/Surge.docx](docs/Surge.docx) | 原稿（Word 版） |
 
 ## 诚实声明
 
