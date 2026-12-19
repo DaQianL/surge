@@ -1,0 +1,229 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/nrn2963\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 5,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "21170072",
+        "source": "MED",
+        "pmid": "21170072",
+        "doi": "10.1038/nrn2963",
+        "title": "Making memories last: the synaptic tagging and capture hypothesis.",
+        "authorString": "Redondo RL, Morris RG.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Redondo RL",
+              "lastName": "Redondo",
+              "firstName": "Roger L",
+              "initials": "RL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Cognitive Neuroscience, Centre for Cognitive and Neural Systems, The University of Edinburgh, 1 George Square, Edinburgh EH8 9JZ, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Morris RG",
+              "lastName": "Morris",
+              "firstName": "Richard G M",
+              "initials": "RG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8661-1520"
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8661-1520"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "12",
+          "journalIssueId": 1793215,
+          "dateOfPublication": "2011 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2011,
+          "journal": {
+            "medlineAbbreviation": "Nat Rev Neurosci",
+            "title": "Nature reviews. Neuroscience",
+            "essn": "1471-0048",
+            "issn": "1471-003X",
+            "nlmid": "100962781",
+            "isoabbreviation": "Nat Rev Neurosci"
+          },
+          "printPublicationDate": "2011-01-01"
+        },
+        "pubYear": "2011",
+        "pageInfo": "17-30",
+        "abstractText": "The synaptic tagging and capture hypothesis of protein synthesis-dependent long-term potentiation asserts that the induction of synaptic potentiation creates only the potential for a lasting change in synaptic efficacy, but not the commitment to such a change. Other neural activity, before or after induction, can also determine whether persistent change occurs. Recent findings, leading us to revise the original hypothesis, indicate that the induction of a local, synapse-specific 'tagged' state and the expression of long-term potentiation are dissociable. Additional observations suggest that there are major differences in the mechanisms of functional and structural plasticity. These advances call for a revised theory that incorporates the specific molecular and structural processes involved. Addressing the physiological relevance of previous in vitro findings, new behavioural studies have experimentally translated the hypothesis to learning and the consolidation of newly formed memories.",
+        "affiliation": "Laboratory for Cognitive Neuroscience, Centre for Cognitive and Neural Systems, The University of Edinburgh, 1 George Square, Edinburgh EH8 9JZ, UK.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "G0700447",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "G0700704B",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Nerve Net",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Synapses",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Memory",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neuronal Plasticity",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Memory, Long-Term",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/nrn2963"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 609,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2011-01-19",
+        "dateOfCreation": "2010-12-21",
+        "dateOfRevision": "2025-05-29",
+        "firstPublicationDate": "2011-01-01",
+        "firstIndexDate": "2010-12-29",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

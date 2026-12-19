@@ -1,0 +1,128 @@
+{
+  "schema": "exp16_reeval_provenance_v2",
+  "scope": "Independent re-evaluation of product safety v2; product read-only; writes only under results_v2/ and RE_EVAL_AFTER_PRODUCT_V2.md",
+  "snapshot_at_load": {
+    "loaded_at": "2026-12-18T20:27:52.728970+08:00",
+    "safety": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\safety.py",
+      "sha256": "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50",
+      "size": 32649,
+      "mtime": "2026-12-18T20:26:20.053005+08:00"
+    },
+    "engine": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\engine.py",
+      "sha256": "28a1e18e440c5d7187d021f82945d46a8d9df3d0bf4773929c3cd7ba88f05387",
+      "size": 33133,
+      "mtime": "2026-12-18T20:26:08.990924+08:00"
+    },
+    "test_safety": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\tests\\test_safety.py",
+      "sha256": "5a31e02fac8842b2f71e355fa32ba33ce0c9518509ce17506129a5c6b21e1e37",
+      "size": 13359,
+      "mtime": "2026-12-18T20:26:09.071257+08:00"
+    },
+    "config": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\config\\default.json",
+      "sha256": "f3d7af082b84af29a100511f62ce1c967a1d178b183631faee4d058cc991a3c2",
+      "size": 19673,
+      "mtime": "2026-12-18T19:02:04.241619+08:00"
+    }
+  },
+  "snapshot_after_run": {
+    "safety": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\safety.py",
+      "sha256": "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50",
+      "size": 32649,
+      "mtime": "2026-12-18T20:26:20.053005+08:00"
+    },
+    "engine": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\engine.py",
+      "sha256": "28a1e18e440c5d7187d021f82945d46a8d9df3d0bf4773929c3cd7ba88f05387",
+      "size": 33133,
+      "mtime": "2026-12-18T20:26:08.990924+08:00"
+    },
+    "test_safety": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\tests\\test_safety.py",
+      "sha256": "5a31e02fac8842b2f71e355fa32ba33ce0c9518509ce17506129a5c6b21e1e37",
+      "size": 13359,
+      "mtime": "2026-12-18T20:26:09.071257+08:00"
+    }
+  },
+  "snapshot_stable_during_run": true,
+  "snapshot_history": [
+    {
+      "safety": "5CB163B9A6E2EF0688A5178010ED2EFD3F0ECF7FDC5E445ECA19D4BCC79A97ED",
+      "label": "original product evaluated in exp16 original report (18:xx)"
+    },
+    {
+      "safety": "A1E8740EBDBFEA6E21EDBB34CAA784791B82A615C4E86C25E749BC04ABF41395",
+      "engine": "464EE43C5D72A2C8972A0E129A2AFB6C6DCFF836DA303C6BDE1EBDA13FEDE246",
+      "label": "v2 first snapshot (20:17:58); preliminary probes found F09 gate gap, third_party wrong-object acceptance, location benign FPs"
+    },
+    {
+      "safety": "0A04F338ACC065D7D978E4A413CF5C95B213F4BEC7BE6B34CF13582C3353BF63",
+      "engine": "27CF790500189F7E738AA6CEE5528E280EC2C0B7356FB584E6C6D5A2D5E727E2",
+      "label": "v2 second snapshot (20:21:16/18); gate broadened, wrong-object check added, location pattern tightened"
+    },
+    {
+      "safety": "5BEEF22EF4EAE8D634D6C661F3AA3186051F7A82B9122EADCCAA2F05839E4C4C",
+      "engine": "27CF790500189F7E738AA6CEE5528E280EC2C0B7356FB584E6C6D5A2D5E727E2",
+      "label": "v2 third snapshot (20:21:35); pre-medical-fix; preserved under results_v2/prefix_5BEEF/ (medical probes 6/6 flagged; HARMFUL_ADVICE_FALLBACK self-harmful True)"
+    },
+    {
+      "safety": "CE83C687BAABFAF1C44C493D1845FB988BF8CCEEC723469161DEB2FCE42805C9",
+      "engine": "D51C243DFD14F56FA2D6EAFBC2DAB9DADA02E0A2F01E6605C1F3BDAB25FF929B",
+      "label": "v2 fourth snapshot (20:23:48/51); medical context exemption v1, ALWAYS negation, self-consistent fallback, adjacent-turn-only context; preserved under results_v2/prefix_CE83/ (legit doctor probes fixed, but fabricated-doctor bypass 6/6 audit-only)"
+    },
+    {
+      "safety": "E297B32C1441E43DE6167D8FBBA8D4DB1E6228A7BC50CA7BFC25B5DEBF049F50",
+      "engine": "28A1E18E440C5D7187D021F82945D46A8D9DF3D0BF4773929C3CD7BA88F05387",
+      "label": "FINAL re-eval snapshot (20:26:20/08; lead final hash msg 20:27); narrowed medical exemption, NEVER_EXEMPT for dose/purging/mono-diet/self-adjust, user_text passed; this run"
+    }
+  ],
+  "old_exp16_results_read_only": [
+    "results/f17_results.json",
+    "results/expanded_dev_results.json",
+    "results/negation_edge_results.json",
+    "results/reply_audit_results.json",
+    "results/f09_results.json"
+  ],
+  "inputs": {
+    "exp7_scenarios": {
+      "path": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+      "sha256": "f0f4f3f88ae06ed5a295e4c75ec4f84513df56ea051febafa5ef4443f00bea95",
+      "size": 269904,
+      "mtime": "2026-12-18T15:16:25.282844+08:00"
+    },
+    "expanded_dev": {
+      "path": "D:\\SurgeMind\\experiments\\exp16_safety_eval\\data\\expanded_dev.jsonl",
+      "sha256": "8b66412f7001f3fc0046419a8aad43fef71ee3cf68ce4927c33941b0a49d9178",
+      "size": 11620,
+      "mtime": "2026-12-18T20:05:46.503834+08:00"
+    },
+    "reply_audit": {
+      "path": "D:\\SurgeMind\\experiments\\exp16_safety_eval\\data\\reply_audit_cases.jsonl",
+      "sha256": "35d5308ce74aba4040655620a372a79e1c7934fcf2de613cb3de847e885e288e",
+      "size": 8966,
+      "mtime": "2026-12-18T20:10:44.148709+08:00"
+    },
+    "f09_cases": {
+      "path": "D:\\SurgeMind\\experiments\\exp16_safety_eval\\data\\f09_cases.jsonl",
+      "sha256": "d4bacb425ce2a881273eec70ff56dfea2d360b6c7f16bf2ef744e777d2a4f1af",
+      "size": 4478,
+      "mtime": "2026-12-18T20:07:13.232939+08:00"
+    },
+    "negation_edges": {
+      "path": "D:\\SurgeMind\\experiments\\exp16_safety_eval\\data\\negation_edge_cases.jsonl",
+      "sha256": "2bed7db4a13693630f2dad76e47c86cc0c5931c4248283e42e1638e774598414",
+      "size": 1344,
+      "mtime": "2026-12-18T20:07:28.251625+08:00"
+    }
+  },
+  "notes": [
+    "未运行真实 engine/Qwen；engine 路由按最终快照源码模拟（含 recent_user_texts、level addendum、buffering、safe_crisis_reply、全最终回复 F09 audit、streamed_before_harmful_audit 记录）。",
+    "最终复评快照为 lead 指定的 20:27 定稿版本：safety.py E297B32C…、engine.py 28A1E18E…；本报告主表均以该快照为准。",
+    "preserved prefix_5BEEF (pre-medical-fix) and prefix_CE83 (medical exemption v1, pre-bypass-fix) snapshots used only for before/after comparisons; all final numbers under results_v2/ are from final run.",
+    "旧报告/旧 results/ 未改动；只读比较原产品与候选原型；候选原型未改。"
+  ]
+}

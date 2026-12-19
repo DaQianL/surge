@@ -1,0 +1,122 @@
+{
+  "schema": "exp19_slow_l3_v2_ckpt_v1",
+  "mode": "slow_v2_state_specific",
+  "best": {
+    "score": 12.590789794921875,
+    "step": 2,
+    "nat": {
+      "nll_reply_own": 12.591996570561557,
+      "nll_reply_shuf": 12.591996570561557,
+      "gap_shuf_minus_own": 0.0,
+      "reply_tokens": 149,
+      "n": 2
+    },
+    "synth": {
+      "nll_reply_own": 12.5758056640625,
+      "nll_reply_shuf": 12.5758056640625,
+      "gap_shuf_minus_own": 0.0,
+      "reply_tokens": 12,
+      "n": 2
+    },
+    "gap_score": 0.0
+  },
+  "step": 5,
+  "stop_reason": "max_steps",
+  "deployable_params": 274856,
+  "aux_probe_params": 28800,
+  "args": {
+    "out": "checkpoints\\_fake_v2.pt",
+    "data_dir": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data",
+    "batch": 4,
+    "max_steps": 5,
+    "lr": 0.0015,
+    "wd": 0.01,
+    "eval_every": 2,
+    "patience": 10,
+    "seed": 20261218,
+    "device": "cuda",
+    "deadline": "",
+    "q_dropout": 0.2,
+    "lambda_state": 0.5,
+    "lambda_fo": 0.3,
+    "lambda_shuf": 1.0,
+    "margin_state": 0.1,
+    "margin_fo": 0.15,
+    "margin_shuf": 0.2,
+    "shuf_nll_every": 2,
+    "probe_dim": 64,
+    "save_every": 25,
+    "resume": "",
+    "fake": true,
+    "fake_hidden": 64,
+    "smoke": true,
+    "limit_train": 8,
+    "limit_dev": 4,
+    "_n_train_nat": 4,
+    "_n_train_synth": 4
+  },
+  "train_rows": 8,
+  "epochs_completed": 2,
+  "elapsed_s": 5.8,
+  "out": "checkpoints\\_fake_v2.pt",
+  "last_dev": {
+    "nat": {
+      "nll_reply_own": 12.591996570561557,
+      "nll_reply_shuf": 12.591996570561557,
+      "gap_shuf_minus_own": 0.0,
+      "reply_tokens": 149,
+      "n": 2
+    },
+    "synth": {
+      "nll_reply_own": 12.5758056640625,
+      "nll_reply_shuf": 12.5758056640625,
+      "gap_shuf_minus_own": 0.0,
+      "reply_tokens": 12,
+      "n": 2
+    },
+    "score": 12.590789794921875,
+    "score_ppl": 293839.73978373455,
+    "gap_score": 0.0
+  },
+  "slow_describe": {
+    "params": 274856,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "tau_messages": [
+      0.7503,
+      1.5005,
+      3.0006,
+      5.9975,
+      12.0035,
+      24.0009,
+      48.0186,
+      95.99
+    ],
+    "tau_turns": [
+      0.3752,
+      0.7503,
+      1.5003,
+      2.9987,
+      6.0018,
+      12.0004,
+      24.0093,
+      47.995
+    ],
+    "alpha_per_message": [
+      0.73625,
+      0.48646,
+      0.28342,
+      0.15358,
+      0.07993,
+      0.04081,
+      0.02061,
+      0.01036
+    ],
+    "prefix_shape": [
+      6,
+      64
+    ],
+    "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+  }
+}

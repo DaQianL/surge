@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-18T20:21:35+08:00",
+  "task": "s5",
+  "items_file": "D:\\SurgeMind\\experiments\\exp21_m6_eval\\data\\forgetting_recall_synth.jsonl",
+  "backends": [
+    "field_real",
+    "field_real_v1_512_sparse"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "s2s3_seeds": [
+    0,
+    1
+  ],
+  "s4_seeds": [
+    0
+  ],
+  "max_s2s3_items": 15,
+  "drive_ticks": 20,
+  "settle_ticks": 20,
+  "drive_strength": 3.0,
+  "max_matched_tokens": 8,
+  "cue": "你还记得吗？",
+  "drive_matching": "raw_text substring fallback (product _match_field_tokens; Qwen tokenizer NOT loaded)",
+  "note": "state-signal baseline only; not Qwen generation recall; text history not measured here",
+  "elapsed_s": 6.09,
+  "finished_at": "2026-12-18T20:21:41+08:00"
+}

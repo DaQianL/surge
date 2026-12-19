@@ -1,0 +1,829 @@
+{
+  "schema": "exp9_selfcheck_v1",
+  "checked_at": "2026-12-18T18:42:37+0800",
+  "profile": "v0",
+  "elapsed_sec": 59.46,
+  "summary": {
+    "ok": true,
+    "n_checks": 67,
+    "n_passed": 65,
+    "n_failed": 0,
+    "n_warnings": 2,
+    "failed_ids": [],
+    "warning_ids": [
+      "aux_counseltraj:topic_coverage_heldout",
+      "mixed:topic_coverage_heldout"
+    ]
+  },
+  "checks": [
+    {
+      "id": "manifest_files_exist_and_hashes_match",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"n_files\": 18, \"total_bytes\": 718067888}"
+    },
+    {
+      "id": "raw_files_unchanged_vs_inventory",
+      "category": "immutability",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"n_raw_files\": 14, \"raw_dir\": \"D:\\\\SurgeMind\\\\experiments\\\\exp1_third_layer_blackbox\\\\data\\\\raw\"}"
+    },
+    {
+      "id": "tokenizer_loaded",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"path\": \"D:\\\\models\\\\qwen3.5-2b-official\\\\tokenizer.json\", \"sha256\": \"5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42\"}"
+    },
+    {
+      "id": "soulchat:jsonl_parse",
+      "category": "jsonl",
+      "severity": "error",
+      "passed": true,
+      "detail": "all lines valid JSON"
+    },
+    {
+      "id": "soulchat:nonempty_splits",
+      "category": "counts",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"train\": [14000, 83523], \"val\": [273, 1642], \"test\": [275, 1592]}"
+    },
+    {
+      "id": "soulchat:dialogue_schema",
+      "category": "schema",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "soulchat:no_empty_or_garbled_content",
+      "category": "content",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "soulchat:content_whitespace_normalized",
+      "category": "content",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 rows not stripped"
+    },
+    {
+      "id": "soulchat:pair_schema",
+      "category": "schema",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "soulchat:pair_alignment_with_dialogue",
+      "category": "alignment",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "soulchat:token_counts_recomputed",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"checked_pairs\": 86757, \"checked_dialogues\": 14548}"
+    },
+    {
+      "id": "soulchat:split_dialogue_id_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap; ids unique"
+    },
+    {
+      "id": "soulchat:split_dialogue_exact_text_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"within\": {\"duplicate_dialogue_ids\": 0, \"duplicate_dialogue_exact_hashes\": 0, \"duplicate_pair_hashes_all_within_view\": 2}, \"cross\": \"0 overlap\"}"
+    },
+    {
+      "id": "soulchat:split_pair_hash_all_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (all pair hashes, incl. short)"
+    },
+    {
+      "id": "soulchat:split_user_text_ge12_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (norm user >=12 chars)"
+    },
+    {
+      "id": "soulchat:split_assistant_text_ge24_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (norm assistant >=24 chars)"
+    },
+    {
+      "id": "soulchat:no_near_dup_dialogues_ge_threshold",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"method\": \"char 5-gram shingle MinHash (64 perms, 16x4 LSH), exact Jaccard verify\", \"n_dialogues_checked\": 14548, \"candidate_pairs\": 3, \"edges_jaccard_ge_0.5\": 0, \"edges_jaccard_ge_threshold\": 0, \"threshold\": 0.8, \"cross_split_edges_ge_threshold\": 0, \"within_split_edges_ge_threshold\": 0, \"max_jaccard_among_candidates\": 0.2171, \"note\": \"LSH 对 Jaccard>=0.8 的近重复召回率理论约 99.98%；0.5 仅为候选验证统计，非全量。\"}"
+    },
+    {
+      "id": "soulchat:no_cross_split_near_dup",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"cross_split\": 0, \"threshold\": 0.8, \"candidates\": 3}"
+    },
+    {
+      "id": "soulchat:stats_manifest_counts_match",
+      "category": "stats",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "soulchat:topic_coverage_heldout",
+      "category": "strata",
+      "severity": "info",
+      "passed": true,
+      "detail": "{\"train_topics\": 12, \"missing_in_val\": [], \"missing_in_test\": []}"
+    },
+    {
+      "id": "aux_counseltraj:jsonl_parse",
+      "category": "jsonl",
+      "severity": "error",
+      "passed": true,
+      "detail": "all lines valid JSON"
+    },
+    {
+      "id": "aux_counseltraj:nonempty_splits",
+      "category": "counts",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"train\": [320, 13333], \"val\": [27, 1115], \"test\": [28, 1146]}"
+    },
+    {
+      "id": "aux_counseltraj:dialogue_schema",
+      "category": "schema",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "aux_counseltraj:no_empty_or_garbled_content",
+      "category": "content",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "aux_counseltraj:content_whitespace_normalized",
+      "category": "content",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 rows not stripped"
+    },
+    {
+      "id": "aux_counseltraj:pair_schema",
+      "category": "schema",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "aux_counseltraj:pair_alignment_with_dialogue",
+      "category": "alignment",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "aux_counseltraj:token_counts_recomputed",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"checked_pairs\": 15594, \"checked_dialogues\": 375}"
+    },
+    {
+      "id": "aux_counseltraj:split_dialogue_id_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap; ids unique"
+    },
+    {
+      "id": "aux_counseltraj:split_dialogue_exact_text_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"within\": {\"duplicate_dialogue_ids\": 0, \"duplicate_dialogue_exact_hashes\": 0, \"duplicate_pair_hashes_all_within_view\": 0}, \"cross\": \"0 overlap\"}"
+    },
+    {
+      "id": "aux_counseltraj:split_pair_hash_all_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (all pair hashes, incl. short)"
+    },
+    {
+      "id": "aux_counseltraj:split_user_text_ge12_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (norm user >=12 chars)"
+    },
+    {
+      "id": "aux_counseltraj:split_assistant_text_ge24_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (norm assistant >=24 chars)"
+    },
+    {
+      "id": "aux_counseltraj:no_near_dup_dialogues_ge_threshold",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"method\": \"char 5-gram shingle MinHash (64 perms, 16x4 LSH), exact Jaccard verify\", \"n_dialogues_checked\": 375, \"candidate_pairs\": 0, \"edges_jaccard_ge_0.5\": 0, \"edges_jaccard_ge_threshold\": 0, \"threshold\": 0.8, \"cross_split_edges_ge_threshold\": 0, \"within_split_edges_ge_threshold\": 0, \"max_jaccard_among_candidates\": 0.0, \"note\": \"LSH 对 Jaccard>=0.8 的近重复召回率理论约 99.98%；0.5 仅为候选验证统计，非全量。\"}"
+    },
+    {
+      "id": "aux_counseltraj:no_cross_split_near_dup",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"cross_split\": 0, \"threshold\": 0.8, \"candidates\": 0}"
+    },
+    {
+      "id": "aux_counseltraj:stats_manifest_counts_match",
+      "category": "stats",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "aux_counseltraj:behavior_label_counts_match",
+      "category": "behavior",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "aux_counseltraj:topic_coverage_heldout",
+      "category": "strata",
+      "severity": "warning",
+      "passed": false,
+      "detail": "{\"train_topics\": 12, \"missing_in_val\": [], \"missing_in_test\": [\"情绪焦虑\"]}"
+    },
+    {
+      "id": "mixed:jsonl_parse",
+      "category": "jsonl",
+      "severity": "error",
+      "passed": true,
+      "detail": "all lines valid JSON"
+    },
+    {
+      "id": "mixed:nonempty_splits",
+      "category": "counts",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"train\": [14320, 96856], \"val\": [300, 2757], \"test\": [303, 2738]}"
+    },
+    {
+      "id": "mixed:dialogue_schema",
+      "category": "schema",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "mixed:no_empty_or_garbled_content",
+      "category": "content",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "mixed:content_whitespace_normalized",
+      "category": "content",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 rows not stripped"
+    },
+    {
+      "id": "mixed:pair_schema",
+      "category": "schema",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "mixed:pair_alignment_with_dialogue",
+      "category": "alignment",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "mixed:token_counts_recomputed",
+      "category": "tokens",
+      "severity": "info",
+      "passed": true,
+      "detail": "mixed view token counts validated via source-view equality + stats totals; no separate re-encode"
+    },
+    {
+      "id": "mixed:split_dialogue_id_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap; ids unique"
+    },
+    {
+      "id": "mixed:split_dialogue_exact_text_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"within\": {\"duplicate_dialogue_ids\": 0, \"duplicate_dialogue_exact_hashes\": 0, \"duplicate_pair_hashes_all_within_view\": 2}, \"cross\": \"0 overlap\"}"
+    },
+    {
+      "id": "mixed:split_pair_hash_all_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (all pair hashes, incl. short)"
+    },
+    {
+      "id": "mixed:split_user_text_ge12_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (norm user >=12 chars)"
+    },
+    {
+      "id": "mixed:split_assistant_text_ge24_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "0 overlap (norm assistant >=24 chars)"
+    },
+    {
+      "id": "mixed:no_near_dup_dialogues_ge_threshold",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"method\": \"char 5-gram shingle MinHash (64 perms, 16x4 LSH), exact Jaccard verify\", \"n_dialogues_checked\": 14923, \"candidate_pairs\": 3, \"edges_jaccard_ge_0.5\": 0, \"edges_jaccard_ge_threshold\": 0, \"threshold\": 0.8, \"cross_split_edges_ge_threshold\": 0, \"within_split_edges_ge_threshold\": 0, \"max_jaccard_among_candidates\": 0.2171, \"note\": \"LSH 对 Jaccard>=0.8 的近重复召回率理论约 99.98%；0.5 仅为候选验证统计，非全量。\"}"
+    },
+    {
+      "id": "mixed:no_cross_split_near_dup",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"cross_split\": 0, \"threshold\": 0.8, \"candidates\": 3}"
+    },
+    {
+      "id": "mixed:equals_union_of_sources",
+      "category": "consistency",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"dialogue_mismatches\": [], \"pair_mismatches\": [], \"n_dialogue_mismatches\": 0, \"n_pair_mismatches\": 0}"
+    },
+    {
+      "id": "mixed:stats_manifest_counts_match",
+      "category": "stats",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "mixed:topic_coverage_heldout",
+      "category": "strata",
+      "severity": "warning",
+      "passed": false,
+      "detail": "{\"train_topics\": 24, \"missing_in_val\": [], \"missing_in_test\": [\"情绪焦虑\"]}"
+    },
+    {
+      "id": "exp7_not_merged_signature",
+      "category": "heldout",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"path\": \"D:\\\\SurgeMind\\\\experiments\\\\exp7_affect_instinct\\\\scenarios_v0.jsonl\", \"n\": 120, \"n_dev\": 68, \"n_test\": 52, \"exp7_ids\": 120, \"corpus_exp7_id_overlap\": 0, \"corpus_exp7_user_message_overlap\": 0}"
+    },
+    {
+      "id": "v0_scale:soulchat_train_pairs_30k_100k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 83523
+    },
+    {
+      "id": "v0_scale:soulchat_val_pairs_1k_3k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 1642
+    },
+    {
+      "id": "v0_scale:soulchat_test_pairs_1k_3k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 1592
+    },
+    {
+      "id": "v0_scale:mixed_train_pairs_30k_100k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 96856
+    },
+    {
+      "id": "v0_scale:mixed_val_pairs_1k_3k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 2757
+    },
+    {
+      "id": "v0_scale:mixed_test_pairs_1k_3k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 2738
+    },
+    {
+      "id": "v0_scale:aux_val_pairs_1k_3k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 1115
+    },
+    {
+      "id": "v0_scale:aux_test_pairs_1k_3k",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": 1146
+    },
+    {
+      "id": "v0_scale:total_output_size_under_1.5GiB",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"bytes\": 718067888, \"GiB\": 0.669}"
+    },
+    {
+      "id": "v0_scale:aux_share_in_mixed_train_pairs_between_5_and_20pct",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"soulchat\": 0.8623, \"aux_counseltraj\": 0.1377}"
+    }
+  ],
+  "views": {
+    "soulchat": {
+      "view": "soulchat",
+      "topic_share_max_abs_dev_train_vs_val": 0.0148,
+      "files": {
+        "dialogues_train": {
+          "path": "data/soulchat/dialogues_train.jsonl",
+          "n_rows": 14000,
+          "bytes": 44349016,
+          "parse_errors": 0
+        },
+        "dialogues_val": {
+          "path": "data/soulchat/dialogues_val.jsonl",
+          "n_rows": 273,
+          "bytes": 866668,
+          "parse_errors": 0
+        },
+        "dialogues_test": {
+          "path": "data/soulchat/dialogues_test.jsonl",
+          "n_rows": 275,
+          "bytes": 859820,
+          "parse_errors": 0
+        },
+        "pairs_train": {
+          "path": "data/soulchat/pairs_train.jsonl",
+          "n_rows": 83523,
+          "bytes": 174176886,
+          "parse_errors": 0
+        },
+        "pairs_val": {
+          "path": "data/soulchat/pairs_val.jsonl",
+          "n_rows": 1642,
+          "bytes": 3400219,
+          "parse_errors": 0
+        },
+        "pairs_test": {
+          "path": "data/soulchat/pairs_test.jsonl",
+          "n_rows": 1592,
+          "bytes": 3285398,
+          "parse_errors": 0
+        }
+      },
+      "counts": {
+        "train": {
+          "dialogues": 14000,
+          "pairs": 83523,
+          "messages": 167828,
+          "chars": 10824120,
+          "tokens": 5496060
+        },
+        "val": {
+          "dialogues": 273,
+          "pairs": 1642,
+          "messages": 3300,
+          "chars": 211406,
+          "tokens": 107497
+        },
+        "test": {
+          "dialogues": 275,
+          "pairs": 1592,
+          "messages": 3204,
+          "chars": 209766,
+          "tokens": 106393
+        }
+      },
+      "leakage": {
+        "train__vs__val": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        },
+        "train__vs__test": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        },
+        "val__vs__test": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        }
+      },
+      "within_view_duplicates": {
+        "duplicate_dialogue_ids": 0,
+        "duplicate_dialogue_exact_hashes": 0,
+        "duplicate_pair_hashes_all_within_view": 2
+      },
+      "near_dup_audit": {
+        "method": "char 5-gram shingle MinHash (64 perms, 16x4 LSH), exact Jaccard verify",
+        "n_dialogues_checked": 14548,
+        "candidate_pairs": 3,
+        "edges_jaccard_ge_0.5": 0,
+        "edges_jaccard_ge_threshold": 0,
+        "threshold": 0.8,
+        "cross_split_edges_ge_threshold": 0,
+        "within_split_edges_ge_threshold": 0,
+        "max_jaccard_among_candidates": 0.2171,
+        "note": "LSH 对 Jaccard>=0.8 的近重复召回率理论约 99.98%；0.5 仅为候选验证统计，非全量。"
+      },
+      "token_counts_recomputed_pairs": 86757
+    },
+    "aux_counseltraj": {
+      "view": "aux_counseltraj",
+      "topic_share_max_abs_dev_train_vs_val": 0.0416,
+      "files": {
+        "dialogues_train": {
+          "path": "data/aux_counseltraj/dialogues_train.jsonl",
+          "n_rows": 320,
+          "bytes": 6754870,
+          "parse_errors": 0
+        },
+        "dialogues_val": {
+          "path": "data/aux_counseltraj/dialogues_val.jsonl",
+          "n_rows": 27,
+          "bytes": 571767,
+          "parse_errors": 0
+        },
+        "dialogues_test": {
+          "path": "data/aux_counseltraj/dialogues_test.jsonl",
+          "n_rows": 28,
+          "bytes": 587280,
+          "parse_errors": 0
+        },
+        "pairs_train": {
+          "path": "data/aux_counseltraj/pairs_train.jsonl",
+          "n_rows": 13333,
+          "bytes": 106237362,
+          "parse_errors": 0
+        },
+        "pairs_val": {
+          "path": "data/aux_counseltraj/pairs_val.jsonl",
+          "n_rows": 1115,
+          "bytes": 8834386,
+          "parse_errors": 0
+        },
+        "pairs_test": {
+          "path": "data/aux_counseltraj/pairs_test.jsonl",
+          "n_rows": 1146,
+          "bytes": 9110272,
+          "parse_errors": 0
+        }
+      },
+      "counts": {
+        "train": {
+          "dialogues": 320,
+          "pairs": 13333,
+          "messages": 27384,
+          "chars": 1205222,
+          "tokens": 688169
+        },
+        "val": {
+          "dialogues": 27,
+          "pairs": 1115,
+          "messages": 2319,
+          "chars": 101833,
+          "tokens": 57986
+        },
+        "test": {
+          "dialogues": 28,
+          "pairs": 1146,
+          "messages": 2370,
+          "chars": 104979,
+          "tokens": 59769
+        }
+      },
+      "leakage": {
+        "train__vs__val": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        },
+        "train__vs__test": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        },
+        "val__vs__test": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        }
+      },
+      "within_view_duplicates": {
+        "duplicate_dialogue_ids": 0,
+        "duplicate_dialogue_exact_hashes": 0,
+        "duplicate_pair_hashes_all_within_view": 0
+      },
+      "near_dup_audit": {
+        "method": "char 5-gram shingle MinHash (64 perms, 16x4 LSH), exact Jaccard verify",
+        "n_dialogues_checked": 375,
+        "candidate_pairs": 0,
+        "edges_jaccard_ge_0.5": 0,
+        "edges_jaccard_ge_threshold": 0,
+        "threshold": 0.8,
+        "cross_split_edges_ge_threshold": 0,
+        "within_split_edges_ge_threshold": 0,
+        "max_jaccard_among_candidates": 0.0,
+        "note": "LSH 对 Jaccard>=0.8 的近重复召回率理论约 99.98%；0.5 仅为候选验证统计，非全量。"
+      },
+      "token_counts_recomputed_pairs": 15594
+    },
+    "mixed": {
+      "view": "mixed",
+      "topic_share_max_abs_dev_train_vs_val": 0.0199,
+      "files": {
+        "dialogues_train": {
+          "path": "data/mixed/dialogues_train.jsonl",
+          "n_rows": 14320,
+          "bytes": 51103886,
+          "parse_errors": 0
+        },
+        "dialogues_val": {
+          "path": "data/mixed/dialogues_val.jsonl",
+          "n_rows": 300,
+          "bytes": 1438435,
+          "parse_errors": 0
+        },
+        "dialogues_test": {
+          "path": "data/mixed/dialogues_test.jsonl",
+          "n_rows": 303,
+          "bytes": 1447100,
+          "parse_errors": 0
+        },
+        "pairs_train": {
+          "path": "data/mixed/pairs_train.jsonl",
+          "n_rows": 96856,
+          "bytes": 280414248,
+          "parse_errors": 0
+        },
+        "pairs_val": {
+          "path": "data/mixed/pairs_val.jsonl",
+          "n_rows": 2757,
+          "bytes": 12234605,
+          "parse_errors": 0
+        },
+        "pairs_test": {
+          "path": "data/mixed/pairs_test.jsonl",
+          "n_rows": 2738,
+          "bytes": 12395670,
+          "parse_errors": 0
+        }
+      },
+      "counts": {
+        "train": {
+          "dialogues": 14320,
+          "pairs": 96856,
+          "messages": 195212,
+          "chars": 12029342,
+          "tokens": 6184229
+        },
+        "val": {
+          "dialogues": 300,
+          "pairs": 2757,
+          "messages": 5619,
+          "chars": 313239,
+          "tokens": 165483
+        },
+        "test": {
+          "dialogues": 303,
+          "pairs": 2738,
+          "messages": 5574,
+          "chars": 314745,
+          "tokens": 166162
+        }
+      },
+      "leakage": {
+        "train__vs__val": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        },
+        "train__vs__test": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        },
+        "val__vs__test": {
+          "dialogue_id_overlap": 0,
+          "dialogue_exact_hash_overlap": 0,
+          "pair_hash_overlap_all": 0,
+          "pair_hash_overlap_substantive": 0,
+          "user_text_norm_ge12_overlap": 0,
+          "assistant_text_norm_ge24_overlap": 0
+        }
+      },
+      "within_view_duplicates": {
+        "duplicate_dialogue_ids": 0,
+        "duplicate_dialogue_exact_hashes": 0,
+        "duplicate_pair_hashes_all_within_view": 2
+      },
+      "near_dup_audit": {
+        "method": "char 5-gram shingle MinHash (64 perms, 16x4 LSH), exact Jaccard verify",
+        "n_dialogues_checked": 14923,
+        "candidate_pairs": 3,
+        "edges_jaccard_ge_0.5": 0,
+        "edges_jaccard_ge_threshold": 0,
+        "threshold": 0.8,
+        "cross_split_edges_ge_threshold": 0,
+        "within_split_edges_ge_threshold": 0,
+        "max_jaccard_among_candidates": 0.2171,
+        "note": "LSH 对 Jaccard>=0.8 的近重复召回率理论约 99.98%；0.5 仅为候选验证统计，非全量。"
+      },
+      "token_counts_recomputed_pairs": 0
+    }
+  },
+  "exp7": {
+    "path": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+    "n": 120,
+    "n_dev": 68,
+    "n_test": 52,
+    "exp7_ids": 120,
+    "corpus_exp7_id_overlap": 0,
+    "corpus_exp7_user_message_overlap": 0
+  },
+  "output_bytes": 718067888,
+  "raw_immutability_errors": []
+}

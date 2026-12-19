@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "backend": "field_real",
+  "kind": "real_field",
+  "n_tokens": 128,
+  "t": 40,
+  "swap_count": 0,
+  "seed": 0,
+  "rng_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": {
+        "__bigint_hex__": "f9cb76fe8b0662c0524ab054be27752a"
+      },
+      "inc": {
+        "__bigint_hex__": "418ddadb3af71a82588133bc447873a9"
+      }
+    },
+    "has_uint32": 0,
+    "uinteger": 0
+  },
+  "data_npz": "D:\\SurgeMind\\product\\surge_chat_v0\\data\\real_tokens_v0.npz",
+  "data_sha256": "c6f1f16b40840f10f1b16e7fa7715a29fd62cd2a42b90ec84809a19111a827d8",
+  "state_sha256": "435041c3ebaaf9da65f8c465242d719537893276e58873a526837507fc1eaf6a",
+  "saved_at": "2026-12-18T18:52:50+08:00"
+}

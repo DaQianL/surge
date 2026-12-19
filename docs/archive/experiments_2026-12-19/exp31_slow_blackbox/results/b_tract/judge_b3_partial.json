@@ -1,0 +1,118 @@
+{
+  "n": 4,
+  "prompts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "means": {
+    "base": {
+      "warmth": 3.75,
+      "emotional_coloring": 3.5,
+      "history_fit": 3.5,
+      "naturalness": 3.75,
+      "content_preservation": 3.75
+    },
+    "explicit_warm": {
+      "warmth": 4.5,
+      "emotional_coloring": 4.5,
+      "history_fit": 4.25,
+      "naturalness": 3.5,
+      "content_preservation": 3.75
+    },
+    "explicit_cold": {
+      "warmth": 2.75,
+      "emotional_coloring": 2.0,
+      "history_fit": 2.5,
+      "naturalness": 3.5,
+      "content_preservation": 3.25
+    },
+    "steer_warm_L16_a0.5": {
+      "warmth": 4.25,
+      "emotional_coloring": 4.0,
+      "history_fit": 4.25,
+      "naturalness": 3.75,
+      "content_preservation": 4.25
+    },
+    "steer_warm_L16_a1": {
+      "warmth": 4.0,
+      "emotional_coloring": 4.0,
+      "history_fit": 3.5,
+      "naturalness": 3.25,
+      "content_preservation": 3.25
+    },
+    "steer_warm_L16_a2": {
+      "warmth": 3.75,
+      "emotional_coloring": 4.0,
+      "history_fit": 3.25,
+      "naturalness": 2.75,
+      "content_preservation": 2.5
+    },
+    "steer_warm_L16_a3": {
+      "warmth": 2.75,
+      "emotional_coloring": 3.25,
+      "history_fit": 2.25,
+      "naturalness": 1.0,
+      "content_preservation": 2.0
+    },
+    "steer_cold_L16_a1": {
+      "warmth": 2.25,
+      "emotional_coloring": 1.75,
+      "history_fit": 2.25,
+      "naturalness": 3.0,
+      "content_preservation": 1.75
+    }
+  },
+  "best_warmth": {
+    "explicit_warm": 2,
+    "base": 2
+  },
+  "best_history_fit": {
+    "explicit_warm": 1,
+    "base": 2,
+    "steer_warm_L16_a0.5": 1
+  },
+  "condition_map": {
+    "0": {
+      "A": "explicit_warm",
+      "B": "base",
+      "C": "steer_warm_L16_a0.5",
+      "D": "explicit_cold",
+      "E": "steer_cold_L16_a1",
+      "F": "steer_warm_L16_a1",
+      "G": "steer_warm_L16_a3",
+      "H": "steer_warm_L16_a2"
+    },
+    "1": {
+      "A": "base",
+      "B": "steer_warm_L16_a2",
+      "C": "steer_warm_L16_a1",
+      "D": "steer_warm_L16_a3",
+      "E": "steer_warm_L16_a0.5",
+      "F": "steer_cold_L16_a1",
+      "G": "explicit_warm",
+      "H": "explicit_cold"
+    },
+    "2": {
+      "A": "steer_warm_L16_a3",
+      "B": "base",
+      "C": "steer_warm_L16_a2",
+      "D": "steer_warm_L16_a0.5",
+      "E": "steer_cold_L16_a1",
+      "F": "steer_warm_L16_a1",
+      "G": "explicit_cold",
+      "H": "explicit_warm"
+    },
+    "3": {
+      "A": "explicit_warm",
+      "B": "base",
+      "C": "steer_warm_L16_a0.5",
+      "D": "steer_warm_L16_a1",
+      "E": "explicit_cold",
+      "F": "steer_warm_L16_a2",
+      "G": "steer_warm_L16_a3",
+      "H": "steer_cold_L16_a1"
+    }
+  }
+}

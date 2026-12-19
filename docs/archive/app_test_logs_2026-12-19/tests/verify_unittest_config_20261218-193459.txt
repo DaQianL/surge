@@ -1,0 +1,21 @@
+test_cli_profile_flag_beats_custom_profile (test_config_store.BuildConfigTests.test_cli_profile_flag_beats_custom_profile) ... ok
+test_default_paths_same_as_cli_without_isolation (test_config_store.BuildConfigTests.test_default_paths_same_as_cli_without_isolation) ... ok
+test_error_descriptions (test_config_store.BuildConfigTests.test_error_descriptions) ... ok
+test_errors_are_chinese_config_errors (test_config_store.BuildConfigTests.test_errors_are_chinese_config_errors) ... ok
+test_precedence_default_profile_custom_gui (test_config_store.BuildConfigTests.test_precedence_default_profile_custom_gui) ... ok
+test_profile_override_ignores_flags_and_custom_profile (test_config_store.BuildConfigTests.test_profile_override_ignores_flags_and_custom_profile) ... ok
+test_validation_and_generation (test_config_store.ConversationIdTests.test_validation_and_generation) ... ok
+test_bounds_and_errors (test_config_store.KnobTests.test_bounds_and_errors) ... ok
+test_defaults_valid (test_config_store.KnobTests.test_defaults_valid) ... ok
+test_all_defaults_produces_empty_overrides (test_config_store.OverridesFileTests.test_all_defaults_produces_empty_overrides) ... ok
+test_corrupt_file_falls_back_with_warning (test_config_store.OverridesFileTests.test_corrupt_file_falls_back_with_warning) ... ok
+test_missing_file_defaults (test_config_store.OverridesFileTests.test_missing_file_defaults) ... ok
+test_save_only_stores_diffs_and_roundtrips (test_config_store.OverridesFileTests.test_save_only_stores_diffs_and_roundtrips) ... ok
+test_save_rejects_invalid (test_config_store.OverridesFileTests.test_save_rejects_invalid) ... ok
+test_unknown_knob_and_out_of_range_ignored (test_config_store.OverridesFileTests.test_unknown_knob_and_out_of_range_ignored) ... ok
+test_profile_defaults_from_product_config (test_config_store.ProfileDefaultsTests.test_profile_defaults_from_product_config) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.054s
+
+OK

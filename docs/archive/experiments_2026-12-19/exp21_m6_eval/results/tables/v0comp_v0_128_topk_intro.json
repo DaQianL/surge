@@ -1,0 +1,46 @@
+[
+  {
+    "backend": "v0_128",
+    "phase": "intro",
+    "fact_type": "entity",
+    "n_items": 5,
+    "any_topk": "20.0% [7.0, 45.2]",
+    "topk_frac": "0.025 [0.000, 0.058]",
+    "top1_is_fact": "13.3% [3.7, 37.9]",
+    "a_max_anchor": "0.772 [0.703, 0.826]",
+    "s_max_anchor": "0.782 [0.762, 0.804]"
+  },
+  {
+    "backend": "v0_128",
+    "phase": "intro",
+    "fact_type": "name",
+    "n_items": 5,
+    "any_topk": "0.0% [0.0, 20.4]",
+    "topk_frac": "0.000 [0.000, 0.000]",
+    "top1_is_fact": "0.0% [0.0, 20.4]",
+    "a_max_anchor": "0.649 [0.637, 0.673]",
+    "s_max_anchor": "0.768 [0.767, 0.771]"
+  },
+  {
+    "backend": "v0_128",
+    "phase": "intro",
+    "fact_type": "plan",
+    "n_items": 5,
+    "any_topk": "33.3% [15.2, 58.3]",
+    "topk_frac": "0.067 [0.017, 0.117]",
+    "top1_is_fact": "20.0% [7.0, 45.2]",
+    "a_max_anchor": "0.841 [0.797, 0.895]",
+    "s_max_anchor": "0.831 [0.802, 0.869]"
+  },
+  {
+    "backend": "v0_128",
+    "phase": "intro",
+    "fact_type": "pref",
+    "n_items": 5,
+    "any_topk": "0.0% [0.0, 20.4]",
+    "topk_frac": "0.000 [0.000, 0.000]",
+    "top1_is_fact": "0.0% [0.0, 20.4]",
+    "a_max_anchor": "0.701 [0.655, 0.735]",
+    "s_max_anchor": "0.730 [0.716, 0.746]"
+  }
+]

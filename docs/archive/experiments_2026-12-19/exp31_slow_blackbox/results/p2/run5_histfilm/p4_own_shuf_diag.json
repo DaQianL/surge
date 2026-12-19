@@ -1,0 +1,170 @@
+{
+  "schema": "exp31_slow_blackbox_p4_own_shuf_diag_v1",
+  "run_dir": "D:\\SurgeMind\\experiments\\exp31_slow_blackbox\\results\\p2\\run5_histfilm",
+  "n_val": 1200,
+  "device": "cpu",
+  "note": "CPU small model only; no Qwen/GPU/test. shuf-proxy = one-step(donor-row features z_ctx/z_cur/light_hist + target light_cur); zero = one-step(current-only features + hist 0); hist_enc only uses light_hist 64. Tokens whitened like direct (slot_whiten=True) unless ablation says honly/nofilm/nohemb.",
+  "targets": {
+    "own_zstyle_norm_mean": 3.9057,
+    "donor_zstyle_norm_mean": 3.898,
+    "own_vs_donor_zstyle_cos": 0.0649,
+    "own_vs_donor_zstyle_l2": 5.3003,
+    "own_tvec_norm_mean": 38.8299,
+    "donor_tvec_norm_mean": 38.6951,
+    "own_vs_donor_tvec_dir_cos": 0.0926,
+    "style_pred_own_norm": 2.9678,
+    "style_pred_shuf_norm": 2.9762,
+    "style_pred_own_vs_zero": {
+      "cos": 0.0033,
+      "l2": 5.1756
+    },
+    "style_pred_own_vs_shuf": {
+      "cos": 0.0756,
+      "l2": 4.0022
+    }
+  },
+  "hist": {
+    "H_own_vs_donor_cos": 0.0403,
+    "H_own_vs_donor_l2": 10.6867,
+    "H_own_vs_zero_l2": 17.6396,
+    "hist_enc_out_norm_own": 3.8141,
+    "film_gamma_norm_own": 6.8257,
+    "film_beta_norm_own": 9.3723,
+    "film_gamma_norm_shuf": 6.7816,
+    "film_beta_norm_shuf": 9.2953,
+    "film_gamma_norm_zero": 14.8931,
+    "film_beta_norm_zero": 22.3675
+  },
+  "prefix_cos": {
+    "full": {
+      "own_vs_shuf": 0.727,
+      "own_vs_zero": 0.3517,
+      "shuf_vs_zero": 0.3517
+    },
+    "nofilm": {
+      "own_vs_shuf": 0.7493,
+      "own_vs_zero": 0.7565,
+      "shuf_vs_zero": 0.7543
+    },
+    "nohemb": {
+      "own_vs_shuf": 0.729,
+      "own_vs_zero": 0.3979,
+      "shuf_vs_zero": 0.398
+    },
+    "honly": {
+      "own_vs_shuf": 0.7378,
+      "own_vs_zero": 0.7631,
+      "shuf_vs_zero": 0.7607
+    }
+  },
+  "own_vs_shuf_hist_only_same_h": 0.8578,
+  "style_metrics": {
+    "own": {
+      "mean_token_norm": 0.4083,
+      "style_subspace_energy_frac": 0.787,
+      "off_style_frac": 0.213,
+      "cos_own_target": 0.446,
+      "cos_donor_target": 0.0633
+    },
+    "shuf": {
+      "mean_token_norm": 0.4083,
+      "style_subspace_energy_frac": 0.7882,
+      "off_style_frac": 0.2118,
+      "cos_own_target": 0.0533,
+      "cos_donor_target": 0.4484
+    },
+    "zero": {
+      "mean_token_norm": 0.4089,
+      "style_subspace_energy_frac": 0.933,
+      "off_style_frac": 0.067,
+      "cos_own_target": 0.0429,
+      "cos_donor_target": 0.0405
+    }
+  },
+  "style_metrics_ablation": {
+    "own": {
+      "nofilm": {
+        "mean_token_norm": 0.4083,
+        "style_subspace_energy_frac": 0.7426,
+        "off_style_frac": 0.2574,
+        "cos_own_target": 0.4782,
+        "cos_donor_target": 0.0592
+      },
+      "nohemb": {
+        "mean_token_norm": 0.4083,
+        "style_subspace_energy_frac": 0.7853,
+        "off_style_frac": 0.2147,
+        "cos_own_target": 0.4508,
+        "cos_donor_target": 0.0637
+      },
+      "honly": {
+        "mean_token_norm": 0.4083,
+        "style_subspace_energy_frac": 0.7313,
+        "off_style_frac": 0.2687,
+        "cos_own_target": 0.4649,
+        "cos_donor_target": 0.056
+      }
+    },
+    "shuf": {
+      "nofilm": {
+        "mean_token_norm": 0.4083,
+        "style_subspace_energy_frac": 0.7431,
+        "off_style_frac": 0.2569,
+        "cos_own_target": 0.0455,
+        "cos_donor_target": 0.4792
+      },
+      "nohemb": {
+        "mean_token_norm": 0.4083,
+        "style_subspace_energy_frac": 0.7863,
+        "off_style_frac": 0.2137,
+        "cos_own_target": 0.0536,
+        "cos_donor_target": 0.4533
+      },
+      "honly": {
+        "mean_token_norm": 0.4083,
+        "style_subspace_energy_frac": 0.7321,
+        "off_style_frac": 0.2679,
+        "cos_own_target": 0.0426,
+        "cos_donor_target": 0.4658
+      }
+    },
+    "zero": {
+      "nofilm": {
+        "mean_token_norm": 0.4084,
+        "style_subspace_energy_frac": 0.8639,
+        "off_style_frac": 0.1361,
+        "cos_own_target": 0.0431,
+        "cos_donor_target": 0.0393
+      },
+      "nohemb": {
+        "mean_token_norm": 0.4089,
+        "style_subspace_energy_frac": 0.9348,
+        "off_style_frac": 0.0652,
+        "cos_own_target": 0.0432,
+        "cos_donor_target": 0.041
+      },
+      "honly": {
+        "mean_token_norm": 0.4084,
+        "style_subspace_energy_frac": 0.8342,
+        "off_style_frac": 0.1658,
+        "cos_own_target": 0.0414,
+        "cos_donor_target": 0.0376
+      }
+    }
+  },
+  "alignment_extra": {
+    "own_full_cos_own_tgt": 0.446,
+    "own_full_cos_donor_tgt": 0.0633,
+    "shuf_full_cos_donor_tgt": 0.4484,
+    "shuf_full_cos_own_tgt": 0.0533,
+    "zero_full_cos_own_tgt": 0.0429,
+    "own_nofilm_cos_own_tgt": 0.4782,
+    "shuf_nofilm_cos_donor_tgt": 0.4792
+  },
+  "contrast_hinge_proxy": {
+    "margin": 0.6,
+    "c_oz_full": -0.0296,
+    "c_osh_full": 0.1065
+  },
+  "note_on_contrast": "training hinge used batch means of unit tokens (not flat cos); proxy c_osh here = full-token flat cos; active fraction if >.6; exact training c_osh not stored in ckpt (recomputed loss logs contrast ~.07 at epoch 12)"
+}

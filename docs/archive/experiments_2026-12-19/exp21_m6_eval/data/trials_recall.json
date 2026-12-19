@@ -1,0 +1,90 @@
+{
+  "schema": "exp21_trials_recall_v1",
+  "created_at": "2026-12-18T20:44:50+08:00",
+  "datasets": {
+    "synthetic": "data/forgetting_recall_synth.jsonl (160; dev 80 / test 80)",
+    "synthetic_seen_only": "data/forgetting_recall_synth_seen_only.jsonl (120)",
+    "natural": "data/natural_recall_probes.jsonl (40; exp_full val only; no test)"
+  },
+  "conditions": {
+    "A": {
+      "desc": "full text history + current; upper reference",
+      "needs": [
+        "Qwen generation"
+      ]
+    },
+    "C": {
+      "desc": "current only; no history/state",
+      "needs": [
+        "Qwen generation"
+      ]
+    },
+    "B128": {
+      "desc": "no history; current + product 128-token hand field top-8 tokens as soft/text prefix",
+      "needs": [
+        "CPU field replay (prefix cache)",
+        "Qwen generation"
+      ]
+    },
+    "B512": {
+      "desc": "no history; current + product 512 sparse field top-8 tokens",
+      "needs": [
+        "CPU field replay (prefix cache)",
+        "Qwen generation"
+      ]
+    },
+    "D": {
+      "desc": "StringCore full readout (fast+slow[+behaviour]); NO raw history",
+      "needs": [
+        "exp17 StringCore / exp19 slow L3",
+        "Qwen generation"
+      ]
+    },
+    "D_shuf": {
+      "desc": "D with another item's state (cyclic offset)",
+      "needs": [
+        "exp17 StringCore",
+        "Qwen generation"
+      ]
+    },
+    "D-fast": {
+      "desc": "D fast-only readout",
+      "needs": [
+        "exp17 eval_protocol D_fast_only",
+        "Qwen generation"
+      ]
+    },
+    "D-slow": {
+      "desc": "D slow-only readout",
+      "needs": [
+        "exp17 eval_protocol D_slow_only",
+        "Qwen generation"
+      ]
+    },
+    "D-fast+slow": {
+      "desc": "D fast+slow, behaviour off (D_no_behavior) or full D",
+      "needs": [
+        "exp17 eval_protocol",
+        "Qwen generation"
+      ]
+    }
+  },
+  "cpu_only_this_round": [
+    "state-signal retention/top-k on hand fields (tools/field_state_eval.py)",
+    "recall scorer selftest and mock-prediction plumbing (tools/recall_scorer.py)",
+    "natural probe vocabulary coverage",
+    "A/C/B prompt builder (no generation)"
+  ],
+  "gpu_followup": "run exp17 eval_protocol (A,C,D,D_shuf,D_fast_only,D_slow_only,D_no_behavior) on our dataset; B128/B512 via field prefix cache + Qwen runner; compute reply NLL / fact-span NLL; score with recall_scorer.py",
+  "scoring": {
+    "strict": "normalized fact in reply",
+    "alias": "any normalized alias in reply",
+    "polarity": "negation cue within window before alias; expected pos/neg from item",
+    "semantic_ok": "alias + polarity correct",
+    "unseen": "denial without alias = correct; alias = hallucinated fact",
+    "halluc_heur": "heuristic (keyword); manual spot-check required for final Qwen claims",
+    "nll": "optional reply_nll / fact_span_nll from real Qwen runner",
+    "ci": "Wilson 95% for rates; paired bootstrap 95% for condition differences"
+  },
+  "sealed_test_policy": "test split is final-eval only; no prompt/parameter tuning on test; report dev and test separately"
+}

@@ -1,0 +1,66 @@
+{
+  "experiment": "SurgeMind exp1 third-layer black-box P0",
+  "run_name": "p0_mlp_h256_e5_s0",
+  "model": "mlp",
+  "args": {
+    "model": "mlp",
+    "run_name": "p0_mlp_h256_e5_s0",
+    "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+    "epochs": 5,
+    "batch_size": 32,
+    "eval_batch_size": 32,
+    "hidden": 256,
+    "rank": 8,
+    "lr": 0.001,
+    "core_lr": 0.0003,
+    "slow_lr": 1e-05,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "seed": 0,
+    "device": "auto",
+    "no_noise": false,
+    "max_train_dialogues": 0,
+    "max_val_dialogues": 1500,
+    "eval_every": 100,
+    "w_feat": 1.0,
+    "w_len": 0.5,
+    "w_q": 0.2,
+    "w_style": 0.3,
+    "w_cont": 0.2,
+    "comment": "",
+    "weights": {
+      "feat": 1.0,
+      "len": 0.5,
+      "q": 0.2,
+      "style": 0.3,
+      "cont": 0.2
+    }
+  },
+  "data_path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_turns.npz",
+  "param_count": 167883,
+  "param_groups": [
+    {
+      "name": "mlp_baseline",
+      "lr": 0.001,
+      "n_params": 167883,
+      "weight_decay": 0.01
+    }
+  ],
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "cuda": false,
+  "gpu": null,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "1.26.4",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "data_stats": {
+    "train_dialogues": 25831,
+    "val_dialogues": 3229,
+    "test_dialogues": 3230,
+    "messages_total": 380859
+  },
+  "started_at": "2026-12-17T22:40:34+08:00",
+  "comment": ""
+}

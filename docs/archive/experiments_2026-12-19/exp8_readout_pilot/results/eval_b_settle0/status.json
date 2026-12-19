@@ -1,0 +1,25 @@
+{
+  "arm": "b_settle0",
+  "state": "completed",
+  "started_at": "2026-12-18 19:20:23",
+  "args": {
+    "arm": "b_settle0",
+    "field_tag": "_settle0",
+    "static_ckpt": "results\\train\\static_b\\best.pt",
+    "head_ckpt": "checkpoints\\exp8_head_b.pt",
+    "head_hidden": 32,
+    "max_prompt_tok": 128,
+    "max_target_tok": 80,
+    "train_gap_n": 384,
+    "train_n": 4000,
+    "sens_n": 32,
+    "batch_max": 4,
+    "token_budget": 450,
+    "hash_check": false,
+    "do_train_gap": true,
+    "seed": 20261218
+  },
+  "finished_at": "2026-12-18 19:25:27",
+  "wall_s": 304.9,
+  "summary_file": "D:\\SurgeMind\\experiments\\exp8_readout_pilot\\results\\eval_b_settle0\\summary.json"
+}

@@ -1,0 +1,814 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        16
+      ]
+    ],
+    "date-time": "2026-12-16T19:04:22Z",
+    "timestamp": 1797447862860,
+    "version": "4.11.3"
+  },
+  "reference-count": 58,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "7",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2015,
+            7,
+            6
+          ]
+        ],
+        "date-time": "2015-07-06T00:00:00Z",
+        "timestamp": 1436140800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "www.plosone.org"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "PLoS ONE"
+  ],
+  "DOI": "10.1371/journal.pone.0120644",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        6
+      ]
+    ],
+    "date-time": "2015-07-06T14:45:18Z",
+    "timestamp": 1436193918000
+  },
+  "page": "e0120644",
+  "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 678,
+  "title": [
+    "Replication and Analysis of Ebbinghaus’ Forgetting Curve"
+  ],
+  "prefix": "10.1371",
+  "volume": "10",
+  "author": [
+    {
+      "given": "Jaap M. J.",
+      "family": "Murre",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joeri",
+      "family": "Dros",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "340",
+  "published-online": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        6
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "crossref",
+      "first-page": "396",
+      "DOI": "10.1111/j.1467-9280.1991.tb00174.x",
+      "article-title": "Reflections of the environment in memory",
+      "volume": "2",
+      "author": "JR Anderson",
+      "year": "1991",
+      "journal-title": "Psychological Science"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "crossref",
+      "first-page": "734",
+      "DOI": "10.1037/0033-295X.103.4.734",
+      "article-title": "One hundred years of forgetting: A quantitative description of retention",
+      "volume": "103",
+      "author": "DC Rubin",
+      "year": "1996",
+      "journal-title": "Psychological Review"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "crossref",
+      "first-page": "133",
+      "DOI": "10.1111/j.1467-9280.2007.01862.x",
+      "article-title": "The Wickelgren Power Law and the Ebbinghaus Savings Function",
+      "volume": "18",
+      "author": "JT Wixted",
+      "year": "2007",
+      "journal-title": "Psychological Science"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "crossref",
+      "first-page": "409",
+      "DOI": "10.1111/j.1467-9280.1991.tb00175.x",
+      "article-title": "On the form of forgetting",
+      "volume": "2",
+      "author": "JT Wixted",
+      "year": "1991",
+      "journal-title": "Psychological Science"
+    },
+    {
+      "key": "ref5",
+      "article-title": "Rembering",
+      "author": "FC Bartlett",
+      "year": "1932"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "crossref",
+      "first-page": "937",
+      "DOI": "10.3758/BF03201224",
+      "article-title": "Can Bartlett’s repeated reproduction experiments be replicated?",
+      "volume": "27",
+      "author": "ET Bergman",
+      "year": "1999",
+      "journal-title": "Memory & Cognition"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1002/(SICI)1099-0720(199802)12:1<1::AID-ACP493>3.0.CO;2-M",
+      "article-title": "The veracity of long-term memories—did Bartlett get it right?",
+      "volume": "12",
+      "author": "VE Wynn",
+      "year": "1998",
+      "journal-title": "Applied Cognitive Psychology"
+    },
+    {
+      "key": "ref8",
+      "article-title": "Urmanuskript &quot;Ueber das Gedächtniß&quot;",
+      "author": "H Ebbinghaus",
+      "year": "1880"
+    },
+    {
+      "key": "ref9",
+      "article-title": "Über das Gedächtnis",
+      "author": "H Ebbinghaus",
+      "year": "1885"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "crossref",
+      "first-page": "590",
+      "DOI": "10.3758/BF03197082",
+      "article-title": "Content and temporal structure of autobiographical knowledge: remembering twenty-five seasons at the Metropolitan Opera",
+      "volume": "17",
+      "author": "JA Sehulster",
+      "year": "1989",
+      "journal-title": "Memory & Cognition"
+    },
+    {
+      "key": "ref11",
+      "first-page": "376",
+      "article-title": "Explorations in cognition",
+      "author": "M Linton",
+      "year": "1975"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "crossref",
+      "first-page": "225",
+      "DOI": "10.1016/0010-0285(86)90013-7",
+      "article-title": "My memory: a study of autobiographical memory over six years",
+      "volume": "18",
+      "author": "WA Wagenaar",
+      "year": "1986",
+      "journal-title": "Cognitive Psychology"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "crossref",
+      "first-page": "225",
+      "DOI": "10.1016/0010-0285(86)90013-7",
+      "article-title": "My memory: A study of autobiographical memory over six years",
+      "volume": "18",
+      "author": "WA Wagenaar",
+      "year": "1986",
+      "journal-title": "Cognitive psychology"
+    },
+    {
+      "key": "ref14",
+      "author": "AR Luria",
+      "year": "1968"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "crossref",
+      "first-page": "35",
+      "DOI": "10.1080/13554790500473680",
+      "article-title": "A case of unusual autobiographical remembering",
+      "volume": "12",
+      "author": "ES Parker",
+      "year": "2006",
+      "journal-title": "Neurocase"
+    },
+    {
+      "key": "ref16",
+      "author": "PR Radossawljewitsch",
+      "year": "1907"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "crossref",
+      "first-page": "8",
+      "DOI": "10.2307/1413271",
+      "article-title": "The curve of forgetting",
+      "volume": "24",
+      "author": "EO Finkenbinder",
+      "year": "1913",
+      "journal-title": "The American Journal of Psychology"
+    },
+    {
+      "key": "ref18",
+      "first-page": "1",
+      "article-title": "Experimentelle beiträge zur lehre vom gedächtnis",
+      "volume": "1",
+      "author": "GE Müller",
+      "year": "1900",
+      "journal-title": "Zeitschrift für Psychologie"
+    },
+    {
+      "key": "ref19",
+      "first-page": "81",
+      "article-title": "Experimentelle beiträge zur untersuchung des gedächtnisses",
+      "volume": "5",
+      "author": "GE Müller",
+      "year": "1894",
+      "journal-title": "Zeitschrift für Psychologie"
+    },
+    {
+      "key": "ref20",
+      "author": "H Ebbinghaus",
+      "year": "1913"
+    },
+    {
+      "key": "ref21",
+      "first-page": "3",
+      "article-title": "Replikation der Ebbinghaus’schen Vergessenskurve mit der Ersparnis-methode: &quot;Das Behalten und Vergessen als Function der Zeit&quot;",
+      "volume": "199",
+      "author": "O Heller",
+      "year": "1991",
+      "journal-title": "Zeitschrift für Psychologie"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "crossref",
+      "first-page": "71",
+      "DOI": "10.1037/h0072036",
+      "article-title": "The effect of overlearning on retention",
+      "volume": "12",
+      "author": "WCF Krueger",
+      "year": "1929",
+      "journal-title": "Journal of Experimental Psychology"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1037/h0073966",
+      "article-title": "The curve of forgetting for advertising material",
+      "volume": "9",
+      "author": "HE Burtt",
+      "year": "1925",
+      "journal-title": "Journal of Applied Psychology"
+    },
+    {
+      "key": "ref24",
+      "doi-asserted-by": "crossref",
+      "first-page": "i",
+      "DOI": "10.1037/h0093177",
+      "article-title": "The conditions of retention",
+      "volume": "31",
+      "author": "CW Luh",
+      "year": "1922",
+      "journal-title": "Psychological Monographs: General and Applied"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "crossref",
+      "first-page": "318",
+      "DOI": "10.1037/h0041893",
+      "article-title": "Long-term retention of perceptual-motor skills",
+      "volume": "55",
+      "author": "RB Ammons",
+      "year": "1958",
+      "journal-title": "Journal of Experimental Psychology"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "crossref",
+      "first-page": "89",
+      "DOI": "10.1016/S0022-5371(67)80055-0",
+      "article-title": "Relearning and the measurement of retention",
+      "volume": "6",
+      "author": "HP Bahrick",
+      "year": "1967",
+      "journal-title": "Journal of Verbal Learning and Verbal Behavior"
+    },
+    {
+      "key": "ref27",
+      "first-page": "472",
+      "article-title": "Ebbinghaus&apos;s contribution to the measurement of retention: Savings during relearning",
+      "volume": "11",
+      "author": "TO Nelson",
+      "year": "1985",
+      "journal-title": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "crossref",
+      "first-page": "653",
+      "DOI": "10.1111/1467-9922.00200",
+      "article-title": "Savings in the relearning of second language vocabulary: The effects of time and proficiency",
+      "volume": "52",
+      "author": "L Hansen",
+      "year": "2002",
+      "journal-title": "Language Learning"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "crossref",
+      "first-page": "373",
+      "DOI": "10.1177/13670069040080031101",
+      "article-title": "Finding residual lexical knowledge: The &apos;Savings&apos; approach to testing vocabulary",
+      "volume": "8",
+      "author": "K de Bot",
+      "year": "2004",
+      "journal-title": "International Journal of Bilingualism"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "crossref",
+      "first-page": "333",
+      "DOI": "10.1093/applin/21.3.333",
+      "article-title": "In search of yesterday&apos;s words: Reactivating a long-forgotten language",
+      "volume": "21",
+      "author": "K de Bot",
+      "year": "2000",
+      "journal-title": "Applied Linguistics"
+    },
+    {
+      "key": "ref31",
+      "first-page": "453",
+      "article-title": "Detecting small amounts of information in memory: Savings for nonrecognized items",
+      "volume": "4",
+      "author": "TO Nelson",
+      "year": "1978",
+      "journal-title": "Journal of Experimental Psychology: Human Learning and Memory"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "crossref",
+      "first-page": "568",
+      "DOI": "10.1016/S0022-5371(71)80030-0",
+      "article-title": "Savings and forgetting from long-term memory",
+      "volume": "10",
+      "author": "TO Nelson",
+      "year": "1971",
+      "journal-title": "Journal of Verbal Learning and Verbal Behavior"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "crossref",
+      "first-page": "263",
+      "DOI": "10.3758/BF03334527",
+      "article-title": "A comparison of recognition and savings as retrieval measures: A reexamination",
+      "volume": "15",
+      "author": "LK Groninger",
+      "year": "1980",
+      "journal-title": "Bulletin of the Psychonomic Society"
+    },
+    {
+      "key": "ref34",
+      "article-title": "Learning and memory",
+      "author": "WA Wickelgren",
+      "year": "1977"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "crossref",
+      "first-page": "592",
+      "DOI": "10.3758/s13423-011-0076-y",
+      "article-title": "Power laws from individual differences in learning and forgetting: Mathematical analyses",
+      "volume": "18",
+      "author": "JMJ Murre",
+      "year": "2011",
+      "journal-title": "Psychonomic Bulletin & Review"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "crossref",
+      "first-page": "832",
+      "DOI": "10.3758/BF03198418",
+      "article-title": "Toward an explanation of the power law artifact: Insights from response surface analysis",
+      "volume": "28",
+      "author": "IJ Myung",
+      "year": "2000",
+      "journal-title": "Memory & Cognition"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "crossref",
+      "first-page": "1061",
+      "DOI": "10.3758/BF03195767",
+      "article-title": "The power law as an emergent property",
+      "volume": "7",
+      "author": "RB Anderson",
+      "year": "2001",
+      "journal-title": "Memory & Cognition"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "crossref",
+      "first-page": "724",
+      "DOI": "10.3758/BF03211315",
+      "article-title": "Artifactual power curves in forgetting",
+      "volume": "25",
+      "author": "RB Anderson",
+      "year": "1997",
+      "journal-title": "Memory & Cognition"
+    },
+    {
+      "key": "ref39",
+      "first-page": "1161",
+      "article-title": "The precise time course of retention",
+      "volume": "25",
+      "author": "DC Rubin",
+      "year": "1999",
+      "journal-title": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+    },
+    {
+      "key": "ref40",
+      "article-title": "Cognitive skills and their acquisition",
+      "author": "A Newell",
+      "year": "1981"
+    },
+    {
+      "key": "ref41",
+      "first-page": "119",
+      "article-title": "Statistical and Process Models for Neuroscience and Aging",
+      "author": "JMJ Murre",
+      "year": "2007"
+    },
+    {
+      "key": "ref42",
+      "article-title": "A mathematical model of forgetting and amnesia",
+      "volume": "4",
+      "author": "JMJ Murre",
+      "year": "2013",
+      "journal-title": "Frontiers in Psychology"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "crossref",
+      "first-page": "130",
+      "DOI": "10.1287/mksc.1060.0212",
+      "article-title": "A neurocognitive model of advertisement content and brand name recall",
+      "volume": "26",
+      "author": "AG Chessa",
+      "year": "2007",
+      "journal-title": "Marketing Science"
+    },
+    {
+      "key": "ref44",
+      "first-page": "185",
+      "article-title": "Memory consolidation",
+      "author": "LR Squire",
+      "year": "1984"
+    },
+    {
+      "key": "ref45",
+      "doi-asserted-by": "crossref",
+      "first-page": "288",
+      "DOI": "10.1126/science.2218534",
+      "article-title": "The primate hippocampal formation: Evidence for a time-limited role in memory storage",
+      "volume": "250",
+      "author": "S Zola-Morgan",
+      "year": "1990",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "crossref",
+      "first-page": "217",
+      "DOI": "10.1016/S0959-4388(97)80010-4",
+      "article-title": "Memory consolidation, retrograde amnesia and the hippocampal complex",
+      "volume": "7",
+      "author": "L Nadel",
+      "year": "1997",
+      "journal-title": "Current Opinion in Neurobiology"
+    },
+    {
+      "key": "ref47",
+      "doi-asserted-by": "crossref",
+      "first-page": "352",
+      "DOI": "10.1002/1098-1063(2000)10:4<352::AID-HIPO2>3.0.CO;2-D",
+      "article-title": "Multiple trace theory of human memory: Computational, neuroimaging and neuropsychological results",
+      "volume": "10",
+      "author": "L Nadel",
+      "year": "2000",
+      "journal-title": "Hippocampus"
+    },
+    {
+      "key": "ref48",
+      "doi-asserted-by": "crossref",
+      "first-page": "843",
+      "DOI": "10.1037/0033-2909.130.6.843",
+      "article-title": "Consolidation of long-term memory: Evidence and alternatives",
+      "volume": "130",
+      "author": "M Meeter",
+      "year": "2004",
+      "journal-title": "Psychological Bulletin"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "crossref",
+      "first-page": "261",
+      "DOI": "10.1177/0049124104268644",
+      "article-title": "Multimodel inference understanding AIC and BIC in model selection",
+      "volume": "33",
+      "author": "KP Burnham",
+      "year": "2004",
+      "journal-title": "Sociological methods & research"
+    },
+    {
+      "key": "ref50",
+      "doi-asserted-by": "crossref",
+      "first-page": "605",
+      "DOI": "10.2307/1414040",
+      "article-title": "Obliviscence during sleep and waking",
+      "volume": "35",
+      "author": "JG Jenkins",
+      "year": "1924",
+      "journal-title": "American Journal of Psychology"
+    },
+    {
+      "key": "ref51",
+      "doi-asserted-by": "crossref",
+      "first-page": "697",
+      "DOI": "10.1038/nn1078",
+      "article-title": "Sleep-dependent learning: A nap is as good as a night",
+      "volume": "6",
+      "author": "S Mednick",
+      "year": "2003",
+      "journal-title": "Nature Neuroscience"
+    },
+    {
+      "key": "ref52",
+      "doi-asserted-by": "crossref",
+      "first-page": "1052",
+      "DOI": "10.1126/science.1063530",
+      "article-title": "Sleep, learning, and dreams: off-line memory reprocessing",
+      "volume": "294",
+      "author": "R Stickgold",
+      "year": "2001",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref53",
+      "doi-asserted-by": "crossref",
+      "first-page": "1237",
+      "DOI": "10.1038/81756",
+      "article-title": "Visual discrimination learning requires sleep after training",
+      "volume": "3",
+      "author": "R Stickgold",
+      "year": "2000",
+      "journal-title": "Nature Neuroscience"
+    },
+    {
+      "key": "ref54",
+      "doi-asserted-by": "crossref",
+      "first-page": "259",
+      "DOI": "10.1101/lm.132106",
+      "article-title": "Sleep after learning aids memory recall",
+      "volume": "13",
+      "author": "S Gais",
+      "year": "2006",
+      "journal-title": "Learning & Memory"
+    },
+    {
+      "key": "ref55",
+      "doi-asserted-by": "crossref",
+      "first-page": "534",
+      "DOI": "10.1162/jocn.1997.9.4.534",
+      "article-title": "Effects of early and late nocturnal sleep on declarative and procedural memory",
+      "volume": "9",
+      "author": "W Plihal",
+      "year": "1997",
+      "journal-title": "Journal of Cognitive Neuroscience"
+    },
+    {
+      "key": "ref56",
+      "doi-asserted-by": "crossref",
+      "first-page": "1426",
+      "DOI": "10.1126/science.1138581",
+      "article-title": "Odor cues during slow-wave sleep prompt declarative memory consolidation",
+      "volume": "315",
+      "author": "B Rasch",
+      "year": "2007",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref57",
+      "author": "AMB De Groot",
+      "year": "2011"
+    },
+    {
+      "key": "ref58",
+      "first-page": "199",
+      "article-title": "Selected Papers of Hirotugu Akaike",
+      "author": "H Akaike",
+      "year": "1998"
+    }
+  ],
+  "container-title": [
+    "PLOS ONE"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://dx.plos.org/10.1371/journal.pone.0120644",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        27
+      ]
+    ],
+    "date-time": "2019-08-27T21:18:12Z",
+    "timestamp": 1566940692000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0120644"
+    }
+  },
+  "subtitle": [],
+  "editor": [
+    {
+      "given": "Dante R.",
+      "family": "Chialvo",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "editor"
+        }
+      ]
+    }
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        6
+      ]
+    ]
+  },
+  "references-count": 58,
+  "journal-issue": {
+    "issue": "7",
+    "published-online": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          6
+        ]
+      ]
+    }
+  },
+  "URL": "https://doi.org/10.1371/journal.pone.0120644",
+  "relation": {
+    "has-part": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g001",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g002",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g003",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g004",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g005",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g006",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.g007",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.t001",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.t002",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.t003",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.t004",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0120644.t005",
+        "asserted-by": "subject"
+      }
+    ]
+  },
+  "ISSN": [
+    "1932-6203"
+  ],
+  "issn-type": [
+    {
+      "value": "1932-6203",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        6
+      ]
+    ]
+  }
+}

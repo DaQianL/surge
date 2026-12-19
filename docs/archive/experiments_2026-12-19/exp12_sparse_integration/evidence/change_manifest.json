@@ -1,0 +1,128 @@
+{
+  "note": "exp12 change manifest; changed = files touched by this task; unchanged_key = read-only/not modified by this task (hash checked vs product REPORT prefixes where available: field_real 2f2b2804c6dc3ba76af1e2b9, v1 data 4564ae763fe5652042b73712, v0 data c6f1f16b40840f10f1b16e7f)",
+  "manifest": {
+    "changed": [
+      {
+        "path": "product/surge_chat_v0/surge_chat/backends/field_sparse.py",
+        "size": 21473,
+        "sha256": "b896de1395a727cb5974643c0c32efbe497d13e76bf78ab9389cd32a2f0fede1",
+        "sha256_24": "b896de1395a727cb5974643c",
+        "mtime": 1797591699.117969
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/field_backends.py",
+        "size": 35533,
+        "sha256": "3c9745a6c409edc2822c138342d7ab2c9f2a899570e5589c0cf92b3ac108ce0e",
+        "sha256_24": "3c9745a6c409edc2822c1383",
+        "mtime": 1797591719.609078
+      },
+      {
+        "path": "product/surge_chat_v0/config/default.json",
+        "size": 19673,
+        "sha256": "f3d7af082b84af29a100511f62ce1c967a1d178b183631faee4d058cc991a3c2",
+        "sha256_24": "f3d7af082b84af29a100511f",
+        "mtime": 1797591724.2416193
+      },
+      {
+        "path": "product/surge_chat_v0/tests/test_sparse_field.py",
+        "size": 26755,
+        "sha256": "a5ee36aee13ae59b1b13ad73fe4d470011e5d69ef62d10313faf127a3e1a5ad7",
+        "sha256_24": "a5ee36aee13ae59b1b13ad73",
+        "mtime": 1797591971.2020457
+      }
+    ],
+    "unchanged_key": [
+      {
+        "path": "product/surge_chat_v0/surge_chat/backends/field_real.py",
+        "size": 13690,
+        "sha256": "2f2b2804c6dc3ba76af1e2b964304315077a7ce1c72ebe2c8ae1722ffb98cd9d",
+        "sha256_24": "2f2b2804c6dc3ba76af1e2b9",
+        "mtime": 1797575716.1263118
+      },
+      {
+        "path": "product/surge_chat_v0/data/real_tokens_v0.npz",
+        "size": 498127,
+        "sha256": "c6f1f16b40840f10f1b16e7fa7715a29fd62cd2a42b90ec84809a19111a827d8",
+        "sha256_24": "c6f1f16b40840f10f1b16e7f",
+        "mtime": 1797572282.3613927
+      },
+      {
+        "path": "product/surge_chat_v0/data/real_tokens_v1_512.npz",
+        "size": 2935861,
+        "sha256": "4564ae763fe5652042b73712c11424ac6640ab7f75ef203778caf9f531eceb9b",
+        "sha256_24": "4564ae763fe5652042b73712",
+        "mtime": 1797577614.2495224
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/engine.py",
+        "size": 30634,
+        "sha256": "aaf2654da99e6b28bd50cce412c860889e2fb340188e1bcb08fdc98c6df99abc",
+        "sha256_24": "aaf2654da99e6b28bd50cce4",
+        "mtime": 1797589823.6160376
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/readout.py",
+        "size": 10556,
+        "sha256": "9afdd6914034aa586d4a4bad45ed9bf57bbe7729070dca23bce9459d47b692b0",
+        "sha256_24": "9afdd6914034aa586d4a4bad",
+        "mtime": 1797577761.5263834
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/cli.py",
+        "size": 18449,
+        "sha256": "adf09a08058e6309da49c4ea6762bb28a3ab15891a4ab3f7fc853e296bce406a",
+        "sha256_24": "adf09a08058e6309da49c4ea",
+        "mtime": 1797588955.8477314
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/state_store.py",
+        "size": 9899,
+        "sha256": "742e28d895847e8d8299e0a98a24c6ba7781f50f1ba1915ca7c98a7bc4720309",
+        "sha256_24": "742e28d895847e8d8299e0a9",
+        "mtime": 1797577921.611005
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/param_budget.py",
+        "size": 8514,
+        "sha256": "482f91ef6f0732ea5fa7780e005f08dcb4404dad1d27ea45d52e9c370a483641",
+        "sha256_24": "482f91ef6f0732ea5fa7780e",
+        "mtime": 1797577717.548419
+      },
+      {
+        "path": "product/surge_chat_v0/surge_chat/runtime_guard.py",
+        "size": 4792,
+        "sha256": "4fec13d624325c94738810276bdc91e52aa3bdf8de0c123177f025cab3b59b47",
+        "sha256_24": "4fec13d624325c9473881027",
+        "mtime": 1797578064.4299078
+      },
+      {
+        "path": "product/surge_chat_v0/README.md",
+        "size": 41817,
+        "sha256": "7014c086196b5438fd52c2cbfc29d143235026e9f2368456be06ee153d141b37",
+        "sha256_24": "7014c086196b5438fd52c2cb",
+        "mtime": 1797590011.794218
+      },
+      {
+        "path": "product/surge_chat_v0/REPORT.md",
+        "size": 43819,
+        "sha256": "f575e4bcc7a6d54c933c563de7ffc156cb53885c16098501462b06ecf352ce41",
+        "sha256_24": "f575e4bcc7a6d54c933c563d",
+        "mtime": 1797590011.819094
+      },
+      {
+        "path": "product/surge_chat_v0/TUNING.md",
+        "size": 8835,
+        "sha256": "2d4703546ec6f9b91490b1fedd221af1188e09c82f293c5c0c2d5bac22f64c73",
+        "sha256_24": "2d4703546ec6f9b91490b1fe",
+        "mtime": 1797590106.1230154
+      },
+      {
+        "path": "product/surge_chat_v0/config/measured_runtime.json",
+        "size": 2578,
+        "sha256": "a02750683973ae90695dc54a245e8f814c69355d5182943973f6f79c79f64a4b",
+        "sha256_24": "a02750683973ae90695dc54a",
+        "mtime": 1797588912.2919137
+      }
+    ]
+  }
+}

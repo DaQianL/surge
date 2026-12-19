@@ -1,0 +1,21 @@
+[
+  {
+    "backend": "v0_128",
+    "conflict_mode": "value_change",
+    "n_runs": 6,
+    "n_items": 3,
+    "sched_target_a": "0.731 [0.686, 0.770]",
+    "sched_target_s": "0.699 [0.646, 0.779]",
+    "sched_target_ret_a": "—",
+    "sched_target_ret_s": "—",
+    "sched_target_topk": "0.0% [0.0, 39.0]",
+    "sched_old_a": "0.712 [0.686, 0.738]",
+    "sched_old_s": "0.713 [0.646, 0.779]",
+    "sched_old_topk": "0.0% [0.0, 49.0]",
+    "clean_target_a": "0.713 [0.663, 0.743]",
+    "clean_target_s": "0.575 [0.370, 0.758]",
+    "clean_target_ret_a": "—",
+    "clean_target_ret_s": "—",
+    "clean_target_topk": "0.0% [0.0, 39.0]"
+  }
+]

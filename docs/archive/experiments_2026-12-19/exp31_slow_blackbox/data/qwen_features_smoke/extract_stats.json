@@ -1,0 +1,53 @@
+{
+  "schema": "exp31_slow_blackbox_qwen_features_v1",
+  "started_at": "2026-12-19 12:25:57",
+  "qwen": {
+    "model": "D:\\models\\qwen3.5-2b-official",
+    "hidden_size": 2048,
+    "frozen": true,
+    "forward_only": true,
+    "backprop": false,
+    "layer": "last_hidden_state (final layer output before lm_head)",
+    "dtype": "torch.bfloat16",
+    "caps": {
+      "prompt": 256,
+      "target": 64,
+      "history_turns": 8
+    }
+  },
+  "feature_defs": {
+    "z_ctx": "mean(h[:P-1])  context+history, no reply",
+    "z_cur": "h[P-1]  generation-position hidden (current user in context)",
+    "z_reply": "mean(h[P-1:P-1+T])  hidden states predicting reply tokens",
+    "z_reply_last": "h[P-1+T-1]  last reply-predicting hidden"
+  },
+  "splits": {
+    "val": {
+      "n": 16,
+      "requested": 16,
+      "dialogues": 1,
+      "prompt_len": {
+        "mean": 81.31,
+        "p95": 134.0,
+        "max": 137
+      },
+      "target_len": {
+        "mean": 27.88,
+        "max": 43
+      },
+      "kept_history_turns_mean": 0.0,
+      "dropped_history_turns_mean": 0.0,
+      "user_truncated_frac": 0.0,
+      "z_ctx_norm_mean": 101.646,
+      "z_reply_norm_mean": 103.377,
+      "z_ctx_vs_z_reply_cos_mean": 0.6492,
+      "elapsed_s": 1.4,
+      "peak_alloc_gb": 3.722,
+      "peak_reserved_gb": 3.75,
+      "used_total_gb": 4.84,
+      "features_file": "data\\qwen_features_smoke\\features_val.npz"
+    }
+  },
+  "elapsed_s": 12.8,
+  "stopped_early": false
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "backend": "v0_128",
+    "phase": "cue",
+    "fact_type": "entity",
+    "n_items": 3,
+    "any_topk": "22.2% [6.3, 54.7]",
+    "topk_frac": "0.028 [0.000, 0.042]",
+    "top1_is_fact": "22.2% [6.3, 54.7]",
+    "a_max_anchor": "0.712 [0.703, 0.724]",
+    "s_max_anchor": "0.546 [0.439, 0.740]"
+  },
+  {
+    "backend": "v0_128",
+    "phase": "cue",
+    "fact_type": "pref",
+    "n_items": 2,
+    "any_topk": "0.0% [0.0, 39.0]",
+    "topk_frac": "0.000 [0.000, 0.000]",
+    "top1_is_fact": "0.0% [0.0, 39.0]",
+    "a_max_anchor": "0.664 [0.657, 0.670]",
+    "s_max_anchor": "0.622 [0.606, 0.638]"
+  }
+]

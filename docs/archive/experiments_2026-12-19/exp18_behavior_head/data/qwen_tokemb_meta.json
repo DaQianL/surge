@@ -1,0 +1,46 @@
+{
+  "model_path": "D:\\models\\qwen3.5-2b-official",
+  "bags": [
+    "cur",
+    "prev_asst",
+    "prev_user"
+  ],
+  "max_len": {
+    "cur": 96,
+    "prev_asst": 80,
+    "prev_user": 80
+  },
+  "feature": "mean of frozen Qwen3.5-2B input token embeddings (NOT hidden states / NOT transformer outputs); float16",
+  "order": "same as data/labeled_{split}.jsonl",
+  "splits": {
+    "train": {
+      "n": 48000,
+      "shape": [
+        48000,
+        3,
+        2048
+      ],
+      "seconds": 8.3
+    },
+    "val": {
+      "n": 5730,
+      "shape": [
+        5730,
+        3,
+        2048
+      ],
+      "seconds": 1.1
+    },
+    "test": {
+      "n": 6030,
+      "shape": [
+        6030,
+        3,
+        2048
+      ],
+      "seconds": 1.2
+    }
+  },
+  "hidden_size": 2048,
+  "seconds_total": 16.9
+}

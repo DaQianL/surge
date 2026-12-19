@@ -1,0 +1,198 @@
+{
+  "module": "surge_string_v2/coupled_string.py",
+  "version": "surge-coupled-string-v2.1",
+  "assets_dir": "surge_string_v2/assets/coupled",
+  "fast_assets_dir": "surge_string_v2/assets/fast",
+  "generated_at": "2026-12-19 18:56:03",
+  "files": [
+    {
+      "path": "vendor/__pycache__/slow_blackbox.cpython-312.pyc",
+      "bytes": 52810,
+      "sha256": "9a62413c870900568c73af46b9015b27679db32a026f4fbbb75cb3b652c7a3a1"
+    },
+    {
+      "path": "vendor/__pycache__/string_coupled_p1.cpython-312.pyc",
+      "bytes": 28298,
+      "sha256": "dfe829ff0b50996c229150fbb81e4747f6931f6a4441cca6e6a0a24de0ad4db0"
+    },
+    {
+      "path": "vendor/slow_blackbox.py",
+      "bytes": 33020,
+      "sha256": "bf9be9e41456ac0ac9fd029d6b0d6b67480ade8530f09cf5ede8ece63bac0a30"
+    },
+    {
+      "path": "vendor/string_coupled_p1.py",
+      "bytes": 18296,
+      "sha256": "56cf69cbd76751183049c339ac58d9ad468523b851536e011b0c0b4ca1ff484b"
+    }
+  ],
+  "reused_fast_assets": [
+    {
+      "path": "assets/fast/p2_recall_head_f1d_best.pt",
+      "bytes": 9264289,
+      "sha256": "02f0a1773c4604ce894280637ca485468b55ea2a4fe44382dc88925414fa30e5"
+    },
+    {
+      "path": "assets/fast/fast_tokemb_i8.npz",
+      "bytes": 64958063,
+      "sha256": "890aea33bed76b315e83a5e3433d981a0c207c92b170532ffb660f0b594b8f80"
+    },
+    {
+      "path": "assets/fast/vendor/p2_head.py",
+      "bytes": 11148,
+      "sha256": "4269e176fb96080d36430ab7ca32e27d5bbf37c24d97de14043c51cb2fb08877"
+    },
+    {
+      "path": "assets/fast/vendor/fast_field_p1.py",
+      "bytes": 37434,
+      "sha256": "466a00db34d1afdf01be0a3b3f507fee7778ee57650dc27548fff87c92e65efe"
+    }
+  ],
+  "total_new_bytes": 132424,
+  "total_reused_fast_bytes": 74270934,
+  "sources": {
+    "vendor/string_coupled_p1.py": "exp30_fast_field_recall/src/string_coupled_p1.py (StringCoupledP1: FastFieldP1+SlowBlackbox+slow_mod 6->fast)",
+    "vendor/slow_blackbox.py": "exp31_slow_blackbox/src/slow_blackbox.py (SlowBlackbox + SlowBlackboxConfig + slow_mod)",
+    "fast assets": "reused from assets/fast: F1d head 2,313,469 params + int8 token-input-embedding lookup + p2_head/fast_field_p1 vendor; no Qwen weights"
+  },
+  "params": {
+    "f1d_total": 2313469,
+    "slow_total": 1868440,
+    "fast_field": {
+      "nodes": 1,
+      "dim": 2048
+    },
+    "note": "frozen/inference only: F1d recall head 2,313,469 elements; SlowBlackbox slow_total = 12 trainable(log_tau) + 1,868,428 fixed random buffers (qwen_proj/drive_proj/sw1/sw2/mod_proj/omega); fast field has no trainable params; tokemb = frozen Qwen input-embedding lookup (35759x2048 int8, not model weights); no parameters trained/expanded in runtime",
+    "slow_trainable": 12,
+    "slow_fixed_buffers": 1868428,
+    "f1d_trainable": 0
+  },
+  "runtime": "pure CPU; no Qwen weights (tokenizer only); no experiments/ dependency; no eval/test gold; no training/param expansion",
+  "tests": "tests/test_coupled_string_v2.py (16 tests; 46.0s; all pass)",
+  "module_sha256": "707777f0d948509e6a1bf45367ed18a87761f3b51602a21665801cf4d1e68a4f",
+  "module_bytes": 62967,
+  "closed_loop": {
+    "slow_to_fast": "slow_mod 6 -> fast every tick (StringCoupledP1._apply_mods)",
+    "fast_to_slow": "64-d event vector (trigger/salience/energy/a/attn/swaps/turnover/top-node amplitudes/role) -> SlowBlackbox._step(kind=message, features=fb); config feedback.{enabled,weight,role_user,role_assistant,role_idle}",
+    "assistant_writeback": "on_message(assistant, reply) -> message tick + feedback + token-id migration",
+    "idempotent_recall": "current already driven (on_message or prior recall) is not re-driven; one user message = one message tick/feedback",
+    "pacing": "message_ticks=1; post_message_quiet=0; tick_idle(n, quiet_idle|meditation); tick_idle(0) no-op"
+  },
+  "fields": {
+    "recall/tick_idle/info": "loop{user_msgs,assistant_msgs,user_msgs_fed,assistant_msgs_fed,feedback_events,f2s_applied,s2f_applied,last_mod,last_trigger,ticks_since_last_msg,last_feedback,last_msg,n_ticks}; feedback{fast_to_slow{enabled,trigger,trigger_eff,salience,swaps,swaps_delta,event,applied_count,last_applied_at,slow_delta,role,last_role,method},slow_to_fast{slow_mod,applied_every_tick,applied_count,fields},loop}",
+    "recall": "block,facts[{type,text,value,f1d_salience,field_rel,score,source}],field{energy,a_mean,a_std,a_top,attn_peak,trigger_raw,trigger_eff,trigger_bias,swaps,n_ticks,tick_n,phase_coh,med_mean,n_nodes,top_tokens},slow{state_norm,energy,change,delta_norm,p_med,mod{6},slow_tick,n_messages,n_quiet_ticks,n_meditation_ticks,n_ticks},gate{gate,field_signal,slow_factor,field_weight,gate_center,gate_temp,fact_threshold,top_k,top_k_eff,adaptive_topk,min_gate,slow_mod_scale,selected,dropped,scores},loop,feedback,diagnostics{backend,enabled,effective_enabled,used,reason,n_facts_candidates,n_facts,n_nodes,n_turns,n_ticks,field_ms,f1d_ms,recall_ms,fast_recall,migration,loop},ok,latency_ms,used,enabled,backend"
+  },
+  "self_talk_rates": {
+    "fresh_default_quiet10": {
+      "boost": 0.0,
+      "history": false,
+      "mode": "quiet_idle",
+      "ticks": 10,
+      "events": 10,
+      "candidates": 0,
+      "rate": 0.0,
+      "cand_ticks": []
+    },
+    "fresh_default_quiet30": {
+      "boost": 0.0,
+      "history": false,
+      "mode": "quiet_idle",
+      "ticks": 30,
+      "events": 30,
+      "candidates": 0,
+      "rate": 0.0,
+      "cand_ticks": []
+    },
+    "fresh_boost1.5_quiet30": {
+      "boost": 1.5,
+      "history": false,
+      "mode": "quiet_idle",
+      "ticks": 30,
+      "events": 30,
+      "candidates": 1,
+      "rate": 0.03333,
+      "cand_ticks": [
+        11
+      ]
+    },
+    "fresh_boost2.0_quiet30": {
+      "boost": 2.0,
+      "history": false,
+      "mode": "quiet_idle",
+      "ticks": 30,
+      "events": 30,
+      "candidates": 2,
+      "rate": 0.06667,
+      "cand_ticks": [
+        5,
+        20
+      ]
+    },
+    "fresh_boost2.0_med30": {
+      "boost": 2.0,
+      "history": false,
+      "mode": "meditation",
+      "ticks": 30,
+      "events": 30,
+      "candidates": 3,
+      "rate": 0.1,
+      "cand_ticks": [
+        1,
+        11,
+        17
+      ]
+    },
+    "hist_default_quiet10": {
+      "boost": 0.0,
+      "history": true,
+      "mode": "quiet_idle",
+      "ticks": 10,
+      "events": 10,
+      "candidates": 1,
+      "rate": 0.1,
+      "cand_ticks": [
+        7
+      ]
+    },
+    "hist_default_quiet30": {
+      "boost": 0.0,
+      "history": true,
+      "mode": "quiet_idle",
+      "ticks": 30,
+      "events": 30,
+      "candidates": 2,
+      "rate": 0.06667,
+      "cand_ticks": [
+        7,
+        16
+      ]
+    },
+    "hist_default_med30": {
+      "boost": 0.0,
+      "history": true,
+      "mode": "meditation",
+      "ticks": 30,
+      "events": 30,
+      "candidates": 3,
+      "rate": 0.1,
+      "cand_ticks": [
+        7,
+        13,
+        34
+      ]
+    }
+  },
+  "self_talk": {
+    "p1_unchanged": "P1 _sample_candidate / p_speak / refractory / chain_budget logic untouched; runtime only records P1 p_speak rec",
+    "tick_idle_return": "events[], candidates[], last_event, self_talk{events,candidates,candidate_rate,boost,total_events,total_candidates}; recall/info also expose self_talk and loop.self_talk_*",
+    "boost": "config.self_talk.boost adds to trigger_bias only; default 0.0 = native P1. fresh bootstrap quiet30: default 0/30, boost1.5 1/30, boost2.0 2/30; with 4-msg history default: quiet30 2/30, med30 3/30",
+    "self_writeback": "on_message('self', thought) / on_thought(thought) -> role=self (fb role weight 0.7, fb[11]=0.2) message tick + feedback + token-id migration; loop.self_msgs/self_msgs_fed; feedback.self_to_fast"
+  },
+  "bootstrap": {
+    "fix": "fresh CoupledStringRuntime: tick_idle bootstraps a minimal 1-node field engine (neutral token) when engine is None & fast_ok; ticks/feedback/slow evolve before any message; first on_message appends tokens via token-id migration (old node state preserved, no reset)",
+    "verified": "tick_idle(3) fresh: ok=True n_ticks=3 nodes=1 a_mean>0 slow_norm>0; on_message(你好): migration from_M=1 to_M=2, n_ticks=4; tick_idle(2 med): n_ticks=6"
+  },
+  "idempotence": {
+    "fix": "recall() detects current user message already driven (last user msg in internal history equals current, including after assistant writeback) and skips re-driving; one user message = one message tick/feedback; test_13 verifies user 2/assistant 1/fb 3 -> recall unchanged -> assistant +1 -> next user/recall unchanged"
+  }
+}

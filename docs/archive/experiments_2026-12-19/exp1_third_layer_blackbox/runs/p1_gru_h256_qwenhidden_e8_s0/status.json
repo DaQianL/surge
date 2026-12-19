@@ -1,0 +1,7 @@
+{
+  "run_name": "p1_gru_h256_qwenhidden_e8_s0",
+  "state": "failed",
+  "started_at": "2026-12-17T23:04:34+08:00",
+  "error": "RuntimeError: cudnn RNN backward can only be called in training mode",
+  "finished_at": "2026-12-17T23:04:38+08:00"
+}

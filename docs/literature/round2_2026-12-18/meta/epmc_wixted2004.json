@@ -1,0 +1,167 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1146/annurev.psych.55.090902.141555\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 5,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "14744216",
+        "source": "MED",
+        "pmid": "14744216",
+        "doi": "10.1146/annurev.psych.55.090902.141555",
+        "title": "The psychology and neuroscience of forgetting.",
+        "authorString": "Wixted JT.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Wixted JT",
+              "lastName": "Wixted",
+              "firstName": "John T",
+              "initials": "JT",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6282-5479"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychology, University of California, San Diego, La Jolla, California, 92093-0109, USA. jwixted@ucsd.edu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6282-5479"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "wikipedia"
+          ]
+        },
+        "journalInfo": {
+          "volume": "55",
+          "journalIssueId": 1189302,
+          "dateOfPublication": "2004 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2004,
+          "journal": {
+            "medlineAbbreviation": "Annu Rev Psychol",
+            "title": "Annual review of psychology",
+            "essn": "1545-2085",
+            "issn": "0066-4308",
+            "nlmid": "0372374",
+            "isoabbreviation": "Annu Rev Psychol"
+          },
+          "printPublicationDate": "2004-01-01"
+        },
+        "pubYear": "2004",
+        "pageInfo": "235-269",
+        "abstractText": "Traditional theories of forgetting are wedded to the notion that cue-overload interference procedures (often involving the A-B, A-C list-learning paradigm) capture the most important elements of forgetting in everyday life. However, findings from a century of work in psychology, psychopharmacology, and neuroscience converge on the notion that such procedures may pertain mainly to forgetting in the laboratory and that everyday forgetting is attributable to an altogether different form of interference. According to this idea, recently formed memories that have not yet had a chance to consolidate are vulnerable to the interfering force of mental activity and memory formation (even if the interfering activity is not similar to the previously learned material). This account helps to explain why sleep, alcohol, and benzodiazepines all improve memory for a recently learned list, and it is consistent with recent work on the variables that affect the induction and maintenance of long-term potentiation in the hippocampus.",
+        "affiliation": "Department of Psychology, University of California, San Diego, La Jolla, California, 92093-0109, USA. jwixted@ucsd.edu",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Memory Disorders",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PP",
+                    "qualifierName": "physiopathology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PX",
+                    "qualifierName": "psychology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Learning"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Psychological Theory"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Time Factors"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1146/annurev.psych.55.090902.141555"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 532,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2004-04-14",
+        "dateOfCreation": "2004-01-28",
+        "dateOfRevision": "2022-03-09",
+        "firstPublicationDate": "2004-01-01",
+        "firstIndexDate": "2008-01-29",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

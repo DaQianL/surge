@@ -1,0 +1,1877 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        9
+      ]
+    ],
+    "date-time": "2026-12-09T07:18:59Z",
+    "timestamp": 1796800739141,
+    "version": "4.11.3"
+  },
+  "reference-count": 140,
+  "publisher": "Elsevier BV",
+  "issue": "3",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2017,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2017-08-01T00:00:00Z",
+        "timestamp": 1501545600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            8,
+            2
+          ]
+        ],
+        "date-time": "2018-08-02T00:00:00Z",
+        "timestamp": 1533168000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 366,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100002855",
+      "name": "973 program of the Ministry of Science and Technology of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2013cb835100"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2013cb835100"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002855",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "91332207"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "91332207"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100009592",
+      "name": "Beijing Municipal Science & Technology Commission",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "Z161100002616010"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "Z161100002616010"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100009592",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000065",
+      "name": "NINDS",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "4R37NS019904"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "4R37NS019904"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000065",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000065",
+      "name": "NINDS",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "5R01NS052351"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "5R01NS052351"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000065",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000065",
+      "name": "NINDS",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "1R35NS097224"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "1R35NS097224"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000065",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "cell.com",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Neuron"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2017,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.neuron.2017.05.039",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2017,
+        8,
+        2
+      ]
+    ],
+    "date-time": "2017-08-02T12:00:16Z",
+    "timestamp": 1501675216000
+  },
+  "page": "490-503",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 328,
+  "title": [
+    "The Biology of Forgetting—A Perspective"
+  ],
+  "prefix": "10.1016",
+  "volume": "95",
+  "author": [
+    {
+      "given": "Ronald L.",
+      "family": "Davis",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yi",
+      "family": "Zhong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "659",
+      "DOI": "10.1101/lm.221206",
+      "article-title": "Roles for Drosophila mushroom body neurons in olfactory learning and memory",
+      "volume": "13",
+      "author": "Akalal",
+      "year": "2006",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "598",
+      "DOI": "10.1126/science.1248903",
+      "article-title": "Hippocampal neurogenesis regulates forgetting during adulthood and infancy",
+      "volume": "344",
+      "author": "Akers",
+      "year": "2014",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "a021741",
+      "DOI": "10.1101/cshperspect.a021741",
+      "article-title": "The regulation of transcription in memory consolidation",
+      "volume": "7",
+      "author": "Alberini",
+      "year": "2014",
+      "journal-title": "Cold Spring Harb. Perspect. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "415",
+      "DOI": "10.1016/j.jml.2003.08.006",
+      "article-title": "Rethinking interference theory: Executive control and the mechanisms of forgetting",
+      "volume": "49",
+      "author": "Anderson",
+      "year": "2003",
+      "journal-title": "J. Mem. Lang."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib5",
+      "series-title": "Inhibitory Processes in Attention, Memory, and Language",
+      "first-page": "265",
+      "article-title": "Mechanisms of Inhibition in Long-Term Memory",
+      "author": "Anderson",
+      "year": "1994"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "366",
+      "DOI": "10.1038/35066572",
+      "article-title": "Suppressing unwanted memories by executive control",
+      "volume": "410",
+      "author": "Anderson",
+      "year": "2001",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "279",
+      "DOI": "10.1016/j.tics.2014.03.002",
+      "article-title": "Neural mechanisms of motivated forgetting",
+      "volume": "18",
+      "author": "Anderson",
+      "year": "2014",
+      "journal-title": "Trends Cogn. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib8",
+      "series-title": "Memory",
+      "first-page": "237",
+      "article-title": "Interference and inhibition in memory retrieval",
+      "author": "Anderson",
+      "year": "1996"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1002768",
+      "DOI": "10.1371/journal.pgen.1002768",
+      "article-title": "Three dopamine pathways induce aversive odor memories with different stability",
+      "volume": "8",
+      "author": "Aso",
+      "year": "2012",
+      "journal-title": "PLoS Genet."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "592",
+      "DOI": "10.1038/nature14467",
+      "article-title": "Impermanence of dendritic spines in live adult CA1 hippocampus",
+      "volume": "523",
+      "author": "Attardo",
+      "year": "2015",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib11",
+      "series-title": "Memory",
+      "author": "Baddeley",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib12",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1002/acp.2350050102",
+      "article-title": "Preventative and corrective maintenance of access to knowledge",
+      "volume": "5",
+      "author": "Bahrick",
+      "year": "1991",
+      "journal-title": "Appl. Cogn. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "13445",
+      "DOI": "10.1073/pnas.93.24.13445",
+      "article-title": "Toward a molecular definition of long-term memory storage",
+      "volume": "93",
+      "author": "Bailey",
+      "year": "1996",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1517/14728222.7.1.101",
+      "article-title": "CREB, memory enhancement and the treatment of memory disorders: Promises, pitfalls and prospects",
+      "volume": "7",
+      "author": "Barco",
+      "year": "2003",
+      "journal-title": "Expert Opin. Ther. Targets"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "1291",
+      "DOI": "10.1038/81823",
+      "article-title": "Regulation of AMPA receptor endocytosis by a signaling mechanism shared with LTD",
+      "volume": "3",
+      "author": "Beattie",
+      "year": "2000",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "530",
+      "DOI": "10.1016/j.neuron.2012.04.007",
+      "article-title": "Dopamine is required for learning and forgetting in Drosophila",
+      "volume": "74",
+      "author": "Berry",
+      "year": "2012",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "1656",
+      "DOI": "10.1016/j.cell.2015.05.027",
+      "article-title": "Sleep facilitates memory by blocking dopamine neuron-mediated forgetting",
+      "volume": "161",
+      "author": "Berry",
+      "year": "2015",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "1341",
+      "DOI": "10.1016/j.cub.2009.07.016",
+      "article-title": "Short- and long-term memory in Drosophila require cAMP signaling in distinct neuron types",
+      "volume": "19",
+      "author": "Blum",
+      "year": "2009",
+      "journal-title": "Curr. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "477",
+      "DOI": "10.1038/ncb2049",
+      "article-title": "Regulation of Rho GTPase crosstalk, degradation and activity by RhoGDI1",
+      "volume": "12",
+      "author": "Boulter",
+      "year": "2010",
+      "journal-title": "Nat. Cell Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "487",
+      "DOI": "10.1146/annurev-med-091113-024550",
+      "article-title": "From de novo mutations to personalized therapeutic interventions in autism",
+      "volume": "66",
+      "author": "Brandler",
+      "year": "2015",
+      "journal-title": "Annu. Rev. Med."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1003640",
+      "DOI": "10.1371/journal.pcbi.1003640",
+      "article-title": "A normative theory of forgetting: Lessons from the fruit fly",
+      "volume": "10",
+      "author": "Brea",
+      "year": "2014",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "930",
+      "DOI": "10.3389/fnhum.2014.00930",
+      "article-title": "Accessing forgotten memory traces from long-term memory via visual movements",
+      "volume": "8",
+      "author": "Càmara",
+      "year": "2014",
+      "journal-title": "Front. Hum. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "201",
+      "DOI": "10.1016/j.neuroscience.2013.06.062",
+      "article-title": "Generalization of perceptual and motor learning: A causal link with memory encoding and consolidation?",
+      "volume": "250",
+      "author": "Censor",
+      "year": "2013",
+      "journal-title": "Neuroscience"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "1230",
+      "DOI": "10.1016/j.neuron.2016.05.010",
+      "article-title": "Scribble scaffolds a signalosome for active forgetting",
+      "volume": "90",
+      "author": "Cervantes-Sandoval",
+      "year": "2016",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "91",
+      "DOI": "10.1016/j.smrv.2012.01.004",
+      "article-title": "Sleep-dependent memory consolidation in patients with sleep disorders",
+      "volume": "17",
+      "author": "Cipolli",
+      "year": "2013",
+      "journal-title": "Sleep Med. Rev."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1016/j.cell.2009.08.034",
+      "article-title": "Writing memories with light-addressable reinforcement circuitry",
+      "volume": "139",
+      "author": "Claridge-Chang",
+      "year": "2009",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "340",
+      "DOI": "10.1016/j.tins.2016.03.003",
+      "article-title": "New learning and unlearning: Strangers or accomplices in threat memory attenuation?",
+      "volume": "39",
+      "author": "Clem",
+      "year": "2016",
+      "journal-title": "Trends Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "e916",
+      "DOI": "10.1038/tp.2016.161",
+      "article-title": "Alterations in the functional neural circuitry supporting flexible choice behavior in autism spectrum disorders",
+      "volume": "6",
+      "author": "D’Cruz",
+      "year": "2016",
+      "journal-title": "Transl. Psychiatry"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "275",
+      "DOI": "10.1146/annurev.neuro.28.061604.135651",
+      "article-title": "Olfactory memory formation in Drosophila: From molecular to systems neuroscience",
+      "volume": "28",
+      "author": "Davis",
+      "year": "2005",
+      "journal-title": "Annu. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "8",
+      "DOI": "10.1016/j.neuron.2011.03.012",
+      "article-title": "Traces of Drosophila memory",
+      "volume": "70",
+      "author": "Davis",
+      "year": "2011",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "718",
+      "DOI": "10.1016/j.neuron.2013.09.044",
+      "article-title": "Homeostatic signaling and the stabilization of neural function",
+      "volume": "80",
+      "author": "Davis",
+      "year": "2013",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib32",
+      "doi-asserted-by": "crossref",
+      "first-page": "E225",
+      "DOI": "10.1371/journal.pbio.0020225",
+      "article-title": "Forgetting, reminding, and remembering: The retrieval of lost spatial memory",
+      "volume": "2",
+      "author": "de Hoz",
+      "year": "2004",
+      "journal-title": "PLoS Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "535",
+      "DOI": "10.1016/S0896-6273(04)00266-1",
+      "article-title": "Excitation-neurogenesis coupling in adult neural stem/progenitor cells",
+      "volume": "42",
+      "author": "Deisseroth",
+      "year": "2004",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib34",
+      "doi-asserted-by": "crossref",
+      "first-page": "161",
+      "DOI": "10.3758/BF03333105",
+      "article-title": "Background stimuli as a reminder after spontaneous forgetting: Potentiation by stimulation of the mesencephalic reticular formation",
+      "volume": "2",
+      "author": "Dekeyne",
+      "year": "1987",
+      "journal-title": "Psychobiology (Austin Tex.)"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "238",
+      "DOI": "10.3758/BF03213148",
+      "article-title": "Background stimuli as a reminder after spontaneous forgetting: Role of duration of cuing and cuing-test interval",
+      "volume": "12",
+      "author": "Deweer",
+      "year": "1984",
+      "journal-title": "Animal Learning and Behavior"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib36",
+      "doi-asserted-by": "crossref",
+      "first-page": "114",
+      "DOI": "10.1038/nrn2762",
+      "article-title": "The memory function of sleep",
+      "volume": "11",
+      "author": "Diekelmann",
+      "year": "2010",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "234",
+      "DOI": "10.1172/JCI77888",
+      "article-title": "Long-term potentiation decay and memory loss are mediated by AMPAR endocytosis",
+      "volume": "125",
+      "author": "Dong",
+      "year": "2015",
+      "journal-title": "J. Clin. Invest."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib38",
+      "doi-asserted-by": "crossref",
+      "first-page": "7644",
+      "DOI": "10.1073/pnas.1602152113",
+      "article-title": "Inability to activate Rac1-dependent forgetting contributes to behavioral inflexibility in mutants of multiple autism-risk genes",
+      "volume": "113",
+      "author": "Dong",
+      "year": "2016",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib39",
+      "doi-asserted-by": "crossref",
+      "first-page": "1571",
+      "DOI": "10.1126/science.1202249",
+      "article-title": "Inducing sleep by remote control facilitates memory consolidation in Drosophila",
+      "volume": "332",
+      "author": "Donlea",
+      "year": "2011",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib40",
+      "series-title": "Memory, from A to Z",
+      "author": "Dudai",
+      "year": "2002"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "51",
+      "DOI": "10.1146/annurev.psych.55.090902.142050",
+      "article-title": "The neurobiology of consolidations, or, how stable is the engram?",
+      "volume": "55",
+      "author": "Dudai",
+      "year": "2004",
+      "journal-title": "Annu. Rev. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib42",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.neuron.2015.09.004",
+      "article-title": "The consolidation and transformation of memory",
+      "volume": "88",
+      "author": "Dudai",
+      "year": "2015",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib43",
+      "doi-asserted-by": "crossref",
+      "first-page": "47",
+      "DOI": "10.1016/j.neuron.2015.09.028",
+      "article-title": "Rethinking extinction",
+      "volume": "88",
+      "author": "Dunsmoor",
+      "year": "2015",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib44",
+      "doi-asserted-by": "crossref",
+      "first-page": "629",
+      "DOI": "10.1038/nature01148",
+      "article-title": "Rho GTPases in cell biology",
+      "volume": "420",
+      "author": "Etienne-Manneville",
+      "year": "2002",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib45",
+      "doi-asserted-by": "crossref",
+      "first-page": "56",
+      "DOI": "10.1037/xge0000128",
+      "article-title": "The representational consequences of intentional forgetting: Impairments to both the probability and fidelity of long-term memory",
+      "volume": "145",
+      "author": "Fawcett",
+      "year": "2016",
+      "journal-title": "J. Exp. Psychol. Gen."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib46",
+      "doi-asserted-by": "crossref",
+      "first-page": "911",
+      "DOI": "10.1016/S0896-6273(01)00523-2",
+      "article-title": "Deficient neurogenesis in forebrain-specific presenilin-1 knockout mice is associated with reduced clearance of hippocampal memory traces",
+      "volume": "32",
+      "author": "Feng",
+      "year": "2001",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib47",
+      "doi-asserted-by": "crossref",
+      "first-page": "65",
+      "DOI": "10.3389/fnmol.2015.00065",
+      "article-title": "Post-training activation of Rac1 in the basolateral amygdala is required for the formation of both short-term and long-term auditory fear memory",
+      "volume": "8",
+      "author": "Gao",
+      "year": "2015",
+      "journal-title": "Front. Mol. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib48",
+      "doi-asserted-by": "crossref",
+      "first-page": "298",
+      "DOI": "10.3389/fnbeh.2015.00298",
+      "article-title": "The role of the medial prefrontal cortex in conditioning and extinction of fear",
+      "volume": "9",
+      "author": "Giustino",
+      "year": "2015",
+      "journal-title": "Front. Behav. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib49",
+      "doi-asserted-by": "crossref",
+      "first-page": "1309",
+      "DOI": "10.1126/science.281.5381.1309",
+      "article-title": "Mitochondria and apoptosis",
+      "volume": "281",
+      "author": "Green",
+      "year": "1998",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib50",
+      "doi-asserted-by": "crossref",
+      "first-page": "512",
+      "DOI": "10.1177/107385802237175",
+      "article-title": "Genealogy of the “grandmother cell”",
+      "volume": "8",
+      "author": "Gross",
+      "year": "2002",
+      "journal-title": "Neuroscientist"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib51",
+      "doi-asserted-by": "crossref",
+      "first-page": "409",
+      "DOI": "10.1016/j.mcn.2009.04.005",
+      "article-title": "A central role for the small GTPase Rac1 in hippocampal plasticity and spatial learning and memory",
+      "volume": "41",
+      "author": "Haditsch",
+      "year": "2009",
+      "journal-title": "Mol. Cell. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib52",
+      "doi-asserted-by": "crossref",
+      "first-page": "12229",
+      "DOI": "10.1523/JNEUROSCI.2939-12.2013",
+      "article-title": "Neuronal Rac1 is required for learning-evoked neurogenesis",
+      "volume": "33",
+      "author": "Haditsch",
+      "year": "2013",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib53",
+      "doi-asserted-by": "crossref",
+      "first-page": "1153",
+      "DOI": "10.1016/j.cell.2014.01.054",
+      "article-title": "Forgetting is regulated via Musashi-mediated translational control of the Arp2/3 complex",
+      "volume": "156",
+      "author": "Hadziselimovic",
+      "year": "2014",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib54",
+      "doi-asserted-by": "crossref",
+      "first-page": "691",
+      "DOI": "10.1002/hipo.20708",
+      "article-title": "PKMzeta maintains 1-day- and 6-day-old long-term object location but not object identity memory in dorsal hippocampus",
+      "volume": "20",
+      "author": "Hardt",
+      "year": "2010",
+      "journal-title": "Hippocampus"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib55",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1016/j.tics.2013.01.001",
+      "article-title": "Decay happens: The role of active forgetting in memory",
+      "volume": "17",
+      "author": "Hardt",
+      "year": "2013",
+      "journal-title": "Trends Cogn. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib56",
+      "doi-asserted-by": "crossref",
+      "first-page": "333",
+      "DOI": "10.1038/nature15257",
+      "article-title": "Labelling and optical erasure of synaptic memory traces in the motor cortex",
+      "volume": "525",
+      "author": "Hayashi-Takagi",
+      "year": "2015",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib57",
+      "doi-asserted-by": "crossref",
+      "first-page": "690",
+      "DOI": "10.1038/nrm2476",
+      "article-title": "Mammalian Rho GTPases: New insights into their functions from in vivo studies",
+      "volume": "9",
+      "author": "Heasman",
+      "year": "2008",
+      "journal-title": "Nat. Rev. Mol. Cell Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib58",
+      "doi-asserted-by": "crossref",
+      "first-page": "266",
+      "DOI": "10.1038/nrn1074",
+      "article-title": "Mushroom body memoir: From maps to models",
+      "volume": "4",
+      "author": "Heisenberg",
+      "year": "2003",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib59",
+      "doi-asserted-by": "crossref",
+      "first-page": "55",
+      "DOI": "10.1016/j.nlm.2017.01.007",
+      "article-title": "Reconsolidation and extinction: Using epigenetic signatures to challenge conventional wisdom",
+      "volume": "142",
+      "author": "Helmstedt",
+      "year": "2017",
+      "journal-title": "Neurobiol. Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib60",
+      "first-page": "79",
+      "article-title": "Protein degradation via the proteosome",
+      "volume": "285",
+      "author": "Hoff",
+      "year": "2004",
+      "journal-title": "Methods Mol. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib61",
+      "doi-asserted-by": "crossref",
+      "first-page": "1981",
+      "DOI": "10.1016/j.cub.2012.08.048",
+      "article-title": "A permissive role of mushroom body α/β core neurons in long-term memory consolidation in Drosophila",
+      "volume": "22",
+      "author": "Huang",
+      "year": "2012",
+      "journal-title": "Curr. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib62",
+      "doi-asserted-by": "crossref",
+      "first-page": "512",
+      "DOI": "10.1007/s13238-013-3035-8",
+      "article-title": "The differential requirement of mushroom body α/β subdivisions in long-term memory retrieval in Drosophila",
+      "volume": "4",
+      "author": "Huang",
+      "year": "2013",
+      "journal-title": "Protein Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib63",
+      "doi-asserted-by": "crossref",
+      "first-page": "808",
+      "DOI": "10.1016/j.celrep.2013.02.019",
+      "article-title": "Forgetting in C. elegans is accelerated by neuronal communication via the TIR-1/JNK-1 pathway",
+      "volume": "3",
+      "author": "Inoue",
+      "year": "2013",
+      "journal-title": "Cell Rep."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib64",
+      "doi-asserted-by": "crossref",
+      "first-page": "1024",
+      "DOI": "10.1126/science.1094932",
+      "article-title": "Exclusive consolidated memory phases in Drosophila",
+      "volume": "304",
+      "author": "Isabel",
+      "year": "2004",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib65",
+      "doi-asserted-by": "crossref",
+      "first-page": "695",
+      "DOI": "10.1152/physrev.00018.2015",
+      "article-title": "Fear memory",
+      "volume": "96",
+      "author": "Izquierdo",
+      "year": "2016",
+      "journal-title": "Physiol. Rev."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib66",
+      "doi-asserted-by": "crossref",
+      "first-page": "1247",
+      "DOI": "10.1007/s12035-015-9093-6",
+      "article-title": "Inhibition of Rac1 activity in the hippocampus impairs the forgetting of contextual fear memory",
+      "volume": "53",
+      "author": "Jiang",
+      "year": "2016",
+      "journal-title": "Mol. Neurobiol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib67",
+      "doi-asserted-by": "crossref",
+      "first-page": "509",
+      "DOI": "10.1016/j.cell.2011.10.009",
+      "article-title": "Molecular mechanisms of fear learning and memory",
+      "volume": "147",
+      "author": "Johansen",
+      "year": "2011",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib68",
+      "doi-asserted-by": "crossref",
+      "first-page": "193",
+      "DOI": "10.1146/annurev.psych.59.103006.093615",
+      "article-title": "The mind and brain of short-term memory",
+      "volume": "59",
+      "author": "Jonides",
+      "year": "2008",
+      "journal-title": "Annu. Rev. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib69",
+      "doi-asserted-by": "crossref",
+      "first-page": "852",
+      "DOI": "10.1037/a0034246",
+      "article-title": "Putting retrieval-induced forgetting in context: An inhibition-free, context-based account",
+      "volume": "120",
+      "author": "Jonker",
+      "year": "2013",
+      "journal-title": "Psychol. Rev."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib70",
+      "doi-asserted-by": "crossref",
+      "first-page": "163",
+      "DOI": "10.1016/j.cell.2014.03.001",
+      "article-title": "The molecular and systems biology of memory",
+      "volume": "157",
+      "author": "Kandel",
+      "year": "2014",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib71",
+      "doi-asserted-by": "crossref",
+      "first-page": "121",
+      "DOI": "10.1016/j.tins.2010.01.001",
+      "article-title": "Structural dynamics of dendritic spines in memory and cognition",
+      "volume": "33",
+      "author": "Kasai",
+      "year": "2010",
+      "journal-title": "Trends Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib72",
+      "doi-asserted-by": "crossref",
+      "first-page": "7640",
+      "DOI": "10.1523/JNEUROSCI.1167-07.2007",
+      "article-title": "D1 dopamine receptor dDA1 is required in the mushroom body neurons for aversive and appetitive learning in Drosophila",
+      "volume": "27",
+      "author": "Kim",
+      "year": "2007",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib73",
+      "doi-asserted-by": "crossref",
+      "first-page": "59",
+      "DOI": "10.1016/j.nlm.2011.09.005",
+      "article-title": "Phosphorylation of mitogen-activated protein kinase in the medial prefrontal cortex and the amygdala following memory retrieval or forgetting in developing rats",
+      "volume": "97",
+      "author": "Kim",
+      "year": "2012",
+      "journal-title": "Neurobiol. Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib74",
+      "doi-asserted-by": "crossref",
+      "first-page": "29453",
+      "DOI": "10.1074/jbc.M113.468801",
+      "article-title": "SNX26, a GTPase-activating protein for Cdc42, interacts with PSD-95 protein and is involved in activity-dependent dendritic spine formation in mature neurons",
+      "volume": "288",
+      "author": "Kim",
+      "year": "2013",
+      "journal-title": "J. Biol. Chem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib75",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.7554/eLife.02839",
+      "article-title": "Loss of Cdc42 leads to defects in synaptic plasticity and remote memory recall",
+      "author": "Kim",
+      "year": "2014",
+      "journal-title": "eLife"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib76",
+      "doi-asserted-by": "crossref",
+      "first-page": "480",
+      "DOI": "10.3758/BF03214337",
+      "article-title": "Adaptive forgetting in animals",
+      "volume": "4",
+      "author": "Kraemer",
+      "year": "1997",
+      "journal-title": "Psychon. Bull. Rev."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib77",
+      "doi-asserted-by": "crossref",
+      "first-page": "416",
+      "DOI": "10.1016/j.cell.2009.08.035",
+      "article-title": "A neural circuit mechanism integrating motivational state with memory expression in Drosophila",
+      "volume": "139",
+      "author": "Krashes",
+      "year": "2009",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib78",
+      "doi-asserted-by": "crossref",
+      "first-page": "416",
+      "DOI": "10.1038/nature11803",
+      "article-title": "Prkcz null mice show normal learning and memory",
+      "volume": "493",
+      "author": "Lee",
+      "year": "2013",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib79",
+      "doi-asserted-by": "crossref",
+      "first-page": "174",
+      "DOI": "10.1101/lm.029504.112",
+      "article-title": "Traces of memory: Reacquisition of fear following forgetting is NMDAr-independent",
+      "volume": "20",
+      "author": "Li",
+      "year": "2013",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib80",
+      "doi-asserted-by": "crossref",
+      "first-page": "751",
+      "DOI": "10.1016/j.cell.2014.09.056",
+      "article-title": "Encoding of both analog- and digital-like behavioral outputs by one C. elegans interneuron",
+      "volume": "159",
+      "author": "Li",
+      "year": "2014",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib81",
+      "doi-asserted-by": "crossref",
+      "first-page": "E6964",
+      "DOI": "10.1073/pnas.1512913112",
+      "article-title": "Synaptic P-Rex1 signaling regulates hippocampal long-term depression and autism-like social behavior",
+      "volume": "112",
+      "author": "Li",
+      "year": "2015",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib82",
+      "doi-asserted-by": "crossref",
+      "first-page": "2351",
+      "DOI": "10.1016/j.cub.2016.06.056",
+      "article-title": "Hippocampal activation of Rac1 regulates the forgetting of object-recognition memory",
+      "volume": "26",
+      "author": "Liu",
+      "year": "2016",
+      "journal-title": "Curr. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib83",
+      "doi-asserted-by": "crossref",
+      "first-page": "173",
+      "DOI": "10.1038/35044547",
+      "article-title": "Rho GTPases in neuronal morphogenesis",
+      "volume": "1",
+      "author": "Luo",
+      "year": "2000",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib84",
+      "doi-asserted-by": "crossref",
+      "first-page": "a016840",
+      "DOI": "10.1101/cshperspect.a016840",
+      "article-title": "The biogenesis of lysosomes and lysosome-related organelles",
+      "volume": "6",
+      "author": "Luzio",
+      "year": "2014",
+      "journal-title": "Cold Spring Harb. Perspect. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib85",
+      "doi-asserted-by": "crossref",
+      "first-page": "116",
+      "DOI": "10.1016/j.pbb.2010.12.024",
+      "article-title": "The likelihood of cognitive enhancement",
+      "volume": "99",
+      "author": "Lynch",
+      "year": "2011",
+      "journal-title": "Pharmacol. Biochem. Behav."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib86",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.3389/neuro.04.005.2009",
+      "article-title": "Eight different types of dopaminergic neurons innervate the Drosophila mushroom body neuropil: Anatomical and physiological heterogeneity",
+      "volume": "3",
+      "author": "Mao",
+      "year": "2009",
+      "journal-title": "Front. Neural Circuits"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib87",
+      "doi-asserted-by": "crossref",
+      "first-page": "231",
+      "DOI": "10.1016/j.brainres.2014.10.010",
+      "article-title": "Out with the old and in with the new: Synaptic mechanisms of extinction in the amygdala",
+      "volume": "1621",
+      "author": "Maren",
+      "year": "2015",
+      "journal-title": "Brain Res."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib88",
+      "doi-asserted-by": "crossref",
+      "first-page": "R700",
+      "DOI": "10.1016/j.cub.2005.08.024",
+      "article-title": "Deconstructing memory in Drosophila",
+      "volume": "15",
+      "author": "Margulies",
+      "year": "2005",
+      "journal-title": "Curr. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib89",
+      "doi-asserted-by": "crossref",
+      "first-page": "248",
+      "DOI": "10.1126/science.287.5451.248",
+      "article-title": "Memory—a century of consolidation",
+      "volume": "287",
+      "author": "McGaugh",
+      "year": "2000",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib90",
+      "doi-asserted-by": "crossref",
+      "first-page": "379",
+      "DOI": "10.1146/annurev.ne.19.030196.002115",
+      "article-title": "Learning and memory in honeybees: From behavior to neural substrates",
+      "volume": "19",
+      "author": "Menzel",
+      "year": "1996",
+      "journal-title": "Annu. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib91",
+      "doi-asserted-by": "crossref",
+      "first-page": "1059",
+      "DOI": "10.1002/hipo.22290",
+      "article-title": "Impaired hippocampus-dependent spatial flexibility and sociability represent autism-like phenotypes in GluK2 mice",
+      "volume": "24",
+      "author": "Micheau",
+      "year": "2014",
+      "journal-title": "Hippocampus"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib92",
+      "doi-asserted-by": "crossref",
+      "first-page": "630",
+      "DOI": "10.1038/nn.2531",
+      "article-title": "PKMzeta maintains memories by regulating GluR2-dependent AMPA receptor trafficking",
+      "volume": "13",
+      "author": "Migues",
+      "year": "2010",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib93",
+      "doi-asserted-by": "crossref",
+      "first-page": "3481",
+      "DOI": "10.1523/JNEUROSCI.3333-15.2016",
+      "article-title": "Blocking synaptic removal of GluA2-containing AMPA receptors prevents the natural forgetting of long-term memories",
+      "volume": "36",
+      "author": "Migues",
+      "year": "2016",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib94",
+      "doi-asserted-by": "crossref",
+      "first-page": "43",
+      "DOI": "10.1016/j.beproc.2013.11.008",
+      "article-title": "Failure to observe renewal following retrieval-induced forgetting",
+      "volume": "103",
+      "author": "Miguez",
+      "year": "2014",
+      "journal-title": "Behav. Processes"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib95",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.12688/f1000research.7958.1",
+      "article-title": "Central control of body temperature",
+      "volume": "5",
+      "author": "Morrison",
+      "year": "2016",
+      "journal-title": "F1000Res."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib96",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1093/cercor/bhw183",
+      "article-title": "Palmitoylation of cdc42 promotes spine stabilization and rescues spine density deficit in a mouse model of 22q11.2 Deletion syndrome",
+      "author": "Moutin",
+      "year": "2016",
+      "journal-title": "Cereb. Cortex"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib97",
+      "doi-asserted-by": "crossref",
+      "first-page": "1935",
+      "DOI": "10.1523/JNEUROSCI.07-07-01935.1987",
+      "article-title": "Spatial firing patterns of hippocampal complex-spike cells in a fixed environment",
+      "volume": "7",
+      "author": "Muller",
+      "year": "1987",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib98",
+      "doi-asserted-by": "crossref",
+      "first-page": "1383",
+      "DOI": "10.1037/a0037505",
+      "article-title": "Forgetting as a consequence of retrieval: A meta-analytic review of retrieval-induced forgetting",
+      "volume": "140",
+      "author": "Murayama",
+      "year": "2014",
+      "journal-title": "Psychol. Bull."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib99",
+      "doi-asserted-by": "crossref",
+      "first-page": "242",
+      "DOI": "10.1038/nature11011",
+      "article-title": "Patterns and rates of exonic de novo mutations in autism spectrum disorders",
+      "volume": "485",
+      "author": "Neale",
+      "year": "2012",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib100",
+      "doi-asserted-by": "crossref",
+      "first-page": "14134",
+      "DOI": "10.1523/JNEUROSCI.1711-10.2010",
+      "article-title": "Regulation of synaptic Rac1 activity, long-term potentiation maintenance, and learning and memory by BCR and ABR Rac GTPase-activating proteins",
+      "volume": "30",
+      "author": "Oh",
+      "year": "2010",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib101",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.3758/s13421-011-0131-y",
+      "article-title": "Retrieval-induced forgetting without competition: Testing the retrieval specificity assumption of the inhibition theory",
+      "volume": "40",
+      "author": "Raaijmakers",
+      "year": "2012",
+      "journal-title": "Mem. Cognit."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib102",
+      "doi-asserted-by": "crossref",
+      "first-page": "91",
+      "DOI": "10.1098/rspb.2010.1337",
+      "article-title": "A natural genetic polymorphism affects retroactive interference in Drosophila melanogaster",
+      "volume": "278",
+      "author": "Reaume",
+      "year": "2011",
+      "journal-title": "Proc. Biol. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib103",
+      "doi-asserted-by": "crossref",
+      "first-page": "59",
+      "DOI": "10.3758/BF03332169",
+      "article-title": "The status of memory following experimentally induced amnesia: Gone, but not forgotten",
+      "volume": "12",
+      "author": "Riccio",
+      "year": "1984",
+      "journal-title": "Physiol. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib104",
+      "first-page": "1969",
+      "article-title": "Decay theory of immediate memory: From Brown (1958) to today (2014)",
+      "volume": "9",
+      "author": "Ricker",
+      "year": "2015",
+      "journal-title": "Q. J. Exp Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib105",
+      "doi-asserted-by": "crossref",
+      "first-page": "6",
+      "DOI": "10.1038/nn0102-6",
+      "article-title": "Making room for new memories",
+      "volume": "5",
+      "author": "Rosenzweig",
+      "year": "2002",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib106",
+      "doi-asserted-by": "crossref",
+      "first-page": "e12247",
+      "DOI": "10.7554/eLife.12247",
+      "article-title": "Hippocampal ensemble dynamics timestamp events in long-term memory",
+      "volume": "4",
+      "author": "Rubin",
+      "year": "2015",
+      "journal-title": "eLife"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib107",
+      "doi-asserted-by": "crossref",
+      "first-page": "9",
+      "DOI": "10.1038/nrn2949",
+      "article-title": "How does PKMζ maintain long-term memory?",
+      "volume": "12",
+      "author": "Sacktor",
+      "year": "2011",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib108",
+      "doi-asserted-by": "crossref",
+      "first-page": "73",
+      "DOI": "10.1101/lm.7.2.73",
+      "article-title": "Retrieval and reconsolidation: Toward a neurobiology of remembering",
+      "volume": "7",
+      "author": "Sara",
+      "year": "2000",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib109",
+      "doi-asserted-by": "crossref",
+      "first-page": "1741",
+      "DOI": "10.1016/j.cub.2006.07.023",
+      "article-title": "Light-induced activation of distinct modulatory neurons triggers appetitive or aversive learning in Drosophila larvae",
+      "volume": "16",
+      "author": "Schroll",
+      "year": "2006",
+      "journal-title": "Curr. Biol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib110",
+      "doi-asserted-by": "crossref",
+      "first-page": "10495",
+      "DOI": "10.1523/JNEUROSCI.23-33-10495.2003",
+      "article-title": "Dopamine and octopamine differentiate between aversive and appetitive olfactory memories in Drosophila",
+      "volume": "23",
+      "author": "Schwaerzel",
+      "year": "2003",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib111",
+      "doi-asserted-by": "crossref",
+      "first-page": "171",
+      "DOI": "10.1007/s12031-002-0029-z",
+      "article-title": "CREB and the discovery of cognitive enhancers",
+      "volume": "19",
+      "author": "Scott",
+      "year": "2002",
+      "journal-title": "J. Mol. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib112",
+      "doi-asserted-by": "crossref",
+      "first-page": "203",
+      "DOI": "10.1146/annurev.neuro.051508.135546",
+      "article-title": "Category learning in the brain",
+      "volume": "33",
+      "author": "Seger",
+      "year": "2010",
+      "journal-title": "Annu. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib113",
+      "doi-asserted-by": "crossref",
+      "first-page": "951",
+      "DOI": "10.1126/science.1144334",
+      "article-title": "Rapid erasure of long-term memory associations in the cortex by an inhibitor of PKM zeta",
+      "volume": "317",
+      "author": "Shema",
+      "year": "2007",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib114",
+      "doi-asserted-by": "crossref",
+      "first-page": "579",
+      "DOI": "10.1016/j.cell.2009.12.044",
+      "article-title": "Forgetting is regulated through Rac activity in Drosophila",
+      "volume": "140",
+      "author": "Shuai",
+      "year": "2010",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib115",
+      "doi-asserted-by": "crossref",
+      "first-page": "20201",
+      "DOI": "10.1073/pnas.1107489109",
+      "article-title": "Distinct molecular underpinnings of Drosophila olfactory trace conditioning",
+      "volume": "108",
+      "author": "Shuai",
+      "year": "2011",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib116",
+      "doi-asserted-by": "crossref",
+      "first-page": "35",
+      "DOI": "10.3109/01677063.2011.573891",
+      "article-title": "Stress resistance conferred by neuronal expression of dominant-negative Rac in adult Drosophila melanogaster",
+      "volume": "25",
+      "author": "Shuai",
+      "year": "2011",
+      "journal-title": "J. Neurogenet."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib117",
+      "doi-asserted-by": "crossref",
+      "first-page": "E6663",
+      "DOI": "10.1073/pnas.1512792112",
+      "article-title": "Dissecting neural pathways for forgetting in Drosophila olfactory aversive memory",
+      "volume": "112",
+      "author": "Shuai",
+      "year": "2015",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib118",
+      "series-title": "Memory and Brain",
+      "author": "Squire",
+      "year": "1987"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib119",
+      "doi-asserted-by": "crossref",
+      "first-page": "139",
+      "DOI": "10.1038/nn.3303",
+      "article-title": "Sleep-dependent memory triage: Evolving generalization through selective processing",
+      "volume": "16",
+      "author": "Stickgold",
+      "year": "2013",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib120",
+      "doi-asserted-by": "crossref",
+      "first-page": "219",
+      "DOI": "10.1177/0963721411418469",
+      "article-title": "The benefit of forgetting in thinking and remembering",
+      "volume": "20",
+      "author": "Storm",
+      "year": "2011",
+      "journal-title": "Curr. Dir. Psychol. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib121",
+      "doi-asserted-by": "crossref",
+      "first-page": "1594",
+      "DOI": "10.1037/xlm0000006",
+      "article-title": "Forgetting as a consequence and enabler of creative thinking",
+      "volume": "40",
+      "author": "Storm",
+      "year": "2014",
+      "journal-title": "J. Exp. Psychol. Learn. Mem. Cogn."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib122",
+      "doi-asserted-by": "crossref",
+      "first-page": "767",
+      "DOI": "10.1111/jnc.13100",
+      "article-title": "Modulation of actin dynamics by Rac1 to target cognitive function",
+      "volume": "133",
+      "author": "Tejada-Simon",
+      "year": "2015",
+      "journal-title": "J. Neurochem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib123",
+      "doi-asserted-by": "crossref",
+      "first-page": "918",
+      "DOI": "10.1016/j.neuron.2015.08.002",
+      "article-title": "Memory engram cells have come of age",
+      "volume": "87",
+      "author": "Tonegawa",
+      "year": "2015",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib124",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.7554/eLife.14846",
+      "article-title": "Compensation for PKMζ in long-term potentiation and spatial long-term memory in mutant mice",
+      "author": "Tsokas",
+      "year": "2016",
+      "journal-title": "eLife"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib125",
+      "doi-asserted-by": "crossref",
+      "first-page": "89",
+      "DOI": "10.1146/annurev-neuro-060909-153238",
+      "article-title": "Too many cooks? Intrinsic and synaptic homeostatic mechanisms in cortical circuit refinement",
+      "volume": "34",
+      "author": "Turrigiano",
+      "year": "2011",
+      "journal-title": "Annu. Rev. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib126",
+      "doi-asserted-by": "crossref",
+      "first-page": "887",
+      "DOI": "10.1016/j.neuron.2005.01.044",
+      "article-title": "Serotonin-induced regulation of the actin network for learning-related synaptic growth requires Cdc42, N-WASP, and PAK in Aplysia sensory neurons",
+      "volume": "45",
+      "author": "Udo",
+      "year": "2005",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib127",
+      "doi-asserted-by": "crossref",
+      "first-page": "1433",
+      "DOI": "10.1037/a0032975",
+      "article-title": "Retrieval-induced forgetting in recall: Competitor interference revisited",
+      "volume": "39",
+      "author": "Verde",
+      "year": "2013",
+      "journal-title": "J. Exp. Psychol. Learn. Mem. Cogn."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib128",
+      "doi-asserted-by": "crossref",
+      "first-page": "420",
+      "DOI": "10.1038/nature11802",
+      "article-title": "PKM-ζ is not required for hippocampal synaptic plasticity, learning and memory",
+      "volume": "493",
+      "author": "Volk",
+      "year": "2013",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib129",
+      "doi-asserted-by": "crossref",
+      "first-page": "49",
+      "DOI": "10.1146/annurev.psych.093008.100523",
+      "article-title": "Hippocampal-neocortical interactions in memory formation, consolidation, and reconsolidation",
+      "volume": "61",
+      "author": "Wang",
+      "year": "2010",
+      "journal-title": "Annu. Rev. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib130",
+      "doi-asserted-by": "crossref",
+      "first-page": "783",
+      "DOI": "10.1016/j.celrep.2015.01.015",
+      "article-title": "Activity-dependent ubiquitination of GluA1 and GluA2 regulates AMPA receptor intracellular sorting and degradation",
+      "volume": "10",
+      "author": "Widagdo",
+      "year": "2015",
+      "journal-title": "Cell Rep."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib131",
+      "doi-asserted-by": "crossref",
+      "first-page": "582",
+      "DOI": "10.1038/nn.3973",
+      "article-title": "Retrieval induces adaptive forgetting of competing memories via cortical pattern suppression",
+      "volume": "18",
+      "author": "Wimber",
+      "year": "2015",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib132",
+      "doi-asserted-by": "crossref",
+      "first-page": "235",
+      "DOI": "10.1146/annurev.psych.55.090902.141555",
+      "article-title": "The psychology and neuroscience of forgetting",
+      "volume": "55",
+      "author": "Wixted",
+      "year": "2004",
+      "journal-title": "Annu. Rev. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib133",
+      "doi-asserted-by": "crossref",
+      "first-page": "28604",
+      "DOI": "10.1074/jbc.R115.657262",
+      "article-title": "Coordination of protein phosphorylation and dephosophorylation in synaptic plasticity",
+      "volume": "290",
+      "author": "Woolfrey",
+      "year": "2015",
+      "journal-title": "J. Biol. Chem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib134",
+      "doi-asserted-by": "crossref",
+      "first-page": "474",
+      "DOI": "10.1101/lm.031823.113",
+      "article-title": "Requirement of the combination of mushroom body γ lobe and α/β lobes for the retrieval of both aversive and appetitive early memories in Drosophila",
+      "volume": "20",
+      "author": "Xie",
+      "year": "2013",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib135",
+      "doi-asserted-by": "crossref",
+      "first-page": "49",
+      "DOI": "10.1016/0092-8674(94)90399-9",
+      "article-title": "Induction of a dominant negative CREB transgene specifically blocks long-term memory in Drosophila",
+      "volume": "79",
+      "author": "Yin",
+      "year": "1994",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib136",
+      "doi-asserted-by": "crossref",
+      "first-page": "96",
+      "DOI": "10.1016/j.biopsych.2013.07.036",
+      "article-title": "Selective, retrieval-independent disruption of methamphetamine-associated memory by actin depolymerization",
+      "volume": "75",
+      "author": "Young",
+      "year": "2014",
+      "journal-title": "Biol. Psychiatry"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib137",
+      "doi-asserted-by": "crossref",
+      "first-page": "746",
+      "DOI": "10.1016/j.cell.2009.01.036",
+      "article-title": "Fidelity at the molecular level: Lessons from protein synthesis",
+      "volume": "136",
+      "author": "Zaher",
+      "year": "2009",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib138",
+      "doi-asserted-by": "crossref",
+      "first-page": "672",
+      "DOI": "10.1126/science.288.5466.672",
+      "article-title": "Localization of a short-term memory in Drosophila",
+      "volume": "288",
+      "author": "Zars",
+      "year": "2000",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib139",
+      "doi-asserted-by": "crossref",
+      "first-page": "364",
+      "DOI": "10.1007/s12017-013-8224-3",
+      "article-title": "Exploring the multifactorial nature of autism through computational systems biology: Calcium and the Rho GTPase RAC1 under the spotlight",
+      "volume": "15",
+      "author": "Zeidán-Chuliá",
+      "year": "2013",
+      "journal-title": "Neuromolecular Med."
+    },
+    {
+      "key": "10.1016/j.neuron.2017.05.039_bib140",
+      "doi-asserted-by": "crossref",
+      "first-page": "817",
+      "DOI": "10.1016/j.celrep.2016.06.041",
+      "article-title": "Cdc42-dependent forgetting regulates repetition effect in prolonging memory retention",
+      "volume": "16",
+      "author": "Zhang",
+      "year": "2016",
+      "journal-title": "Cell Rep."
+    }
+  ],
+  "container-title": [
+    "Neuron"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0896627317304981?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0896627317304981?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        6,
+        25
+      ]
+    ],
+    "date-time": "2024-06-25T19:11:13Z",
+    "timestamp": 1719342673000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0896627317304981"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2017,
+        8
+      ]
+    ]
+  },
+  "references-count": 140,
+  "journal-issue": {
+    "issue": "3",
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          8
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S0896627317304981"
+  ],
+  "URL": "https://doi.org/10.1016/j.neuron.2017.05.039",
+  "relation": {},
+  "ISSN": [
+    "0896-6273"
+  ],
+  "issn-type": [
+    {
+      "value": "0896-6273",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2017,
+        8
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "The Biology of Forgetting—A Perspective",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Neuron",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.neuron.2017.05.039",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2017 Elsevier Inc.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

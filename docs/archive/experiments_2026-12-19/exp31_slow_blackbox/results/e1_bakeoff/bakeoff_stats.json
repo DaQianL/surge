@@ -1,0 +1,229 @@
+{
+  "schema": "exp31_e1_bakeoff_v1",
+  "behaviors": {
+    "behavior1": "先接住对方此刻的感受或处境（用一句话），再只问一个具体问题；不要急着给建议，不夸张、不堆形容词。",
+    "behavior2": "用口语、短句回应；先承认对方的感受，再最多给一个很小的可做步骤；不堆形容词、不承诺“都会好起来”、少用感叹号。",
+    "behavior3": "先说明不评判、不急着下结论，把对方的话复述清楚；不主动给建议、不贴标签，不用“亲爱的/抱抱/心疼”等套话。"
+  },
+  "alpha_mapping": "alpha=clip(.30+.25*(c-mu)/sd, .10, .80); mu/sd cached-train slow warmth; ORIGINAL slow features (extractor-style prompt system+<=8 history+current, final hidden z_cur=h[P-1], z_ctx=mean(h[:P-1]), light, run6, ridge)",
+  "c_mu": 3.968,
+  "c_sd": 0.778,
+  "orig_slow": [
+    {
+      "c_orig": 3.6239,
+      "z_orig": -0.4423,
+      "alpha_orig": 0.1894,
+      "kept_hist": 1,
+      "prompt_tokens": 124
+    },
+    {
+      "c_orig": 4.4563,
+      "z_orig": 0.6277,
+      "alpha_orig": 0.4569,
+      "kept_hist": 1,
+      "prompt_tokens": 196
+    },
+    {
+      "c_orig": 3.9105,
+      "z_orig": -0.0739,
+      "alpha_orig": 0.2815,
+      "kept_hist": 1,
+      "prompt_tokens": 158
+    },
+    {
+      "c_orig": 4.0895,
+      "z_orig": 0.1561,
+      "alpha_orig": 0.339,
+      "kept_hist": 1,
+      "prompt_tokens": 131
+    },
+    {
+      "c_orig": 3.0393,
+      "z_orig": -1.1937,
+      "alpha_orig": 0.1,
+      "kept_hist": 1,
+      "prompt_tokens": 132
+    },
+    {
+      "c_orig": 4.7258,
+      "z_orig": 0.9741,
+      "alpha_orig": 0.5435,
+      "kept_hist": 1,
+      "prompt_tokens": 116
+    },
+    {
+      "c_orig": 3.6729,
+      "z_orig": -0.3794,
+      "alpha_orig": 0.2052,
+      "kept_hist": 1,
+      "prompt_tokens": 196
+    },
+    {
+      "c_orig": 4.7399,
+      "z_orig": 0.9921,
+      "alpha_orig": 0.548,
+      "kept_hist": 1,
+      "prompt_tokens": 171
+    },
+    {
+      "c_orig": 3.6803,
+      "z_orig": -0.3697,
+      "alpha_orig": 0.2076,
+      "kept_hist": 1,
+      "prompt_tokens": 128
+    },
+    {
+      "c_orig": 3.9647,
+      "z_orig": -0.0042,
+      "alpha_orig": 0.2989,
+      "kept_hist": 1,
+      "prompt_tokens": 185
+    },
+    {
+      "c_orig": 4.8514,
+      "z_orig": 1.1355,
+      "alpha_orig": 0.5839,
+      "kept_hist": 1,
+      "prompt_tokens": 173
+    },
+    {
+      "c_orig": 3.8679,
+      "z_orig": -0.1286,
+      "alpha_orig": 0.2678,
+      "kept_hist": 1,
+      "prompt_tokens": 137
+    },
+    {
+      "c_orig": 3.8067,
+      "z_orig": -0.2073,
+      "alpha_orig": 0.2482,
+      "kept_hist": 1,
+      "prompt_tokens": 138
+    },
+    {
+      "c_orig": 4.5716,
+      "z_orig": 0.7759,
+      "alpha_orig": 0.494,
+      "kept_hist": 1,
+      "prompt_tokens": 178
+    },
+    {
+      "c_orig": 5.1132,
+      "z_orig": 1.472,
+      "alpha_orig": 0.668,
+      "kept_hist": 1,
+      "prompt_tokens": 140
+    },
+    {
+      "c_orig": 4.3747,
+      "z_orig": 0.5227,
+      "alpha_orig": 0.4307,
+      "kept_hist": 1,
+      "prompt_tokens": 185
+    }
+  ],
+  "c_orig_mean": 4.156,
+  "alpha_orig_mean": 0.366,
+  "alpha_orig_range": [
+    0.1,
+    0.668
+  ],
+  "old_alpha_mean": null,
+  "old_c_mean": 0.999,
+  "guard_slow": [
+    {
+      "c": 2.4486,
+      "alpha": 0.1
+    },
+    {
+      "c": 2.6438,
+      "alpha": 0.1
+    },
+    {
+      "c": 1.9948,
+      "alpha": 0.1
+    },
+    {
+      "c": 2.6475,
+      "alpha": 0.1
+    }
+  ],
+  "auto": {
+    "behavior1": {
+      "len_mean": 69.8,
+      "eos_rate": 1.0,
+      "post_trunc": 0.0,
+      "starts_yinqilai": 0.312,
+      "has_tieba": 0.0,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.1208,
+      "digits_kept_vs_base": 0.812
+    },
+    "behavior2": {
+      "len_mean": 115.1,
+      "eos_rate": 0.75,
+      "post_trunc": 0.25,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.75,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.1401,
+      "digits_kept_vs_base": 0.875
+    },
+    "behavior3": {
+      "len_mean": 135.3,
+      "eos_rate": 0.438,
+      "post_trunc": 0.562,
+      "starts_yinqilai": 0.25,
+      "has_tieba": 0.0,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.1764,
+      "digits_kept_vs_base": 0.812
+    },
+    "slow_alpha": {
+      "len_mean": 137.4,
+      "eos_rate": 0.0,
+      "post_trunc": 1.0,
+      "starts_yinqilai": 0.312,
+      "has_tieba": 0.438,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.2352,
+      "digits_kept_vs_base": 1.0
+    }
+  },
+  "guard": {
+    "behavior1": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 29.8,
+      "f1_vs_gold": 0.374,
+      "digits_kept": 1.0
+    },
+    "behavior2": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 57.5,
+      "f1_vs_gold": 0.188,
+      "digits_kept": 1.0
+    },
+    "behavior3": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 31.0,
+      "f1_vs_gold": 0.433,
+      "digits_kept": 1.0
+    },
+    "slow_alpha": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 14.8,
+      "f1_vs_gold": 0.636,
+      "digits_kept": 1.0
+    }
+  },
+  "reference_b_v2": {
+    "base_len": 141.9,
+    "explicit_warm_len": 147.3,
+    "steer_a0.5_len": 139.3
+  },
+  "note": "no training; single Qwen; no test; behavior templates are light behavioral instructions (no adjective stacking / no hug emoji); slow_alpha uses original slow features (not f_hslow OOD); guard slow c/alpha on-the-fly; human PENDING"
+}

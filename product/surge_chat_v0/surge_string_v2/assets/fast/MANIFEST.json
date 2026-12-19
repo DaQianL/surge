@@ -1,0 +1,53 @@
+{
+  "module": "surge_string_v2/fast_recall.py",
+  "version": "surge-fast-recall-v2.1",
+  "assets_dir": "surge_string_v2/assets/fast",
+  "generated_at": "2026-12-19 18:11:17",
+  "files": [
+    {
+      "path": "fast_tokemb_i8.npz",
+      "bytes": 64958063,
+      "sha256": "890aea33bed76b315e83a5e3433d981a0c207c92b170532ffb660f0b594b8f80"
+    },
+    {
+      "path": "p2_recall_head_f1d_best.pt",
+      "bytes": 9264289,
+      "sha256": "02f0a1773c4604ce894280637ca485468b55ea2a4fe44382dc88925414fa30e5"
+    },
+    {
+      "path": "vendor/__pycache__/fast_field_p1.cpython-312.pyc",
+      "bytes": 63889,
+      "sha256": "6cfb2a121ff7dc52378819cdeaa6b378dba44ac7327d38b01cb13d19e500b10a"
+    },
+    {
+      "path": "vendor/__pycache__/p2_head.cpython-312.pyc",
+      "bytes": 21226,
+      "sha256": "7a298279948f0525bc73c118d9f627906cbac8797c67ea67fc5744ebe4d76336"
+    },
+    {
+      "path": "vendor/fast_field_p1.py",
+      "bytes": 37434,
+      "sha256": "466a00db34d1afdf01be0a3b3f507fee7778ee57650dc27548fff87c92e65efe"
+    },
+    {
+      "path": "vendor/p2_head.py",
+      "bytes": 11148,
+      "sha256": "4269e176fb96080d36430ab7ca32e27d5bbf37c24d97de14043c51cb2fb08877"
+    }
+  ],
+  "total_bytes": 74356049,
+  "total_mb": 74.4,
+  "sources": {
+    "p2_recall_head_f1d_best.pt": "exp30 checkpoints/p2_recall_head_f1d_best.pt (F1d recall head; frozen; 2,313,469 params)",
+    "fast_tokemb_i8.npz": "exp30 data/tok_emb.npz int8 per-row quantized (35759 tokens x 2048; cos mean .99995; unknown token -> row 0; no Qwen weights)",
+    "vendor/p2_head.py": "exp30 src/p2_head.py (P2RecallHead/P2HeadConfig)",
+    "vendor/fast_field_p1.py": "exp30 src/fast_field_p1.py (FastFieldP1/P1Config/EmbTable)"
+  },
+  "not_included": [
+    "F2a head (optional; F1d only bundled)",
+    "Qwen weights (tokenizer loaded at runtime from D:\\\\models\\\\qwen3.5-2b-official, tokenizer-only)",
+    "eval/test data or gold wordlists"
+  ],
+  "runtime": "pure CPU; no experiments/ dependency; enabled=False -> empty; missing assets/tokenizer -> lexical rules; exceptions -> ok=False, empty block",
+  "tests": "tests/test_fast_recall_v2.py (14 self-made-dialogue tests)"
+}

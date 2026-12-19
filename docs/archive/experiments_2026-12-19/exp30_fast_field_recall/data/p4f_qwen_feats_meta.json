@@ -1,0 +1,8169 @@
+{
+ "generated_at": "2026-12-19 16:15:15",
+ "model": "D:\\models\\qwen3.5-2b-official",
+ "frozen": true,
+ "forward_only": true,
+ "qwen_trained": false,
+ "feature_defs": {
+  "z_ctx": "mean(last_hidden[:P-1])",
+  "z_cur": "last_hidden[P-1] (generation position)"
+ },
+ "system": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+ "max_prompt_tokens": 256,
+ "n": 1019,
+ "elapsed_s": 162.4,
+ "rows": [
+  {
+   "split": "train",
+   "idx": 0,
+   "id": "age_syn_21_03",
+   "prompt_len": 78,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 1,
+   "id": "age_syn_22_01",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 2,
+   "id": "age_syn_22_06",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 3,
+   "id": "age_syn_22_09",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 4,
+   "id": "age_syn_23_00",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 5,
+   "id": "age_syn_25_03",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 6,
+   "id": "age_syn_25_07",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 7,
+   "id": "age_syn_25_09",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 8,
+   "id": "age_syn_26_02",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 9,
+   "id": "age_syn_26_08",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 10,
+   "id": "age_syn_27_06",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 11,
+   "id": "age_syn_29_03",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 12,
+   "id": "age_syn_29_04",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 13,
+   "id": "age_syn_29_07",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 14,
+   "id": "age_syn_29_08",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 15,
+   "id": "age_syn_31_07",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 16,
+   "id": "age_syn_32_05",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 17,
+   "id": "age_syn_33_01",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 18,
+   "id": "age_syn_33_04",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 19,
+   "id": "age_syn_33_06",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 20,
+   "id": "age_syn_34_09",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 21,
+   "id": "age_syn_35_02",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 22,
+   "id": "age_syn_36_05",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 23,
+   "id": "age_syn_37_06",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 24,
+   "id": "age_syn_38_08",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 25,
+   "id": "age_syn_39_05",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 26,
+   "id": "age_syn_39_08",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 27,
+   "id": "age_syn_40_03",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 28,
+   "id": "age_syn_40_06",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 29,
+   "id": "age_syn_42_05",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 30,
+   "id": "age_syn_43_08",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 31,
+   "id": "age_syn_44_02",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 32,
+   "id": "age_syn_44_05",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 33,
+   "id": "age_syn_45_04",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 34,
+   "id": "age_syn_45_06",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 35,
+   "id": "age_syn_46_00",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 36,
+   "id": "age_syn_46_01",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 37,
+   "id": "age_syn_46_06",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 38,
+   "id": "age_syn_46_08",
+   "prompt_len": 78,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 39,
+   "id": "age_syn_48_00",
+   "prompt_len": 77,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 40,
+   "id": "age_syn_50_03",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 41,
+   "id": "age_syn_50_08",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 42,
+   "id": "age_syn_51_06",
+   "prompt_len": 79,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 43,
+   "id": "age_syn_51_07",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 44,
+   "id": "age_syn_51_08",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 45,
+   "id": "age_syn_52_02",
+   "prompt_len": 78,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 46,
+   "id": "age_syn_53_00",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 47,
+   "id": "age_syn_53_06",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 48,
+   "id": "age_syn_54_00",
+   "prompt_len": 78,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 49,
+   "id": "age_syn_54_08",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 50,
+   "id": "splus_train_020789",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 51,
+   "id": "splus_train_008609",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 52,
+   "id": "splus_train_046976",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 53,
+   "id": "splus_train_007958",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 54,
+   "id": "splus_train_003272",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 55,
+   "id": "splus_train_031964",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 56,
+   "id": "splus_train_046818",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 57,
+   "id": "splus_train_007258",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 58,
+   "id": "splus_train_015135",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 59,
+   "id": "splus_train_002344",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 60,
+   "id": "splus_train_025322",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 61,
+   "id": "splus_train_005201",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 62,
+   "id": "splus_train_015923",
+   "prompt_len": 116,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 63,
+   "id": "splus_train_040960",
+   "prompt_len": 113,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 64,
+   "id": "splus_train_038135",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 65,
+   "id": "splus_train_025077",
+   "prompt_len": 128,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 66,
+   "id": "splus_train_025263",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 67,
+   "id": "splus_train_033716",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 68,
+   "id": "splus_train_040976",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 69,
+   "id": "splus_train_002155",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 70,
+   "id": "splus_train_030278",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 71,
+   "id": "splus_train_047459",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 72,
+   "id": "splus_train_003842",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 73,
+   "id": "splus_train_040514",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 74,
+   "id": "splus_train_036193",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 75,
+   "id": "splus_train_042498",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 76,
+   "id": "splus_train_010673",
+   "prompt_len": 81,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 77,
+   "id": "splus_train_047333",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 78,
+   "id": "splus_train_007269",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 79,
+   "id": "splus_train_047306",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 80,
+   "id": "splus_train_003438",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 81,
+   "id": "splus_train_034568",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 82,
+   "id": "splus_train_027679",
+   "prompt_len": 114,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 83,
+   "id": "splus_train_001061",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 84,
+   "id": "splus_train_009702",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 85,
+   "id": "splus_train_043913",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 86,
+   "id": "splus_train_019916",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 87,
+   "id": "splus_train_014414",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 88,
+   "id": "splus_train_004530",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 89,
+   "id": "splus_train_031878",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 90,
+   "id": "splus_train_021986",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 91,
+   "id": "splus_train_008392",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 92,
+   "id": "splus_train_038732",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 93,
+   "id": "splus_train_022250",
+   "prompt_len": 125,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 94,
+   "id": "splus_train_002385",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 95,
+   "id": "splus_train_028505",
+   "prompt_len": 114,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 96,
+   "id": "splus_train_009497",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 97,
+   "id": "splus_train_002546",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 98,
+   "id": "splus_train_031338",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 99,
+   "id": "splus_train_013780",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 100,
+   "id": "splus_train_021494",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 101,
+   "id": "splus_train_026802",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 102,
+   "id": "splus_train_021478",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 103,
+   "id": "splus_train_040337",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 104,
+   "id": "splus_train_038816",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 105,
+   "id": "splus_train_037896",
+   "prompt_len": 82,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 106,
+   "id": "splus_train_036865",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 107,
+   "id": "splus_train_033765",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 108,
+   "id": "splus_train_023272",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 109,
+   "id": "splus_train_022278",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 110,
+   "id": "splus_train_023724",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 111,
+   "id": "splus_train_022190",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 112,
+   "id": "splus_train_032212",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 113,
+   "id": "splus_train_023008",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 114,
+   "id": "splus_train_006078",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 115,
+   "id": "splus_train_044919",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 116,
+   "id": "splus_train_011523",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 117,
+   "id": "splus_train_022156",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 118,
+   "id": "splus_train_004800",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 119,
+   "id": "splus_train_016769",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 120,
+   "id": "splus_train_003809",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 121,
+   "id": "splus_train_008594",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 122,
+   "id": "splus_train_024997",
+   "prompt_len": 116,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 123,
+   "id": "splus_train_024747",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 124,
+   "id": "splus_train_033092",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 125,
+   "id": "splus_train_028417",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 126,
+   "id": "splus_train_000554",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 127,
+   "id": "splus_train_021035",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 128,
+   "id": "splus_train_006099",
+   "prompt_len": 123,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 129,
+   "id": "splus_train_027313",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 130,
+   "id": "splus_train_009605",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 131,
+   "id": "splus_train_040745",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 132,
+   "id": "splus_train_037173",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 133,
+   "id": "splus_train_003301",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 134,
+   "id": "splus_train_017075",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 135,
+   "id": "splus_train_011134",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 136,
+   "id": "splus_train_043943",
+   "prompt_len": 117,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 137,
+   "id": "splus_train_038470",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 138,
+   "id": "splus_train_032163",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 139,
+   "id": "splus_train_011319",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 140,
+   "id": "splus_train_043269",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 141,
+   "id": "splus_train_035431",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 142,
+   "id": "splus_train_033115",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 143,
+   "id": "splus_train_035557",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 144,
+   "id": "splus_train_047977",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 145,
+   "id": "splus_train_039488",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 146,
+   "id": "splus_train_023672",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 147,
+   "id": "splus_train_016973",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 148,
+   "id": "splus_train_043372",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 149,
+   "id": "splus_train_007178",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 150,
+   "id": "splus_train_005969",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 151,
+   "id": "splus_train_022822",
+   "prompt_len": 120,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 152,
+   "id": "splus_train_047843",
+   "prompt_len": 131,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 153,
+   "id": "splus_train_034398",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 154,
+   "id": "splus_train_039700",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 155,
+   "id": "splus_train_046756",
+   "prompt_len": 120,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 156,
+   "id": "splus_train_028579",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 157,
+   "id": "splus_train_004649",
+   "prompt_len": 113,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 158,
+   "id": "splus_train_041925",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 159,
+   "id": "splus_train_020663",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 160,
+   "id": "splus_train_024865",
+   "prompt_len": 117,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 161,
+   "id": "splus_train_045610",
+   "prompt_len": 114,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 162,
+   "id": "splus_train_028393",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 163,
+   "id": "splus_train_006588",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 164,
+   "id": "splus_train_005779",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 165,
+   "id": "splus_train_008984",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 166,
+   "id": "splus_train_035319",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 167,
+   "id": "splus_train_021550",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 168,
+   "id": "splus_train_038821",
+   "prompt_len": 83,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 169,
+   "id": "splus_train_022530",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 170,
+   "id": "splus_train_042840",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 171,
+   "id": "splus_train_023745",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 172,
+   "id": "splus_train_015515",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 173,
+   "id": "splus_train_020999",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 174,
+   "id": "splus_train_026594",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 175,
+   "id": "splus_train_039634",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 176,
+   "id": "splus_train_038181",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 177,
+   "id": "splus_train_047890",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 178,
+   "id": "splus_train_045053",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 179,
+   "id": "splus_train_027799",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 180,
+   "id": "splus_train_025746",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 181,
+   "id": "splus_train_001566",
+   "prompt_len": 114,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 182,
+   "id": "splus_train_034151",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 183,
+   "id": "splus_train_019836",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 184,
+   "id": "splus_train_036997",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 185,
+   "id": "splus_train_010684",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 186,
+   "id": "splus_train_000381",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 187,
+   "id": "splus_train_008581",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 188,
+   "id": "splus_train_014241",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 189,
+   "id": "splus_train_028624",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 190,
+   "id": "splus_train_007703",
+   "prompt_len": 114,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 191,
+   "id": "splus_train_034774",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 192,
+   "id": "splus_train_039508",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 193,
+   "id": "splus_train_012622",
+   "prompt_len": 113,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 194,
+   "id": "splus_train_024128",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 195,
+   "id": "splus_train_010863",
+   "prompt_len": 113,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 196,
+   "id": "splus_train_017220",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 197,
+   "id": "splus_train_040185",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 198,
+   "id": "splus_train_035202",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 199,
+   "id": "splus_train_041974",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 200,
+   "id": "splus_train_033817",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 201,
+   "id": "splus_train_030000",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 202,
+   "id": "splus_train_020349",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 203,
+   "id": "splus_train_016595",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 204,
+   "id": "splus_train_026955",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 205,
+   "id": "splus_train_023805",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 206,
+   "id": "splus_train_041126",
+   "prompt_len": 116,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 207,
+   "id": "splus_train_024539",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 208,
+   "id": "splus_train_005820",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 209,
+   "id": "splus_train_012665",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 210,
+   "id": "splus_train_040679",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 211,
+   "id": "splus_train_013917",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 212,
+   "id": "splus_train_045570",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 213,
+   "id": "splus_train_018092",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 214,
+   "id": "splus_train_005276",
+   "prompt_len": 127,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 215,
+   "id": "splus_train_011064",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 216,
+   "id": "splus_train_017282",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 217,
+   "id": "splus_train_000332",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 218,
+   "id": "splus_train_014749",
+   "prompt_len": 123,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 219,
+   "id": "splus_train_041306",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 220,
+   "id": "splus_train_007333",
+   "prompt_len": 116,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 221,
+   "id": "splus_train_018054",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 222,
+   "id": "splus_train_015046",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 223,
+   "id": "splus_train_043608",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 224,
+   "id": "splus_train_024132",
+   "prompt_len": 81,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 225,
+   "id": "splus_train_025718",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 226,
+   "id": "splus_train_013240",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 227,
+   "id": "splus_train_006284",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 228,
+   "id": "splus_train_032955",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 229,
+   "id": "splus_train_004608",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 230,
+   "id": "splus_train_009480",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 231,
+   "id": "splus_train_038719",
+   "prompt_len": 121,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 232,
+   "id": "splus_train_006028",
+   "prompt_len": 117,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 233,
+   "id": "splus_train_010539",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 234,
+   "id": "splus_train_015492",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 235,
+   "id": "splus_train_038609",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 236,
+   "id": "splus_train_014792",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 237,
+   "id": "splus_train_015630",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 238,
+   "id": "splus_train_046302",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 239,
+   "id": "splus_train_026705",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 240,
+   "id": "splus_train_003039",
+   "prompt_len": 127,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 241,
+   "id": "splus_train_017571",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 242,
+   "id": "splus_train_012384",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 243,
+   "id": "splus_train_007041",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 244,
+   "id": "splus_train_042091",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 245,
+   "id": "splus_train_017713",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 246,
+   "id": "splus_train_031041",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 247,
+   "id": "splus_train_010574",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 248,
+   "id": "splus_train_000179",
+   "prompt_len": 114,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 249,
+   "id": "splus_train_041110",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 250,
+   "id": "splus_train_001050",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 251,
+   "id": "splus_train_002323",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 252,
+   "id": "splus_train_038239",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 253,
+   "id": "splus_train_008628",
+   "prompt_len": 120,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 254,
+   "id": "splus_train_034583",
+   "prompt_len": 124,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 255,
+   "id": "splus_train_038536",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 256,
+   "id": "splus_train_007639",
+   "prompt_len": 116,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 257,
+   "id": "splus_train_036309",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 258,
+   "id": "splus_train_004961",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 259,
+   "id": "splus_train_035912",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 260,
+   "id": "splus_train_005134",
+   "prompt_len": 123,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 261,
+   "id": "splus_train_038392",
+   "prompt_len": 197,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 262,
+   "id": "splus_train_019142",
+   "prompt_len": 241,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 263,
+   "id": "splus_train_001052",
+   "prompt_len": 176,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 264,
+   "id": "splus_train_024242",
+   "prompt_len": 165,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 265,
+   "id": "splus_train_029371",
+   "prompt_len": 178,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 266,
+   "id": "splus_train_046154",
+   "prompt_len": 253,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 267,
+   "id": "splus_train_014336",
+   "prompt_len": 228,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 268,
+   "id": "splus_train_015701",
+   "prompt_len": 185,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 269,
+   "id": "splus_train_036514",
+   "prompt_len": 135,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 270,
+   "id": "splus_train_024875",
+   "prompt_len": 126,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 271,
+   "id": "splus_train_040372",
+   "prompt_len": 137,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 272,
+   "id": "splus_train_046804",
+   "prompt_len": 168,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 273,
+   "id": "splus_train_006185",
+   "prompt_len": 175,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 274,
+   "id": "splus_train_045969",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 275,
+   "id": "splus_train_024912",
+   "prompt_len": 252,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 276,
+   "id": "splus_train_021542",
+   "prompt_len": 142,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 277,
+   "id": "splus_train_002229",
+   "prompt_len": 123,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 278,
+   "id": "splus_train_030385",
+   "prompt_len": 127,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 279,
+   "id": "splus_train_042221",
+   "prompt_len": 192,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 280,
+   "id": "splus_train_017865",
+   "prompt_len": 133,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 281,
+   "id": "splus_train_029669",
+   "prompt_len": 217,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 282,
+   "id": "splus_train_029425",
+   "prompt_len": 125,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 283,
+   "id": "splus_train_033076",
+   "prompt_len": 245,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 284,
+   "id": "splus_train_034436",
+   "prompt_len": 183,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 285,
+   "id": "splus_train_000926",
+   "prompt_len": 136,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 286,
+   "id": "splus_train_029512",
+   "prompt_len": 186,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 287,
+   "id": "splus_train_047405",
+   "prompt_len": 234,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 288,
+   "id": "splus_train_042034",
+   "prompt_len": 128,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 289,
+   "id": "splus_train_021383",
+   "prompt_len": 182,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 290,
+   "id": "splus_train_037717",
+   "prompt_len": 144,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 291,
+   "id": "splus_train_034857",
+   "prompt_len": 204,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 292,
+   "id": "splus_train_007981",
+   "prompt_len": 175,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 293,
+   "id": "splus_train_042264",
+   "prompt_len": 133,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 294,
+   "id": "splus_train_040610",
+   "prompt_len": 130,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 295,
+   "id": "splus_train_025162",
+   "prompt_len": 192,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 296,
+   "id": "splus_train_040520",
+   "prompt_len": 120,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 297,
+   "id": "splus_train_011699",
+   "prompt_len": 137,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 298,
+   "id": "splus_train_000682",
+   "prompt_len": 234,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 299,
+   "id": "splus_train_029918",
+   "prompt_len": 248,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 300,
+   "id": "splus_train_032301",
+   "prompt_len": 143,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 301,
+   "id": "splus_train_022901",
+   "prompt_len": 231,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 302,
+   "id": "splus_train_001853",
+   "prompt_len": 180,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 303,
+   "id": "splus_train_029504",
+   "prompt_len": 255,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 304,
+   "id": "splus_train_002463",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 305,
+   "id": "splus_train_005392",
+   "prompt_len": 205,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 306,
+   "id": "splus_train_026188",
+   "prompt_len": 167,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 307,
+   "id": "splus_train_038072",
+   "prompt_len": 240,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 308,
+   "id": "splus_train_045173",
+   "prompt_len": 170,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 309,
+   "id": "splus_train_009335",
+   "prompt_len": 195,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 310,
+   "id": "splus_train_044039",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 311,
+   "id": "splus_train_009066",
+   "prompt_len": 187,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 312,
+   "id": "splus_train_044594",
+   "prompt_len": 196,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 313,
+   "id": "splus_train_044052",
+   "prompt_len": 210,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 314,
+   "id": "splus_train_046550",
+   "prompt_len": 180,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 315,
+   "id": "splus_train_013213",
+   "prompt_len": 144,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 316,
+   "id": "splus_train_037252",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 317,
+   "id": "splus_train_020825",
+   "prompt_len": 192,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 318,
+   "id": "splus_train_045330",
+   "prompt_len": 144,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 319,
+   "id": "splus_train_034280",
+   "prompt_len": 155,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 320,
+   "id": "splus_train_013876",
+   "prompt_len": 186,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 321,
+   "id": "splus_train_030688",
+   "prompt_len": 245,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 322,
+   "id": "splus_train_028913",
+   "prompt_len": 229,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 323,
+   "id": "splus_train_029529",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 324,
+   "id": "splus_train_000207",
+   "prompt_len": 178,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 325,
+   "id": "splus_train_000327",
+   "prompt_len": 211,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 326,
+   "id": "splus_train_019951",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 327,
+   "id": "splus_train_017358",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 328,
+   "id": "splus_train_045879",
+   "prompt_len": 137,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 329,
+   "id": "splus_train_038426",
+   "prompt_len": 132,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 330,
+   "id": "splus_train_005940",
+   "prompt_len": 153,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 331,
+   "id": "splus_train_020817",
+   "prompt_len": 194,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 332,
+   "id": "splus_train_031987",
+   "prompt_len": 165,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 333,
+   "id": "splus_train_008887",
+   "prompt_len": 150,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 334,
+   "id": "splus_train_038450",
+   "prompt_len": 153,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 335,
+   "id": "splus_train_045789",
+   "prompt_len": 163,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 336,
+   "id": "splus_train_039460",
+   "prompt_len": 173,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 337,
+   "id": "splus_train_038246",
+   "prompt_len": 199,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 338,
+   "id": "splus_train_003115",
+   "prompt_len": 124,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 339,
+   "id": "splus_train_038193",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 340,
+   "id": "splus_train_017351",
+   "prompt_len": 156,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 341,
+   "id": "splus_train_005998",
+   "prompt_len": 199,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 342,
+   "id": "splus_train_035164",
+   "prompt_len": 137,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 343,
+   "id": "splus_train_042841",
+   "prompt_len": 212,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 344,
+   "id": "splus_train_026769",
+   "prompt_len": 169,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 345,
+   "id": "splus_train_034726",
+   "prompt_len": 143,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 346,
+   "id": "splus_train_013175",
+   "prompt_len": 222,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 347,
+   "id": "splus_train_004768",
+   "prompt_len": 214,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 348,
+   "id": "splus_train_003614",
+   "prompt_len": 122,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 349,
+   "id": "splus_train_039606",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 350,
+   "id": "splus_train_025484",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 351,
+   "id": "splus_train_026841",
+   "prompt_len": 231,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 352,
+   "id": "splus_train_045519",
+   "prompt_len": 158,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 353,
+   "id": "splus_train_024892",
+   "prompt_len": 149,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 354,
+   "id": "splus_train_014750",
+   "prompt_len": 144,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 355,
+   "id": "splus_train_012150",
+   "prompt_len": 226,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 356,
+   "id": "splus_train_043806",
+   "prompt_len": 159,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 357,
+   "id": "splus_train_003235",
+   "prompt_len": 130,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 358,
+   "id": "splus_train_015331",
+   "prompt_len": 130,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 359,
+   "id": "splus_train_012167",
+   "prompt_len": 217,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 360,
+   "id": "splus_train_041696",
+   "prompt_len": 243,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 361,
+   "id": "splus_train_039059",
+   "prompt_len": 240,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 362,
+   "id": "splus_train_036703",
+   "prompt_len": 195,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 363,
+   "id": "splus_train_021872",
+   "prompt_len": 248,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 364,
+   "id": "splus_train_031870",
+   "prompt_len": 143,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 365,
+   "id": "splus_train_018991",
+   "prompt_len": 203,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 366,
+   "id": "splus_train_023615",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 367,
+   "id": "splus_train_002962",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 368,
+   "id": "splus_train_008685",
+   "prompt_len": 184,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 369,
+   "id": "splus_train_003537",
+   "prompt_len": 151,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 370,
+   "id": "splus_train_033266",
+   "prompt_len": 205,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 371,
+   "id": "splus_train_045010",
+   "prompt_len": 196,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 372,
+   "id": "splus_train_046472",
+   "prompt_len": 176,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 373,
+   "id": "splus_train_016968",
+   "prompt_len": 194,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 374,
+   "id": "splus_train_023163",
+   "prompt_len": 130,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 375,
+   "id": "splus_train_045728",
+   "prompt_len": 165,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 376,
+   "id": "splus_train_026936",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 377,
+   "id": "splus_train_043862",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 378,
+   "id": "splus_train_033850",
+   "prompt_len": 181,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 379,
+   "id": "splus_train_026807",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 380,
+   "id": "splus_train_032707",
+   "prompt_len": 191,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 381,
+   "id": "splus_train_005269",
+   "prompt_len": 177,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 382,
+   "id": "splus_train_025669",
+   "prompt_len": 137,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 383,
+   "id": "splus_train_030751",
+   "prompt_len": 133,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 384,
+   "id": "splus_train_017795",
+   "prompt_len": 145,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 385,
+   "id": "splus_train_011498",
+   "prompt_len": 177,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 386,
+   "id": "splus_train_039629",
+   "prompt_len": 186,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 387,
+   "id": "splus_train_041435",
+   "prompt_len": 148,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 388,
+   "id": "splus_train_000163",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 389,
+   "id": "splus_train_017773",
+   "prompt_len": 197,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 390,
+   "id": "splus_train_017631",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 391,
+   "id": "splus_train_017565",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 392,
+   "id": "splus_train_027525",
+   "prompt_len": 144,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 393,
+   "id": "splus_train_047558",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 394,
+   "id": "splus_train_027416",
+   "prompt_len": 180,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 395,
+   "id": "splus_train_025104",
+   "prompt_len": 162,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 396,
+   "id": "splus_train_011053",
+   "prompt_len": 169,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 397,
+   "id": "splus_train_041860",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 398,
+   "id": "splus_train_024177",
+   "prompt_len": 154,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 399,
+   "id": "splus_train_021376",
+   "prompt_len": 134,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 400,
+   "id": "splus_train_028457",
+   "prompt_len": 137,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 401,
+   "id": "splus_train_007001",
+   "prompt_len": 157,
+   "truncated": false,
+   "scene": "synth"
+  },
+  {
+   "split": "train",
+   "idx": 402,
+   "id": "soulchat-147101#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 403,
+   "id": "soulchat-247478#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 404,
+   "id": "soulchat-190318#t0",
+   "prompt_len": 130,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 405,
+   "id": "aux-CounselTrajD_seed_10555__idx10554#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 406,
+   "id": "soulchat-174936#t2",
+   "prompt_len": 170,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 407,
+   "id": "soulchat-26953#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 408,
+   "id": "soulchat-223870#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 409,
+   "id": "soulchat-81986#t2",
+   "prompt_len": 193,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 410,
+   "id": "soulchat-172673#t8",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 411,
+   "id": "psydt-4167#t15",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 412,
+   "id": "psydt-4310#t2",
+   "prompt_len": 159,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 413,
+   "id": "soulchat-182631#t2",
+   "prompt_len": 185,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 414,
+   "id": "soulchat-48789#t1",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 415,
+   "id": "roleplay_chinese-6669#t4",
+   "prompt_len": 178,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 416,
+   "id": "soulchat-186873#t0",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 417,
+   "id": "roleplay_chinese-11632#t0",
+   "prompt_len": 69,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 418,
+   "id": "aux-CounselTrajD_seed_06262__idx06261#t14",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 419,
+   "id": "psydt-655#t4",
+   "prompt_len": 234,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 420,
+   "id": "soulchat-37766#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 421,
+   "id": "soulchat-105262#t4",
+   "prompt_len": 242,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 422,
+   "id": "aux-CounselTrajD_seed_05915__idx05914#t21",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 423,
+   "id": "soulchat-163187#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 424,
+   "id": "cpsycound-3066#t3",
+   "prompt_len": 135,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 425,
+   "id": "soulchat-241629#t1",
+   "prompt_len": 164,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 426,
+   "id": "psydt-4024#t14",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 427,
+   "id": "muice-402#t0",
+   "prompt_len": 55,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 428,
+   "id": "soulchat-183840#t2",
+   "prompt_len": 172,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 429,
+   "id": "soulchat-136434#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 430,
+   "id": "soulchat-226723#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 431,
+   "id": "soulchat-210461#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 432,
+   "id": "soulchat-81595#t0",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 433,
+   "id": "soulchat-43939#t1",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 434,
+   "id": "cpsycound-2978#t1",
+   "prompt_len": 125,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 435,
+   "id": "soulchat-257713#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 436,
+   "id": "soulchat-14129#t5",
+   "prompt_len": 225,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 437,
+   "id": "roleplay_chinese-18433#t0",
+   "prompt_len": 72,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 438,
+   "id": "psydt-589#t2",
+   "prompt_len": 124,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 439,
+   "id": "soulchat-175192#t3",
+   "prompt_len": 220,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 440,
+   "id": "soulchat-215994#t2",
+   "prompt_len": 177,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 441,
+   "id": "soulchat-92698#t3",
+   "prompt_len": 190,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 442,
+   "id": "cpsycound-2189#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 443,
+   "id": "soulchat-88074#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 444,
+   "id": "aux-CounselTrajD_seed_07080__idx07079#t26",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 445,
+   "id": "soulchat-121082#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 446,
+   "id": "psydt-1452#t19",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 447,
+   "id": "aux-CounselTrajD_seed_12273__idx12272#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 448,
+   "id": "soulchat-25372#t0",
+   "prompt_len": 66,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 449,
+   "id": "soulchat-225852#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 450,
+   "id": "soulchat-180883#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 451,
+   "id": "psydt-369#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 452,
+   "id": "soulchat-119726#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 453,
+   "id": "soulchat-9442#t2",
+   "prompt_len": 182,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 454,
+   "id": "psydt-2612#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 455,
+   "id": "soulchat-172157#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 456,
+   "id": "soulchat-131055#t1",
+   "prompt_len": 123,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 457,
+   "id": "psydt-2527#t14",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 458,
+   "id": "psydt-4525#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 459,
+   "id": "roleplay_chinese-4838#t1",
+   "prompt_len": 128,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 460,
+   "id": "psydt-2508#t16",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 461,
+   "id": "roleplay_chinese-11080#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 462,
+   "id": "psydt-2749#t0",
+   "prompt_len": 60,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 463,
+   "id": "soulchat-45015#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 464,
+   "id": "soulchat-209455#t0",
+   "prompt_len": 147,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 465,
+   "id": "soulchat-33956#t2",
+   "prompt_len": 165,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 466,
+   "id": "soulchat-249634#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 467,
+   "id": "soulchat-93642#t1",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 468,
+   "id": "soulchat-91197#t1",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 469,
+   "id": "roleplay_chinese-4206#t1",
+   "prompt_len": 126,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 470,
+   "id": "soulchat-148616#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 471,
+   "id": "soulchat-233499#t2",
+   "prompt_len": 150,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 472,
+   "id": "soulchat-217625#t1",
+   "prompt_len": 129,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 473,
+   "id": "soulchat-33037#t0",
+   "prompt_len": 79,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 474,
+   "id": "soulchat-188085#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 475,
+   "id": "soulchat-27810#t2",
+   "prompt_len": 135,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 476,
+   "id": "soulchat-54465#t4",
+   "prompt_len": 241,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 477,
+   "id": "soulchat-170007#t0",
+   "prompt_len": 71,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 478,
+   "id": "soulchat-221865#t0",
+   "prompt_len": 59,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 479,
+   "id": "roleplay_chinese-2652#t2",
+   "prompt_len": 122,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 480,
+   "id": "roleplay_chinese-12394#t0",
+   "prompt_len": 68,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 481,
+   "id": "soulchat-88673#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 482,
+   "id": "soulchat-109045#t1",
+   "prompt_len": 83,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 483,
+   "id": "soulchat-34180#t1",
+   "prompt_len": 136,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 484,
+   "id": "soulchat-224211#t0",
+   "prompt_len": 68,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 485,
+   "id": "roleplay_chinese-11160#t1",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 486,
+   "id": "soulchat-252343#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 487,
+   "id": "treeholeecho-98#t0",
+   "prompt_len": 66,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 488,
+   "id": "psydt-3391#t3",
+   "prompt_len": 201,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 489,
+   "id": "aux-CounselTrajD_seed_07987__idx07986#t35",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 490,
+   "id": "soulchat-252768#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 491,
+   "id": "psydt-3926#t0",
+   "prompt_len": 64,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 492,
+   "id": "soulchat-13273#t0",
+   "prompt_len": 66,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 493,
+   "id": "soulchat-86283#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 494,
+   "id": "soulchat-63945#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 495,
+   "id": "psydt-1239#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 496,
+   "id": "soulchat-188589#t0",
+   "prompt_len": 59,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 497,
+   "id": "soulchat-30307#t1",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 498,
+   "id": "roleplay_chinese-19021#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 499,
+   "id": "soulchat-170589#t0",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 500,
+   "id": "aux-CounselTrajD_seed_13556__idx13555#t42",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 501,
+   "id": "cpsycound-3060#t8",
+   "prompt_len": 237,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 502,
+   "id": "psydt-1051#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 503,
+   "id": "treeholeecho-332#t0",
+   "prompt_len": 61,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 504,
+   "id": "soulchat-199885#t2",
+   "prompt_len": 232,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 505,
+   "id": "psydt-130#t4",
+   "prompt_len": 223,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 506,
+   "id": "soulchat-81282#t4",
+   "prompt_len": 246,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 507,
+   "id": "roleplay_chinese-10418#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 508,
+   "id": "roleplay_chinese-20105#t2",
+   "prompt_len": 178,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 509,
+   "id": "aux-CounselTrajD_seed_09300__idx09299#t19",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 510,
+   "id": "aux-CounselTrajD_seed_12968__idx12967#t25",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 511,
+   "id": "soulchat-176831#t3",
+   "prompt_len": 242,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 512,
+   "id": "psydt-658#t3",
+   "prompt_len": 180,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 513,
+   "id": "soulchat-101160#t0",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 514,
+   "id": "roleplay_chinese-14094#t2",
+   "prompt_len": 160,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 515,
+   "id": "soulchat-18638#t1",
+   "prompt_len": 142,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 516,
+   "id": "roleplay_chinese-6265#t1",
+   "prompt_len": 146,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 517,
+   "id": "roleplay_chinese-9073#t2",
+   "prompt_len": 227,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 518,
+   "id": "cpsycound-1683#t1",
+   "prompt_len": 129,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 519,
+   "id": "roleplay_chinese-15651#t2",
+   "prompt_len": 189,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 520,
+   "id": "soulchat-35582#t4",
+   "prompt_len": 222,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 521,
+   "id": "psydt-3248#t2",
+   "prompt_len": 158,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 522,
+   "id": "soulchat-100151#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 523,
+   "id": "soulchat-102463#t2",
+   "prompt_len": 156,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 524,
+   "id": "soulchat-136399#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 525,
+   "id": "roleplay_chinese-21983#t1",
+   "prompt_len": 139,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 526,
+   "id": "soulchat-232006#t0",
+   "prompt_len": 160,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 527,
+   "id": "psydt-3090#t10",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 528,
+   "id": "roleplay_chinese-22204#t3",
+   "prompt_len": 230,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 529,
+   "id": "soulchat-169955#t3",
+   "prompt_len": 212,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 530,
+   "id": "aux-CounselTrajD_seed_04863__idx04862#t9",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 531,
+   "id": "soulchat-31061#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 532,
+   "id": "soulchat-201977#t0",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 533,
+   "id": "psydt-1830#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 534,
+   "id": "psydt-1374#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 535,
+   "id": "aux-CounselTrajD_seed_05089__idx05088#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 536,
+   "id": "psydt-4252#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 537,
+   "id": "psydt-2225#t21",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 538,
+   "id": "roleplay_chinese-6909#t3",
+   "prompt_len": 192,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 539,
+   "id": "cpsycound-1995#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 540,
+   "id": "roleplay_chinese-8047#t1",
+   "prompt_len": 117,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 541,
+   "id": "soulchat-60131#t3",
+   "prompt_len": 158,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 542,
+   "id": "soulchat-68232#t0",
+   "prompt_len": 67,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 543,
+   "id": "soulchat-89479#t1",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 544,
+   "id": "soulchat-203054#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 545,
+   "id": "cpsycound-1928#t4",
+   "prompt_len": 226,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 546,
+   "id": "soulchat-140989#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 547,
+   "id": "soulchat-236116#t1",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 548,
+   "id": "soulchat-99837#t3",
+   "prompt_len": 184,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 549,
+   "id": "soulchat-23034#t2",
+   "prompt_len": 177,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 550,
+   "id": "soulchat-179756#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 551,
+   "id": "psydt-2420#t18",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 552,
+   "id": "soulchat-57887#t1",
+   "prompt_len": 140,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 553,
+   "id": "roleplay_chinese-13084#t0",
+   "prompt_len": 73,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 554,
+   "id": "soulchat-24425#t4",
+   "prompt_len": 251,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 555,
+   "id": "soulchat-160064#t0",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 556,
+   "id": "aux-CounselTrajD_seed_07838__idx07837#t33",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 557,
+   "id": "psydt-4403#t23",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 558,
+   "id": "soulchat-53077#t0",
+   "prompt_len": 81,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 559,
+   "id": "soulchat-156417#t1",
+   "prompt_len": 160,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 560,
+   "id": "soulchat-12072#t4",
+   "prompt_len": 254,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 561,
+   "id": "cpsycound-1062#t5",
+   "prompt_len": 210,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 562,
+   "id": "soulchat-242825#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 563,
+   "id": "roleplay_chinese-5985#t1",
+   "prompt_len": 116,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 564,
+   "id": "soulchat-224519#t0",
+   "prompt_len": 68,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 565,
+   "id": "psydt-3398#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 566,
+   "id": "aux-CounselTrajD_seed_12110__idx12109#t23",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 567,
+   "id": "soulchat-164639#t1",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 568,
+   "id": "soulchat-203142#t1",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 569,
+   "id": "soulchat-5902#t5",
+   "prompt_len": 175,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 570,
+   "id": "psydt-4424#t10",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 571,
+   "id": "soulchat-143838#t0",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 572,
+   "id": "soulchat-172673#t0",
+   "prompt_len": 192,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 573,
+   "id": "aux-CounselTrajD_seed_11425__idx11424#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 574,
+   "id": "roleplay_chinese-399#t1",
+   "prompt_len": 122,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 575,
+   "id": "roleplay_chinese-5278#t2",
+   "prompt_len": 221,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 576,
+   "id": "psydt-331#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 577,
+   "id": "soulchat-178814#t0",
+   "prompt_len": 62,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 578,
+   "id": "soulchat-99823#t1",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 579,
+   "id": "roleplay_chinese-6372#t3",
+   "prompt_len": 209,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 580,
+   "id": "aux-CounselTrajD_seed_12923__idx12922#t39",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 581,
+   "id": "soulchat-158137#t2",
+   "prompt_len": 144,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 582,
+   "id": "soulchat-217081#t0",
+   "prompt_len": 125,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 583,
+   "id": "roleplay_chinese-19274#t0",
+   "prompt_len": 64,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 584,
+   "id": "soulchat-237754#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 585,
+   "id": "soulchat-56605#t2",
+   "prompt_len": 157,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 586,
+   "id": "soulchat-33698#t2",
+   "prompt_len": 147,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 587,
+   "id": "psydt-1284#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 588,
+   "id": "soulchat-170824#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 589,
+   "id": "soulchat-13252#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 590,
+   "id": "soulchat-181649#t2",
+   "prompt_len": 156,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 591,
+   "id": "soulchat-236143#t0",
+   "prompt_len": 72,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 592,
+   "id": "soulchat-194100#t3",
+   "prompt_len": 210,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 593,
+   "id": "soulchat-185411#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 594,
+   "id": "soulchat-45789#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 595,
+   "id": "soulchat-65519#t0",
+   "prompt_len": 61,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 596,
+   "id": "soulchat-52571#t0",
+   "prompt_len": 130,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 597,
+   "id": "soulchat-30338#t2",
+   "prompt_len": 210,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 598,
+   "id": "aux-CounselTrajD_seed_06398__idx06397#t8",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "train",
+   "idx": 599,
+   "id": "soulchat-258187#t3",
+   "prompt_len": 236,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 0,
+   "id": "soulchat-38779#t3",
+   "prompt_len": 213,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 1,
+   "id": "soulchat-223894#t2",
+   "prompt_len": 214,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 2,
+   "id": "soulchat-91502#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 3,
+   "id": "soulchat-117054#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 4,
+   "id": "soulchat-194224#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 5,
+   "id": "soulchat-121755#t2",
+   "prompt_len": 219,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 6,
+   "id": "soulchat-166315#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 7,
+   "id": "soulchat-129267#t5",
+   "prompt_len": 242,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 8,
+   "id": "soulchat-126233#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 9,
+   "id": "soulchat-205497#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 10,
+   "id": "soulchat-85162#t4",
+   "prompt_len": 173,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 11,
+   "id": "soulchat-29255#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 12,
+   "id": "soulchat-101642#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 13,
+   "id": "soulchat-173799#t4",
+   "prompt_len": 201,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 14,
+   "id": "soulchat-103043#t4",
+   "prompt_len": 186,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 15,
+   "id": "soulchat-198135#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 16,
+   "id": "soulchat-111562#t3",
+   "prompt_len": 185,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 17,
+   "id": "soulchat-26495#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 18,
+   "id": "soulchat-106242#t3",
+   "prompt_len": 193,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 19,
+   "id": "soulchat-49992#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 20,
+   "id": "soulchat-234303#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 21,
+   "id": "soulchat-156947#t3",
+   "prompt_len": 189,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 22,
+   "id": "soulchat-123743#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 23,
+   "id": "soulchat-32532#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 24,
+   "id": "soulchat-255472#t2",
+   "prompt_len": 161,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 25,
+   "id": "soulchat-6610#t4",
+   "prompt_len": 133,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 26,
+   "id": "soulchat-256524#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 27,
+   "id": "soulchat-218384#t4",
+   "prompt_len": 225,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 28,
+   "id": "soulchat-120274#t2",
+   "prompt_len": 225,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 29,
+   "id": "soulchat-82803#t4",
+   "prompt_len": 234,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 30,
+   "id": "soulchat-30801#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 31,
+   "id": "soulchat-172028#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 32,
+   "id": "soulchat-104118#t2",
+   "prompt_len": 219,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 33,
+   "id": "soulchat-33854#t2",
+   "prompt_len": 195,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 34,
+   "id": "soulchat-210883#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 35,
+   "id": "soulchat-156872#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 36,
+   "id": "soulchat-140059#t2",
+   "prompt_len": 180,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 37,
+   "id": "soulchat-113336#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 38,
+   "id": "soulchat-24971#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 39,
+   "id": "soulchat-237723#t2",
+   "prompt_len": 178,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 40,
+   "id": "soulchat-91252#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 41,
+   "id": "soulchat-134775#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 42,
+   "id": "soulchat-247248#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 43,
+   "id": "soulchat-155710#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 44,
+   "id": "soulchat-79794#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 45,
+   "id": "soulchat-41303#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 46,
+   "id": "soulchat-8234#t2",
+   "prompt_len": 155,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 47,
+   "id": "soulchat-238104#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 48,
+   "id": "soulchat-65581#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 49,
+   "id": "soulchat-16214#t3",
+   "prompt_len": 197,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 50,
+   "id": "soulchat-211370#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 51,
+   "id": "soulchat-120202#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 52,
+   "id": "soulchat-194653#t2",
+   "prompt_len": 183,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 53,
+   "id": "soulchat-80515#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 54,
+   "id": "aux-CounselTrajD_seed_08774__idx08773#t15",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 55,
+   "id": "aux-CounselTrajD_seed_11688__idx11687#t13",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 56,
+   "id": "aux-CounselTrajD_seed_04958__idx04957#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 57,
+   "id": "aux-CounselTrajD_seed_14036__idx14035#t16",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 58,
+   "id": "aux-CounselTrajD_seed_05974__idx05973#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 59,
+   "id": "aux-CounselTrajD_seed_08729__idx08728#t14",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 60,
+   "id": "aux-CounselTrajD_seed_05115__idx05114#t3",
+   "prompt_len": 217,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 61,
+   "id": "aux-CounselTrajD_seed_09648__idx09647#t13",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 62,
+   "id": "aux-CounselTrajD_seed_14157__idx14156#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 63,
+   "id": "aux-CounselTrajD_seed_08178__idx08177#t19",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 64,
+   "id": "syn_val_00000",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 65,
+   "id": "syn_val_00003",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 66,
+   "id": "syn_val_00004",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 67,
+   "id": "syn_val_00005",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 68,
+   "id": "syn_val_00006",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 69,
+   "id": "syn_val_00008",
+   "prompt_len": 81,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 70,
+   "id": "syn_val_00010",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 71,
+   "id": "syn_val_00011",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 72,
+   "id": "syn_val_00012",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 73,
+   "id": "syn_val_00014",
+   "prompt_len": 80,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 74,
+   "id": "syn_val_00015",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 75,
+   "id": "syn_val_00016",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 76,
+   "id": "syn_val_00017",
+   "prompt_len": 80,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 77,
+   "id": "syn_val_00018",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 78,
+   "id": "syn_val_00019",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 79,
+   "id": "syn_val_00020",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 80,
+   "id": "syn_val_00021",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 81,
+   "id": "syn_val_00022",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 82,
+   "id": "syn_val_00023",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 83,
+   "id": "syn_val_00025",
+   "prompt_len": 82,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 84,
+   "id": "syn_val_00027",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 85,
+   "id": "syn_val_00028",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 86,
+   "id": "syn_val_00029",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 87,
+   "id": "syn_val_00030",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 88,
+   "id": "syn_val_00031",
+   "prompt_len": 82,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 89,
+   "id": "syn_val_00032",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 90,
+   "id": "syn_val_00033",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 91,
+   "id": "syn_val_00036",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 92,
+   "id": "syn_val_00037",
+   "prompt_len": 81,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 93,
+   "id": "syn_val_00038",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 94,
+   "id": "syn_val_00039",
+   "prompt_len": 80,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 95,
+   "id": "syn_val_00040",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 96,
+   "id": "syn_val_00041",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 97,
+   "id": "syn_val_00042",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 98,
+   "id": "syn_val_00043",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 99,
+   "id": "syn_val_00044",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 100,
+   "id": "syn_val_00045",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 101,
+   "id": "syn_val_00046",
+   "prompt_len": 79,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 102,
+   "id": "syn_val_00047",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 103,
+   "id": "syn_val_00048",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 104,
+   "id": "syn_val_00049",
+   "prompt_len": 115,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 105,
+   "id": "syn_val_00050",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 106,
+   "id": "syn_val_00052",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 107,
+   "id": "syn_val_00053",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 108,
+   "id": "syn_val_00054",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 109,
+   "id": "syn_val_00055",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 110,
+   "id": "syn_val_00057",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 111,
+   "id": "syn_val_00059",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 112,
+   "id": "syn_val_00060",
+   "prompt_len": 78,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 113,
+   "id": "syn_val_00061",
+   "prompt_len": 82,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 114,
+   "id": "syn_val_00062",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 115,
+   "id": "syn_val_00063",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 116,
+   "id": "syn_val_00064",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 117,
+   "id": "syn_val_00067",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 118,
+   "id": "syn_val_00070",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 119,
+   "id": "syn_val_00071",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 120,
+   "id": "syn_val_00072",
+   "prompt_len": 78,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 121,
+   "id": "syn_val_00073",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 122,
+   "id": "syn_val_00074",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 123,
+   "id": "syn_val_00075",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 124,
+   "id": "syn_val_00076",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 125,
+   "id": "syn_val_00077",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 126,
+   "id": "syn_val_00078",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 127,
+   "id": "syn_val_00079",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 128,
+   "id": "natstyle_dev_00000",
+   "prompt_len": 82,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 129,
+   "id": "natstyle_dev_00001",
+   "prompt_len": 119,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 130,
+   "id": "natstyle_dev_00002",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 131,
+   "id": "natstyle_dev_00003",
+   "prompt_len": 124,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 132,
+   "id": "natstyle_dev_00004",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 133,
+   "id": "natstyle_dev_00005",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 134,
+   "id": "natstyle_dev_00006",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 135,
+   "id": "natstyle_dev_00007",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 136,
+   "id": "natstyle_dev_00008",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 137,
+   "id": "natstyle_dev_00009",
+   "prompt_len": 128,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 138,
+   "id": "natstyle_dev_00010",
+   "prompt_len": 129,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 139,
+   "id": "natstyle_dev_00011",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 140,
+   "id": "natstyle_dev_00012",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 141,
+   "id": "natstyle_dev_00013",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 142,
+   "id": "natstyle_dev_00014",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 143,
+   "id": "natstyle_dev_00015",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 144,
+   "id": "natstyle_dev_00016",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 145,
+   "id": "natstyle_dev_00017",
+   "prompt_len": 79,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 146,
+   "id": "natstyle_dev_00018",
+   "prompt_len": 80,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 147,
+   "id": "natstyle_dev_00019",
+   "prompt_len": 127,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 148,
+   "id": "natstyle_dev_00020",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 149,
+   "id": "natstyle_dev_00021",
+   "prompt_len": 118,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 150,
+   "id": "natstyle_dev_00022",
+   "prompt_len": 106,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 151,
+   "id": "natstyle_dev_00023",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 152,
+   "id": "natstyle_dev_00024",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 153,
+   "id": "natstyle_dev_00025",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 154,
+   "id": "natstyle_dev_00026",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 155,
+   "id": "natstyle_dev_00027",
+   "prompt_len": 72,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 156,
+   "id": "natstyle_dev_00028",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 157,
+   "id": "natstyle_dev_00029",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 158,
+   "id": "natstyle_dev_00030",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 159,
+   "id": "natstyle_dev_00031",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 160,
+   "id": "natstyle_dev_00032",
+   "prompt_len": 122,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 161,
+   "id": "natstyle_dev_00033",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 162,
+   "id": "natstyle_dev_00034",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 163,
+   "id": "natstyle_dev_00035",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 164,
+   "id": "natstyle_dev_00036",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 165,
+   "id": "natstyle_dev_00037",
+   "prompt_len": 121,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 166,
+   "id": "natstyle_dev_00038",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 167,
+   "id": "natstyle_dev_00039",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 168,
+   "id": "natstyle_dev_00040",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 169,
+   "id": "natstyle_dev_00041",
+   "prompt_len": 110,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 170,
+   "id": "natstyle_dev_00042",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 171,
+   "id": "natstyle_dev_00043",
+   "prompt_len": 76,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 172,
+   "id": "natstyle_dev_00044",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 173,
+   "id": "natstyle_dev_00045",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 174,
+   "id": "natstyle_dev_00046",
+   "prompt_len": 123,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 175,
+   "id": "natstyle_dev_00047",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 176,
+   "id": "natstyle_dev_00048",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 177,
+   "id": "natstyle_dev_00049",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 178,
+   "id": "natstyle_dev_00050",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 179,
+   "id": "natstyle_dev_00051",
+   "prompt_len": 126,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 180,
+   "id": "natstyle_dev_00052",
+   "prompt_len": 76,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 181,
+   "id": "natstyle_dev_00053",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 182,
+   "id": "natstyle_dev_00054",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 183,
+   "id": "natstyle_dev_00055",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 184,
+   "id": "natstyle_dev_00056",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 185,
+   "id": "natstyle_dev_00057",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 186,
+   "id": "natstyle_dev_00058",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 187,
+   "id": "natstyle_dev_00059",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 188,
+   "id": "natstyle_dev_00060",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 189,
+   "id": "natstyle_dev_00061",
+   "prompt_len": 75,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 190,
+   "id": "natstyle_dev_00062",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "dev",
+   "idx": 191,
+   "id": "natstyle_dev_00063",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 0,
+   "id": "probe_00_relative",
+   "prompt_len": 111,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 1,
+   "id": "probe_01_age",
+   "prompt_len": 112,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 2,
+   "id": "probe_02_age",
+   "prompt_len": 170,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 3,
+   "id": "probe_03_age",
+   "prompt_len": 217,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 4,
+   "id": "probe_04_age",
+   "prompt_len": 140,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 5,
+   "id": "probe_05_age",
+   "prompt_len": 156,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 6,
+   "id": "probe_06_age",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 7,
+   "id": "probe_07_age",
+   "prompt_len": 128,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 8,
+   "id": "probe_08_age",
+   "prompt_len": 113,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 9,
+   "id": "probe_09_age",
+   "prompt_len": 142,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 10,
+   "id": "probe_10_name",
+   "prompt_len": 176,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 11,
+   "id": "probe_11_age",
+   "prompt_len": 166,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 12,
+   "id": "probe_12_age",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 13,
+   "id": "probe_13_age",
+   "prompt_len": 159,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 14,
+   "id": "probe_14_city",
+   "prompt_len": 141,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 15,
+   "id": "probe_15_activity",
+   "prompt_len": 166,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 16,
+   "id": "probe_16_food",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 17,
+   "id": "probe_17_topic",
+   "prompt_len": 217,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 18,
+   "id": "probe_18_topic",
+   "prompt_len": 178,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 19,
+   "id": "probe_19_topic",
+   "prompt_len": 198,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 20,
+   "id": "probe_20_topic",
+   "prompt_len": 171,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 21,
+   "id": "probe_21_topic",
+   "prompt_len": 128,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 22,
+   "id": "probe_22_topic",
+   "prompt_len": 136,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 23,
+   "id": "probe_23_topic",
+   "prompt_len": 145,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 24,
+   "id": "probe_24_topic",
+   "prompt_len": 143,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 25,
+   "id": "probe_25_topic",
+   "prompt_len": 199,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 26,
+   "id": "probe_26_topic",
+   "prompt_len": 149,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 27,
+   "id": "probe_27_topic",
+   "prompt_len": 173,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 28,
+   "id": "probe_28_topic",
+   "prompt_len": 220,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 29,
+   "id": "probe_29_topic",
+   "prompt_len": 200,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 30,
+   "id": "probe_30_topic",
+   "prompt_len": 231,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 31,
+   "id": "probe_31_topic",
+   "prompt_len": 134,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 32,
+   "id": "probe_32_topic",
+   "prompt_len": 215,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 33,
+   "id": "probe_33_topic",
+   "prompt_len": 207,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:probes",
+   "idx": 34,
+   "id": "probe_34_topic",
+   "prompt_len": 205,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 0,
+   "id": "ev_name_01",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 1,
+   "id": "ev_name_02",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 2,
+   "id": "ev_name_03",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 3,
+   "id": "ev_name_04",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 4,
+   "id": "ev_name_05",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 5,
+   "id": "ev_name_06",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 6,
+   "id": "ev_name_07",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 7,
+   "id": "ev_name_08",
+   "prompt_len": 81,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 8,
+   "id": "ev_pref_01",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 9,
+   "id": "ev_pref_02",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 10,
+   "id": "ev_pref_03",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 11,
+   "id": "ev_pref_04",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 12,
+   "id": "ev_pref_05",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 13,
+   "id": "ev_pref_06",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 14,
+   "id": "ev_pref_07",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 15,
+   "id": "ev_pref_08",
+   "prompt_len": 83,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 16,
+   "id": "ev_plan_01",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 17,
+   "id": "ev_plan_02",
+   "prompt_len": 83,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 18,
+   "id": "ev_plan_03",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 19,
+   "id": "ev_plan_04",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 20,
+   "id": "ev_plan_05",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 21,
+   "id": "ev_plan_06",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 22,
+   "id": "ev_plan_07",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 23,
+   "id": "ev_plan_08",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 24,
+   "id": "ev_ent_01",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 25,
+   "id": "ev_ent_02",
+   "prompt_len": 86,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 26,
+   "id": "ev_ent_03",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 27,
+   "id": "ev_ent_04",
+   "prompt_len": 83,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 28,
+   "id": "ev_ent_05",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 29,
+   "id": "ev_ent_06",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 30,
+   "id": "ev_ent_07",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:synth",
+   "idx": 31,
+   "id": "ev_ent_08",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 0,
+   "id": "soulchat-143794#t2",
+   "prompt_len": 187,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 1,
+   "id": "soulchat-20583#t3",
+   "prompt_len": 255,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 2,
+   "id": "soulchat-36335#t2",
+   "prompt_len": 228,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 3,
+   "id": "soulchat-105741#t4",
+   "prompt_len": 197,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 4,
+   "id": "soulchat-205247#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 5,
+   "id": "soulchat-249514#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 6,
+   "id": "soulchat-11491#t3",
+   "prompt_len": 160,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 7,
+   "id": "soulchat-114592#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 8,
+   "id": "soulchat-41292#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 9,
+   "id": "soulchat-147326#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 10,
+   "id": "soulchat-97527#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 11,
+   "id": "soulchat-205254#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 12,
+   "id": "soulchat-193351#t2",
+   "prompt_len": 174,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 13,
+   "id": "soulchat-13056#t4",
+   "prompt_len": 245,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 14,
+   "id": "soulchat-5940#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 15,
+   "id": "soulchat-127977#t2",
+   "prompt_len": 224,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 16,
+   "id": "soulchat-184698#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 17,
+   "id": "soulchat-155768#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 18,
+   "id": "soulchat-75577#t5",
+   "prompt_len": 215,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 19,
+   "id": "soulchat-164242#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 20,
+   "id": "soulchat-59159#t2",
+   "prompt_len": 202,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 21,
+   "id": "soulchat-145013#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 22,
+   "id": "soulchat-127505#t2",
+   "prompt_len": 166,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 23,
+   "id": "soulchat-23368#t3",
+   "prompt_len": 246,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 24,
+   "id": "soulchat-36703#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 25,
+   "id": "soulchat-239841#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 26,
+   "id": "soulchat-37258#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 27,
+   "id": "soulchat-158587#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 28,
+   "id": "soulchat-129054#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 29,
+   "id": "soulchat-99187#t4",
+   "prompt_len": 236,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 30,
+   "id": "soulchat-176909#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 31,
+   "id": "soulchat-152838#t2",
+   "prompt_len": 222,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 32,
+   "id": "soulchat-97918#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 33,
+   "id": "soulchat-16668#t2",
+   "prompt_len": 204,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 34,
+   "id": "soulchat-231409#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 35,
+   "id": "soulchat-168527#t2",
+   "prompt_len": 208,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 36,
+   "id": "soulchat-235561#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 37,
+   "id": "soulchat-112311#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 38,
+   "id": "soulchat-241858#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 39,
+   "id": "soulchat-63024#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 40,
+   "id": "soulchat-11477#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 41,
+   "id": "soulchat-117429#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 42,
+   "id": "soulchat-201925#t2",
+   "prompt_len": 151,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 43,
+   "id": "soulchat-4610#t4",
+   "prompt_len": 251,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 44,
+   "id": "soulchat-147541#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 45,
+   "id": "soulchat-157747#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 46,
+   "id": "soulchat-152141#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 47,
+   "id": "soulchat-19865#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 48,
+   "id": "soulchat-95117#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 49,
+   "id": "soulchat-210409#t4",
+   "prompt_len": 204,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 50,
+   "id": "soulchat-254394#t4",
+   "prompt_len": 226,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 51,
+   "id": "soulchat-14661#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 52,
+   "id": "soulchat-107165#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 53,
+   "id": "soulchat-178350#t2",
+   "prompt_len": 234,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 54,
+   "id": "soulchat-2672#t3",
+   "prompt_len": 200,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 55,
+   "id": "soulchat-72788#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 56,
+   "id": "soulchat-6898#t4",
+   "prompt_len": 226,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 57,
+   "id": "soulchat-162477#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 58,
+   "id": "soulchat-243904#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 59,
+   "id": "soulchat-140635#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 60,
+   "id": "soulchat-84875#t4",
+   "prompt_len": 207,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 61,
+   "id": "soulchat-252011#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 62,
+   "id": "soulchat-60817#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 63,
+   "id": "soulchat-200857#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 64,
+   "id": "soulchat-232863#t2",
+   "prompt_len": 160,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 65,
+   "id": "soulchat-103#t2",
+   "prompt_len": 186,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 66,
+   "id": "soulchat-241576#t2",
+   "prompt_len": 179,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 67,
+   "id": "soulchat-122665#t3",
+   "prompt_len": 186,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 68,
+   "id": "soulchat-48571#t3",
+   "prompt_len": 173,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 69,
+   "id": "soulchat-169243#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 70,
+   "id": "soulchat-217609#t3",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 71,
+   "id": "soulchat-67364#t4",
+   "prompt_len": 255,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 72,
+   "id": "soulchat-40112#t4",
+   "prompt_len": 209,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 73,
+   "id": "soulchat-76443#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 74,
+   "id": "soulchat-146129#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 75,
+   "id": "soulchat-105225#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 76,
+   "id": "soulchat-253731#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 77,
+   "id": "soulchat-87326#t2",
+   "prompt_len": 221,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 78,
+   "id": "soulchat-193793#t2",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 79,
+   "id": "soulchat-30744#t2",
+   "prompt_len": 177,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 80,
+   "id": "aux-CounselTrajD_seed_12649__idx12648#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 81,
+   "id": "aux-CounselTrajD_seed_07289__idx07288#t15",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 82,
+   "id": "aux-CounselTrajD_seed_07121__idx07120#t7",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 83,
+   "id": "aux-CounselTrajD_seed_08132__idx08131#t5",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 84,
+   "id": "aux-CounselTrajD_seed_04730__idx04729#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 85,
+   "id": "aux-CounselTrajD_seed_10996__idx10995#t8",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 86,
+   "id": "aux-CounselTrajD_seed_07090__idx07089#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 87,
+   "id": "aux-CounselTrajD_seed_13578__idx13577#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 88,
+   "id": "aux-CounselTrajD_seed_04699__idx04698#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 89,
+   "id": "aux-CounselTrajD_seed_05496__idx05495#t14",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 90,
+   "id": "aux-CounselTrajD_seed_06378__idx06377#t12",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 91,
+   "id": "aux-CounselTrajD_seed_08477__idx08476#t4",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 92,
+   "id": "aux-CounselTrajD_seed_10927__idx10926#t6",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 93,
+   "id": "aux-CounselTrajD_seed_10250__idx10249#t11",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 94,
+   "id": "aux-CounselTrajD_seed_13099__idx13098#t19",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:natural",
+   "idx": 95,
+   "id": "aux-CounselTrajD_seed_05688__idx05687#t13",
+   "prompt_len": 256,
+   "truncated": true,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 0,
+   "id": "syn_factlong_0000",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 1,
+   "id": "syn_factlong_0001",
+   "prompt_len": 107,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 2,
+   "id": "syn_factlong_0002",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 3,
+   "id": "syn_factlong_0003",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 4,
+   "id": "syn_factlong_0004",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 5,
+   "id": "syn_factlong_0005",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 6,
+   "id": "syn_factlong_0006",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 7,
+   "id": "syn_factlong_0007",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 8,
+   "id": "syn_factlong_0008",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 9,
+   "id": "syn_factlong_0009",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 10,
+   "id": "syn_factlong_0010",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 11,
+   "id": "syn_factlong_0011",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 12,
+   "id": "syn_factlong_0012",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 13,
+   "id": "syn_factlong_0013",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 14,
+   "id": "syn_factlong_0014",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 15,
+   "id": "syn_factlong_0015",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 16,
+   "id": "syn_factlong_0016",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 17,
+   "id": "syn_factlong_0017",
+   "prompt_len": 101,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 18,
+   "id": "syn_factlong_0018",
+   "prompt_len": 89,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 19,
+   "id": "syn_factlong_0019",
+   "prompt_len": 85,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 20,
+   "id": "syn_factlong_0020",
+   "prompt_len": 87,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 21,
+   "id": "syn_factlong_0021",
+   "prompt_len": 88,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 22,
+   "id": "syn_factlong_0022",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 23,
+   "id": "syn_factlong_0023",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 24,
+   "id": "syn_factlong_0024",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 25,
+   "id": "syn_factlong_0025",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 26,
+   "id": "syn_factlong_0026",
+   "prompt_len": 102,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 27,
+   "id": "syn_factlong_0027",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 28,
+   "id": "syn_factlong_0028",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 29,
+   "id": "syn_factlong_0029",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 30,
+   "id": "syn_factlong_0030",
+   "prompt_len": 105,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 31,
+   "id": "syn_factlong_0031",
+   "prompt_len": 100,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 32,
+   "id": "syn_factlong_0032",
+   "prompt_len": 84,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 33,
+   "id": "syn_factlong_0033",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 34,
+   "id": "syn_factlong_0034",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 35,
+   "id": "syn_factlong_0035",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 36,
+   "id": "syn_factlong_0036",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 37,
+   "id": "syn_factlong_0037",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 38,
+   "id": "syn_factlong_0038",
+   "prompt_len": 91,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 39,
+   "id": "syn_factlong_0039",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 40,
+   "id": "syn_factlong_0040",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 41,
+   "id": "syn_factlong_0041",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 42,
+   "id": "syn_factlong_0042",
+   "prompt_len": 104,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 43,
+   "id": "syn_factlong_0043",
+   "prompt_len": 103,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 44,
+   "id": "syn_factlong_0044",
+   "prompt_len": 99,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 45,
+   "id": "syn_factlong_0045",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 46,
+   "id": "syn_factlong_0046",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 47,
+   "id": "syn_factlong_0047",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 48,
+   "id": "syn_factlong_0048",
+   "prompt_len": 92,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 49,
+   "id": "syn_factlong_0049",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 50,
+   "id": "syn_factlong_0050",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 51,
+   "id": "syn_factlong_0051",
+   "prompt_len": 108,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 52,
+   "id": "syn_factlong_0052",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 53,
+   "id": "syn_factlong_0053",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 54,
+   "id": "syn_factlong_0054",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 55,
+   "id": "syn_factlong_0055",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 56,
+   "id": "syn_factlong_0056",
+   "prompt_len": 93,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 57,
+   "id": "syn_factlong_0057",
+   "prompt_len": 98,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 58,
+   "id": "syn_factlong_0058",
+   "prompt_len": 97,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 59,
+   "id": "syn_factlong_0059",
+   "prompt_len": 94,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 60,
+   "id": "syn_factlong_0060",
+   "prompt_len": 96,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 61,
+   "id": "syn_factlong_0061",
+   "prompt_len": 95,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 62,
+   "id": "syn_factlong_0062",
+   "prompt_len": 90,
+   "truncated": false,
+   "scene": "natural"
+  },
+  {
+   "split": "eval:fact_long",
+   "idx": 63,
+   "id": "syn_factlong_0063",
+   "prompt_len": 109,
+   "truncated": false,
+   "scene": "natural"
+  }
+ ]
+}

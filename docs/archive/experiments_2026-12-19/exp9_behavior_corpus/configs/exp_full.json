@@ -1,0 +1,60 @@
+{
+  "profile": "exp_full",
+  "description": "实验全量/不过滤内容视图（experimental-only）：SoulChat 全量 + CounselTrajD/SmileChat 全量；仅做结构清洗/去重/划分/去污染；不做任何内容过滤。仅供本地研究，含敏感/危机内容，不可直接用于产品训练。",
+  "seed": 20261218,
+  "raw_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw",
+  "inventory_path": "reports/inventory_actual.json",
+  "tokenizer_path": "D:\\models\\qwen3.5-2b-official\\tokenizer.json",
+  "out_dir": "data/exp_full",
+  "work_dir": "reports/_work_exp_full",
+  "sources": {
+    "soulchat": {
+      "file": "soulchat/SoulChatCorpus-sft-multi-Turn.json",
+      "id_prefix": "soulchat-",
+      "source_dataset": "SoulChatCorpus",
+      "license": "research-only (SoulChat README: non-commercial research use only; do not redistribute)",
+      "license_tag": "SoulChat-research-only",
+      "topic_exclude": []
+    },
+    "aux_counseltraj": {
+      "file": "counseltraj/smilechat_derived.jsonl.gz",
+      "id_prefix": "aux-",
+      "source_dataset": "SmileChat",
+      "license": "CC0-1.0 (CounselTrajD per-record license; synthetic; handled as local research data)",
+      "license_tag": "CC0-1.0-CounselTrajD",
+      "topic_exclude": []
+    }
+  },
+  "splits": {
+    "ratios": {"train": 0.95, "val": 0.025, "test": 0.025},
+    "per_topic": true,
+    "min_val_test_per_topic": 1,
+    "note": "按来源 × 主题分层；每个 (source, topic) 内按 hash 优先级排序后切 2.5%/2.5%/95%；去污染冲突的 val/test 对话整段改归 train（不丢数据）。"
+  },
+  "dedup": {
+    "shingle_k": 5,
+    "num_perm": 64,
+    "bands": 16,
+    "rows_per_band": 4,
+    "near_dup_jaccard": 0.80,
+    "report_thresholds": [0.5, 0.6, 0.7, 0.8, 0.85, 0.9],
+    "max_bucket_size_for_pairs": 200,
+    "exact_dedup": "global (SoulChat first, then aux); normalized NFKC+lower+strip ws/punct, role-tagged, sha256; keep first occurrence",
+    "near_dup": "char 5-gram shingles, 64-perm MinHash, 16x4 LSH, exact Jaccard verify; keep one representative per near-dup component"
+  },
+  "decontamination": {
+    "enabled": true,
+    "user_norm_min": 12,
+    "assistant_norm_min": 24,
+    "pair_hash": "all",
+    "reassign_to_train": true,
+    "note": "共享任一键（pair_hash 全部 / normalized user>=12 字 / assistant>=24 字；128-bit blake2b 摘要）的 val/test 对话先并成连通组件；组件任一成员与 train 重合、或组件同时含 val+test 成员 → 整组件改归 train（不删数据）；其余保持原 split。保证跨 split 零重合。"
+  },
+  "content_policy": {
+    "content_filtered": false,
+    "keep_all_topics": true,
+    "keep_sensitive": ["self_harm", "sexual", "violence", "pii", "sexual_topic", "garbled_or_low_quality"],
+    "structural_only": true,
+    "risk_flags_are_advisory_only": true
+  }
+}

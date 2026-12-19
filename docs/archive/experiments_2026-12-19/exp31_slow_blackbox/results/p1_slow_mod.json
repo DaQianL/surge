@@ -1,0 +1,422 @@
+{
+  "schema": "exp31_slow_blackbox_slow_mod_v1",
+  "note": "P1 slow_mod interface diagnostics; CPU-only; untrained fixed/configurable mapping; no Qwen; no handwritten labels; soft values only",
+  "names": [
+    "gain_a",
+    "noise_amp",
+    "med_I",
+    "attention_temp",
+    "swap_rate",
+    "trigger_bias"
+  ],
+  "ranges": {
+    "scales": [
+      0.5,
+      2.0
+    ],
+    "trigger_bias": [
+      -1.5,
+      1.5
+    ]
+  },
+  "mapping_weights": {
+    "pivot": 0.35,
+    "energy_pivot": 0.35,
+    "gain_p": 2.2,
+    "gain_e": 1.2,
+    "gain_b": 0.0,
+    "noise_p": -2.2,
+    "noise_e": -0.8,
+    "noise_b": 0.0,
+    "med_p": 2.6,
+    "med_e": 0.8,
+    "med_b": 0.0,
+    "attn_p": 1.8,
+    "attn_e": 0.8,
+    "attn_event": 0.0,
+    "attn_b": 0.0,
+    "swap_p": -2.0,
+    "swap_e": -0.5,
+    "swap_b": 0.0,
+    "trig_p": 1.8,
+    "trig_e": 0.8,
+    "trig_event": 0.4,
+    "trig_scale": 1.4,
+    "trig_b": 0.0
+  },
+  "mod_proj_seed": 20261221,
+  "mod_r_scale": 1.5,
+  "message": {
+    "stats": {
+      "gain_a": {
+        "mean": 1.0221,
+        "std": 0.0095,
+        "min": 1.0066,
+        "max": 1.0365,
+        "range": 0.0299,
+        "n": 8
+      },
+      "noise_amp": {
+        "mean": 1.4654,
+        "std": 0.0176,
+        "min": 1.445,
+        "max": 1.4973,
+        "range": 0.0523,
+        "n": 8
+      },
+      "med_I": {
+        "mean": 0.9862,
+        "std": 0.0126,
+        "min": 0.9703,
+        "max": 1.007,
+        "range": 0.0367,
+        "n": 8
+      },
+      "attention_temp": {
+        "mean": 1.0571,
+        "std": 0.0184,
+        "min": 1.0238,
+        "max": 1.085,
+        "range": 0.0612,
+        "n": 8
+      },
+      "swap_rate": {
+        "mean": 1.4626,
+        "std": 0.0089,
+        "min": 1.4527,
+        "max": 1.4773,
+        "range": 0.0246,
+        "n": 8
+      },
+      "trigger_bias": {
+        "mean": -0.1786,
+        "std": 0.0298,
+        "min": -0.2175,
+        "max": -0.1394,
+        "range": 0.078,
+        "n": 8
+      }
+    },
+    "values": [
+      {
+        "gain_a": 1.00657,
+        "noise_amp": 1.48253,
+        "med_I": 0.98501,
+        "attention_temp": 1.06067,
+        "swap_rate": 1.45483,
+        "trigger_bias": -0.20401
+      },
+      {
+        "gain_a": 1.03029,
+        "noise_amp": 1.44806,
+        "med_I": 0.97478,
+        "attention_temp": 1.08497,
+        "swap_rate": 1.45656,
+        "trigger_bias": -0.15972
+      },
+      {
+        "gain_a": 1.03647,
+        "noise_amp": 1.44505,
+        "med_I": 0.98869,
+        "attention_temp": 1.07386,
+        "swap_rate": 1.46905,
+        "trigger_bias": -0.14145
+      },
+      {
+        "gain_a": 1.01002,
+        "noise_amp": 1.44951,
+        "med_I": 0.97267,
+        "attention_temp": 1.05381,
+        "swap_rate": 1.47451,
+        "trigger_bias": -0.21748
+      },
+      {
+        "gain_a": 1.02868,
+        "noise_amp": 1.46462,
+        "med_I": 0.97029,
+        "attention_temp": 1.07054,
+        "swap_rate": 1.47729,
+        "trigger_bias": -0.15923
+      },
+      {
+        "gain_a": 1.02149,
+        "noise_amp": 1.45841,
+        "med_I": 1.00207,
+        "attention_temp": 1.04126,
+        "swap_rate": 1.45272,
+        "trigger_bias": -0.2091
+      },
+      {
+        "gain_a": 1.02448,
+        "noise_amp": 1.47802,
+        "med_I": 0.98914,
+        "attention_temp": 1.02378,
+        "swap_rate": 1.45912,
+        "trigger_bias": -0.13945
+      },
+      {
+        "gain_a": 1.01887,
+        "noise_amp": 1.4973,
+        "med_I": 1.007,
+        "attention_temp": 1.04816,
+        "swap_rate": 1.45693,
+        "trigger_bias": -0.19846
+      }
+    ]
+  },
+  "modes": {
+    "quiet_idle": {
+      "stats": {
+        "gain_a": {
+          "mean": 0.9674,
+          "std": 0.0135,
+          "min": 0.9346,
+          "max": 0.9955,
+          "range": 0.0609,
+          "n": 24
+        },
+        "noise_amp": {
+          "mean": 1.5109,
+          "std": 0.0185,
+          "min": 1.4817,
+          "max": 1.546,
+          "range": 0.0643,
+          "n": 24
+        },
+        "med_I": {
+          "mean": 0.96,
+          "std": 0.0163,
+          "min": 0.9264,
+          "max": 0.9891,
+          "range": 0.0627,
+          "n": 24
+        },
+        "attention_temp": {
+          "mean": 1.0257,
+          "std": 0.0185,
+          "min": 0.9958,
+          "max": 1.0653,
+          "range": 0.0695,
+          "n": 24
+        },
+        "swap_rate": {
+          "mean": 1.4882,
+          "std": 0.0153,
+          "min": 1.4643,
+          "max": 1.5152,
+          "range": 0.0509,
+          "n": 24
+        },
+        "trigger_bias": {
+          "mean": -0.5997,
+          "std": 0.0386,
+          "min": -0.6932,
+          "max": -0.5186,
+          "range": 0.1747,
+          "n": 24
+        }
+      }
+    },
+    "meditation": {
+      "stats": {
+        "gain_a": {
+          "mean": 1.7247,
+          "std": 0.0103,
+          "min": 1.7053,
+          "max": 1.7463,
+          "range": 0.041,
+          "n": 24
+        },
+        "noise_amp": {
+          "mean": 0.7837,
+          "std": 0.0149,
+          "min": 0.7592,
+          "max": 0.8047,
+          "range": 0.0455,
+          "n": 24
+        },
+        "med_I": {
+          "mean": 1.77,
+          "std": 0.0094,
+          "min": 1.7567,
+          "max": 1.7891,
+          "range": 0.0324,
+          "n": 24
+        },
+        "attention_temp": {
+          "mean": 1.6549,
+          "std": 0.0155,
+          "min": 1.618,
+          "max": 1.6865,
+          "range": 0.0685,
+          "n": 24
+        },
+        "swap_rate": {
+          "mean": 0.8284,
+          "std": 0.0158,
+          "min": 0.799,
+          "max": 0.8591,
+          "range": 0.0601,
+          "n": 24
+        },
+        "trigger_bias": {
+          "mean": 1.0334,
+          "std": 0.0241,
+          "min": 0.9808,
+          "max": 1.0686,
+          "range": 0.0877,
+          "n": 24
+        }
+      }
+    },
+    "auto": {
+      "stats": {
+        "gain_a": {
+          "mean": 1.5081,
+          "std": 0.0265,
+          "min": 1.4389,
+          "max": 1.5493,
+          "range": 0.1104,
+          "n": 24
+        },
+        "noise_amp": {
+          "mean": 0.9986,
+          "std": 0.0292,
+          "min": 0.9425,
+          "max": 1.0563,
+          "range": 0.1138,
+          "n": 24
+        },
+        "med_I": {
+          "mean": 1.545,
+          "std": 0.024,
+          "min": 1.4933,
+          "max": 1.5894,
+          "range": 0.0961,
+          "n": 24
+        },
+        "attention_temp": {
+          "mean": 1.4632,
+          "std": 0.0215,
+          "min": 1.4345,
+          "max": 1.5038,
+          "range": 0.0693,
+          "n": 24
+        },
+        "swap_rate": {
+          "mean": 1.034,
+          "std": 0.0308,
+          "min": 0.9875,
+          "max": 1.102,
+          "range": 0.1145,
+          "n": 24
+        },
+        "trigger_bias": {
+          "mean": 0.5863,
+          "std": 0.0634,
+          "min": 0.4178,
+          "max": 0.7049,
+          "range": 0.2871,
+          "n": 24
+        }
+      }
+    }
+  },
+  "quiet_vs_meditation": {
+    "mean_diff_med_minus_quiet": {
+      "gain_a": 0.7573,
+      "noise_amp": -0.7272,
+      "med_I": 0.81,
+      "attention_temp": 0.6292,
+      "swap_rate": -0.6598,
+      "trigger_bias": 1.6331
+    },
+    "expected_directions": {
+      "gain_a": "med > quiet",
+      "noise_amp": "quiet > med",
+      "med_I": "med > quiet",
+      "attention_temp": "med > quiet",
+      "swap_rate": "quiet > med",
+      "trigger_bias": "med > quiet"
+    },
+    "direction_ok": {
+      "gain_a": true,
+      "noise_amp": true,
+      "med_I": true,
+      "attention_temp": true,
+      "swap_rate": true,
+      "trigger_bias": true
+    },
+    "auto_minus_quiet": {
+      "gain_a": 0.5407,
+      "noise_amp": -0.5123,
+      "med_I": 0.585,
+      "attention_temp": 0.4375,
+      "swap_rate": -0.4542,
+      "trigger_bias": 1.186
+    },
+    "note": "quiet/med end-point drift distances were similar (1.376 vs 1.436) in P1 state diagnostics; slow_mod differences here are a designed soft mapping direction (preregistered) and must be validated on the fast field in P2 coupling, not claimed as field effect yet."
+  },
+  "same_current_diff_history": {
+    "current": "今天有点累，但还是想把事情做完。",
+    "A_supportive": {
+      "gain_a": 1.03014,
+      "noise_amp": 1.50229,
+      "med_I": 0.99679,
+      "attention_temp": 1.06169,
+      "swap_rate": 1.45919,
+      "trigger_bias": -0.11234
+    },
+    "B_conflict": {
+      "gain_a": 1.03011,
+      "noise_amp": 1.50273,
+      "med_I": 0.98364,
+      "attention_temp": 1.07063,
+      "swap_rate": 1.45685,
+      "trigger_bias": -0.12705
+    },
+    "delta_B_minus_A": {
+      "gain_a": -0.0,
+      "noise_amp": 0.0004,
+      "med_I": -0.0131,
+      "attention_temp": 0.0089,
+      "swap_rate": -0.0023,
+      "trigger_bias": -0.0147
+    },
+    "slow_mod_l2_diff": 0.0218,
+    "h_slow_cos": 0.952,
+    "note": "same current & seed; different history => different h_slow & slow_mod; soft, no labels"
+  },
+  "checks": {
+    "deterministic_max_abs_diff": 0.0,
+    "in_bounds": true,
+    "all_values_finite": true,
+    "vary_overall_std": {
+      "gain_a": 0.3233,
+      "noise_amp": 0.3118,
+      "med_I": 0.351,
+      "attention_temp": 0.269,
+      "swap_rate": 0.2827,
+      "trigger_bias": 0.6681
+    },
+    "quiet_std": {
+      "gain_a": 0.0135,
+      "noise_amp": 0.0185,
+      "med_I": 0.0163,
+      "attention_temp": 0.0185,
+      "swap_rate": 0.0153,
+      "trigger_bias": 0.0386
+    },
+    "med_std": {
+      "gain_a": 0.0103,
+      "noise_amp": 0.0149,
+      "med_I": 0.0094,
+      "attention_temp": 0.0155,
+      "swap_rate": 0.0158,
+      "trigger_bias": 0.0241
+    },
+    "not_constant": true,
+    "no_hard_thresholds": "all quantities via sigmoid soft mapping; range bounds only, no clip/threshold in slow_mod"
+  },
+  "elapsed_s": 0.05
+}

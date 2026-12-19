@@ -1,0 +1,785 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        9
+      ]
+    ],
+    "date-time": "2026-12-09T07:20:34Z",
+    "timestamp": 1796800834978,
+    "version": "4.11.3"
+  },
+  "reference-count": 53,
+  "publisher": "Elsevier BV",
+  "issue": "4",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2005,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2005-02-01T00:00:00Z",
+        "timestamp": 1107216000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2013,
+            7,
+            17
+          ]
+        ],
+        "date-time": "2013-07-17T00:00:00Z",
+        "timestamp": 1374019200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 3088,
+      "URL": "https://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Neuron"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2005,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.neuron.2005.02.001",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2005,
+        2,
+        18
+      ]
+    ],
+    "date-time": "2005-02-18T07:50:59Z",
+    "timestamp": 1108713059000
+  },
+  "page": "599-611",
+  "source": "Crossref",
+  "is-referenced-by-count": 522,
+  "title": [
+    "Cascade Models of Synaptically Stored Memories"
+  ],
+  "prefix": "10.1016",
+  "volume": "45",
+  "author": [
+    {
+      "given": "Stefano",
+      "family": "Fusi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick J.",
+      "family": "Drew",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "L.F.",
+      "family": "Abbott",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "126",
+      "DOI": "10.1016/S0166-2236(96)80018-X",
+      "article-title": "Metaplasticity: the plasticity of synaptic plasticity",
+      "volume": "19",
+      "author": "Abraham",
+      "year": "1996",
+      "journal-title": "Trends Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "9626",
+      "DOI": "10.1523/JNEUROSCI.22-21-09626.2002",
+      "article-title": "Induction and experience-dependent consolidation of stable long-term potentiations lasting months in the hippocampus",
+      "volume": "22",
+      "author": "Abraham",
+      "year": "2002",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "1412",
+      "DOI": "10.1126/science.1529342",
+      "article-title": "Dependence of cortical plasticity on correlated activity of single neurons and on behavioral context",
+      "volume": "257",
+      "author": "Ahissar",
+      "year": "1992",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "291",
+      "DOI": "10.1038/nn1012",
+      "article-title": "Long-term depression induced by sensory deprivation during cortical map plasticity in vivo",
+      "volume": "6",
+      "author": "Allen",
+      "year": "2003",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib5",
+      "series-title": "Modeling Brain Function",
+      "author": "Amit",
+      "year": "1989"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "443",
+      "DOI": "10.1088/0954-898X/3/4/008",
+      "article-title": "Constraints on learning in dynamical synapses",
+      "volume": "3",
+      "author": "Amit",
+      "year": "1992",
+      "journal-title": "Network"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "957",
+      "DOI": "10.1162/neco.1994.6.5.957",
+      "article-title": "Dynamic learning in neural networks with material synapses",
+      "volume": "6",
+      "author": "Amit",
+      "year": "1994",
+      "journal-title": "Neural Comp."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "1061",
+      "DOI": "10.3758/BF03195767",
+      "article-title": "The power law as an emergent property",
+      "volume": "29",
+      "author": "Anderson",
+      "year": "2001",
+      "journal-title": "Mem. Cognit."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1037/h0077579",
+      "article-title": "Memory deficits associated with senescence: a neurophysiological and behavioral study in the rat",
+      "volume": "93",
+      "author": "Barnes",
+      "year": "1979",
+      "journal-title": "J. Comp. Physiol. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "10464",
+      "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+      "article-title": "Activity-induced synaptic modifications in hippocampal culture, dependence on spike timing, synaptic strength and cell type",
+      "volume": "18",
+      "author": "Bi",
+      "year": "1998",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "31",
+      "DOI": "10.1038/361031a0",
+      "article-title": "A synaptic model of memory: long-term potentiation in the hippocampus",
+      "volume": "361",
+      "author": "Bliss",
+      "year": "1993",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib12",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1023/A:1008925909305",
+      "article-title": "Model of familiarity discrimination in the perirhinalcortex",
+      "volume": "10",
+      "author": "Bogacz",
+      "year": "2001",
+      "journal-title": "J. Comput. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "361",
+      "DOI": "10.1016/S0896-6273(03)00640-8",
+      "article-title": "AMPA receptor trafficking at excitatory synapses",
+      "volume": "40",
+      "author": "Bredt",
+      "year": "2003",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "149",
+      "DOI": "10.1016/S0301-0082(98)00002-1",
+      "article-title": "Recognition memory: neuronal substrates of the judgment of prior occurrence",
+      "volume": "55",
+      "author": "Brown",
+      "year": "1998",
+      "journal-title": "Prog. Neurobiol."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "860",
+      "DOI": "10.1038/39892",
+      "article-title": "Metaplasticity at identified inhibitory synapses in Aplysia",
+      "volume": "389",
+      "author": "Fischer",
+      "year": "1997",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "1999",
+      "DOI": "10.1126/science.1070521",
+      "article-title": "Temporal specificity in the cortical plasticity of visual space representation",
+      "volume": "296",
+      "author": "Fu",
+      "year": "2002",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "459",
+      "DOI": "10.1007/s00422-002-0356-8",
+      "article-title": "Hebbian spike-driven synaptic plasticity for learning patterns of mean firing rates",
+      "volume": "87",
+      "author": "Fusi",
+      "year": "2002",
+      "journal-title": "Biol. Cybern."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "413",
+      "DOI": "10.1016/0896-6273(95)90297-X",
+      "article-title": "A novel intermediate stage in the transition between short- and long-term facilitation in the sensory to motor neuron synapse of Aplysia",
+      "volume": "14",
+      "author": "Ghirardi",
+      "year": "1995",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "529",
+      "DOI": "10.1037/0033-295X.89.5.529",
+      "article-title": "Processing of expected and unexpected events during conditioning and attention: a psychophysiological theory",
+      "volume": "89",
+      "author": "Grossberg",
+      "year": "1982",
+      "journal-title": "Pyschol. Rev."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "34",
+      "DOI": "10.1006/nlme.1998.3858",
+      "article-title": "Context shift and protein synthesis inhibition disrupts long-term habituation after spaced, but not massed, training in the crab Chasmagnathus",
+      "volume": "71",
+      "author": "Hermitte",
+      "year": "1999",
+      "journal-title": "Neurobiol. Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib21",
+      "series-title": "Introduction to the Theory of Neural Computation",
+      "author": "Hertz",
+      "year": "1991"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "605",
+      "DOI": "10.2307/1414040",
+      "article-title": "Oblivescence during sleep and waking period",
+      "volume": "35",
+      "author": "Jenkins",
+      "year": "1924",
+      "journal-title": "Am. J. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "97",
+      "DOI": "10.1016/0006-8993(93)90406-D",
+      "article-title": "Reversal of LTP by theta frequency stimulation",
+      "volume": "600",
+      "author": "Larson",
+      "year": "1993",
+      "journal-title": "Brain Res."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "53",
+      "DOI": "10.1016/0896-6273(91)90121-F",
+      "article-title": "Postsynaptic factors control the duration of synaptic enhancement in area CA1 of the hippocampus",
+      "volume": "6",
+      "author": "Malenka",
+      "year": "1991",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "8739",
+      "DOI": "10.1073/pnas.96.15.8739",
+      "article-title": "Novelty acquisition is associated with induction of hippocampal long-term depression",
+      "volume": "96",
+      "author": "Manahan-Vaughan",
+      "year": "1999",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "246",
+      "DOI": "10.1101/lm.5.3.246",
+      "article-title": "Differential induction of long-term synaptic facilitation by spaced and massed applications of serotonin at sensory neuron synapses of Aplysia californica",
+      "volume": "5",
+      "author": "Mauelshagen",
+      "year": "1998",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "198",
+      "DOI": "10.1101/lm.40001",
+      "article-title": "Massed and spaced learning in honeybees: the role of CS, US, the intertrial interval, and the test interval",
+      "volume": "8",
+      "author": "Menzel",
+      "year": "2001",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "155",
+      "DOI": "10.1037/h0082899",
+      "article-title": "Short-term memory for complex meaningful visual configurations: A demonstration of capacity",
+      "volume": "19",
+      "author": "Nickerson",
+      "year": "1965",
+      "journal-title": "Can. J. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "129",
+      "DOI": "10.1101/lm.1.2.129",
+      "article-title": "Low-frequency stimulation erases LTP through an NMDA receptor-mediated activation of protein phosphatases",
+      "volume": "1",
+      "author": "O'Dell",
+      "year": "1994",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Pavlik, P.I., and Anderson, J.R. (2005). Practice and forgetting effects on vocabulary memory: An activation-based model of the spacing effect. Cogn. Sci, in press.",
+      "DOI": "10.1207/s15516709cog0000_14"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "4732",
+      "DOI": "10.1073/pnas.95.8.4732",
+      "article-title": "All-or-none potentiation at CA3–CA1 synapses",
+      "volume": "95",
+      "author": "Petersen",
+      "year": "1998",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib32",
+      "doi-asserted-by": "crossref",
+      "first-page": "597",
+      "DOI": "10.1038/10154",
+      "article-title": "Can molecules explain long-term potentiation",
+      "volume": "2",
+      "author": "Sanes",
+      "year": "1999",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "3359",
+      "DOI": "10.1523/JNEUROSCI.22-09-03359.2002",
+      "article-title": "Phosphatidylinositol 3-kinase is required for the expression but not for the induction or the maintenance of long-term potentiation in the hippocampal CA1 region",
+      "volume": "22",
+      "author": "Sanna",
+      "year": "2002",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib34",
+      "doi-asserted-by": "crossref",
+      "first-page": "2770",
+      "DOI": "10.1152/jn.2002.87.6.2770",
+      "article-title": "Protein synthesis is required for the enhancement of long-term potentiation and long-term memory by spaced training",
+      "volume": "87",
+      "author": "Scharf",
+      "year": "2002",
+      "journal-title": "J. Neurophysiol."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "156",
+      "DOI": "10.1016/S0022-5371(67)80067-7",
+      "article-title": "Recognition memory for words, sentences, and pictures",
+      "volume": "6",
+      "author": "Shepard",
+      "year": "1967",
+      "journal-title": "Journal of Verbal Learning and Verbal Behavior"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib36",
+      "doi-asserted-by": "crossref",
+      "first-page": "301",
+      "DOI": "10.1111/j.1467-9280.1996.tb00378.x",
+      "article-title": "In sight, out of mind: When object representations fail",
+      "volume": "7",
+      "author": "Simons",
+      "year": "1996",
+      "journal-title": "Psychol. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "207",
+      "DOI": "10.1080/14640747308400340",
+      "article-title": "Learning 10,000 pictures",
+      "volume": "25",
+      "author": "Standing",
+      "year": "1973",
+      "journal-title": "Q. J. Exp. Psychol."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib38",
+      "doi-asserted-by": "crossref",
+      "first-page": "73",
+      "DOI": "10.3758/BF03337426",
+      "article-title": "Perception and memory for pictures: Single-trial learning of 2500 visual stimuli",
+      "volume": "19",
+      "author": "Standing",
+      "year": "1970",
+      "journal-title": "Psychon. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib39",
+      "doi-asserted-by": "crossref",
+      "first-page": "113",
+      "DOI": "10.1016/0006-8993(90)91096-Y",
+      "article-title": "Stable depression of potentiated synaptic responses in hippocampus with 1–5 Hz stimulation",
+      "volume": "513",
+      "author": "Staubli",
+      "year": "1990",
+      "journal-title": "Brain Res."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib40",
+      "doi-asserted-by": "crossref",
+      "first-page": "143",
+      "DOI": "10.1016/S0896-6273(01)00342-7",
+      "article-title": "Molecular mechanisms underlying a unique intermediate phase of memory in Aplysia",
+      "volume": "31",
+      "author": "Sutton",
+      "year": "2001",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "29",
+      "DOI": "10.1101/lm.44802",
+      "article-title": "Interaction between amount and pattern of training in the induction of intermediate- and long-term memory for sensitization in Aplysia",
+      "volume": "9",
+      "author": "Sutton",
+      "year": "2002",
+      "journal-title": "Learn. Mem."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib42",
+      "doi-asserted-by": "crossref",
+      "first-page": "713",
+      "DOI": "10.1142/S0217984990000891",
+      "article-title": "Associative memory in neural networks with binary synapses",
+      "volume": "B4",
+      "author": "Tsodyks",
+      "year": "1990",
+      "journal-title": "Mod. Phys. Lett."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib43",
+      "doi-asserted-by": "crossref",
+      "first-page": "35",
+      "DOI": "10.1016/0092-8674(94)90398-0",
+      "article-title": "Genetic dissection of consolidated memory in Drosophila",
+      "volume": "79",
+      "author": "Tully",
+      "year": "1994",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib44",
+      "doi-asserted-by": "crossref",
+      "first-page": "48",
+      "DOI": "10.1038/nn776",
+      "article-title": "NMDA receptor antagonists sustain LTP and spatial memory: active processes mediate LTP decay",
+      "volume": "5",
+      "author": "Villarreal",
+      "year": "2002",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib45",
+      "doi-asserted-by": "crossref",
+      "first-page": "616",
+      "DOI": "10.1038/nature01930",
+      "article-title": "Dissociable stages of human memory consolidation and reconsolidation",
+      "volume": "425",
+      "author": "Walker",
+      "year": "2003",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib46",
+      "doi-asserted-by": "crossref",
+      "first-page": "960",
+      "DOI": "10.1038/222960a0",
+      "article-title": "Non-holographic associative memory",
+      "volume": "222",
+      "author": "Willshaw",
+      "year": "1969",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib47",
+      "doi-asserted-by": "crossref",
+      "first-page": "409",
+      "DOI": "10.1111/j.1467-9280.1991.tb00175.x",
+      "article-title": "On the form of forgetting",
+      "volume": "2",
+      "author": "Wixted",
+      "year": "1991",
+      "journal-title": "Psychol. Sci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib48",
+      "doi-asserted-by": "crossref",
+      "first-page": "731",
+      "DOI": "10.3758/BF03211316",
+      "article-title": "Genuine power curves in forgetting",
+      "volume": "25",
+      "author": "Wixted",
+      "year": "1997",
+      "journal-title": "Mem. Cognit."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib49",
+      "doi-asserted-by": "crossref",
+      "first-page": "292",
+      "DOI": "10.1002/hipo.10086",
+      "article-title": "Temporal spacing of synaptic stimulation critically modulates the dependence of LTP on cyclic AMP-dependent protein kinase",
+      "volume": "13",
+      "author": "Woo",
+      "year": "2003",
+      "journal-title": "Hippocampus"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib50",
+      "doi-asserted-by": "crossref",
+      "first-page": "151",
+      "DOI": "10.1038/83976",
+      "article-title": "Spaced stimuli stabilize MAPK pathway activation and its effects on dendritic morphology",
+      "volume": "4",
+      "author": "Wu",
+      "year": "2001",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib51",
+      "doi-asserted-by": "crossref",
+      "first-page": "1916",
+      "DOI": "10.1111/j.1460-9568.1996.tb01335.x",
+      "article-title": "Activity-dependent decay of early LTP revealed by dual EPSP recording in hippocampal slices from young rats",
+      "volume": "9",
+      "author": "Xiao",
+      "year": "1996",
+      "journal-title": "Eur. J. Neurosci."
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib52",
+      "doi-asserted-by": "crossref",
+      "first-page": "891",
+      "DOI": "10.1038/29783",
+      "article-title": "Spatial exploration induced a persistent reversal of long-term potentiation in rat hippocampus",
+      "volume": "394",
+      "author": "Xu",
+      "year": "1998",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.neuron.2005.02.001_bib53",
+      "doi-asserted-by": "crossref",
+      "first-page": "1953",
+      "DOI": "10.1126/science.1082212",
+      "article-title": "Reversal and stabilization of synaptic modifications in a developing visual system",
+      "volume": "300",
+      "author": "Zhou",
+      "year": "2003",
+      "journal-title": "Science"
+    }
+  ],
+  "container-title": [
+    "Neuron"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0896627305001170?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0896627305001170?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        5,
+        2
+      ]
+    ],
+    "date-time": "2023-05-02T02:57:57Z",
+    "timestamp": 1682996277000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0896627305001170"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2005,
+        2
+      ]
+    ]
+  },
+  "references-count": 53,
+  "journal-issue": {
+    "issue": "4",
+    "published-print": {
+      "date-parts": [
+        [
+          2005,
+          2
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S0896627305001170"
+  ],
+  "URL": "https://doi.org/10.1016/j.neuron.2005.02.001",
+  "relation": {
+    "has-review": [
+      {
+        "id-type": "doi",
+        "id": "10.3410/f.1024405.287927",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "0896-6273"
+  ],
+  "issn-type": [
+    {
+      "value": "0896-6273",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2005,
+        2
+      ]
+    ]
+  }
+}

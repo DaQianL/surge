@@ -1,0 +1,177 @@
+{
+  "schema": "exp23_slow_l3_v2_meta_v1",
+  "updated_at": "2026-12-18 21:30:06",
+  "status": "trained (240 steps, batch2, target cap64/prompt192; marginal result: Slow-SlowShuf CI<0 on natural only; Slow<Fast; not solved)",
+  "files": {
+    "slow_v2": {
+      "path": "checkpoints/slow_l3_v2_seed20261218.pt",
+      "sha256": "6eb487579e63dd6d8406934708412266b38dabf86898e599d5f3bcef3c43dd1b",
+      "trained": true,
+      "step": 240,
+      "best_step": 240,
+      "deployable_params": 2445352,
+      "aux_probe_params": 157760
+    },
+    "fusion_only": {
+      "path": "checkpoints/fast_slow_l3_v2_seed20261218.pt",
+      "alias": "checkpoints/slow_l3_v2_both_seed20261218.pt",
+      "sha256": "3b84d59bd02117899c190307b433782113f1d3e83f43aab72e1bcbe22fecec28",
+      "fusion_only": true,
+      "fast_source": "D:\\SurgeMind\\experiments\\exp15_context_string_v2\\checkpoints\\msctx_natural_best.pt"
+    },
+    "fast_baseline": {
+      "path": "D:\\SurgeMind\\experiments\\exp15_context_string_v2\\checkpoints\\msctx_natural_best.pt",
+      "step": 2400,
+      "params": 659512
+    }
+  },
+  "model": {
+    "module": "src/slow_l3.py (same as exp19, unchanged)",
+    "runtime": "SlowL3Runtime.from_checkpoint",
+    "deployable_params": 2445352,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "n_prefix": 6,
+    "prefix_dim": 2048,
+    "aux_probe": "training-only StateProbe 384->64->2048 = 157,760 params, saved under ckpt aux_probe, ignored by SlowL3Runtime"
+  },
+  "trained_tau_messages": [
+    0.7533,
+    1.5049,
+    2.9764,
+    5.9607,
+    11.9815,
+    23.6441,
+    47.9865,
+    95.7264
+  ],
+  "trained_tau_turns": [
+    0.3766,
+    0.7524,
+    1.4882,
+    2.9803,
+    5.9907,
+    11.8221,
+    23.9932,
+    47.8632
+  ],
+  "training": {
+    "steps": 240,
+    "batch": 2,
+    "samples": 480,
+    "elapsed_s": 128.7,
+    "sec_per_step": 0.4,
+    "peak_vram_gb": 5.69,
+    "vram_alloc_gb": 3.65,
+    "objective": "NLL_own + 0.5*L_state_probe + every4 1.0*relu(0.2-(NLL_shuf-NLL_own.detach())); q_dropout 0.2; lambda_fo=0 (disabled)",
+    "data_caps": {
+      "target_tokens": 64,
+      "prompt_budget": 192,
+      "slow_hist_msgs": 16,
+      "slow_msg_tokens": 64
+    },
+    "dev_own_final": 2.8133,
+    "dev_gap_nat": -0.0015,
+    "dev_gap_synth": -0.0138
+  },
+  "eval": {
+    "tag": "v2_seed20261218",
+    "results": "results/eval_v2_seed20261218.json",
+    "summary": "results/summary_v2_seed20261218.md",
+    "interpretation": "results/interpretation_v2_seed20261218.md",
+    "report": "REPORT.md",
+    "n": {
+      "natural_val": 160,
+      "long_dep": 88,
+      "synth32": 32,
+      "fact_long": 64
+    },
+    "conditions": [
+      "C",
+      "Fast",
+      "Slow",
+      "SlowShuf",
+      "SlowZero",
+      "FastSlow"
+    ],
+    "bootstrap": 500,
+    "elapsed_s": 57.9,
+    "nll_reply": {
+      "natural_val": {
+        "C": 3.8717,
+        "Fast_exp15": 2.9694,
+        "Slow": 3.016,
+        "SlowShuf": 3.0179,
+        "SlowZero": 3.4121,
+        "FastSlow_fusion": 3.0196
+      },
+      "synth32": {
+        "C": 3.4837,
+        "Fast_exp15": 2.1313,
+        "Slow": 2.5645,
+        "SlowShuf": 2.5644,
+        "SlowZero": 2.991,
+        "FastSlow_fusion": 2.664
+      },
+      "fact_long": {
+        "C": 3.5623,
+        "Fast_exp15": 0.6158,
+        "Slow": 2.299,
+        "SlowShuf": 2.2974,
+        "SlowZero": 2.9288,
+        "FastSlow_fusion": 2.4091
+      }
+    },
+    "key_ci": {
+      "natural_Slow_minus_SlowShuf": [
+        -0.0019,
+        -0.0036,
+        -0.0001,
+        true
+      ],
+      "long_dep_Slow_minus_SlowShuf": [
+        -0.0011,
+        -0.0029,
+        0.0008,
+        false
+      ],
+      "synth_Slow_minus_SlowShuf": [
+        0.0001,
+        -0.0085,
+        0.0088,
+        false
+      ],
+      "fact_Slow_minus_SlowShuf": [
+        0.0016,
+        -0.0251,
+        0.0296,
+        false
+      ],
+      "natural_Slow_minus_SlowZero": [
+        -0.3961,
+        -0.4275,
+        -0.3641,
+        true
+      ],
+      "natural_Slow_minus_Fast": [
+        0.0466,
+        0.0158,
+        0.0798,
+        true
+      ],
+      "natural_FastSlow_minus_Fast": [
+        0.0502,
+        0.0184,
+        0.0833,
+        true
+      ]
+    },
+    "generation": "not run",
+    "sealed_test": "not run"
+  },
+  "root_cause_note": "long-target/long-current batches caused 8.5-10.3GB peaks and 3.7-20.9s backwards (WDDM spill); fixed by target cap 64 + prompt budget 192 + batch 2 -> 0.40s/step, peak 5.69GB. exp15 was fast because it capped target 160/prompt 180.",
+  "interface_test": "results/state_interface_test_v2.json (29/29 PASS on trained v2 ckpt; CPU)",
+  "forgetting": "not applied; no R gate/FSRS (per user 20:43 correction); CPU emergent retention deferred",
+  "next": "multi-seed + 1000-2000 steps (0.40s/step now); stronger state-specific contrast; state-only readout ablation; restore 16-turn x 128-token slow history; standard uncapped protocol; generation/test"
+}

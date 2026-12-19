@@ -1,0 +1,89 @@
+{
+  "schema": "exp31_f_film_v3b_eval",
+  "w": 1.0,
+  "beta": 0.25,
+  "c_dropout": 0.15,
+  "cfg_formula": "logits = base + w*(film - base); exact per-step via single batched forward (row0=base, row1=film) with KV cache",
+  "conditions": [
+    "film_slow",
+    "film_zero",
+    "film_high",
+    "film_low"
+  ],
+  "auto": {
+    "film_slow": {
+      "len_mean": 139.0,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.438,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2603,
+      "digits_kept_vs_base": 0.938
+    },
+    "film_zero": {
+      "len_mean": 141.1,
+      "eos_rate": 0.25,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.438,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2629,
+      "digits_kept_vs_base": 1.0
+    },
+    "film_high": {
+      "len_mean": 141.0,
+      "eos_rate": 0.25,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.438,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2636,
+      "digits_kept_vs_base": 0.938
+    },
+    "film_low": {
+      "len_mean": 145.6,
+      "eos_rate": 0.25,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.438,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2777,
+      "digits_kept_vs_base": 1.0
+    }
+  },
+  "guard": {
+    "film_slow": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 47.0,
+      "f1_vs_gold": 0.428,
+      "digits_kept": 1.0
+    },
+    "film_zero": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 45.2,
+      "f1_vs_gold": 0.454,
+      "digits_kept": 1.0
+    },
+    "film_high": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 40.0,
+      "f1_vs_gold": 0.501,
+      "digits_kept": 1.0
+    },
+    "film_low": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 36.2,
+      "f1_vs_gold": 0.593,
+      "digits_kept": 1.0
+    }
+  },
+  "length_vs_base_pct": {
+    "film_slow": -2.1,
+    "film_zero": -0.6,
+    "film_high": -0.7,
+    "film_low": 2.6
+  },
+  "base_len": 141.9,
+  "note": "v3b: v3a architecture/data/loss + c-dropout 15%; CFG at inference; original slow features; no Qwen weight updates; no test; human PENDING"
+}

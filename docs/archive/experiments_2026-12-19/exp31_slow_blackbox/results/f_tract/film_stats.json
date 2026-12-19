@@ -1,0 +1,108 @@
+{
+  "schema": "exp31_f_film_eval_v1",
+  "ckpt": "film_l16b.pt",
+  "film_params": 315520,
+  "n_tone": 16,
+  "n_guard": 4,
+  "c_warm": 0.427,
+  "c_cold": -0.737,
+  "c_tone": [
+    -0.276,
+    -0.07,
+    0.546,
+    2.132,
+    -0.017,
+    1.241,
+    0.647,
+    1.573,
+    0.144,
+    2.032,
+    2.01,
+    0.384,
+    1.734,
+    1.571,
+    1.066,
+    1.259
+  ],
+  "auto": {
+    "film_slow": {
+      "len_mean": 105.9,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1539,
+      "digits_kept_vs_base": 0.875
+    },
+    "film_warm": {
+      "len_mean": 114.7,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1521,
+      "digits_kept_vs_base": 0.812
+    },
+    "film_cold": {
+      "len_mean": 108.8,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1164,
+      "digits_kept_vs_base": 0.812
+    },
+    "film_neutral": {
+      "len_mean": 105.9,
+      "eos_rate": 0.375,
+      "post_trunc": 0.625,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1335,
+      "digits_kept_vs_base": 0.812
+    }
+  },
+  "guard": {
+    "film_warm": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 14.5,
+      "f1_vs_gold": 0.562
+    },
+    "film_cold": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 37.0,
+      "f1_vs_gold": 0.474
+    },
+    "film_neutral": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 38.8,
+      "f1_vs_gold": 0.424
+    }
+  },
+  "heldout_teacher_ce": {
+    "source": {
+      "base_ce": 4.2969,
+      "film_ce": 3.7783,
+      "delta_film_minus_base": -0.5186
+    },
+    "warm": {
+      "base_ce": 4.1709,
+      "film_ce": 3.7686,
+      "delta_film_minus_base": -0.4023
+    },
+    "cold": {
+      "base_ce": 4.6494,
+      "film_ce": 4.1309,
+      "delta_film_minus_base": -0.5186
+    }
+  },
+  "references_from_b_v2": {
+    "base_len": 141.9,
+    "explicit_warm_len": 147.3,
+    "explicit_cold_len": 119.1
+  },
+  "note": "FiLM at L16 output; input=[c,h_slow]; c_slow calibrated (slow style_pred on warmth axis); h_slow/tone slow states computed on-the-fly (OOD approx); guard film-slow not run (needs slow state for guard); c-oracle warm/cold = teacher pair mean c; no human eval; no test"
+}

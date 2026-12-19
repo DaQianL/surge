@@ -1,0 +1,328 @@
+{
+  "arm": "a_default",
+  "field_tag": "",
+  "test_examples": 929,
+  "test_tokens": 39751,
+  "conditions": {
+    "none": {
+      "nll": 3.808461,
+      "ppl": 45.081,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 23.5
+    },
+    "topk": {
+      "nll": 3.732191,
+      "ppl": 41.7705,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 23.2
+    },
+    "topk_shuffled": {
+      "nll": 3.736822,
+      "ppl": 41.9644,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 24.6
+    },
+    "static": {
+      "nll": 2.884278,
+      "ppl": 17.8906,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 24.7
+    },
+    "head_true": {
+      "nll": 2.868859,
+      "ppl": 17.6169,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 24.8
+    },
+    "head_shuffled": {
+      "nll": 2.870678,
+      "ppl": 17.649,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 25.1
+    },
+    "random_delta": {
+      "nll": 3.759778,
+      "ppl": 42.9389,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 25.0
+    },
+    "field_shuffled_full": {
+      "nll": 2.870631,
+      "ppl": 17.6481,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 25.1
+    }
+  },
+  "paired": {
+    "topk_vs_none": {
+      "diff_a_minus_b": -0.07627013989722742,
+      "ci95": [
+        -0.08172242004589059,
+        -0.0709338045978121
+      ],
+      "boot_std": 0.0027241648004834775,
+      "win_rate_a_lower": 0.8503767491926802,
+      "tie_rate": 0.0
+    },
+    "topk_shuffled_vs_topk": {
+      "diff_a_minus_b": 0.004630742398499738,
+      "ci95": [
+        0.0018277688552922969,
+        0.007343297546626465
+      ],
+      "boot_std": 0.001444403558951493,
+      "win_rate_a_lower": 0.4510226049515608,
+      "tie_rate": 0.0
+    },
+    "static_vs_topk": {
+      "diff_a_minus_b": -0.8479128106549498,
+      "ci95": [
+        -0.8666092955793435,
+        -0.82999771177838
+      ],
+      "boot_std": 0.009520295631888569,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "static_vs_none": {
+      "diff_a_minus_b": -0.9241829505521773,
+      "ci95": [
+        -0.9444131064344888,
+        -0.904516298939595
+      ],
+      "boot_std": 0.01045788887189426,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_none": {
+      "diff_a_minus_b": -0.9396023611036242,
+      "ci95": [
+        -0.9602149364077297,
+        -0.9191834656014568
+      ],
+      "boot_std": 0.01059559718701038,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_topk": {
+      "diff_a_minus_b": -0.8633322212063967,
+      "ci95": [
+        -0.8823445260220333,
+        -0.8447357416851041
+      ],
+      "boot_std": 0.009640716932752065,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_static": {
+      "diff_a_minus_b": -0.015419410551446923,
+      "ci95": [
+        -0.017621729105712042,
+        -0.01323153588222549
+      ],
+      "boot_std": 0.0011224532641797304,
+      "win_rate_a_lower": 0.6663078579117331,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_head_shuffled": {
+      "diff_a_minus_b": -0.0018187794444612002,
+      "ci95": [
+        -0.0026028844855713667,
+        -0.001026508271207635
+      ],
+      "boot_std": 0.00038892471147311156,
+      "win_rate_a_lower": 0.5392895586652314,
+      "tie_rate": 0.0
+    },
+    "head_shuffled_vs_static": {
+      "diff_a_minus_b": -0.01360063110698572,
+      "ci95": [
+        -0.01569626899453383,
+        -0.011516612065148717
+      ],
+      "boot_std": 0.0010484523552523283,
+      "win_rate_a_lower": 0.6512378902045209,
+      "tie_rate": 0.0
+    },
+    "random_delta_vs_topk": {
+      "diff_a_minus_b": 0.0275871518398902,
+      "ci95": [
+        0.019218151910221633,
+        0.03642256820201339
+      ],
+      "boot_std": 0.004468871359712155,
+      "win_rate_a_lower": 0.40043057050592035,
+      "tie_rate": 0.0
+    },
+    "random_delta_vs_static": {
+      "diff_a_minus_b": 0.87549996249484,
+      "ci95": [
+        0.8556334467969049,
+        0.8960762805027478
+      ],
+      "boot_std": 0.010268123264583696,
+      "win_rate_a_lower": 0.0,
+      "tie_rate": 0.0
+    },
+    "random_delta_vs_head_true": {
+      "diff_a_minus_b": 0.8909193730462869,
+      "ci95": [
+        0.8708422078656084,
+        0.9113739852833139
+      ],
+      "boot_std": 0.010381614494237865,
+      "win_rate_a_lower": 0.0,
+      "tie_rate": 0.0
+    },
+    "field_shuffled_full_vs_head_true": {
+      "diff_a_minus_b": 0.001772049139054066,
+      "ci95": [
+        0.0009240427912976281,
+        0.0025963098424540616
+      ],
+      "boot_std": 0.00041218534752904143,
+      "win_rate_a_lower": 0.4520990312163617,
+      "tie_rate": 0.0
+    },
+    "topk_shuffled_vs_none": {
+      "diff_a_minus_b": -0.07163939749872768,
+      "ci95": [
+        -0.07683940686414258,
+        -0.06672324276078734
+      ],
+      "boot_std": 0.002595396060563912,
+      "win_rate_a_lower": 0.8385360602798708,
+      "tie_rate": 0.0
+    }
+  },
+  "trainable_head_params": 566336,
+  "sensitivity": {
+    "head_true_vs_head_shuffled": {
+      "kl_mean": 0.007872551188484067,
+      "kl_median": 0.003538750926963985,
+      "top1_changed": 3,
+      "n": 32
+    },
+    "head_true_vs_static": {
+      "kl_mean": 0.11132381041534245,
+      "kl_median": 0.09251071512699127,
+      "top1_changed": 9,
+      "n": 32
+    },
+    "head_true_vs_topk": {
+      "kl_mean": 2.713295415043831,
+      "kl_median": 2.6770524978637695,
+      "top1_changed": 31,
+      "n": 32
+    },
+    "head_true_vs_none": {
+      "kl_mean": 3.5729392170906067,
+      "kl_median": 3.509459972381592,
+      "top1_changed": 31,
+      "n": 32
+    },
+    "static_vs_topk": {
+      "kl_mean": 2.3867695406079292,
+      "kl_median": 2.536247730255127,
+      "top1_changed": 28,
+      "n": 32
+    },
+    "static_vs_none": {
+      "kl_mean": 3.2046461142599583,
+      "kl_median": 3.120180368423462,
+      "top1_changed": 30,
+      "n": 32
+    },
+    "topk_vs_none": {
+      "kl_mean": 0.39030642295256257,
+      "kl_median": 0.4009266197681427,
+      "top1_changed": 16,
+      "n": 32
+    },
+    "head_shuffled_vs_static": {
+      "kl_mean": 0.0995159390149638,
+      "kl_median": 0.09263254329562187,
+      "top1_changed": 10,
+      "n": 32
+    }
+  },
+  "train_gap": {
+    "train_examples": 384,
+    "train": {
+      "none": {
+        "nll": 3.843352,
+        "ppl": 46.6817,
+        "tokens": 16415
+      },
+      "topk": {
+        "nll": 3.756202,
+        "ppl": 42.7856,
+        "tokens": 16415
+      },
+      "static": {
+        "nll": 2.887682,
+        "ppl": 17.9517,
+        "tokens": 16415
+      },
+      "head_true": {
+        "nll": 2.867682,
+        "ppl": 17.5962,
+        "tokens": 16415
+      },
+      "head_shuffled": {
+        "nll": 2.869554,
+        "ppl": 17.6292,
+        "tokens": 16415
+      }
+    },
+    "gap_head_true": 0.00118,
+    "gap_static": -0.0034,
+    "gap_topk": -0.02401
+  },
+  "contract": {
+    "ok": true,
+    "head_loaded": true,
+    "param_count": 566336,
+    "head_meta": {
+      "checkpoint": "D:\\SurgeMind\\experiments\\exp8_readout_pilot\\checkpoints\\exp8_head_a.pt",
+      "trained": true,
+      "head_hidden": 32,
+      "k": 8,
+      "n_tokens": 128,
+      "hidden_size": 2048,
+      "note": "exp8 pilot arm A (product-default field 20 drive+20 settle): ReadoutHead hidden=32 (566,336 params, 0.57M); fc3.bias = frozen static delta; field-state residual trained end-to-end through frozen Qwen3.5-2B on 4000 SoulChat pairs, 1 epoch."
+    },
+    "k": 8,
+    "delta_norm": 27.9912166595459,
+    "harness_vs_product_delta_max_abs": 5.960464477539063e-08,
+    "harness_vs_product_top_ids_equal": true,
+    "field_tag": "",
+    "note": "product Readout loaded checkpoint and produced a plan; harness vs product delta max-abs should be ~bf16/float rounding"
+  },
+  "no_grad": {
+    "grad_states_observed_inside_eval_calls": [
+      false
+    ],
+    "grad_disabled_everywhere": true,
+    "n_observed_calls": 18,
+    "all_qwen_params_requires_grad_false": true
+  },
+  "head_hash": {
+    "before": "c2d4460a37d20ec0824c50dc929ccdde02c85b6ec7a374ff328597c9a5175993",
+    "after": "c2d4460a37d20ec0824c50dc929ccdde02c85b6ec7a374ff328597c9a5175993",
+    "match": true
+  },
+  "base_hash": {
+    "before": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+    "after": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+    "match": true
+  }
+}

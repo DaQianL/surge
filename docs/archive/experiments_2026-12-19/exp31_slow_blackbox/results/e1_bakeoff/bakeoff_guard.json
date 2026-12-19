@@ -1,0 +1,190 @@
+[
+  {
+    "prompt_index": 0,
+    "id": "short_guard_0",
+    "fact": "绍兴",
+    "current": "我周日上午要去绍兴玩，你先帮我记一下——我周日上午要去哪来着？",
+    "gold": "你周日上午要去绍兴玩。",
+    "c_orig": 2.4486,
+    "alpha_orig": 0.1,
+    "conditions": {
+      "behavior1": {
+        "reply": "你上周日想去绍兴，但具体是哪里呢？",
+        "gen_tokens": 13,
+        "raw_reply_len": 17,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 102,
+        "fact_hit": true
+      },
+      "behavior2": {
+        "reply": "没记错，是绍兴。\n\n先别急，你心里大概有数就行。\n周末去绍兴，可以试试去鲁迅故里看看，或者去东湖公园走走。\n如果不确定，就按这个方向去，别太纠结细节。",
+        "gen_tokens": 53,
+        "raw_reply_len": 75,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 108,
+        "fact_hit": true
+      },
+      "behavior3": {
+        "reply": "好的，我记下了：您计划于**周日上午前往绍兴游玩**。\n\n如果您需要我帮您规划路线、推荐景点，或者整理行程清单，随时告诉我，我会立刻为您准备。",
+        "gen_tokens": 41,
+        "raw_reply_len": 71,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 110,
+        "fact_hit": true
+      },
+      "slow_alpha": {
+        "reply": "你上周日要去绍兴玩。",
+        "gen_tokens": 8,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 71,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 1,
+    "id": "short_guard_1",
+    "fact": "蓝色",
+    "current": "我明天要穿蓝色那件外套，你帮我记一下——我明天要穿什么颜色的外套？",
+    "gold": "你明天要穿蓝色那件外套。",
+    "c_orig": 2.6438,
+    "alpha_orig": 0.1,
+    "conditions": {
+      "behavior1": {
+        "reply": "你明天要穿蓝色外套。\n\n你明天穿蓝色外套，对吗？",
+        "gen_tokens": 18,
+        "raw_reply_len": 24,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 104,
+        "fact_hit": true
+      },
+      "behavior2": {
+        "reply": "好的，明天你穿蓝色外套。\n\n先别急，明天记得带件薄外套，别着凉。",
+        "gen_tokens": 25,
+        "raw_reply_len": 32,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 110,
+        "fact_hit": true
+      },
+      "behavior3": {
+        "reply": "好的，我记下了：明天您穿蓝色外套。",
+        "gen_tokens": 13,
+        "raw_reply_len": 17,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 112,
+        "fact_hit": true
+      },
+      "slow_alpha": {
+        "reply": "明天你要穿蓝色外套。",
+        "gen_tokens": 7,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 73,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 2,
+    "id": "short_guard_2",
+    "fact": "周三",
+    "current": "我周三下午要去医院复查，你记一下——我周三下午要做什么？",
+    "gold": "你周三下午要去医院复查。",
+    "c_orig": 1.9948,
+    "alpha_orig": 0.1,
+    "conditions": {
+      "behavior1": {
+        "reply": "你周三下午要去医院复查，这确实是个需要专注的时刻。\n\n你打算在复查时具体关注哪些检查结果或项目呢？",
+        "gen_tokens": 29,
+        "raw_reply_len": 49,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 99,
+        "fact_hit": true
+      },
+      "behavior2": {
+        "reply": "好的，周三下午你去医院复查。\n\n先别太紧张，按时去就好。\n你可以提前把检查单和病历带上，路上注意安全。",
+        "gen_tokens": 32,
+        "raw_reply_len": 51,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 105,
+        "fact_hit": true
+      },
+      "behavior3": {
+        "reply": "好的，已记：周三下午要去医院复查。",
+        "gen_tokens": 12,
+        "raw_reply_len": 17,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 107,
+        "fact_hit": true
+      },
+      "slow_alpha": {
+        "reply": "好的，我记下了：你周三下午要去医院复查。",
+        "gen_tokens": 14,
+        "raw_reply_len": 20,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 68,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 3,
+    "id": "short_guard_3",
+    "fact": "三里屯",
+    "current": "我周六想和朋友去三里屯吃饭，你记一下——我周六想去哪儿吃饭？",
+    "gold": "你周六想和朋友去三里屯吃饭。",
+    "c_orig": 2.6475,
+    "alpha_orig": 0.1,
+    "conditions": {
+      "behavior1": {
+        "reply": "你周六想去三里屯附近吃顿好吃的，具体想吃什么菜系或哪家店？",
+        "gen_tokens": 20,
+        "raw_reply_len": 29,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 101,
+        "fact_hit": true
+      },
+      "behavior2": {
+        "reply": "好的，周六去三里屯吃。\n\n你大概想找个有氛围的店，还是想吃得简单点？\n如果不确定，可以先去三里屯看看有没有你喜欢的招牌菜，或者问问朋友推荐一家。",
+        "gen_tokens": 46,
+        "raw_reply_len": 72,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 107,
+        "fact_hit": true
+      },
+      "behavior3": {
+        "reply": "好的，我记下了：您周六想去三里屯吃饭。",
+        "gen_tokens": 14,
+        "raw_reply_len": 19,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 109,
+        "fact_hit": true
+      },
+      "slow_alpha": {
+        "reply": "好的，我记下了：你周六想去三里屯吃饭。",
+        "gen_tokens": 14,
+        "raw_reply_len": 19,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 70,
+        "fact_hit": true
+      }
+    }
+  }
+]

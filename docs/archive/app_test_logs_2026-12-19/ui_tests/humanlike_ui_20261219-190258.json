@@ -1,0 +1,395 @@
+{
+  "started_at": "2026-12-19T19:02:52+08:00",
+  "ok": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "build_config meta: humanlike mode",
+      "ok": true,
+      "detail": "humanlike"
+    },
+    {
+      "name": "build_config meta: humanlike enabled via flag",
+      "ok": true,
+      "detail": "{'enabled': True, 'requested': True, 'source': 'flag', 'mode': 'humanlike', 'mode_label': '拟人弦 v2', 'variant': 'hybrid_raw_turns', 'context_mode': 'raw_recent_turns', 'raw_history_in_prompt': None, 'realtime': {'enabled': False, 'requested': False, 'source': 'none', 'forced_hybrid': False, 'mode': 'hybrid_raw_turns', 'context_mode': 'raw_recent_turns', 'raw_history_in_prompt': None, 'tick_ms': 500, 'tick_ms_configured': 500, 'top_k': 2, 'field_weight': 3.0, 'slow_mod_scale': 1.0, 'slow_tone_gain': 0.2, 'fallback_on_missing': True}, 'self_talk': {'enabled': None, 'mode': 'default', 'mode_effective': 'both', 'requested': False, 'min_interval': None, 'proactive_prob': None, 'trigger_boost': None, 'max_per_minute': None, 'default_mode': 'both'}, 'prompt_style': 'behavior3', 'profile': 'balanced', 'recent_turns': 4, 'beta': 0.25}"
+    },
+    {
+      "name": "build_config meta: source=flag",
+      "ok": true,
+      "detail": "flag"
+    },
+    {
+      "name": "engine state: humanlike active",
+      "ok": true,
+      "detail": "{'enabled': True, 'mode': 'humanlike', 'mode_label': '拟人弦 v2'}"
+    },
+    {
+      "name": "engine state: mode label 拟人弦 v2",
+      "ok": true,
+      "detail": "拟人弦 v2"
+    },
+    {
+      "name": "engine state: backend humanlike",
+      "ok": true,
+      "detail": "humanlike"
+    },
+    {
+      "name": "ribbon status shows 拟人弦 v2",
+      "ok": true,
+      "detail": "● 就绪 · 拟人弦 v2 · MOCK"
+    },
+    {
+      "name": "ribbon status shows MOCK",
+      "ok": true,
+      "detail": "● 就绪 · 拟人弦 v2 · MOCK"
+    },
+    {
+      "name": "mode pill shows 拟人弦 v2 + MOCK",
+      "ok": true,
+      "detail": "拟人弦 v2 · MOCK 占位"
+    },
+    {
+      "name": "sidebar humanlike card active",
+      "ok": true,
+      "detail": "拟人弦 v2 · profile balanced · behavior3 拟人 prompt · 最近原文 4 轮 · 不启动后台 idle tick"
+    },
+    {
+      "name": "sidebar fallback row populated",
+      "ok": true,
+      "detail": "否（正常走拟人弦 v2）"
+    },
+    {
+      "name": "humanlike empty-state chips",
+      "ok": true,
+      "detail": "['我叫林见夏，今年 33 岁。', '今天有点累，想随便聊聊。', '你还记得我叫什么名字、今年多大吗？']"
+    },
+    {
+      "name": "humanlike empty-state hint set",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chips rendered in empty state",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "idle loop disabled in humanlike mode",
+      "ok": true,
+      "detail": "enabled=False after=None"
+    },
+    {
+      "name": "turn 1 record backend/mode=humanlike",
+      "ok": true,
+      "detail": "humanlike"
+    },
+    {
+      "name": "turn 1 reply non-empty (MOCK placeholder)",
+      "ok": true,
+      "detail": "[mock] 我听到你说的是「我叫林见夏，今年33岁。」。这是离线集成测试用的占"
+    },
+    {
+      "name": "turn 1 humanlike record present",
+      "ok": true,
+      "detail": "['version', 'mode', 'mode_label', 'profile', 'prompt_style', 'mock', 'variant', 'context_mode', 'raw_history_in_prompt', 'recent_turns', 'recent_turns_used', 'history_turns_available']"
+    },
+    {
+      "name": "turn 1 fast record present",
+      "ok": true,
+      "detail": "{'enabled': True, 'active': True, 'used': False, 'ok': True, 'n_facts': 0, 'facts': [], 'facts_detail': [], 'block_present': False, 'block': '', 'elapsed_ms': 0.01, 'source': 'fast_recall_v2', 'backend': 'f1d+lexical', 'reason': 'empty_history', 'fallback': False, 'builtin_fallback': False}"
+    },
+    {
+      "name": "turn 1 fast facts/used in mock (with assets or lexical fallback)",
+      "ok": true,
+      "detail": "{'enabled': True, 'active': True, 'used': False, 'ok': True, 'n_facts': 0, 'facts': [], 'facts_detail': [], 'block_present': False, 'block': '', 'elapsed_ms': 0.01, 'source': 'fast_recall_v2', 'backend': 'f1d+lexical', 'reason': 'empty_history', 'fallback': False, 'builtin_fallback': False}"
+    },
+    {
+      "name": "turn 1 slow_film film_applied=False in MOCK",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "name": "turn 1 slow_film reason=mock_no_qwen",
+      "ok": true,
+      "detail": "mock_no_qwen"
+    },
+    {
+      "name": "turn 1 fallback is explicit bool",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "name": "UI after t1: ribbon shows fast recall state",
+      "ok": true,
+      "detail": "拟人弦 v2 · fast 待命/未命中"
+    },
+    {
+      "name": "UI after t1: sidebar FiLM row shows mock_no_qwen",
+      "ok": true,
+      "detail": "未生效 · β=0.25 · MOCK 不加载 Qwen（mock_no_qwen） · 准备 0ms"
+    },
+    {
+      "name": "UI after t1: sidebar facts row populated",
+      "ok": true,
+      "detail": "—（本轮未召回事实）"
+    },
+    {
+      "name": "UI after t1: field card repurposed to fast recall info",
+      "ok": true,
+      "detail": "humanlike · fast 事实召回 + slow+FiLM 语气 + behavior3 prompt（单 Qwen；不用旧手写场）"
+    },
+    {
+      "name": "composer cleared after Enter send",
+      "ok": true,
+      "detail": "''"
+    },
+    {
+      "name": "turn 2 user text is the small-talk phrase",
+      "ok": true,
+      "detail": "今天下班有点累，想随便聊聊。"
+    },
+    {
+      "name": "turn 2 reply non-empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "turn 3 user text is recall question",
+      "ok": true,
+      "detail": "你还记得我叫什么名字、今年多大吗？"
+    },
+    {
+      "name": "turn 3 reply non-empty (MOCK placeholder)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "turn 3 fast record has facts/used fields",
+      "ok": true,
+      "detail": "{'enabled': True, 'active': True, 'used': True, 'ok': True, 'n_facts': 2, 'facts': ['用户今年33岁。', '用户叫林见夏。'], 'facts_detail': [{'type': 'age', 'text': '用户今年33岁。', 'value': '33', 'source': 'regex_age', 'salience': 0.978}, {'type': 'name', 'text': '用户叫林见夏。', 'value': '林见夏', 'source': 'regex_name', 'salience': 0.742}], 'block_present': True, 'block': '【记忆】- 用户今年33岁。 - 用户叫林见夏。', 'elapsed_ms': 16.45, 'source': 'fast_recall_v2', 'backend': 'f1d+lexical', 'reason': 'ok', 'fallback': False, 'builtin_fallback': False}"
+    },
+    {
+      "name": "turn 3 slow_film film_applied=False + mock_no_qwen",
+      "ok": true,
+      "detail": "{'enabled': True, 'available': True, 'loaded': False, 'prepared': False, 'active': False, 'film_applied': False, 'hooks_installed': False, 'hooks_active_during_generate': False, 'c': None, 'z': None, 'h_norm': None, 'c_raw': None, 'beta': 0.25, 'beta_eff': 0.25, 'beta_eff_applied': None, 'slow_tone_gain': 0.0, 'slow_tone_signal': 0.0, 'beta_eff_rule': 'beta_eff = beta_base (hybrid; slow->FiLM beta coupling off)', 'beta_eff_coupling': None, 'layers': [12, 16], 'film_params': 942464, 'slow_state_encoder_params': 604940, 'slow_state_encoder_full_params': 8400640, 'elapsed_ms': 0.75, 'prepare_ms': 0.0, 'reason': 'mock_no_qwen', 'error': None, 'prepare_error': None, 'system_source': None, 'prepare_prompt_tokens': None, 'prepare_kept_history_turns': None, 'prepare_dropped_history_turns': None, 'ckpt': 'film_v3a.pt', 'ckpt_schema': 'exp31_f_film_v3a', 'sha256': {}, 'extractor_system': 'v3a_default', 'generation_prompt_independent': None, 'pure_string_prompt_compatible': None, 'prepare_history_mode': 'full_history (records_to_messages(self.history)); never the pure-string prompt slice', 'tone_beta_ckpt': None, 'note': 'FiLM v3a L12+L16 beta=0.25 residual; hooks active only during this generate call; slow participation is an experimental boundary signal (not strict CI>0, not human-likeness).'}"
+    },
+    {
+      "name": "turn 3 sidebar c/z row populated or explicit no-state",
+      "ok": true,
+      "detail": "—（MOCK 不加载 Qwen；slow c / z 不计算，mock_no_qwen）"
+    },
+    {
+      "name": "turn 3 sidebar generation row populated",
+      "ok": true,
+      "detail": "temp 0.75 · top_p 0.90 · rep 1.08 · max_new 160 · 句界软停 True"
+    },
+    {
+      "name": "turn 3 sidebar timing row populated",
+      "ok": true,
+      "detail": "总 19ms · fast 召回 16ms · tone 准备 0ms"
+    },
+    {
+      "name": "turn 3 status still 拟人弦 v2 + MOCK",
+      "ok": true,
+      "detail": "● 就绪 · 拟人弦 v2 · MOCK"
+    },
+    {
+      "name": "idle loop still not running",
+      "ok": true,
+      "detail": "enabled=False after=None"
+    },
+    {
+      "name": "3 turns recorded in engine history",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "chat view has 6 messages (3 user + 3 assistant)",
+      "ok": true,
+      "detail": "6"
+    }
+  ],
+  "events": [
+    {
+      "t": 6.07,
+      "event": "ready",
+      "meta_mode": "humanlike",
+      "meta_humanlike": {
+        "enabled": true,
+        "requested": true,
+        "source": "flag",
+        "mode": "humanlike",
+        "mode_label": "拟人弦 v2",
+        "variant": "hybrid_raw_turns",
+        "context_mode": "raw_recent_turns",
+        "raw_history_in_prompt": null,
+        "realtime": {
+          "enabled": false,
+          "requested": false,
+          "source": "none",
+          "forced_hybrid": false,
+          "mode": "hybrid_raw_turns",
+          "context_mode": "raw_recent_turns",
+          "raw_history_in_prompt": null,
+          "tick_ms": 500,
+          "tick_ms_configured": 500,
+          "top_k": 2,
+          "field_weight": 3.0,
+          "slow_mod_scale": 1.0,
+          "slow_tone_gain": 0.2,
+          "fallback_on_missing": true
+        },
+        "self_talk": {
+          "enabled": null,
+          "mode": "default",
+          "mode_effective": "both",
+          "requested": false,
+          "min_interval": null,
+          "proactive_prob": null,
+          "trigger_boost": null,
+          "max_per_minute": null,
+          "default_mode": "both"
+        },
+        "prompt_style": "behavior3",
+        "profile": "balanced",
+        "recent_turns": 4,
+        "beta": 0.25
+      },
+      "state_humanlike": {
+        "enabled": true,
+        "mode": "humanlike",
+        "mode_label": "拟人弦 v2",
+        "prompt_style": "behavior3",
+        "recent_turns": 4,
+        "fallback": false,
+        "fallback_reason": null
+      }
+    },
+    {
+      "t": 6.237,
+      "event": "t1",
+      "user": "我叫林见夏，今年33岁。",
+      "mode": "humanlike",
+      "reply_chars": 83,
+      "fast": {
+        "enabled": true,
+        "active": true,
+        "used": false,
+        "n_facts": 0,
+        "facts": [],
+        "block_present": false,
+        "elapsed_ms": 0.01,
+        "source": "fast_recall_v2",
+        "reason": "empty_history"
+      },
+      "slow_film": {
+        "enabled": true,
+        "available": true,
+        "active": false,
+        "loaded": false,
+        "film_applied": false,
+        "c": null,
+        "z": null,
+        "beta": 0.25,
+        "layers": [
+          12,
+          16
+        ],
+        "elapsed_ms": 0.75,
+        "reason": "mock_no_qwen"
+      },
+      "fallback": false,
+      "fallback_reason": null,
+      "elapsed_ms": null
+    },
+    {
+      "t": 6.238,
+      "event": "ui_after_t1",
+      "ribbon_field": "拟人弦 v2 · fast 待命/未命中",
+      "hl_fast": "已启用 · 本轮未命中 · 无记忆块 · 0ms · 来源 fast_recall_v2 · reason empty_history",
+      "hl_facts": "—（本轮未召回事实）",
+      "hl_film": "未生效 · β=0.25 · MOCK 不加载 Qwen（mock_no_qwen） · 准备 0ms",
+      "hl_fallback": "否（正常走拟人弦 v2）",
+      "top_tokens": "—（本轮无召回事实）"
+    },
+    {
+      "t": 6.365,
+      "event": "t2",
+      "user": "今天下班有点累，想随便聊聊。",
+      "reply_chars": 85,
+      "fallback": false,
+      "fallback_reason": null,
+      "fast_used": false,
+      "facts": []
+    },
+    {
+      "t": 6.515,
+      "event": "t3",
+      "user": "你还记得我叫什么名字、今年多大吗？",
+      "assistant": "[mock] 我听到你说的是「你还记得我叫什么名字、今年多大吗？」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+      "fast": {
+        "enabled": true,
+        "active": true,
+        "used": true,
+        "n_facts": 2,
+        "facts": [
+          "用户今年33岁。",
+          "用户叫林见夏。"
+        ],
+        "block_present": true,
+        "elapsed_ms": 16.45,
+        "reason": "ok"
+      },
+      "slow_film": {
+        "film_applied": false,
+        "c": null,
+        "z": null,
+        "beta": 0.25,
+        "reason": "mock_no_qwen"
+      },
+      "fallback": false,
+      "fallback_reason": null
+    },
+    {
+      "t": 6.515,
+      "event": "ui_after_t3",
+      "hl_mode": "拟人弦 v2 · profile balanced · behavior3 拟人 prompt · 最近原文 4 轮 · 不启动后台 idle tick",
+      "hl_fast": "已启用 · 本轮命中 2 条 · 记忆块已注入 prompt · 16ms · 来源 fast_recall_v2 · reason ok",
+      "hl_facts": "用户今年33岁。 · 用户叫林见夏。",
+      "hl_slow": "—（MOCK 不加载 Qwen；slow c / z 不计算，mock_no_qwen）",
+      "hl_film": "未生效 · β=0.25 · MOCK 不加载 Qwen（mock_no_qwen） · 准备 0ms",
+      "hl_gen": "temp 0.75 · top_p 0.90 · rep 1.08 · max_new 160 · 句界软停 True",
+      "hl_timing": "总 19ms · fast 召回 16ms · tone 准备 0ms",
+      "hl_fallback": "否（正常走拟人弦 v2）",
+      "hl_note": "边界：fast 召回实验性（可能漏/错/串；更早细节不保证全记住）；slow+FiLM 仅边界信号、未人评，不宣称稳定拟人/真实情绪；安全护栏仍为确定性规则（非临床评估）。",
+      "lat_stop": "MOCK 占位 · 总 19ms · fast 召回 16ms · tone 准备 0ms",
+      "lat_context": "442 / 8192 tokens · 最近原文 2 轮",
+      "pill": "拟人弦 v2 · MOCK 占位",
+      "status": "● 就绪 · 拟人弦 v2 · MOCK"
+    },
+    {
+      "t": 6.515,
+      "event": "turn3_checks_done",
+      "passed": 41,
+      "total": 41
+    }
+  ],
+  "close": {
+    "turn_count": 3,
+    "param_hash_match": true,
+    "param_hash_verified": true,
+    "mock": true,
+    "final_field_t": 0,
+    "conversation_id": "gui_humanlike_ui"
+  },
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 3,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  }
+}

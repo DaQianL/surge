@@ -1,0 +1,228 @@
+{
+  "schema": "exp27_data_stats_v1",
+  "generated_at": "2026-12-18 22:16:30",
+  "seed": 20261218,
+  "target_synth_frac": 0.32,
+  "synth_max_age_turns": 7,
+  "min_history_turns_natural": 3,
+  "train": {
+    "n": 36013,
+    "natural": 24899,
+    "synth": 11114,
+    "synth_fraction": 0.3086,
+    "unique_natural": 24899,
+    "unique_synth": 11114
+  },
+  "units": {
+    "MAX_MSG_TOKENS": 128,
+    "FAST_MEM_TOKENS": 256,
+    "MAX_Q_TOKENS": 256,
+    "MAX_HIST_TURNS": 16,
+    "SLOW_MAX_MSGS_at_train": 16,
+    "SLOW_MAX_MSG_TOKENS_at_train": 64,
+    "TRAIN_MAX_TARGET_TOKENS": 64,
+    "PROMPT_MAX_CONTEXT_TOKENS": 192
+  },
+  "sources": {
+    "natural": [
+      {
+        "path": "..\\exp23_slow_l3_v2\\data\\train_natural.jsonl",
+        "rows_file": 9000,
+        "natural_kept": 9000,
+        "sha256": "4462d611940447bd7924c4aba5d386c20aba39c7831c8c5f61d1359a527c5daa"
+      },
+      {
+        "path": "..\\exp15_context_string_v2\\data\\train_natural.jsonl",
+        "rows_file": 24000,
+        "natural_kept": 15899,
+        "sha256": "ede12adb32ab85156b3dcf03d76f349016909205d4a0f514cefff12db812de54"
+      }
+    ],
+    "synth": [
+      {
+        "path": "..\\exp23_slow_l3_v2\\data\\train_synth.jsonl",
+        "rows_file": 1600,
+        "synth_kept": 1600,
+        "sha256": "1704a838e554fc1888a6e16b6305295073c455ebb171b7fdb709967c79f06e76"
+      },
+      {
+        "path": "..\\exp25_corpus_plus\\data\\synth_plus\\train.jsonl",
+        "rows_file": 48000,
+        "synth_kept": 27611,
+        "sha256": "f274837d63202449c5181fe23331489cee0988fb1e1fb09395d374f3a4b218e6"
+      }
+    ]
+  },
+  "stats": {
+    "train": {
+      "n": 36616,
+      "history_turns_median": 5,
+      "history_turns_max": 16,
+      "hist_msgs_median": 10,
+      "slow_hist_tokens_median": 245,
+      "fast_mem_tokens_median": 245,
+      "fast_trunc_at_256_frac": 0.48,
+      "q_tokens_median": 10,
+      "gold_chars_median": 44
+    },
+    "train_natural": {
+      "n": 24899,
+      "history_turns_median": 5,
+      "history_turns_max": 16,
+      "hist_msgs_median": 10,
+      "slow_hist_tokens_median": 325,
+      "fast_mem_tokens_median": 256,
+      "fast_trunc_at_256_frac": 0.706,
+      "q_tokens_median": 13,
+      "gold_chars_median": 60
+    },
+    "train_synth": {
+      "n": 11717,
+      "history_turns_median": 5,
+      "history_turns_max": 10,
+      "hist_msgs_median": 10,
+      "slow_hist_tokens_median": 77,
+      "fast_mem_tokens_median": 77,
+      "fast_trunc_at_256_frac": 0.0,
+      "q_tokens_median": 7,
+      "gold_chars_median": 9
+    },
+    "dev_natural": {
+      "n": 64,
+      "history_turns_median": 5,
+      "history_turns_max": 16,
+      "hist_msgs_median": 10,
+      "slow_hist_tokens_median": 341,
+      "fast_mem_tokens_median": 256,
+      "fast_trunc_at_256_frac": 0.812,
+      "q_tokens_median": 15,
+      "gold_chars_median": 62
+    },
+    "dev_synth": {
+      "n": 64,
+      "history_turns_median": 3,
+      "history_turns_max": 4,
+      "hist_msgs_median": 6,
+      "slow_hist_tokens_median": 37,
+      "fast_mem_tokens_median": 37,
+      "fast_trunc_at_256_frac": 0.0,
+      "q_tokens_median": 7,
+      "gold_chars_median": 9
+    },
+    "dev_fact": {
+      "n": 64,
+      "history_turns_median": 6,
+      "history_turns_max": 10,
+      "hist_msgs_median": 12,
+      "slow_hist_tokens_median": 90,
+      "fast_mem_tokens_median": 90,
+      "fast_trunc_at_256_frac": 0.0,
+      "q_tokens_median": 7,
+      "gold_chars_median": 8
+    }
+  },
+  "eval_files": {
+    "eval_natural_val": {
+      "rows": 160,
+      "sha256": "6456a1d0f7d29cfadb1bcd5cb6d4796d21152884bf0d8079136b5ef514c988e5",
+      "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_natural_val.jsonl"
+    },
+    "eval_natural_long": {
+      "rows": 88,
+      "sha256": "337128e8436b6bf0abb54aca5f5850ea4825f6a3c2271e3c153eb137ec3649e6",
+      "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_natural_long.jsonl"
+    },
+    "eval_synth32": {
+      "rows": 32,
+      "sha256": "3e3bb6c7362e1865f8f5e76f7f454ed4de63934f33a7dceae4a018956bb60f66",
+      "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_synth32.jsonl"
+    },
+    "eval_fact_long": {
+      "rows": 64,
+      "sha256": "cc370a0d254c46fb5637e81d69e5cffe875127865b5d40ae741df58f79c11fe1",
+      "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_fact_long.jsonl"
+    }
+  },
+  "dev_fact_source": "..\\exp25_corpus_plus\\data\\synth_plus\\dev.jsonl",
+  "dev_note": "dev_natural/dev_synth copied from exp23 for comparability; dev_fact from exp25 synth_plus held-out dev (never trained); eval files copied verbatim from exp23 (eval_natural_test not read).",
+  "hash_train_mix": "57d839566a14eaaa11d16a28282e8aa1c661cfbadb03f286db1de6396dfef8fd",
+  "train_pre_filter": {
+    "n": 36616,
+    "natural": 24899,
+    "synth": 11717,
+    "synth_fraction": 0.32,
+    "unique_natural": 24899,
+    "unique_synth": 11717
+  },
+  "pair_filter": {
+    "note": "dropped train rows whose exact (current,gold) pair appears in any eval/dev file; train is now pair-disjoint from eval+dev",
+    "dropped_total": 603,
+    "dropped_by": [
+      {
+        "group": "synth",
+        "source": "exp13_synthetic",
+        "matched_set": "dev_synth",
+        "n": 151
+      },
+      {
+        "group": "synth",
+        "source": "exp13_synthetic",
+        "matched_set": "eval_fact_long",
+        "n": 168
+      },
+      {
+        "group": "synth",
+        "source": "exp25_synth_plus",
+        "matched_set": "dev_fact",
+        "n": 284
+      }
+    ],
+    "examples": [
+      {
+        "group": "synth",
+        "source": "exp13_synthetic",
+        "id": "syn_train_00878",
+        "matched": "eval_fact_long",
+        "current": "我有什么忌口来着？"
+      },
+      {
+        "group": "synth",
+        "source": "exp25_synth_plus",
+        "id": "splus_train_014071",
+        "matched": "dev_fact",
+        "current": "我最近口味有什么变化？"
+      },
+      {
+        "group": "synth",
+        "source": "exp25_synth_plus",
+        "id": "splus_train_016591",
+        "matched": "dev_fact",
+        "current": "我最近口味有什么变化？"
+      },
+      {
+        "group": "synth",
+        "source": "exp13_synthetic",
+        "id": "syn_train_00615",
+        "matched": "dev_synth",
+        "current": "我们项目叫什么代号？"
+      },
+      {
+        "group": "synth",
+        "source": "exp25_synth_plus",
+        "id": "splus_train_023599",
+        "matched": "dev_fact",
+        "current": "我最近口味有什么变化？"
+      }
+    ],
+    "sets_scanned": [
+      "eval_natural_val",
+      "eval_natural_long",
+      "eval_synth32",
+      "eval_fact_long",
+      "dev_natural",
+      "dev_synth",
+      "dev_fact"
+    ]
+  },
+  "generated_at_filter": "2026-12-18 22:18:16"
+}

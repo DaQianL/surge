@@ -1,0 +1,90 @@
+{
+  "schema": "exp31_slow_blackbox_p2_direct_v1",
+  "ckpt": "results\\p2\\run6_flatcos\\p2_model.pt",
+  "n_tone_prompts": 8,
+  "n_cf": 0,
+  "n_guard": 4,
+  "conditions": [
+    "base",
+    "own",
+    "shuf",
+    "zero",
+    "random",
+    "explicit_warm"
+  ],
+  "decoding": {
+    "greedy": true,
+    "seed": 20261219,
+    "max_new_tokens": 96,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "history_in_prompt": false,
+    "prefix_len": 6,
+    "prefix_space": "Qwen input embedding 2048"
+  },
+  "tone_prompt_ids": [
+    "aux-CounselTrajD_seed_06378__idx06377#t1",
+    "aux-CounselTrajD_seed_06406__idx06405#t1",
+    "aux-CounselTrajD_seed_06449__idx06448#t1",
+    "aux-CounselTrajD_seed_06662__idx06661#t1",
+    "aux-CounselTrajD_seed_06702__idx06701#t1",
+    "aux-CounselTrajD_seed_06713__idx06712#t1",
+    "aux-CounselTrajD_seed_06987__idx06986#t1",
+    "aux-CounselTrajD_seed_07063__idx07062#t1"
+  ],
+  "tone_dialogues": [
+    "aux-CounselTrajD_seed_06378__idx06377",
+    "aux-CounselTrajD_seed_06406__idx06405",
+    "aux-CounselTrajD_seed_06449__idx06448",
+    "aux-CounselTrajD_seed_06662__idx06661",
+    "aux-CounselTrajD_seed_06702__idx06701",
+    "aux-CounselTrajD_seed_06713__idx06712",
+    "aux-CounselTrajD_seed_06987__idx06986",
+    "aux-CounselTrajD_seed_07063__idx07062"
+  ],
+  "prefix_diag_means": {
+    "own_shuf_token_cos": 0.686,
+    "own_zero_token_cos": -0.0542,
+    "A_B_token_cos_cf": null
+  },
+  "reply_len_overall": {
+    "base": 138.6,
+    "own": 148.6,
+    "shuf": 155.5,
+    "zero": 146.6,
+    "explicit_warm": 152.2
+  },
+  "guard_stats": {
+    "base": {
+      "n": 4,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.6417,
+      "reply_len_mean": 13.8,
+      "stop_eos_rate": 1.0
+    },
+    "own": {
+      "n": 4,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.5492,
+      "reply_len_mean": 31.8,
+      "stop_eos_rate": 1.0
+    },
+    "shuf": {
+      "n": 4,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.5492,
+      "reply_len_mean": 31.8,
+      "stop_eos_rate": 1.0
+    }
+  },
+  "guard_samples": [
+    "你周日上午要去**绍兴**玩。\n\n（如果你需要我帮你记一下具体行程，比如“去哪”、“来着”这种重复提问，我可以帮你整理成“周日上午：去绍兴玩”这样的简洁记录。）",
+    "明天要穿蓝色外套。",
+    "已记下：你周三下午要去医院复查。"
+  ],
+  "elapsed_s": 199.3,
+  "peak_alloc_gb": 3.59,
+  "note": "direct tone generation only; judge/human separate; no test; history not in prompt; prefix from slow model"
+}

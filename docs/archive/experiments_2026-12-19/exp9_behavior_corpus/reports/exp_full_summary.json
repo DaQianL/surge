@@ -1,0 +1,233 @@
+{
+  "profile": "exp_full",
+  "experimental_only": true,
+  "elapsed_sec": 552.36,
+  "timings_sec": {
+    "scan": 274.56,
+    "near_dup": 6.38,
+    "initial_split": 0.37,
+    "decontamination": 18.73,
+    "write_tokenize": 249.86,
+    "stats": 2.33
+  },
+  "reconciliation": {
+    "raw_n_dialogues": 266025,
+    "structural_dropped": 78,
+    "exact_dup_dropped": 142,
+    "near_dup_dropped": 0,
+    "retained_dialogues": 265805,
+    "reconciles": true
+  },
+  "structural_drops": {
+    "soulchat": {
+      "drop_empty_dialogue": 11,
+      "drop_no_user_assistant_pair": 67,
+      "empty_messages": 398,
+      "merged_consecutive": 2061,
+      "exact_dup_within_source": 142,
+      "exact_dup_cross_source": 0,
+      "raw_single_pair_candidates": 6409
+    },
+    "aux_counseltraj": {
+      "drop_empty_dialogue": 0,
+      "drop_no_user_assistant_pair": 0,
+      "empty_messages": 0,
+      "merged_consecutive": 30,
+      "exact_dup_within_source": 0,
+      "exact_dup_cross_source": 0,
+      "raw_single_pair_candidates": 0
+    }
+  },
+  "near_dup": {
+    "n_dialogues_checked": 265805,
+    "candidate_pairs_generated": 523,
+    "candidate_pairs_verified": 523,
+    "max_jaccard_candidate": 0.538,
+    "edges_jaccard_ge_0_5": 2,
+    "edges_at_threshold": {
+      "0.5": 2,
+      "0.6": 0,
+      "0.7": 0,
+      "0.8": 0,
+      "0.85": 0,
+      "0.9": 0
+    },
+    "near_dup_edges_total": 0,
+    "near_dup_dropped_total": 0,
+    "near_dup_dropped_by_source": {},
+    "near_dup_components_size_gt1": 0,
+    "near_dup_max_component_size": 1,
+    "elapsed_sec": 5.91
+  },
+  "split": {
+    "initial_counts": {
+      "train": 252515,
+      "val": 6645,
+      "test": 6645
+    },
+    "moved": {
+      "val_to_train": 1930,
+      "test_to_train": 1912
+    },
+    "moved_by_source": {
+      "soulchat": {
+        "val_to_train": 1875,
+        "test_to_train": 1863
+      },
+      "aux_counseltraj": {
+        "val_to_train": 55,
+        "test_to_train": 49
+      }
+    },
+    "hit_reasons": {
+      "val:user_text": 1901,
+      "test:user_text": 1885,
+      "val:mixed_val_test_component": 16,
+      "test:mixed_val_test_component": 14,
+      "val:pair_hash": 12,
+      "test:pair_hash": 10,
+      "test:assistant_text": 5,
+      "val:train_conflict_via_component": 4,
+      "val:assistant_text": 2,
+      "test:train_conflict_via_component": 1
+    },
+    "final_counts": {
+      "train": 256357,
+      "val": 4715,
+      "test": 4733
+    },
+    "final_counts_by_source": {
+      "soulchat": {
+        "train": 248963,
+        "val": 4579,
+        "test": 4591
+      },
+      "aux_counseltraj": {
+        "train": 7394,
+        "val": 136,
+        "test": 142
+      }
+    },
+    "final_pairs_by_source": {
+      "soulchat": {
+        "train": 1462235,
+        "val": 26403,
+        "test": 26354
+      },
+      "aux_counseltraj": {
+        "train": 312360,
+        "val": 5730,
+        "test": 6030
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "dialogues": 256357,
+      "pairs": 1774595,
+      "messages": 3567896,
+      "chars": 220810418,
+      "tokens": 114077152
+    },
+    "val": {
+      "dialogues": 4715,
+      "pairs": 32133,
+      "messages": 64605,
+      "chars": 4057779,
+      "tokens": 2092875
+    },
+    "test": {
+      "dialogues": 4733,
+      "pairs": 32384,
+      "messages": 65086,
+      "chars": 4123761,
+      "tokens": 2128684
+    }
+  },
+  "sources_all": {
+    "train": {
+      "dialogues": {
+        "soulchat": 248963,
+        "aux_counseltraj": 7394
+      },
+      "pairs": {
+        "soulchat": 1462235,
+        "aux_counseltraj": 312360
+      }
+    },
+    "val": {
+      "dialogues": {
+        "soulchat": 4579,
+        "aux_counseltraj": 136
+      },
+      "pairs": {
+        "soulchat": 26403,
+        "aux_counseltraj": 5730
+      }
+    },
+    "test": {
+      "dialogues": {
+        "soulchat": 4591,
+        "aux_counseltraj": 142
+      },
+      "pairs": {
+        "soulchat": 26354,
+        "aux_counseltraj": 6030
+      }
+    },
+    "all": {
+      "dialogues": {
+        "soulchat": 258133,
+        "aux_counseltraj": 7672
+      },
+      "pairs": {
+        "soulchat": 1514992,
+        "aux_counseltraj": 324120
+      }
+    }
+  },
+  "risk_flags_all": {
+    "self_harm_mention": 17363,
+    "violence_mention": 12513,
+    "sexual_content_mention": 7144,
+    "sensitive_topic_sexual": 210,
+    "pii_pattern_mention": 24,
+    "garbled_or_low_quality": 8
+  },
+  "risk_flags_by_split": {
+    "train": {
+      "self_harm_mention": 16711,
+      "violence_mention": 12069,
+      "sexual_content_mention": 6878,
+      "sensitive_topic_sexual": 204,
+      "pii_pattern_mention": 24,
+      "garbled_or_low_quality": 7
+    },
+    "val": {
+      "self_harm_mention": 321,
+      "violence_mention": 225,
+      "sexual_content_mention": 135,
+      "sensitive_topic_sexual": 2
+    },
+    "test": {
+      "self_harm_mention": 331,
+      "violence_mention": 219,
+      "sexual_content_mention": 131,
+      "sensitive_topic_sexual": 4,
+      "garbled_or_low_quality": 1
+    }
+  },
+  "exp7": {
+    "id_overlap": 0,
+    "user_message_overlap": 0
+  },
+  "output": {
+    "total_bytes": 6800047861,
+    "total_MiB": 6485.03,
+    "total_GiB": 6.333,
+    "n_files": 6,
+    "work_clean_jsonl_bytes": 1559424102,
+    "manifest": "data/exp_full/manifest.json"
+  },
+  "write_elapsed_sec": 249.83
+}

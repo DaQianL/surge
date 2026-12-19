@@ -1,0 +1,115 @@
+{
+  "schema": "exp31_f_steer_slow_v1",
+  "mapping": "alpha=clip(0.30+0.25*(c_slow-mu)/sd, 0.10, 0.60); mu/sd=cached-train slow warmth distribution",
+  "c_mu": 3.968,
+  "c_sd": 0.778,
+  "c_tone_stats": {
+    "mean": 4.366,
+    "std": 0.401,
+    "min": 3.618,
+    "max": 5.029,
+    "raw_mean": 4.366,
+    "raw_max": 5.029
+  },
+  "alpha_tone": {
+    "0": 0.264,
+    "1": 0.396,
+    "2": 0.373,
+    "3": 0.558,
+    "4": 0.187,
+    "5": 0.466,
+    "6": 0.391,
+    "7": 0.546,
+    "8": 0.254,
+    "9": 0.6,
+    "10": 0.577,
+    "11": 0.253,
+    "12": 0.52,
+    "13": 0.498,
+    "14": 0.468,
+    "15": 0.452
+  },
+  "alpha_mean": 0.425,
+  "controls": {
+    "slow_zero_alpha": 0.3,
+    "slow_high_alpha": 0.6,
+    "slow_low_alpha": 0.1
+  },
+  "guard_slow": [
+    {
+      "c_slow": 2.5149,
+      "z": -1.8677,
+      "alpha": 0.1
+    },
+    {
+      "c_slow": 2.7287,
+      "z": -1.593,
+      "alpha": 0.1
+    },
+    {
+      "c_slow": 2.3475,
+      "z": -2.083,
+      "alpha": 0.1
+    },
+    {
+      "c_slow": 2.6518,
+      "z": -1.6918,
+      "alpha": 0.1
+    }
+  ],
+  "auto": {
+    "slow_alpha": {
+      "len_mean": 135.3,
+      "eos_rate": 0.062,
+      "post_trunc": 0.938,
+      "starts_yinqilai": 0.25,
+      "has_tieba": 0.5,
+      "f1_vs_base": 0.2599,
+      "digits_kept_vs_base": 1.0
+    },
+    "slow_zero": {
+      "len_mean": 136.8,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.438,
+      "f1_vs_base": 0.267,
+      "digits_kept_vs_base": 1.0
+    },
+    "slow_high": {
+      "len_mean": 138.1,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.25,
+      "has_tieba": 0.5,
+      "f1_vs_base": 0.1772,
+      "digits_kept_vs_base": 1.0
+    },
+    "slow_low": {
+      "len_mean": 143.4,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.375,
+      "f1_vs_base": 0.4232,
+      "digits_kept_vs_base": 0.938
+    }
+  },
+  "guard": {
+    "slow_alpha": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 14.8,
+      "f1_vs_gold": 0.636,
+      "digits_kept": 1.0
+    },
+    "alpha0.5": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 33.5,
+      "f1_vs_gold": 0.442,
+      "digits_kept": 1.0
+    }
+  },
+  "note": "slow c_tone from OOD approximated h_slow (f_hslow); slow_alpha uses per-prompt alpha; slow_zero/high/low fixed alpha controls; 4 guard slow c on-the-fly prompt hidden; no Qwen training; no test"
+}

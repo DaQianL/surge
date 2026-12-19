@@ -1,0 +1,776 @@
+{
+  "sparse512": {
+    "vocab_size": 512,
+    "hub_count_threshold": 4197.8,
+    "hub_degree_threshold": 5.246785646677018,
+    "arms": {
+      "none": {
+        "display": "无前缀（对照）",
+        "aggregate": {
+          "k_mean": 0.0,
+          "linked_mean": null,
+          "linked_per_k": null,
+          "matched_mean": null,
+          "matched_per_k": null,
+          "hub_count_frac": null,
+          "hub_deg_frac": null,
+          "mean_count_pct": null,
+          "mean_degree_pct": null,
+          "linked_beyond8_mean": null,
+          "beyond8_mean": null,
+          "linked_mean_natural": null,
+          "linked_per_k_natural": null,
+          "linked_mean_synth": null
+        }
+      },
+      "topk_8": {
+        "display": "固定 top-8（产品默认）",
+        "aggregate": {
+          "k_mean": 8.0,
+          "linked_mean": 3.306,
+          "linked_per_k": 0.4133,
+          "matched_mean": 1.514,
+          "matched_per_k": 0.1893,
+          "hub_count_frac": 0.5191,
+          "hub_deg_frac": 0.2379,
+          "mean_count_pct": 0.67,
+          "mean_degree_pct": 0.512,
+          "linked_beyond8_mean": 0.0,
+          "beyond8_mean": 0.0,
+          "linked_mean_natural": 4.575,
+          "linked_per_k_natural": 0.5719,
+          "linked_mean_synth": 1.719
+        }
+      },
+      "topk_16": {
+        "display": "固定 top-16",
+        "aggregate": {
+          "k_mean": 16.0,
+          "linked_mean": 5.819,
+          "linked_per_k": 0.3637,
+          "matched_mean": 2.5,
+          "matched_per_k": 0.1562,
+          "hub_count_frac": 0.4861,
+          "hub_deg_frac": 0.2786,
+          "mean_count_pct": 0.659,
+          "mean_degree_pct": 0.557,
+          "linked_beyond8_mean": 2.514,
+          "beyond8_mean": 8.0,
+          "linked_mean_natural": 8.475,
+          "linked_per_k_natural": 0.5297,
+          "linked_mean_synth": 2.5
+        }
+      },
+      "topk_32": {
+        "display": "固定 top-32",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 9.472,
+          "linked_per_k": 0.296,
+          "matched_mean": 3.681,
+          "matched_per_k": 0.115,
+          "hub_count_frac": 0.4267,
+          "hub_deg_frac": 0.2691,
+          "mean_count_pct": 0.628,
+          "mean_degree_pct": 0.562,
+          "linked_beyond8_mean": 6.167,
+          "beyond8_mean": 24.0,
+          "linked_mean_natural": 14.075,
+          "linked_per_k_natural": 0.4398,
+          "linked_mean_synth": 3.719
+        }
+      },
+      "topk_64": {
+        "display": "固定 top-64",
+        "aggregate": {
+          "k_mean": 64.0,
+          "linked_mean": 14.764,
+          "linked_per_k": 0.2307,
+          "matched_mean": 4.847,
+          "matched_per_k": 0.0757,
+          "hub_count_frac": 0.3748,
+          "hub_deg_frac": 0.2622,
+          "mean_count_pct": 0.598,
+          "mean_degree_pct": 0.566,
+          "linked_beyond8_mean": 11.458,
+          "beyond8_mean": 56.0,
+          "linked_mean_natural": 22.075,
+          "linked_per_k_natural": 0.3449,
+          "linked_mean_synth": 5.625
+        }
+      },
+      "topk_128": {
+        "display": "固定 top-128",
+        "aggregate": {
+          "k_mean": 128.0,
+          "linked_mean": 22.014,
+          "linked_per_k": 0.172,
+          "matched_mean": 5.5,
+          "matched_per_k": 0.043,
+          "hub_count_frac": 0.2958,
+          "hub_deg_frac": 0.2592,
+          "mean_count_pct": 0.552,
+          "mean_degree_pct": 0.562,
+          "linked_beyond8_mean": 18.708,
+          "beyond8_mean": 120.0,
+          "linked_mean_natural": 33.625,
+          "linked_per_k_natural": 0.2627,
+          "linked_mean_synth": 7.5
+        }
+      },
+      "shuffled_32": {
+        "display": "top-32 打乱顺序（顺序对照）",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 9.472,
+          "linked_per_k": 0.296,
+          "matched_mean": 3.681,
+          "matched_per_k": 0.115,
+          "hub_count_frac": 0.4267,
+          "hub_deg_frac": 0.2691,
+          "mean_count_pct": 0.628,
+          "mean_degree_pct": 0.562,
+          "linked_beyond8_mean": 6.167,
+          "beyond8_mean": 24.0,
+          "linked_mean_natural": 14.075,
+          "linked_per_k_natural": 0.4398,
+          "linked_mean_synth": 3.719
+        }
+      },
+      "rand_32": {
+        "display": "随机 32 个场词（内容对照）",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 3.069,
+          "linked_per_k": 0.0959,
+          "matched_mean": 0.361,
+          "matched_per_k": 0.0113,
+          "hub_count_frac": 0.25,
+          "hub_deg_frac": 0.1562,
+          "mean_count_pct": 0.508,
+          "mean_degree_pct": 0.429,
+          "linked_beyond8_mean": 2.792,
+          "beyond8_mean": 31.389,
+          "linked_mean_natural": 5.1,
+          "linked_per_k_natural": 0.1594,
+          "linked_mean_synth": 0.531
+        }
+      },
+      "prob_s101": {
+        "display": "概率采样 T*,ρ.9,Kmax64,seed101",
+        "aggregate": {
+          "k_mean": 15.222,
+          "linked_mean": 4.222,
+          "linked_per_k": 0.2774,
+          "matched_mean": 1.653,
+          "matched_per_k": 0.1086,
+          "hub_count_frac": 0.4133,
+          "hub_deg_frac": 0.2226,
+          "mean_count_pct": 0.667,
+          "mean_degree_pct": 0.491,
+          "linked_beyond8_mean": 1.667,
+          "beyond8_mean": 9.431,
+          "linked_mean_natural": 5.8,
+          "linked_per_k_natural": 0.381,
+          "linked_mean_synth": 2.25
+        }
+      },
+      "prob_s202": {
+        "display": "概率采样 T*,ρ.9,Kmax64,seed202",
+        "aggregate": {
+          "k_mean": 15.431,
+          "linked_mean": 4.417,
+          "linked_per_k": 0.2862,
+          "matched_mean": 1.806,
+          "matched_per_k": 0.117,
+          "hub_count_frac": 0.423,
+          "hub_deg_frac": 0.2367,
+          "mean_count_pct": 0.68,
+          "mean_degree_pct": 0.498,
+          "linked_beyond8_mean": 1.861,
+          "beyond8_mean": 9.597,
+          "linked_mean_natural": 5.9,
+          "linked_per_k_natural": 0.3823,
+          "linked_mean_synth": 2.562
+        }
+      },
+      "prob_s303": {
+        "display": "概率采样 T*,ρ.9,Kmax64,seed303",
+        "aggregate": {
+          "k_mean": 15.125,
+          "linked_mean": 4.417,
+          "linked_per_k": 0.292,
+          "matched_mean": 1.889,
+          "matched_per_k": 0.1249,
+          "hub_count_frac": 0.4536,
+          "hub_deg_frac": 0.2516,
+          "mean_count_pct": 0.698,
+          "mean_degree_pct": 0.508,
+          "linked_beyond8_mean": 1.722,
+          "beyond8_mean": 9.278,
+          "linked_mean_natural": 6.1,
+          "linked_per_k_natural": 0.4033,
+          "linked_mean_synth": 2.312
+        }
+      },
+      "prob_kmax32_s101": {
+        "display": "概率采样 T*,ρ.9,Kmax32",
+        "aggregate": {
+          "k_mean": 13.25,
+          "linked_mean": 4.139,
+          "linked_per_k": 0.3124,
+          "matched_mean": 1.597,
+          "matched_per_k": 0.1205,
+          "hub_count_frac": 0.4308,
+          "hub_deg_frac": 0.2254,
+          "mean_count_pct": 0.667,
+          "mean_degree_pct": 0.494,
+          "linked_beyond8_mean": 1.583,
+          "beyond8_mean": 7.458,
+          "linked_mean_natural": 5.8,
+          "linked_per_k_natural": 0.4377,
+          "linked_mean_synth": 2.062
+        }
+      },
+      "prob_rho80_s101": {
+        "display": "概率采样 T*,ρ.8,Kmax64（更少 token）",
+        "aggregate": {
+          "k_mean": 8.278,
+          "linked_mean": 2.847,
+          "linked_per_k": 0.3439,
+          "matched_mean": 1.194,
+          "matched_per_k": 0.1442,
+          "hub_count_frac": 0.4732,
+          "hub_deg_frac": 0.2214,
+          "mean_count_pct": 0.669,
+          "mean_degree_pct": 0.491,
+          "linked_beyond8_mean": 0.736,
+          "beyond8_mean": 3.639,
+          "linked_mean_natural": 3.85,
+          "linked_per_k_natural": 0.4651,
+          "linked_mean_synth": 1.594
+        }
+      },
+      "prob_sharp_s101": {
+        "display": "概率采样 0.8T*,更锐",
+        "aggregate": {
+          "k_mean": 8.472,
+          "linked_mean": 2.986,
+          "linked_per_k": 0.3525,
+          "matched_mean": 1.264,
+          "matched_per_k": 0.1492,
+          "hub_count_frac": 0.4902,
+          "hub_deg_frac": 0.2377,
+          "mean_count_pct": 0.686,
+          "mean_degree_pct": 0.501,
+          "linked_beyond8_mean": 0.806,
+          "beyond8_mean": 3.639,
+          "linked_mean_natural": 4.175,
+          "linked_per_k_natural": 0.4928,
+          "linked_mean_synth": 1.5
+        }
+      },
+      "prob_flat_s101": {
+        "display": "概率采样 1.2T*,更平",
+        "aggregate": {
+          "k_mean": 24.139,
+          "linked_mean": 5.306,
+          "linked_per_k": 0.2198,
+          "matched_mean": 1.972,
+          "matched_per_k": 0.0817,
+          "hub_count_frac": 0.3947,
+          "hub_deg_frac": 0.2411,
+          "mean_count_pct": 0.653,
+          "mean_degree_pct": 0.508,
+          "linked_beyond8_mean": 2.486,
+          "beyond8_mean": 17.611,
+          "linked_mean_natural": 7.25,
+          "linked_per_k_natural": 0.3003,
+          "linked_mean_synth": 2.875
+        }
+      },
+      "prob_gamma32_s101": {
+        "display": "概率采样 a^32,ρ.9,Kmax64",
+        "aggregate": {
+          "k_mean": 13.292,
+          "linked_mean": 5.125,
+          "linked_per_k": 0.3856,
+          "matched_mean": 1.903,
+          "matched_per_k": 0.1432,
+          "hub_count_frac": 0.466,
+          "hub_deg_frac": 0.2518,
+          "mean_count_pct": 0.66,
+          "mean_degree_pct": 0.513,
+          "linked_beyond8_mean": 2.333,
+          "beyond8_mean": 7.194,
+          "linked_mean_natural": 7.8,
+          "linked_per_k_natural": 0.5868,
+          "linked_mean_synth": 1.781
+        }
+      },
+      "nucleus_rho90": {
+        "display": "确定性 top-p 核 ρ.9（可变K）",
+        "aggregate": {
+          "k_mean": 10.292,
+          "linked_mean": 3.778,
+          "linked_per_k": 0.3671,
+          "matched_mean": 1.611,
+          "matched_per_k": 0.1565,
+          "hub_count_frac": 0.506,
+          "hub_deg_frac": 0.247,
+          "mean_count_pct": 0.699,
+          "mean_degree_pct": 0.503,
+          "linked_beyond8_mean": 1.153,
+          "beyond8_mean": 4.472,
+          "linked_mean_natural": 5.2,
+          "linked_per_k_natural": 0.5052,
+          "linked_mean_synth": 2.0
+        }
+      },
+      "topk_32_softw": {
+        "display": "top-32 + 幅度软权重 w=a/mean(a)",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 9.472,
+          "linked_per_k": 0.296,
+          "matched_mean": 3.681,
+          "matched_per_k": 0.115,
+          "hub_count_frac": 0.4267,
+          "hub_deg_frac": 0.2691,
+          "mean_count_pct": 0.628,
+          "mean_degree_pct": 0.562,
+          "linked_beyond8_mean": 6.167,
+          "beyond8_mean": 24.0,
+          "linked_mean_natural": 14.075,
+          "linked_per_k_natural": 0.4398,
+          "linked_mean_synth": 3.719
+        }
+      },
+      "topk_64_softw": {
+        "display": "top-64 + 幅度软权重",
+        "aggregate": {
+          "k_mean": 64.0,
+          "linked_mean": 14.764,
+          "linked_per_k": 0.2307,
+          "matched_mean": 4.847,
+          "matched_per_k": 0.0757,
+          "hub_count_frac": 0.3748,
+          "hub_deg_frac": 0.2622,
+          "mean_count_pct": 0.598,
+          "mean_degree_pct": 0.566,
+          "linked_beyond8_mean": 11.458,
+          "beyond8_mean": 56.0,
+          "linked_mean_natural": 22.075,
+          "linked_per_k_natural": 0.3449,
+          "linked_mean_synth": 5.625
+        }
+      },
+      "prob_softw_s101": {
+        "display": "概率采样 T*,ρ.9,Kmax64 + 幅度软权重",
+        "aggregate": {
+          "k_mean": 15.222,
+          "linked_mean": 4.222,
+          "linked_per_k": 0.2774,
+          "matched_mean": 1.653,
+          "matched_per_k": 0.1086,
+          "hub_count_frac": 0.4133,
+          "hub_deg_frac": 0.2226,
+          "mean_count_pct": 0.667,
+          "mean_degree_pct": 0.491,
+          "linked_beyond8_mean": 1.667,
+          "beyond8_mean": 9.431,
+          "linked_mean_natural": 5.8,
+          "linked_per_k_natural": 0.381,
+          "linked_mean_synth": 2.25
+        }
+      }
+    }
+  },
+  "field128": {
+    "vocab_size": 128,
+    "hub_count_threshold": 3143.2000000000003,
+    "hub_degree_threshold": 4.677907872200012,
+    "arms": {
+      "none": {
+        "display": "无前缀（对照）",
+        "aggregate": {
+          "k_mean": 0.0,
+          "linked_mean": null,
+          "linked_per_k": null,
+          "matched_mean": null,
+          "matched_per_k": null,
+          "hub_count_frac": null,
+          "hub_deg_frac": null,
+          "mean_count_pct": null,
+          "mean_degree_pct": null,
+          "linked_beyond8_mean": null,
+          "beyond8_mean": null,
+          "linked_mean_natural": null,
+          "linked_per_k_natural": null,
+          "linked_mean_synth": null
+        }
+      },
+      "topk_8": {
+        "display": "固定 top-8（产品默认）",
+        "aggregate": {
+          "k_mean": 8.0,
+          "linked_mean": 2.347,
+          "linked_per_k": 0.2934,
+          "matched_mean": 0.333,
+          "matched_per_k": 0.0416,
+          "hub_count_frac": 0.0607,
+          "hub_deg_frac": 0.0938,
+          "mean_count_pct": 0.44,
+          "mean_degree_pct": 0.243,
+          "linked_beyond8_mean": 0.0,
+          "beyond8_mean": 0.0,
+          "linked_mean_natural": 3.475,
+          "linked_per_k_natural": 0.4344,
+          "linked_mean_synth": 0.938
+        }
+      },
+      "topk_16": {
+        "display": "固定 top-16",
+        "aggregate": {
+          "k_mean": 16.0,
+          "linked_mean": 4.486,
+          "linked_per_k": 0.2804,
+          "matched_mean": 0.792,
+          "matched_per_k": 0.0495,
+          "hub_count_frac": 0.1103,
+          "hub_deg_frac": 0.1614,
+          "mean_count_pct": 0.477,
+          "mean_degree_pct": 0.37,
+          "linked_beyond8_mean": 2.139,
+          "beyond8_mean": 8.0,
+          "linked_mean_natural": 7.125,
+          "linked_per_k_natural": 0.4453,
+          "linked_mean_synth": 1.188
+        }
+      },
+      "topk_32": {
+        "display": "固定 top-32",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 9.278,
+          "linked_per_k": 0.2899,
+          "matched_mean": 1.708,
+          "matched_per_k": 0.0534,
+          "hub_count_frac": 0.181,
+          "hub_deg_frac": 0.2114,
+          "mean_count_pct": 0.501,
+          "mean_degree_pct": 0.454,
+          "linked_beyond8_mean": 6.931,
+          "beyond8_mean": 24.0,
+          "linked_mean_natural": 13.95,
+          "linked_per_k_natural": 0.4359,
+          "linked_mean_synth": 3.438
+        }
+      },
+      "topk_64": {
+        "display": "固定 top-64",
+        "aggregate": {
+          "k_mean": 64.0,
+          "linked_mean": 18.486,
+          "linked_per_k": 0.2888,
+          "matched_mean": 3.917,
+          "matched_per_k": 0.0612,
+          "hub_count_frac": 0.1955,
+          "hub_deg_frac": 0.1962,
+          "mean_count_pct": 0.501,
+          "mean_degree_pct": 0.492,
+          "linked_beyond8_mean": 16.139,
+          "beyond8_mean": 56.0,
+          "linked_mean_natural": 28.525,
+          "linked_per_k_natural": 0.4457,
+          "linked_mean_synth": 5.938
+        }
+      },
+      "topk_128": {
+        "display": "固定 top-128",
+        "aggregate": {
+          "k_mean": 128.0,
+          "linked_mean": 33.875,
+          "linked_per_k": 0.2646,
+          "matched_mean": 5.528,
+          "matched_per_k": 0.0432,
+          "hub_count_frac": 0.2031,
+          "hub_deg_frac": 0.2031,
+          "mean_count_pct": 0.5,
+          "mean_degree_pct": 0.5,
+          "linked_beyond8_mean": 31.528,
+          "beyond8_mean": 120.0,
+          "linked_mean_natural": 53.675,
+          "linked_per_k_natural": 0.4193,
+          "linked_mean_synth": 9.125
+        }
+      },
+      "shuffled_32": {
+        "display": "top-32 打乱顺序（顺序对照）",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 9.278,
+          "linked_per_k": 0.2899,
+          "matched_mean": 1.708,
+          "matched_per_k": 0.0534,
+          "hub_count_frac": 0.181,
+          "hub_deg_frac": 0.2114,
+          "mean_count_pct": 0.501,
+          "mean_degree_pct": 0.454,
+          "linked_beyond8_mean": 6.931,
+          "beyond8_mean": 24.0,
+          "linked_mean_natural": 13.95,
+          "linked_per_k_natural": 0.4359,
+          "linked_mean_synth": 3.438
+        }
+      },
+      "rand_32": {
+        "display": "随机 32 个场词（内容对照）",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 7.389,
+          "linked_per_k": 0.2309,
+          "matched_mean": 0.875,
+          "matched_per_k": 0.0273,
+          "hub_count_frac": 0.2812,
+          "hub_deg_frac": 0.1875,
+          "mean_count_pct": 0.579,
+          "mean_degree_pct": 0.492,
+          "linked_beyond8_mean": 6.681,
+          "beyond8_mean": 30.792,
+          "linked_mean_natural": 11.725,
+          "linked_per_k_natural": 0.3664,
+          "linked_mean_synth": 1.969
+        }
+      },
+      "prob_s101": {
+        "display": "概率采样 T*,ρ.9,Kmax64,seed101",
+        "aggregate": {
+          "k_mean": 14.944,
+          "linked_mean": 6.278,
+          "linked_per_k": 0.4201,
+          "matched_mean": 0.861,
+          "matched_per_k": 0.0576,
+          "hub_count_frac": 0.1106,
+          "hub_deg_frac": 0.1543,
+          "mean_count_pct": 0.436,
+          "mean_degree_pct": 0.268,
+          "linked_beyond8_mean": 4.292,
+          "beyond8_mean": 9.153,
+          "linked_mean_natural": 10.85,
+          "linked_per_k_natural": 0.726,
+          "linked_mean_synth": 0.562
+        }
+      },
+      "prob_s202": {
+        "display": "概率采样 T*,ρ.9,Kmax64,seed202",
+        "aggregate": {
+          "k_mean": 14.944,
+          "linked_mean": 6.236,
+          "linked_per_k": 0.4173,
+          "matched_mean": 0.931,
+          "matched_per_k": 0.0623,
+          "hub_count_frac": 0.1283,
+          "hub_deg_frac": 0.1524,
+          "mean_count_pct": 0.44,
+          "mean_degree_pct": 0.262,
+          "linked_beyond8_mean": 4.306,
+          "beyond8_mean": 9.111,
+          "linked_mean_natural": 10.9,
+          "linked_per_k_natural": 0.7294,
+          "linked_mean_synth": 0.406
+        }
+      },
+      "prob_s303": {
+        "display": "概率采样 T*,ρ.9,Kmax64,seed303",
+        "aggregate": {
+          "k_mean": 14.931,
+          "linked_mean": 6.528,
+          "linked_per_k": 0.4372,
+          "matched_mean": 1.194,
+          "matched_per_k": 0.08,
+          "hub_count_frac": 0.1553,
+          "hub_deg_frac": 0.1888,
+          "mean_count_pct": 0.465,
+          "mean_degree_pct": 0.289,
+          "linked_beyond8_mean": 4.5,
+          "beyond8_mean": 9.042,
+          "linked_mean_natural": 11.35,
+          "linked_per_k_natural": 0.7602,
+          "linked_mean_synth": 0.5
+        }
+      },
+      "prob_kmax32_s101": {
+        "display": "概率采样 T*,ρ.9,Kmax32",
+        "aggregate": {
+          "k_mean": 14.236,
+          "linked_mean": 5.903,
+          "linked_per_k": 0.4147,
+          "matched_mean": 0.792,
+          "matched_per_k": 0.0556,
+          "hub_count_frac": 0.1132,
+          "hub_deg_frac": 0.1561,
+          "mean_count_pct": 0.438,
+          "mean_degree_pct": 0.269,
+          "linked_beyond8_mean": 3.917,
+          "beyond8_mean": 8.444,
+          "linked_mean_natural": 10.175,
+          "linked_per_k_natural": 0.7147,
+          "linked_mean_synth": 0.562
+        }
+      },
+      "prob_rho80_s101": {
+        "display": "概率采样 T*,ρ.8,Kmax64（更少 token）",
+        "aggregate": {
+          "k_mean": 8.847,
+          "linked_mean": 3.639,
+          "linked_per_k": 0.4113,
+          "matched_mean": 0.472,
+          "matched_per_k": 0.0534,
+          "hub_count_frac": 0.0973,
+          "hub_deg_frac": 0.1365,
+          "mean_count_pct": 0.435,
+          "mean_degree_pct": 0.226,
+          "linked_beyond8_mean": 1.986,
+          "beyond8_mean": 4.056,
+          "linked_mean_natural": 6.3,
+          "linked_per_k_natural": 0.7121,
+          "linked_mean_synth": 0.312
+        }
+      },
+      "prob_sharp_s101": {
+        "display": "概率采样 0.8T*,更锐",
+        "aggregate": {
+          "k_mean": 9.347,
+          "linked_mean": 3.903,
+          "linked_per_k": 0.4176,
+          "matched_mean": 0.639,
+          "matched_per_k": 0.0684,
+          "hub_count_frac": 0.107,
+          "hub_deg_frac": 0.1367,
+          "mean_count_pct": 0.45,
+          "mean_degree_pct": 0.229,
+          "linked_beyond8_mean": 2.194,
+          "beyond8_mean": 4.5,
+          "linked_mean_natural": 6.8,
+          "linked_per_k_natural": 0.7275,
+          "linked_mean_synth": 0.281
+        }
+      },
+      "prob_flat_s101": {
+        "display": "概率采样 1.2T*,更平",
+        "aggregate": {
+          "k_mean": 21.875,
+          "linked_mean": 8.611,
+          "linked_per_k": 0.3936,
+          "matched_mean": 1.361,
+          "matched_per_k": 0.0622,
+          "hub_count_frac": 0.1181,
+          "hub_deg_frac": 0.1651,
+          "mean_count_pct": 0.434,
+          "mean_degree_pct": 0.334,
+          "linked_beyond8_mean": 6.333,
+          "beyond8_mean": 14.792,
+          "linked_mean_natural": 14.55,
+          "linked_per_k_natural": 0.6651,
+          "linked_mean_synth": 1.188
+        }
+      },
+      "prob_gamma32_s101": {
+        "display": "概率采样 a^32,ρ.9,Kmax64",
+        "aggregate": {
+          "k_mean": 23.25,
+          "linked_mean": 8.833,
+          "linked_per_k": 0.3799,
+          "matched_mean": 1.417,
+          "matched_per_k": 0.0609,
+          "hub_count_frac": 0.1255,
+          "hub_deg_frac": 0.1768,
+          "mean_count_pct": 0.441,
+          "mean_degree_pct": 0.349,
+          "linked_beyond8_mean": 6.528,
+          "beyond8_mean": 15.806,
+          "linked_mean_natural": 14.9,
+          "linked_per_k_natural": 0.6409,
+          "linked_mean_synth": 1.25
+        }
+      },
+      "nucleus_rho90": {
+        "display": "确定性 top-p 核 ρ.9（可变K）",
+        "aggregate": {
+          "k_mean": 11.292,
+          "linked_mean": 4.944,
+          "linked_per_k": 0.4378,
+          "matched_mean": 0.819,
+          "matched_per_k": 0.0725,
+          "hub_count_frac": 0.1366,
+          "hub_deg_frac": 0.1636,
+          "mean_count_pct": 0.464,
+          "mean_degree_pct": 0.25,
+          "linked_beyond8_mean": 2.931,
+          "beyond8_mean": 5.542,
+          "linked_mean_natural": 8.375,
+          "linked_per_k_natural": 0.7417,
+          "linked_mean_synth": 0.656
+        }
+      },
+      "topk_32_softw": {
+        "display": "top-32 + 幅度软权重 w=a/mean(a)",
+        "aggregate": {
+          "k_mean": 32.0,
+          "linked_mean": 9.278,
+          "linked_per_k": 0.2899,
+          "matched_mean": 1.708,
+          "matched_per_k": 0.0534,
+          "hub_count_frac": 0.181,
+          "hub_deg_frac": 0.2114,
+          "mean_count_pct": 0.501,
+          "mean_degree_pct": 0.454,
+          "linked_beyond8_mean": 6.931,
+          "beyond8_mean": 24.0,
+          "linked_mean_natural": 13.95,
+          "linked_per_k_natural": 0.4359,
+          "linked_mean_synth": 3.438
+        }
+      },
+      "topk_64_softw": {
+        "display": "top-64 + 幅度软权重",
+        "aggregate": {
+          "k_mean": 64.0,
+          "linked_mean": 18.486,
+          "linked_per_k": 0.2888,
+          "matched_mean": 3.917,
+          "matched_per_k": 0.0612,
+          "hub_count_frac": 0.1955,
+          "hub_deg_frac": 0.1962,
+          "mean_count_pct": 0.501,
+          "mean_degree_pct": 0.492,
+          "linked_beyond8_mean": 16.139,
+          "beyond8_mean": 56.0,
+          "linked_mean_natural": 28.525,
+          "linked_per_k_natural": 0.4457,
+          "linked_mean_synth": 5.938
+        }
+      },
+      "prob_softw_s101": {
+        "display": "概率采样 T*,ρ.9,Kmax64 + 幅度软权重",
+        "aggregate": {
+          "k_mean": 14.944,
+          "linked_mean": 6.278,
+          "linked_per_k": 0.4201,
+          "matched_mean": 0.861,
+          "matched_per_k": 0.0576,
+          "hub_count_frac": 0.1106,
+          "hub_deg_frac": 0.1543,
+          "mean_count_pct": 0.436,
+          "mean_degree_pct": 0.268,
+          "linked_beyond8_mean": 4.292,
+          "beyond8_mean": 9.153,
+          "linked_mean_natural": 10.85,
+          "linked_per_k_natural": 0.726,
+          "linked_mean_synth": 0.562
+        }
+      }
+    }
+  }
+}

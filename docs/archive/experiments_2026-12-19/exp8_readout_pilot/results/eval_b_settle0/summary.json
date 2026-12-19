@@ -1,0 +1,323 @@
+{
+  "arm": "b_settle0",
+  "field_tag": "_settle0",
+  "test_examples": 929,
+  "test_tokens": 39751,
+  "conditions": {
+    "none": {
+      "nll": 3.808297,
+      "ppl": 45.0736,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 26.2
+    },
+    "topk": {
+      "nll": 3.763072,
+      "ppl": 43.0806,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 27.1
+    },
+    "topk_shuffled": {
+      "nll": 3.762527,
+      "ppl": 43.0571,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 26.9
+    },
+    "static": {
+      "nll": 2.875499,
+      "ppl": 17.7343,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 27.1
+    },
+    "head_true": {
+      "nll": 2.861319,
+      "ppl": 17.4846,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 29.0
+    },
+    "head_shuffled": {
+      "nll": 2.861446,
+      "ppl": 17.4868,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 29.8
+    },
+    "random_delta": {
+      "nll": 3.759207,
+      "ppl": 42.9144,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 29.5
+    },
+    "field_shuffled_full": {
+      "nll": 2.861905,
+      "ppl": 17.4948,
+      "tokens": 39751,
+      "examples": 929,
+      "elapsed_s": 29.6
+    }
+  },
+  "paired": {
+    "topk_vs_none": {
+      "diff_a_minus_b": -0.045225377394830305,
+      "ci95": [
+        -0.049702742460272016,
+        -0.04076638014574894
+      ],
+      "boot_std": 0.0022747933825742034,
+      "win_rate_a_lower": 0.7395048439181916,
+      "tie_rate": 0.0
+    },
+    "topk_shuffled_vs_topk": {
+      "diff_a_minus_b": -0.0005442538305437372,
+      "ci95": [
+        -0.003222120757264071,
+        0.0022137792235260617
+      ],
+      "boot_std": 0.0013903893985217496,
+      "win_rate_a_lower": 0.5048439181916039,
+      "tie_rate": 0.0
+    },
+    "static_vs_topk": {
+      "diff_a_minus_b": -0.8875732027939445,
+      "ci95": [
+        -0.907397011858932,
+        -0.869345120452735
+      ],
+      "boot_std": 0.009998927871140248,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "static_vs_none": {
+      "diff_a_minus_b": -0.9327985801887747,
+      "ci95": [
+        -0.953165029629227,
+        -0.9131973916645555
+      ],
+      "boot_std": 0.010485247779152204,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_none": {
+      "diff_a_minus_b": -0.9469781673220562,
+      "ci95": [
+        -0.9675448037316607,
+        -0.9269426574975328
+      ],
+      "boot_std": 0.010610586399520503,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_topk": {
+      "diff_a_minus_b": -0.9017527899272259,
+      "ci95": [
+        -0.9218108106699493,
+        -0.8832279667041832
+      ],
+      "boot_std": 0.010118096059500058,
+      "win_rate_a_lower": 1.0,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_static": {
+      "diff_a_minus_b": -0.014179587133281447,
+      "ci95": [
+        -0.015885610857809422,
+        -0.012558931048174047
+      ],
+      "boot_std": 0.0008644762518496678,
+      "win_rate_a_lower": 0.6953713670613563,
+      "tie_rate": 0.0
+    },
+    "head_true_vs_head_shuffled": {
+      "diff_a_minus_b": -0.0001272660153925393,
+      "ci95": [
+        -0.0005756364538597284,
+        0.00030645506458930474
+      ],
+      "boot_std": 0.00021713569119230538,
+      "win_rate_a_lower": 0.5059203444564048,
+      "tie_rate": 0.0
+    },
+    "head_shuffled_vs_static": {
+      "diff_a_minus_b": -0.014052321117888907,
+      "ci95": [
+        -0.015786135160382738,
+        -0.012410627332225269
+      ],
+      "boot_std": 0.0008649523475953208,
+      "win_rate_a_lower": 0.7039827771797632,
+      "tie_rate": 0.0
+    },
+    "random_delta_vs_topk": {
+      "diff_a_minus_b": -0.003864849148442948,
+      "ci95": [
+        -0.012467339642456984,
+        0.004354368000298986
+      ],
+      "boot_std": 0.004305448284695041,
+      "win_rate_a_lower": 0.48331539289558667,
+      "tie_rate": 0.0
+    },
+    "random_delta_vs_static": {
+      "diff_a_minus_b": 0.8837083536455015,
+      "ci95": [
+        0.8632014971715578,
+        0.9040881068111762
+      ],
+      "boot_std": 0.010326113994203875,
+      "win_rate_a_lower": 0.0,
+      "tie_rate": 0.0
+    },
+    "random_delta_vs_head_true": {
+      "diff_a_minus_b": 0.8978879407787829,
+      "ci95": [
+        0.8773126607526329,
+        0.91846063902845
+      ],
+      "boot_std": 0.010420062763514693,
+      "win_rate_a_lower": 0.0,
+      "tie_rate": 0.0
+    },
+    "field_shuffled_full_vs_head_true": {
+      "diff_a_minus_b": 0.0005858791198062636,
+      "ci95": [
+        5.9010774083022696e-05,
+        0.0010901295209146372
+      ],
+      "boot_std": 0.0002630449211453747,
+      "win_rate_a_lower": 0.4682454251883746,
+      "tie_rate": 0.0
+    },
+    "topk_shuffled_vs_none": {
+      "diff_a_minus_b": -0.04576963122537404,
+      "ci95": [
+        -0.050309427371911596,
+        -0.04123465021220724
+      ],
+      "boot_std": 0.00231478288135463,
+      "win_rate_a_lower": 0.7448869752421959,
+      "tie_rate": 0.0
+    }
+  },
+  "trainable_head_params": 566336,
+  "sensitivity": {
+    "head_true_vs_head_shuffled": {
+      "kl_mean": 0.0013763119222858222,
+      "kl_median": 0.001112698926590383,
+      "top1_changed": 0,
+      "n": 32
+    },
+    "head_true_vs_static": {
+      "kl_mean": 0.0653467393713072,
+      "kl_median": 0.049964187666773796,
+      "top1_changed": 7,
+      "n": 32
+    },
+    "head_true_vs_topk": {
+      "kl_mean": 2.805102374404669,
+      "kl_median": 2.6527276039123535,
+      "top1_changed": 28,
+      "n": 32
+    },
+    "head_true_vs_none": {
+      "kl_mean": 3.401734858751297,
+      "kl_median": 3.361607789993286,
+      "top1_changed": 30,
+      "n": 32
+    },
+    "static_vs_topk": {
+      "kl_mean": 2.573169995099306,
+      "kl_median": 2.5272650718688965,
+      "top1_changed": 29,
+      "n": 32
+    },
+    "static_vs_none": {
+      "kl_mean": 3.1290795654058456,
+      "kl_median": 3.0904288291931152,
+      "top1_changed": 30,
+      "n": 32
+    },
+    "topk_vs_none": {
+      "kl_mean": 0.28840448637492955,
+      "kl_median": 0.2559811472892761,
+      "top1_changed": 13,
+      "n": 32
+    },
+    "head_shuffled_vs_static": {
+      "kl_mean": 0.0666157461819239,
+      "kl_median": 0.04971529357135296,
+      "top1_changed": 7,
+      "n": 32
+    }
+  },
+  "train_gap": {
+    "train_examples": 384,
+    "train": {
+      "none": {
+        "nll": 3.84239,
+        "ppl": 46.6368,
+        "tokens": 16415
+      },
+      "topk": {
+        "nll": 3.790269,
+        "ppl": 44.2683,
+        "tokens": 16415
+      },
+      "static": {
+        "nll": 2.878359,
+        "ppl": 17.7851,
+        "tokens": 16415
+      },
+      "head_true": {
+        "nll": 2.862858,
+        "ppl": 17.5115,
+        "tokens": 16415
+      },
+      "head_shuffled": {
+        "nll": 2.863441,
+        "ppl": 17.5217,
+        "tokens": 16415
+      }
+    },
+    "gap_head_true": -0.00154,
+    "gap_static": -0.00286,
+    "gap_topk": -0.0272
+  },
+  "contract": {
+    "ok": true,
+    "head_loaded": true,
+    "param_count": 566336,
+    "head_meta": {
+      "checkpoint": "D:\\SurgeMind\\experiments\\exp8_readout_pilot\\checkpoints\\exp8_head_b.pt",
+      "trained": true,
+      "head_hidden": 32,
+      "k": 8,
+      "n_tokens": 128,
+      "hidden_size": 2048,
+      "note": "exp8 pilot arm B (settle_ticks=0 drive-end readout, experimental): ReadoutHead hidden=32 (566,336 params); fc3.bias = frozen static delta trained on 4000 SoulChat pairs; field-state residual trained 400 steps (val-selected best at step 400, val NLL 2.8289); training stopped early (~760/1152 steps) for GPU handoff."
+    },
+    "k": 8,
+    "delta_norm": 26.86933135986328,
+    "harness_vs_product_delta_max_abs": 5.960464477539063e-08,
+    "harness_vs_product_top_ids_equal": true,
+    "field_tag": "_settle0",
+    "note": "product Readout loaded checkpoint and produced a plan; harness vs product delta max-abs should be ~bf16/float rounding"
+  },
+  "no_grad": {
+    "grad_states_observed_inside_eval_calls": [
+      false
+    ],
+    "grad_disabled_everywhere": true,
+    "n_observed_calls": 18,
+    "all_qwen_params_requires_grad_false": true
+  },
+  "head_hash": {
+    "before": "c1134cd677a5d8dca72989cd0bf79cbadf1e17134e4bc8b91fea4b86263b3a67",
+    "after": "c1134cd677a5d8dca72989cd0bf79cbadf1e17134e4bc8b91fea4b86263b3a67",
+    "match": true
+  }
+}

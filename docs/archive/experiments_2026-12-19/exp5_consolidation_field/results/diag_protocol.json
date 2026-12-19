@@ -1,0 +1,7995 @@
+{
+  "fresh_single": [
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 300,
+      "cue": "自己",
+      "soft_recall": 0.5782,
+      "partner_p": [
+        0.988,
+        0.736,
+        0.01
+      ],
+      "cue_a_max": 1.403,
+      "partner_a_max": [
+        1.101,
+        0.892,
+        0.467
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 1200,
+      "cue": "尝试",
+      "soft_recall": 0.6388,
+      "partner_p": [
+        0.891,
+        0.987,
+        0.038
+      ],
+      "cue_a_max": 1.422,
+      "partner_a_max": [
+        0.938,
+        1.088,
+        0.708
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 600,
+      "cue": "情绪",
+      "soft_recall": 0.604,
+      "partner_p": [
+        0.958,
+        0.012,
+        0.842
+      ],
+      "cue_a_max": 1.389,
+      "partner_a_max": [
+        0.986,
+        0.595,
+        0.919
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 150,
+      "cue": "感受",
+      "soft_recall": 0.4239,
+      "partner_p": [
+        0.58,
+        0.673,
+        0.018
+      ],
+      "cue_a_max": 1.406,
+      "partner_a_max": [
+        0.863,
+        0.879,
+        0.66
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 75,
+      "cue": "理解",
+      "soft_recall": 0.3235,
+      "partner_p": [
+        0.062,
+        0.185,
+        0.724
+      ],
+      "cue_a_max": 1.405,
+      "partner_a_max": [
+        0.734,
+        0.789,
+        0.889
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 4800,
+      "cue": "谢谢",
+      "soft_recall": 0.5606,
+      "partner_p": [
+        0.935,
+        0.712,
+        0.035
+      ],
+      "cue_a_max": 1.422,
+      "partner_a_max": [
+        0.963,
+        0.887,
+        0.704
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 0,
+      "lag": 2400,
+      "cue": "焦虑",
+      "soft_recall": 0.012,
+      "partner_p": [
+        0.011,
+        0.01,
+        0.015
+      ],
+      "cue_a_max": 1.343,
+      "partner_a_max": [
+        0.57,
+        0.364,
+        0.64
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 75,
+      "cue": "自己",
+      "soft_recall": 0.6198,
+      "partner_p": [
+        0.989,
+        0.852,
+        0.018
+      ],
+      "cue_a_max": 1.423,
+      "partner_a_max": [
+        1.127,
+        0.922,
+        0.658
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 4800,
+      "cue": "尝试",
+      "soft_recall": 0.2867,
+      "partner_p": [
+        0.16,
+        0.689,
+        0.011
+      ],
+      "cue_a_max": 1.385,
+      "partner_a_max": [
+        0.782,
+        0.883,
+        0.579
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 600,
+      "cue": "情绪",
+      "soft_recall": 0.6514,
+      "partner_p": [
+        0.987,
+        0.01,
+        0.957
+      ],
+      "cue_a_max": 1.421,
+      "partner_a_max": [
+        1.081,
+        0.433,
+        0.985
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 2400,
+      "cue": "感受",
+      "soft_recall": 0.1931,
+      "partner_p": [
+        0.057,
+        0.511,
+        0.011
+      ],
+      "cue_a_max": 1.378,
+      "partner_a_max": [
+        0.73,
+        0.852,
+        0.586
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 150,
+      "cue": "理解",
+      "soft_recall": 0.4482,
+      "partner_p": [
+        0.323,
+        0.07,
+        0.951
+      ],
+      "cue_a_max": 1.409,
+      "partner_a_max": [
+        0.82,
+        0.741,
+        0.978
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 1200,
+      "cue": "谢谢",
+      "soft_recall": 0.2995,
+      "partner_p": [
+        0.771,
+        0.116,
+        0.012
+      ],
+      "cue_a_max": 1.397,
+      "partner_a_max": [
+        0.9,
+        0.766,
+        0.599
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 1,
+      "lag": 300,
+      "cue": "焦虑",
+      "soft_recall": 0.041,
+      "partner_p": [
+        0.013,
+        0.098,
+        0.013
+      ],
+      "cue_a_max": 1.348,
+      "partner_a_max": [
+        0.616,
+        0.757,
+        0.612
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 2400,
+      "cue": "自己",
+      "soft_recall": 0.6558,
+      "partner_p": [
+        0.989,
+        0.964,
+        0.014
+      ],
+      "cue_a_max": 1.443,
+      "partner_a_max": [
+        1.121,
+        0.994,
+        0.633
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 150,
+      "cue": "尝试",
+      "soft_recall": 0.8917,
+      "partner_p": [
+        0.985,
+        0.989,
+        0.701
+      ],
+      "cue_a_max": 1.444,
+      "partner_a_max": [
+        1.057,
+        1.152,
+        0.885
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 75,
+      "cue": "情绪",
+      "soft_recall": 0.6584,
+      "partner_p": [
+        0.984,
+        0.012,
+        0.98
+      ],
+      "cue_a_max": 1.405,
+      "partner_a_max": [
+        1.053,
+        0.591,
+        1.032
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 1200,
+      "cue": "感受",
+      "soft_recall": 0.0588,
+      "partner_p": [
+        0.051,
+        0.114,
+        0.011
+      ],
+      "cue_a_max": 1.374,
+      "partner_a_max": [
+        0.725,
+        0.765,
+        0.583
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 600,
+      "cue": "理解",
+      "soft_recall": 0.043,
+      "partner_p": [
+        0.019,
+        0.031,
+        0.079
+      ],
+      "cue_a_max": 1.353,
+      "partner_a_max": [
+        0.662,
+        0.698,
+        0.747
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 4800,
+      "cue": "谢谢",
+      "soft_recall": 0.7262,
+      "partner_p": [
+        0.884,
+        0.932,
+        0.363
+      ],
+      "cue_a_max": 1.427,
+      "partner_a_max": [
+        0.934,
+        0.961,
+        0.827
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 2,
+      "lag": 300,
+      "cue": "焦虑",
+      "soft_recall": 0.0327,
+      "partner_p": [
+        0.027,
+        0.06,
+        0.011
+      ],
+      "cue_a_max": 1.346,
+      "partner_a_max": [
+        0.688,
+        0.733,
+        0.582
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 300,
+      "cue": "自己",
+      "soft_recall": 0.5652,
+      "partner_p": [
+        0.938,
+        0.74,
+        0.018
+      ],
+      "cue_a_max": 1.386,
+      "partner_a_max": [
+        0.965,
+        0.893,
+        0.657
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 4800,
+      "cue": "尝试",
+      "soft_recall": 0.7546,
+      "partner_p": [
+        0.869,
+        0.99,
+        0.406
+      ],
+      "cue_a_max": 1.419,
+      "partner_a_max": [
+        0.928,
+        1.157,
+        0.834
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 150,
+      "cue": "情绪",
+      "soft_recall": 0.6588,
+      "partner_p": [
+        0.985,
+        0.01,
+        0.981
+      ],
+      "cue_a_max": 1.411,
+      "partner_a_max": [
+        1.064,
+        0.516,
+        1.036
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 1200,
+      "cue": "感受",
+      "soft_recall": 0.3386,
+      "partner_p": [
+        0.115,
+        0.889,
+        0.012
+      ],
+      "cue_a_max": 1.379,
+      "partner_a_max": [
+        0.765,
+        0.937,
+        0.595
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 600,
+      "cue": "理解",
+      "soft_recall": 0.1255,
+      "partner_p": [
+        0.035,
+        0.025,
+        0.317
+      ],
+      "cue_a_max": 1.362,
+      "partner_a_max": [
+        0.704,
+        0.683,
+        0.819
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 2400,
+      "cue": "谢谢",
+      "soft_recall": 0.6525,
+      "partner_p": [
+        0.984,
+        0.951,
+        0.023
+      ],
+      "cue_a_max": 1.448,
+      "partner_a_max": [
+        1.053,
+        0.977,
+        0.676
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 3,
+      "lag": 75,
+      "cue": "焦虑",
+      "soft_recall": 0.1016,
+      "partner_p": [
+        0.016,
+        0.276,
+        0.012
+      ],
+      "cue_a_max": 1.368,
+      "partner_a_max": [
+        0.648,
+        0.811,
+        0.603
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 150,
+      "cue": "自己",
+      "soft_recall": 0.5694,
+      "partner_p": [
+        0.99,
+        0.693,
+        0.026
+      ],
+      "cue_a_max": 1.443,
+      "partner_a_max": [
+        1.174,
+        0.883,
+        0.685
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 4800,
+      "cue": "尝试",
+      "soft_recall": 0.7514,
+      "partner_p": [
+        0.968,
+        0.988,
+        0.298
+      ],
+      "cue_a_max": 1.423,
+      "partner_a_max": [
+        1.0,
+        1.097,
+        0.815
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 1200,
+      "cue": "情绪",
+      "soft_recall": 0.6448,
+      "partner_p": [
+        0.968,
+        0.01,
+        0.956
+      ],
+      "cue_a_max": 1.406,
+      "partner_a_max": [
+        1.001,
+        0.513,
+        0.983
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 2400,
+      "cue": "感受",
+      "soft_recall": 0.1815,
+      "partner_p": [
+        0.068,
+        0.466,
+        0.011
+      ],
+      "cue_a_max": 1.369,
+      "partner_a_max": [
+        0.739,
+        0.844,
+        0.564
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 75,
+      "cue": "理解",
+      "soft_recall": 0.525,
+      "partner_p": [
+        0.518,
+        0.089,
+        0.968
+      ],
+      "cue_a_max": 1.406,
+      "partner_a_max": [
+        0.853,
+        0.753,
+        1.002
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 300,
+      "cue": "谢谢",
+      "soft_recall": 0.7435,
+      "partner_p": [
+        0.987,
+        0.961,
+        0.282
+      ],
+      "cue_a_max": 1.456,
+      "partner_a_max": [
+        1.085,
+        0.99,
+        0.812
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 4,
+      "lag": 600,
+      "cue": "焦虑",
+      "soft_recall": 0.0149,
+      "partner_p": [
+        0.011,
+        0.02,
+        0.014
+      ],
+      "cue_a_max": 1.326,
+      "partner_a_max": [
+        0.581,
+        0.666,
+        0.629
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 75,
+      "cue": "自己",
+      "soft_recall": 0.6557,
+      "partner_p": [
+        0.989,
+        0.967,
+        0.011
+      ],
+      "cue_a_max": 1.448,
+      "partner_a_max": [
+        1.114,
+        0.999,
+        0.589
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 2400,
+      "cue": "尝试",
+      "soft_recall": 0.662,
+      "partner_p": [
+        0.953,
+        0.988,
+        0.045
+      ],
+      "cue_a_max": 1.415,
+      "partner_a_max": [
+        0.979,
+        1.105,
+        0.718
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 600,
+      "cue": "情绪",
+      "soft_recall": 0.6565,
+      "partner_p": [
+        0.984,
+        0.011,
+        0.975
+      ],
+      "cue_a_max": 1.435,
+      "partner_a_max": [
+        1.051,
+        0.554,
+        1.017
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 150,
+      "cue": "感受",
+      "soft_recall": 0.5164,
+      "partner_p": [
+        0.559,
+        0.976,
+        0.014
+      ],
+      "cue_a_max": 1.408,
+      "partner_a_max": [
+        0.86,
+        1.019,
+        0.627
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 300,
+      "cue": "理解",
+      "soft_recall": 0.1079,
+      "partner_p": [
+        0.015,
+        0.085,
+        0.223
+      ],
+      "cue_a_max": 1.383,
+      "partner_a_max": [
+        0.64,
+        0.751,
+        0.799
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 4800,
+      "cue": "谢谢",
+      "soft_recall": 0.7405,
+      "partner_p": [
+        0.972,
+        0.916,
+        0.333
+      ],
+      "cue_a_max": 1.428,
+      "partner_a_max": [
+        1.008,
+        0.95,
+        0.822
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 5,
+      "lag": 1200,
+      "cue": "焦虑",
+      "soft_recall": 0.0131,
+      "partner_p": [
+        0.017,
+        0.012,
+        0.011
+      ],
+      "cue_a_max": 1.327,
+      "partner_a_max": [
+        0.653,
+        0.593,
+        0.551
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 300,
+      "cue": "自己",
+      "soft_recall": 0.6225,
+      "partner_p": [
+        0.988,
+        0.869,
+        0.011
+      ],
+      "cue_a_max": 1.411,
+      "partner_a_max": [
+        1.096,
+        0.928,
+        0.569
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 600,
+      "cue": "尝试",
+      "soft_recall": 0.6799,
+      "partner_p": [
+        0.961,
+        0.989,
+        0.09
+      ],
+      "cue_a_max": 1.43,
+      "partner_a_max": [
+        0.99,
+        1.134,
+        0.753
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 2400,
+      "cue": "情绪",
+      "soft_recall": 0.6459,
+      "partner_p": [
+        0.988,
+        0.01,
+        0.94
+      ],
+      "cue_a_max": 1.406,
+      "partner_a_max": [
+        1.095,
+        0.487,
+        0.967
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 1200,
+      "cue": "感受",
+      "soft_recall": 0.0627,
+      "partner_p": [
+        0.026,
+        0.15,
+        0.013
+      ],
+      "cue_a_max": 1.376,
+      "partner_a_max": [
+        0.685,
+        0.778,
+        0.611
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 75,
+      "cue": "理解",
+      "soft_recall": 0.3565,
+      "partner_p": [
+        0.129,
+        0.514,
+        0.426
+      ],
+      "cue_a_max": 1.385,
+      "partner_a_max": [
+        0.771,
+        0.852,
+        0.838
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 150,
+      "cue": "谢谢",
+      "soft_recall": 0.7764,
+      "partner_p": [
+        0.985,
+        0.988,
+        0.356
+      ],
+      "cue_a_max": 1.464,
+      "partner_a_max": [
+        1.062,
+        1.103,
+        0.826
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 6,
+      "lag": 4800,
+      "cue": "焦虑",
+      "soft_recall": 0.0179,
+      "partner_p": [
+        0.015,
+        0.029,
+        0.01
+      ],
+      "cue_a_max": 1.371,
+      "partner_a_max": [
+        0.638,
+        0.693,
+        0.453
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 1200,
+      "cue": "自己",
+      "soft_recall": 0.4497,
+      "partner_p": [
+        0.989,
+        0.349,
+        0.011
+      ],
+      "cue_a_max": 1.45,
+      "partner_a_max": [
+        1.134,
+        0.825,
+        0.557
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 150,
+      "cue": "尝试",
+      "soft_recall": 0.888,
+      "partner_p": [
+        0.983,
+        0.99,
+        0.692
+      ],
+      "cue_a_max": 1.449,
+      "partner_a_max": [
+        1.047,
+        1.16,
+        0.883
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 75,
+      "cue": "情绪",
+      "soft_recall": 0.6602,
+      "partner_p": [
+        0.988,
+        0.011,
+        0.981
+      ],
+      "cue_a_max": 1.432,
+      "partner_a_max": [
+        1.104,
+        0.58,
+        1.038
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 300,
+      "cue": "感受",
+      "soft_recall": 0.3025,
+      "partner_p": [
+        0.048,
+        0.836,
+        0.024
+      ],
+      "cue_a_max": 1.392,
+      "partner_a_max": [
+        0.721,
+        0.917,
+        0.679
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 2400,
+      "cue": "理解",
+      "soft_recall": 0.2961,
+      "partner_p": [
+        0.052,
+        0.025,
+        0.811
+      ],
+      "cue_a_max": 1.401,
+      "partner_a_max": [
+        0.726,
+        0.685,
+        0.91
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 4800,
+      "cue": "谢谢",
+      "soft_recall": 0.2962,
+      "partner_p": [
+        0.81,
+        0.013,
+        0.066
+      ],
+      "cue_a_max": 1.422,
+      "partner_a_max": [
+        0.91,
+        0.619,
+        0.738
+      ]
+    },
+    {
+      "mode": "fresh_single",
+      "seed": 7,
+      "lag": 600,
+      "cue": "焦虑",
+      "soft_recall": 0.0129,
+      "partner_p": [
+        0.01,
+        0.016,
+        0.012
+      ],
+      "cue_a_max": 1.343,
+      "partner_a_max": [
+        0.514,
+        0.649,
+        0.607
+      ]
+    }
+  ],
+  "fresh_all": [
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6191,
+          "partner_p": [
+            0.989,
+            0.821,
+            0.048
+          ],
+          "cue_a_max": 1.453,
+          "partner_a_max": [
+            1.121,
+            0.913,
+            0.721
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9437,
+          "partner_p": [
+            0.86,
+            0.989,
+            0.982
+          ],
+          "cue_a_max": 1.446,
+          "partner_a_max": [
+            0.925,
+            1.128,
+            1.043
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9589,
+          "partner_p": [
+            0.99,
+            0.897,
+            0.99
+          ],
+          "cue_a_max": 1.477,
+          "partner_a_max": [
+            1.208,
+            0.94,
+            1.179
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9589,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.897
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.153,
+            1.523,
+            0.94
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9459,
+          "partner_p": [
+            0.99,
+            0.858,
+            0.99
+          ],
+          "cue_a_max": 1.523,
+          "partner_a_max": [
+            1.153,
+            0.925,
+            1.509
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9866,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.982
+          ],
+          "cue_a_max": 1.476,
+          "partner_a_max": [
+            1.153,
+            1.103,
+            1.043
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3185,
+          "partner_p": [
+            0.897,
+            0.012,
+            0.046
+          ],
+          "cue_a_max": 1.415,
+          "partner_a_max": [
+            0.94,
+            0.608,
+            0.719
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6788,
+          "partner_p": [
+            0.985,
+            0.908,
+            0.143
+          ],
+          "cue_a_max": 1.418,
+          "partner_a_max": [
+            1.062,
+            0.946,
+            0.776
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9694,
+          "partner_p": [
+            0.934,
+            0.989,
+            0.985
+          ],
+          "cue_a_max": 1.425,
+          "partner_a_max": [
+            0.962,
+            1.138,
+            1.06
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9862,
+          "partner_p": [
+            0.99,
+            0.979,
+            0.99
+          ],
+          "cue_a_max": 1.48,
+          "partner_a_max": [
+            1.191,
+            1.029,
+            1.167
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9863,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.979
+          ],
+          "cue_a_max": 1.523,
+          "partner_a_max": [
+            1.236,
+            1.504,
+            1.029
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8737,
+          "partner_p": [
+            0.99,
+            0.641,
+            0.99
+          ],
+          "cue_a_max": 1.504,
+          "partner_a_max": [
+            1.236,
+            0.874,
+            1.523
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9876,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.985
+          ],
+          "cue_a_max": 1.503,
+          "partner_a_max": [
+            1.236,
+            1.095,
+            1.06
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4246,
+          "partner_p": [
+            0.979,
+            0.012,
+            0.283
+          ],
+          "cue_a_max": 1.444,
+          "partner_a_max": [
+            1.029,
+            0.601,
+            0.812
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6256,
+          "partner_p": [
+            0.989,
+            0.876,
+            0.012
+          ],
+          "cue_a_max": 1.422,
+          "partner_a_max": [
+            1.118,
+            0.931,
+            0.592
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8912,
+          "partner_p": [
+            0.74,
+            0.988,
+            0.946
+          ],
+          "cue_a_max": 1.422,
+          "partner_a_max": [
+            0.893,
+            1.099,
+            0.972
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8405,
+          "partner_p": [
+            0.99,
+            0.542,
+            0.99
+          ],
+          "cue_a_max": 1.471,
+          "partner_a_max": [
+            1.221,
+            0.857,
+            1.162
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8395,
+          "partner_p": [
+            0.987,
+            0.99,
+            0.542
+          ],
+          "cue_a_max": 1.507,
+          "partner_a_max": [
+            1.076,
+            1.5,
+            0.857
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8994,
+          "partner_p": [
+            0.987,
+            0.722,
+            0.99
+          ],
+          "cue_a_max": 1.5,
+          "partner_a_max": [
+            1.076,
+            0.889,
+            1.507
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9724,
+          "partner_p": [
+            0.987,
+            0.985,
+            0.946
+          ],
+          "cue_a_max": 1.46,
+          "partner_a_max": [
+            1.076,
+            1.061,
+            0.972
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2135,
+          "partner_p": [
+            0.542,
+            0.01,
+            0.088
+          ],
+          "cue_a_max": 1.415,
+          "partner_a_max": [
+            0.857,
+            0.518,
+            0.752
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6181,
+          "partner_p": [
+            0.984,
+            0.843,
+            0.028
+          ],
+          "cue_a_max": 1.436,
+          "partner_a_max": [
+            1.053,
+            0.919,
+            0.69
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9528,
+          "partner_p": [
+            0.92,
+            0.988,
+            0.95
+          ],
+          "cue_a_max": 1.409,
+          "partner_a_max": [
+            0.953,
+            1.1,
+            0.976
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.986,
+          "partner_p": [
+            0.99,
+            0.98,
+            0.988
+          ],
+          "cue_a_max": 1.467,
+          "partner_a_max": [
+            1.167,
+            1.035,
+            1.099
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9868,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.98
+          ],
+          "cue_a_max": 1.502,
+          "partner_a_max": [
+            1.223,
+            1.519,
+            1.035
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9651,
+          "partner_p": [
+            0.99,
+            0.915,
+            0.99
+          ],
+          "cue_a_max": 1.519,
+          "partner_a_max": [
+            1.223,
+            0.95,
+            1.502
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9752,
+          "partner_p": [
+            0.99,
+            0.986,
+            0.95
+          ],
+          "cue_a_max": 1.512,
+          "partner_a_max": [
+            1.223,
+            1.067,
+            0.976
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3402,
+          "partner_p": [
+            0.98,
+            0.011,
+            0.029
+          ],
+          "cue_a_max": 1.442,
+          "partner_a_max": [
+            1.035,
+            0.587,
+            0.693
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5012,
+          "partner_p": [
+            0.989,
+            0.476,
+            0.038
+          ],
+          "cue_a_max": 1.47,
+          "partner_a_max": [
+            1.143,
+            0.846,
+            0.709
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9092,
+          "partner_p": [
+            0.96,
+            0.988,
+            0.78
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            0.988,
+            1.101,
+            0.902
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.857,
+          "partner_p": [
+            0.99,
+            0.592,
+            0.989
+          ],
+          "cue_a_max": 1.461,
+          "partner_a_max": [
+            1.173,
+            0.865,
+            1.149
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8571,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.592
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.171,
+            1.488,
+            0.865
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8051,
+          "partner_p": [
+            0.99,
+            0.436,
+            0.99
+          ],
+          "cue_a_max": 1.488,
+          "partner_a_max": [
+            1.171,
+            0.839,
+            1.509
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9167,
+          "partner_p": [
+            0.99,
+            0.981,
+            0.78
+          ],
+          "cue_a_max": 1.486,
+          "partner_a_max": [
+            1.171,
+            1.037,
+            0.902
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2074,
+          "partner_p": [
+            0.592,
+            0.012,
+            0.018
+          ],
+          "cue_a_max": 1.391,
+          "partner_a_max": [
+            0.865,
+            0.601,
+            0.66
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.4377,
+          "partner_p": [
+            0.989,
+            0.309,
+            0.015
+          ],
+          "cue_a_max": 1.451,
+          "partner_a_max": [
+            1.128,
+            0.817,
+            0.641
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8758,
+          "partner_p": [
+            0.872,
+            0.985,
+            0.77
+          ],
+          "cue_a_max": 1.457,
+          "partner_a_max": [
+            0.93,
+            1.063,
+            0.9
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8803,
+          "partner_p": [
+            0.99,
+            0.663,
+            0.988
+          ],
+          "cue_a_max": 1.479,
+          "partner_a_max": [
+            1.193,
+            0.878,
+            1.099
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8808,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.663
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.152,
+            1.498,
+            0.878
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7924,
+          "partner_p": [
+            0.989,
+            0.398,
+            0.99
+          ],
+          "cue_a_max": 1.498,
+          "partner_a_max": [
+            1.152,
+            0.833,
+            1.51
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9,
+          "partner_p": [
+            0.989,
+            0.941,
+            0.77
+          ],
+          "cue_a_max": 1.469,
+          "partner_a_max": [
+            1.152,
+            0.968,
+            0.9
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2866,
+          "partner_p": [
+            0.663,
+            0.01,
+            0.186
+          ],
+          "cue_a_max": 1.405,
+          "partner_a_max": [
+            0.878,
+            0.535,
+            0.789
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 0,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5916,
+          "partner_p": [
+            0.988,
+            0.764,
+            0.023
+          ],
+          "cue_a_max": 1.432,
+          "partner_a_max": [
+            1.094,
+            0.898,
+            0.678
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9387,
+          "partner_p": [
+            0.955,
+            0.989,
+            0.872
+          ],
+          "cue_a_max": 1.42,
+          "partner_a_max": [
+            0.982,
+            1.14,
+            0.929
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8545,
+          "partner_p": [
+            0.99,
+            0.586,
+            0.987
+          ],
+          "cue_a_max": 1.465,
+          "partner_a_max": [
+            1.2,
+            0.864,
+            1.083
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8552,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.586
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.133,
+            1.486,
+            0.864
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9137,
+          "partner_p": [
+            0.989,
+            0.762,
+            0.99
+          ],
+          "cue_a_max": 1.486,
+          "partner_a_max": [
+            1.133,
+            0.898,
+            1.489
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9426,
+          "partner_p": [
+            0.989,
+            0.967,
+            0.872
+          ],
+          "cue_a_max": 1.464,
+          "partner_a_max": [
+            1.133,
+            0.999,
+            0.929
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2148,
+          "partner_p": [
+            0.586,
+            0.01,
+            0.048
+          ],
+          "cue_a_max": 1.378,
+          "partner_a_max": [
+            0.864,
+            0.431,
+            0.721
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6679,
+          "partner_p": [
+            0.989,
+            0.92,
+            0.094
+          ],
+          "cue_a_max": 1.437,
+          "partner_a_max": [
+            1.136,
+            0.953,
+            0.755
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9699,
+          "partner_p": [
+            0.988,
+            0.99,
+            0.932
+          ],
+          "cue_a_max": 1.459,
+          "partner_a_max": [
+            1.104,
+            1.161,
+            0.96
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9832,
+          "partner_p": [
+            0.99,
+            0.97,
+            0.989
+          ],
+          "cue_a_max": 1.459,
+          "partner_a_max": [
+            1.19,
+            1.006,
+            1.139
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9833,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.97
+          ],
+          "cue_a_max": 1.495,
+          "partner_a_max": [
+            1.143,
+            1.495,
+            1.006
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8003,
+          "partner_p": [
+            0.989,
+            0.422,
+            0.99
+          ],
+          "cue_a_max": 1.495,
+          "partner_a_max": [
+            1.143,
+            0.837,
+            1.495
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9685,
+          "partner_p": [
+            0.989,
+            0.984,
+            0.932
+          ],
+          "cue_a_max": 1.48,
+          "partner_a_max": [
+            1.143,
+            1.057,
+            0.96
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.6422,
+          "partner_p": [
+            0.97,
+            0.887,
+            0.069
+          ],
+          "cue_a_max": 1.422,
+          "partner_a_max": [
+            1.006,
+            0.936,
+            0.74
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7657,
+          "partner_p": [
+            0.99,
+            0.951,
+            0.356
+          ],
+          "cue_a_max": 1.465,
+          "partner_a_max": [
+            1.191,
+            0.977,
+            0.826
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9832,
+          "partner_p": [
+            0.973,
+            0.99,
+            0.987
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            1.012,
+            1.163,
+            1.077
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9561,
+          "partner_p": [
+            0.99,
+            0.889,
+            0.99
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.203,
+            0.936,
+            1.201
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9562,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.889
+          ],
+          "cue_a_max": 1.527,
+          "partner_a_max": [
+            1.191,
+            1.518,
+            0.936
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8466,
+          "partner_p": [
+            0.99,
+            0.56,
+            0.99
+          ],
+          "cue_a_max": 1.518,
+          "partner_a_max": [
+            1.191,
+            0.86,
+            1.527
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9886,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.987
+          ],
+          "cue_a_max": 1.475,
+          "partner_a_max": [
+            1.191,
+            1.146,
+            1.077
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3587,
+          "partner_p": [
+            0.889,
+            0.115,
+            0.073
+          ],
+          "cue_a_max": 1.413,
+          "partner_a_max": [
+            0.936,
+            0.765,
+            0.743
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.647,
+          "partner_p": [
+            0.985,
+            0.912,
+            0.043
+          ],
+          "cue_a_max": 1.433,
+          "partner_a_max": [
+            1.063,
+            0.948,
+            0.716
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8933,
+          "partner_p": [
+            0.832,
+            0.985,
+            0.863
+          ],
+          "cue_a_max": 1.439,
+          "partner_a_max": [
+            0.916,
+            1.06,
+            0.926
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9118,
+          "partner_p": [
+            0.99,
+            0.756,
+            0.989
+          ],
+          "cue_a_max": 1.469,
+          "partner_a_max": [
+            1.16,
+            0.896,
+            1.145
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9121,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.756
+          ],
+          "cue_a_max": 1.521,
+          "partner_a_max": [
+            1.19,
+            1.515,
+            0.896
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7755,
+          "partner_p": [
+            0.99,
+            0.347,
+            0.99
+          ],
+          "cue_a_max": 1.515,
+          "partner_a_max": [
+            1.19,
+            0.824,
+            1.521
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9052,
+          "partner_p": [
+            0.99,
+            0.862,
+            0.863
+          ],
+          "cue_a_max": 1.466,
+          "partner_a_max": [
+            1.19,
+            0.926,
+            0.926
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4319,
+          "partner_p": [
+            0.756,
+            0.467,
+            0.072
+          ],
+          "cue_a_max": 1.404,
+          "partner_a_max": [
+            0.896,
+            0.845,
+            0.742
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6328,
+          "partner_p": [
+            0.989,
+            0.848,
+            0.061
+          ],
+          "cue_a_max": 1.423,
+          "partner_a_max": [
+            1.138,
+            0.921,
+            0.734
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9399,
+          "partner_p": [
+            0.852,
+            0.989,
+            0.979
+          ],
+          "cue_a_max": 1.422,
+          "partner_a_max": [
+            0.922,
+            1.129,
+            1.029
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.876,
+          "partner_p": [
+            0.99,
+            0.649,
+            0.989
+          ],
+          "cue_a_max": 1.475,
+          "partner_a_max": [
+            1.19,
+            0.875,
+            1.121
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8763,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.649
+          ],
+          "cue_a_max": 1.502,
+          "partner_a_max": [
+            1.176,
+            1.501,
+            0.875
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7153,
+          "partner_p": [
+            0.99,
+            0.166,
+            0.99
+          ],
+          "cue_a_max": 1.501,
+          "partner_a_max": [
+            1.176,
+            0.783,
+            1.502
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.986,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.979
+          ],
+          "cue_a_max": 1.476,
+          "partner_a_max": [
+            1.176,
+            1.144,
+            1.029
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2392,
+          "partner_p": [
+            0.649,
+            0.019,
+            0.049
+          ],
+          "cue_a_max": 1.394,
+          "partner_a_max": [
+            0.875,
+            0.664,
+            0.723
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6698,
+          "partner_p": [
+            0.99,
+            0.982,
+            0.038
+          ],
+          "cue_a_max": 1.463,
+          "partner_a_max": [
+            1.157,
+            1.041,
+            0.709
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.6369,
+          "partner_p": [
+            0.572,
+            0.989,
+            0.349
+          ],
+          "cue_a_max": 1.428,
+          "partner_a_max": [
+            0.862,
+            1.127,
+            0.825
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.937,
+          "partner_p": [
+            0.988,
+            0.833,
+            0.99
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.106,
+            0.916,
+            1.192
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9372,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.833
+          ],
+          "cue_a_max": 1.48,
+          "partner_a_max": [
+            1.116,
+            1.509,
+            0.916
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9574,
+          "partner_p": [
+            0.989,
+            0.893,
+            0.99
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.116,
+            0.939,
+            1.48
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.665,
+          "partner_p": [
+            0.989,
+            0.657,
+            0.349
+          ],
+          "cue_a_max": 1.451,
+          "partner_a_max": [
+            1.116,
+            0.877,
+            0.825
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.41,
+          "partner_p": [
+            0.833,
+            0.253,
+            0.144
+          ],
+          "cue_a_max": 1.406,
+          "partner_a_max": [
+            0.916,
+            0.806,
+            0.776
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6624,
+          "partner_p": [
+            0.988,
+            0.979,
+            0.02
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.105,
+            1.028,
+            0.668
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.7365,
+          "partner_p": [
+            0.304,
+            0.983,
+            0.922
+          ],
+          "cue_a_max": 1.412,
+          "partner_a_max": [
+            0.816,
+            1.05,
+            0.954
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9735,
+          "partner_p": [
+            0.99,
+            0.941,
+            0.99
+          ],
+          "cue_a_max": 1.498,
+          "partner_a_max": [
+            1.228,
+            0.968,
+            1.2
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9736,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.941
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.198,
+            1.509,
+            0.968
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8741,
+          "partner_p": [
+            0.99,
+            0.643,
+            0.99
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.198,
+            0.874,
+            1.51
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9666,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.922
+          ],
+          "cue_a_max": 1.491,
+          "partner_a_max": [
+            1.198,
+            1.09,
+            0.954
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3661,
+          "partner_p": [
+            0.941,
+            0.09,
+            0.068
+          ],
+          "cue_a_max": 1.399,
+          "partner_a_max": [
+            0.968,
+            0.753,
+            0.739
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 1,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5489,
+          "partner_p": [
+            0.987,
+            0.628,
+            0.032
+          ],
+          "cue_a_max": 1.435,
+          "partner_a_max": [
+            1.088,
+            0.871,
+            0.699
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.4999,
+          "partner_p": [
+            0.575,
+            0.81,
+            0.115
+          ],
+          "cue_a_max": 1.41,
+          "partner_a_max": [
+            0.862,
+            0.91,
+            0.765
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9514,
+          "partner_p": [
+            0.99,
+            0.876,
+            0.988
+          ],
+          "cue_a_max": 1.477,
+          "partner_a_max": [
+            1.157,
+            0.931,
+            1.106
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.952,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.876
+          ],
+          "cue_a_max": 1.491,
+          "partner_a_max": [
+            1.155,
+            1.51,
+            0.931
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7624,
+          "partner_p": [
+            0.99,
+            0.308,
+            0.99
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.155,
+            0.817,
+            1.491
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.6841,
+          "partner_p": [
+            0.99,
+            0.948,
+            0.115
+          ],
+          "cue_a_max": 1.483,
+          "partner_a_max": [
+            1.155,
+            0.974,
+            0.765
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3454,
+          "partner_p": [
+            0.876,
+            0.014,
+            0.145
+          ],
+          "cue_a_max": 1.412,
+          "partner_a_max": [
+            0.931,
+            0.633,
+            0.777
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6879,
+          "partner_p": [
+            0.99,
+            0.973,
+            0.101
+          ],
+          "cue_a_max": 1.461,
+          "partner_a_max": [
+            1.204,
+            1.011,
+            0.759
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9816,
+          "partner_p": [
+            0.982,
+            0.989,
+            0.974
+          ],
+          "cue_a_max": 1.468,
+          "partner_a_max": [
+            1.041,
+            1.119,
+            1.014
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9859,
+          "partner_p": [
+            0.99,
+            0.978,
+            0.989
+          ],
+          "cue_a_max": 1.461,
+          "partner_a_max": [
+            1.172,
+            1.027,
+            1.152
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9861,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.978
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.218,
+            1.491,
+            1.027
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8161,
+          "partner_p": [
+            0.99,
+            0.468,
+            0.99
+          ],
+          "cue_a_max": 1.491,
+          "partner_a_max": [
+            1.218,
+            0.845,
+            1.51
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9844,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.974
+          ],
+          "cue_a_max": 1.495,
+          "partner_a_max": [
+            1.218,
+            1.136,
+            1.014
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.448,
+          "partner_p": [
+            0.978,
+            0.219,
+            0.147
+          ],
+          "cue_a_max": 1.406,
+          "partner_a_max": [
+            1.027,
+            0.798,
+            0.777
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5648,
+          "partner_p": [
+            0.989,
+            0.684,
+            0.021
+          ],
+          "cue_a_max": 1.436,
+          "partner_a_max": [
+            1.116,
+            0.882,
+            0.672
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9878,
+          "partner_p": [
+            0.988,
+            0.99,
+            0.986
+          ],
+          "cue_a_max": 1.462,
+          "partner_a_max": [
+            1.098,
+            1.167,
+            1.067
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9658,
+          "partner_p": [
+            0.99,
+            0.918,
+            0.99
+          ],
+          "cue_a_max": 1.494,
+          "partner_a_max": [
+            1.211,
+            0.951,
+            1.189
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9658,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.918
+          ],
+          "cue_a_max": 1.505,
+          "partner_a_max": [
+            1.181,
+            1.519,
+            0.951
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9726,
+          "partner_p": [
+            0.99,
+            0.938,
+            0.99
+          ],
+          "cue_a_max": 1.519,
+          "partner_a_max": [
+            1.181,
+            0.965,
+            1.505
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.987,
+          "partner_p": [
+            0.99,
+            0.985,
+            0.986
+          ],
+          "cue_a_max": 1.482,
+          "partner_a_max": [
+            1.181,
+            1.064,
+            1.067
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4291,
+          "partner_p": [
+            0.918,
+            0.247,
+            0.123
+          ],
+          "cue_a_max": 1.416,
+          "partner_a_max": [
+            0.951,
+            0.804,
+            0.768
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6693,
+          "partner_p": [
+            0.986,
+            0.731,
+            0.29
+          ],
+          "cue_a_max": 1.442,
+          "partner_a_max": [
+            1.071,
+            0.891,
+            0.813
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9617,
+          "partner_p": [
+            0.962,
+            0.989,
+            0.934
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            0.991,
+            1.135,
+            0.962
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9833,
+          "partner_p": [
+            0.99,
+            0.97,
+            0.99
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.225,
+            1.006,
+            1.161
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9834,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.97
+          ],
+          "cue_a_max": 1.517,
+          "partner_a_max": [
+            1.173,
+            1.514,
+            1.006
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8623,
+          "partner_p": [
+            0.99,
+            0.607,
+            0.99
+          ],
+          "cue_a_max": 1.514,
+          "partner_a_max": [
+            1.173,
+            0.868,
+            1.517
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9708,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.934
+          ],
+          "cue_a_max": 1.482,
+          "partner_a_max": [
+            1.173,
+            1.106,
+            0.962
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4813,
+          "partner_p": [
+            0.97,
+            0.415,
+            0.058
+          ],
+          "cue_a_max": 1.412,
+          "partner_a_max": [
+            1.006,
+            0.836,
+            0.732
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.637,
+          "partner_p": [
+            0.978,
+            0.921,
+            0.013
+          ],
+          "cue_a_max": 1.433,
+          "partner_a_max": [
+            1.024,
+            0.953,
+            0.615
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9319,
+          "partner_p": [
+            0.861,
+            0.99,
+            0.945
+          ],
+          "cue_a_max": 1.433,
+          "partner_a_max": [
+            0.925,
+            1.154,
+            0.972
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8338,
+          "partner_p": [
+            0.99,
+            0.528,
+            0.984
+          ],
+          "cue_a_max": 1.446,
+          "partner_a_max": [
+            1.188,
+            0.855,
+            1.051
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8359,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.528
+          ],
+          "cue_a_max": 1.496,
+          "partner_a_max": [
+            1.163,
+            1.492,
+            0.855
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7873,
+          "partner_p": [
+            0.99,
+            0.382,
+            0.99
+          ],
+          "cue_a_max": 1.492,
+          "partner_a_max": [
+            1.163,
+            0.83,
+            1.496
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9746,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.945
+          ],
+          "cue_a_max": 1.457,
+          "partner_a_max": [
+            1.163,
+            1.112,
+            0.972
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2425,
+          "partner_p": [
+            0.528,
+            0.097,
+            0.103
+          ],
+          "cue_a_max": 1.389,
+          "partner_a_max": [
+            0.855,
+            0.757,
+            0.76
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6398,
+          "partner_p": [
+            0.989,
+            0.902,
+            0.029
+          ],
+          "cue_a_max": 1.436,
+          "partner_a_max": [
+            1.115,
+            0.942,
+            0.693
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9615,
+          "partner_p": [
+            0.917,
+            0.99,
+            0.978
+          ],
+          "cue_a_max": 1.438,
+          "partner_a_max": [
+            0.951,
+            1.154,
+            1.025
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9769,
+          "partner_p": [
+            0.99,
+            0.952,
+            0.989
+          ],
+          "cue_a_max": 1.483,
+          "partner_a_max": [
+            1.229,
+            0.978,
+            1.142
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9771,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.952
+          ],
+          "cue_a_max": 1.501,
+          "partner_a_max": [
+            1.165,
+            1.483,
+            0.978
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7132,
+          "partner_p": [
+            0.99,
+            0.16,
+            0.99
+          ],
+          "cue_a_max": 1.483,
+          "partner_a_max": [
+            1.165,
+            0.782,
+            1.501
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.985,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.978
+          ],
+          "cue_a_max": 1.473,
+          "partner_a_max": [
+            1.165,
+            1.09,
+            1.025
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4467,
+          "partner_p": [
+            0.952,
+            0.262,
+            0.126
+          ],
+          "cue_a_max": 1.418,
+          "partner_a_max": [
+            0.978,
+            0.808,
+            0.77
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6945,
+          "partner_p": [
+            0.989,
+            0.978,
+            0.117
+          ],
+          "cue_a_max": 1.46,
+          "partner_a_max": [
+            1.134,
+            1.025,
+            0.766
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9808,
+          "partner_p": [
+            0.978,
+            0.99,
+            0.975
+          ],
+          "cue_a_max": 1.45,
+          "partner_a_max": [
+            1.026,
+            1.168,
+            1.015
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9629,
+          "partner_p": [
+            0.99,
+            0.909,
+            0.99
+          ],
+          "cue_a_max": 1.455,
+          "partner_a_max": [
+            1.187,
+            0.946,
+            1.179
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9625,
+          "partner_p": [
+            0.988,
+            0.99,
+            0.909
+          ],
+          "cue_a_max": 1.487,
+          "partner_a_max": [
+            1.103,
+            1.494,
+            0.946
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9374,
+          "partner_p": [
+            0.988,
+            0.834,
+            0.99
+          ],
+          "cue_a_max": 1.494,
+          "partner_a_max": [
+            1.103,
+            0.917,
+            1.487
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9839,
+          "partner_p": [
+            0.988,
+            0.989,
+            0.975
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.103,
+            1.117,
+            1.015
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.662,
+          "partner_p": [
+            0.909,
+            0.163,
+            0.914
+          ],
+          "cue_a_max": 1.422,
+          "partner_a_max": [
+            0.946,
+            0.783,
+            0.949
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 2,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6094,
+          "partner_p": [
+            0.903,
+            0.894,
+            0.031
+          ],
+          "cue_a_max": 1.403,
+          "partner_a_max": [
+            0.943,
+            0.939,
+            0.697
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.974,
+          "partner_p": [
+            0.952,
+            0.99,
+            0.98
+          ],
+          "cue_a_max": 1.429,
+          "partner_a_max": [
+            0.978,
+            1.175,
+            1.034
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9602,
+          "partner_p": [
+            0.99,
+            0.901,
+            0.99
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            1.212,
+            0.942,
+            1.156
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9599,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.901
+          ],
+          "cue_a_max": 1.496,
+          "partner_a_max": [
+            1.114,
+            1.492,
+            0.942
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.927,
+          "partner_p": [
+            0.989,
+            0.802,
+            0.99
+          ],
+          "cue_a_max": 1.492,
+          "partner_a_max": [
+            1.114,
+            0.908,
+            1.496
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9848,
+          "partner_p": [
+            0.989,
+            0.985,
+            0.98
+          ],
+          "cue_a_max": 1.467,
+          "partner_a_max": [
+            1.114,
+            1.065,
+            1.034
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.637,
+          "partner_p": [
+            0.901,
+            0.36,
+            0.65
+          ],
+          "cue_a_max": 1.408,
+          "partner_a_max": [
+            0.942,
+            0.826,
+            0.875
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5879,
+          "partner_p": [
+            0.989,
+            0.727,
+            0.048
+          ],
+          "cue_a_max": 1.439,
+          "partner_a_max": [
+            1.113,
+            0.89,
+            0.722
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9805,
+          "partner_p": [
+            0.972,
+            0.989,
+            0.98
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            1.01,
+            1.131,
+            1.033
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9596,
+          "partner_p": [
+            0.99,
+            0.9,
+            0.989
+          ],
+          "cue_a_max": 1.485,
+          "partner_a_max": [
+            1.218,
+            0.941,
+            1.135
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9598,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.9
+          ],
+          "cue_a_max": 1.521,
+          "partner_a_max": [
+            1.214,
+            1.511,
+            0.941
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9708,
+          "partner_p": [
+            0.99,
+            0.933,
+            0.99
+          ],
+          "cue_a_max": 1.511,
+          "partner_a_max": [
+            1.214,
+            0.961,
+            1.521
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9865,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.98
+          ],
+          "cue_a_max": 1.49,
+          "partner_a_max": [
+            1.214,
+            1.16,
+            1.033
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5866,
+          "partner_p": [
+            0.9,
+            0.772,
+            0.088
+          ],
+          "cue_a_max": 1.42,
+          "partner_a_max": [
+            0.941,
+            0.9,
+            0.752
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6669,
+          "partner_p": [
+            0.987,
+            0.926,
+            0.087
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.081,
+            0.957,
+            0.752
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9526,
+          "partner_p": [
+            0.964,
+            0.99,
+            0.904
+          ],
+          "cue_a_max": 1.454,
+          "partner_a_max": [
+            0.994,
+            1.165,
+            0.944
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9642,
+          "partner_p": [
+            0.99,
+            0.913,
+            0.99
+          ],
+          "cue_a_max": 1.466,
+          "partner_a_max": [
+            1.175,
+            0.949,
+            1.155
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9641,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.913
+          ],
+          "cue_a_max": 1.498,
+          "partner_a_max": [
+            1.124,
+            1.51,
+            0.949
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9791,
+          "partner_p": [
+            0.989,
+            0.958,
+            0.99
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.124,
+            0.986,
+            1.498
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9572,
+          "partner_p": [
+            0.989,
+            0.978,
+            0.904
+          ],
+          "cue_a_max": 1.465,
+          "partner_a_max": [
+            1.124,
+            1.026,
+            0.944
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3685,
+          "partner_p": [
+            0.913,
+            0.084,
+            0.108
+          ],
+          "cue_a_max": 1.411,
+          "partner_a_max": [
+            0.949,
+            0.75,
+            0.762
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6608,
+          "partner_p": [
+            0.959,
+            0.882,
+            0.142
+          ],
+          "cue_a_max": 1.406,
+          "partner_a_max": [
+            0.987,
+            0.933,
+            0.776
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9485,
+          "partner_p": [
+            0.882,
+            0.99,
+            0.974
+          ],
+          "cue_a_max": 1.442,
+          "partner_a_max": [
+            0.933,
+            1.183,
+            1.014
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9228,
+          "partner_p": [
+            0.99,
+            0.789,
+            0.99
+          ],
+          "cue_a_max": 1.478,
+          "partner_a_max": [
+            1.217,
+            0.904,
+            1.169
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9229,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.789
+          ],
+          "cue_a_max": 1.493,
+          "partner_a_max": [
+            1.201,
+            1.507,
+            0.904
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.94,
+          "partner_p": [
+            0.99,
+            0.84,
+            0.99
+          ],
+          "cue_a_max": 1.507,
+          "partner_a_max": [
+            1.201,
+            0.918,
+            1.493
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9844,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.974
+          ],
+          "cue_a_max": 1.501,
+          "partner_a_max": [
+            1.201,
+            1.164,
+            1.014
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2834,
+          "partner_p": [
+            0.789,
+            0.035,
+            0.026
+          ],
+          "cue_a_max": 1.414,
+          "partner_a_max": [
+            0.904,
+            0.704,
+            0.687
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5639,
+          "partner_p": [
+            0.987,
+            0.688,
+            0.017
+          ],
+          "cue_a_max": 1.435,
+          "partner_a_max": [
+            1.078,
+            0.882,
+            0.652
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9565,
+          "partner_p": [
+            0.942,
+            0.989,
+            0.939
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            0.968,
+            1.136,
+            0.966
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.7744,
+          "partner_p": [
+            0.99,
+            0.344,
+            0.99
+          ],
+          "cue_a_max": 1.46,
+          "partner_a_max": [
+            1.154,
+            0.824,
+            1.177
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.7745,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.344
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.162,
+            1.498,
+            0.824
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7592,
+          "partner_p": [
+            0.99,
+            0.298,
+            0.99
+          ],
+          "cue_a_max": 1.498,
+          "partner_a_max": [
+            1.162,
+            0.815,
+            1.509
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9718,
+          "partner_p": [
+            0.99,
+            0.987,
+            0.939
+          ],
+          "cue_a_max": 1.485,
+          "partner_a_max": [
+            1.162,
+            1.085,
+            0.966
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2064,
+          "partner_p": [
+            0.344,
+            0.257,
+            0.018
+          ],
+          "cue_a_max": 1.395,
+          "partner_a_max": [
+            0.824,
+            0.807,
+            0.659
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5282,
+          "partner_p": [
+            0.989,
+            0.555,
+            0.041
+          ],
+          "cue_a_max": 1.433,
+          "partner_a_max": [
+            1.14,
+            0.859,
+            0.713
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8257,
+          "partner_p": [
+            0.746,
+            0.99,
+            0.741
+          ],
+          "cue_a_max": 1.458,
+          "partner_a_max": [
+            0.894,
+            1.163,
+            0.893
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9783,
+          "partner_p": [
+            0.99,
+            0.956,
+            0.989
+          ],
+          "cue_a_max": 1.477,
+          "partner_a_max": [
+            1.196,
+            0.983,
+            1.128
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9785,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.956
+          ],
+          "cue_a_max": 1.496,
+          "partner_a_max": [
+            1.174,
+            1.515,
+            0.983
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7728,
+          "partner_p": [
+            0.99,
+            0.339,
+            0.99
+          ],
+          "cue_a_max": 1.515,
+          "partner_a_max": [
+            1.174,
+            0.823,
+            1.496
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9062,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.741
+          ],
+          "cue_a_max": 1.495,
+          "partner_a_max": [
+            1.174,
+            1.09,
+            0.893
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.638,
+          "partner_p": [
+            0.956,
+            0.753,
+            0.205
+          ],
+          "cue_a_max": 1.437,
+          "partner_a_max": [
+            0.983,
+            0.896,
+            0.794
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7023,
+          "partner_p": [
+            0.988,
+            0.747,
+            0.371
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.104,
+            0.894,
+            0.828
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.901,
+          "partner_p": [
+            0.944,
+            0.989,
+            0.77
+          ],
+          "cue_a_max": 1.418,
+          "partner_a_max": [
+            0.971,
+            1.119,
+            0.9
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9843,
+          "partner_p": [
+            0.99,
+            0.974,
+            0.989
+          ],
+          "cue_a_max": 1.464,
+          "partner_a_max": [
+            1.233,
+            1.014,
+            1.137
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9846,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.974
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.205,
+            1.519,
+            1.014
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.708,
+          "partner_p": [
+            0.99,
+            0.144,
+            0.99
+          ],
+          "cue_a_max": 1.519,
+          "partner_a_max": [
+            1.205,
+            0.776,
+            1.51
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9153,
+          "partner_p": [
+            0.99,
+            0.986,
+            0.77
+          ],
+          "cue_a_max": 1.485,
+          "partner_a_max": [
+            1.205,
+            1.073,
+            0.9
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4534,
+          "partner_p": [
+            0.974,
+            0.369,
+            0.018
+          ],
+          "cue_a_max": 1.435,
+          "partner_a_max": [
+            1.014,
+            0.828,
+            0.656
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 3,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7883,
+          "partner_p": [
+            0.983,
+            0.407,
+            0.975
+          ],
+          "cue_a_max": 1.434,
+          "partner_a_max": [
+            1.049,
+            0.835,
+            1.017
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9759,
+          "partner_p": [
+            0.966,
+            0.99,
+            0.973
+          ],
+          "cue_a_max": 1.439,
+          "partner_a_max": [
+            0.997,
+            1.172,
+            1.01
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9867,
+          "partner_p": [
+            0.99,
+            0.981,
+            0.989
+          ],
+          "cue_a_max": 1.475,
+          "partner_a_max": [
+            1.186,
+            1.037,
+            1.131
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9869,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.981
+          ],
+          "cue_a_max": 1.491,
+          "partner_a_max": [
+            1.173,
+            1.532,
+            1.037
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9838,
+          "partner_p": [
+            0.99,
+            0.972,
+            0.99
+          ],
+          "cue_a_max": 1.532,
+          "partner_a_max": [
+            1.173,
+            1.008,
+            1.491
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9838,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.973
+          ],
+          "cue_a_max": 1.473,
+          "partner_a_max": [
+            1.173,
+            1.135,
+            1.01
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.529,
+          "partner_p": [
+            0.981,
+            0.031,
+            0.575
+          ],
+          "cue_a_max": 1.417,
+          "partner_a_max": [
+            1.037,
+            0.697,
+            0.862
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7185,
+          "partner_p": [
+            0.989,
+            0.964,
+            0.202
+          ],
+          "cue_a_max": 1.472,
+          "partner_a_max": [
+            1.149,
+            0.993,
+            0.794
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9863,
+          "partner_p": [
+            0.986,
+            0.989,
+            0.983
+          ],
+          "cue_a_max": 1.465,
+          "partner_a_max": [
+            1.069,
+            1.152,
+            1.05
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9893,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.99
+          ],
+          "cue_a_max": 1.48,
+          "partner_a_max": [
+            1.223,
+            1.099,
+            1.185
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9893,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.988
+          ],
+          "cue_a_max": 1.529,
+          "partner_a_max": [
+            1.203,
+            1.511,
+            1.099
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8635,
+          "partner_p": [
+            0.99,
+            0.611,
+            0.99
+          ],
+          "cue_a_max": 1.511,
+          "partner_a_max": [
+            1.203,
+            0.868,
+            1.529
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9877,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.983
+          ],
+          "cue_a_max": 1.487,
+          "partner_a_max": [
+            1.203,
+            1.185,
+            1.05
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5749,
+          "partner_p": [
+            0.988,
+            0.599,
+            0.138
+          ],
+          "cue_a_max": 1.443,
+          "partner_a_max": [
+            1.099,
+            0.866,
+            0.774
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6694,
+          "partner_p": [
+            0.99,
+            0.813,
+            0.206
+          ],
+          "cue_a_max": 1.457,
+          "partner_a_max": [
+            1.183,
+            0.91,
+            0.794
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9791,
+          "partner_p": [
+            0.986,
+            0.988,
+            0.963
+          ],
+          "cue_a_max": 1.443,
+          "partner_a_max": [
+            1.071,
+            1.092,
+            0.993
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9398,
+          "partner_p": [
+            0.99,
+            0.841,
+            0.989
+          ],
+          "cue_a_max": 1.483,
+          "partner_a_max": [
+            1.188,
+            0.919,
+            1.124
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9401,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.841
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.17,
+            1.505,
+            0.919
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.944,
+          "partner_p": [
+            0.99,
+            0.852,
+            0.99
+          ],
+          "cue_a_max": 1.505,
+          "partner_a_max": [
+            1.17,
+            0.922,
+            1.489
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9798,
+          "partner_p": [
+            0.99,
+            0.986,
+            0.963
+          ],
+          "cue_a_max": 1.483,
+          "partner_a_max": [
+            1.17,
+            1.071,
+            0.993
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4949,
+          "partner_p": [
+            0.841,
+            0.499,
+            0.146
+          ],
+          "cue_a_max": 1.425,
+          "partner_a_max": [
+            0.919,
+            0.85,
+            0.777
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7334,
+          "partner_p": [
+            0.986,
+            0.833,
+            0.381
+          ],
+          "cue_a_max": 1.425,
+          "partner_a_max": [
+            1.066,
+            0.916,
+            0.83
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9765,
+          "partner_p": [
+            0.965,
+            0.988,
+            0.976
+          ],
+          "cue_a_max": 1.457,
+          "partner_a_max": [
+            0.996,
+            1.106,
+            1.019
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9611,
+          "partner_p": [
+            0.99,
+            0.904,
+            0.99
+          ],
+          "cue_a_max": 1.468,
+          "partner_a_max": [
+            1.164,
+            0.944,
+            1.153
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9614,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.904
+          ],
+          "cue_a_max": 1.506,
+          "partner_a_max": [
+            1.201,
+            1.506,
+            0.944
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9042,
+          "partner_p": [
+            0.99,
+            0.733,
+            0.99
+          ],
+          "cue_a_max": 1.506,
+          "partner_a_max": [
+            1.201,
+            0.891,
+            1.506
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9841,
+          "partner_p": [
+            0.99,
+            0.987,
+            0.976
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.201,
+            1.077,
+            1.019
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4028,
+          "partner_p": [
+            0.904,
+            0.232,
+            0.072
+          ],
+          "cue_a_max": 1.412,
+          "partner_a_max": [
+            0.944,
+            0.801,
+            0.742
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.3772,
+          "partner_p": [
+            0.986,
+            0.132,
+            0.013
+          ],
+          "cue_a_max": 1.421,
+          "partner_a_max": [
+            1.075,
+            0.772,
+            0.616
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9068,
+          "partner_p": [
+            0.771,
+            0.989,
+            0.96
+          ],
+          "cue_a_max": 1.435,
+          "partner_a_max": [
+            0.9,
+            1.135,
+            0.989
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8504,
+          "partner_p": [
+            0.99,
+            0.573,
+            0.988
+          ],
+          "cue_a_max": 1.494,
+          "partner_a_max": [
+            1.193,
+            0.862,
+            1.106
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8509,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.573
+          ],
+          "cue_a_max": 1.515,
+          "partner_a_max": [
+            1.19,
+            1.521,
+            0.862
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9699,
+          "partner_p": [
+            0.99,
+            0.93,
+            0.99
+          ],
+          "cue_a_max": 1.521,
+          "partner_a_max": [
+            1.19,
+            0.959,
+            1.515
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9768,
+          "partner_p": [
+            0.99,
+            0.98,
+            0.96
+          ],
+          "cue_a_max": 1.484,
+          "partner_a_max": [
+            1.19,
+            1.034,
+            0.989
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.286,
+          "partner_p": [
+            0.573,
+            0.077,
+            0.208
+          ],
+          "cue_a_max": 1.381,
+          "partner_a_max": [
+            0.862,
+            0.746,
+            0.795
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6901,
+          "partner_p": [
+            0.984,
+            0.971,
+            0.115
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.054,
+            1.007,
+            0.765
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9065,
+          "partner_p": [
+            0.841,
+            0.987,
+            0.892
+          ],
+          "cue_a_max": 1.43,
+          "partner_a_max": [
+            0.919,
+            1.079,
+            0.938
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9571,
+          "partner_p": [
+            0.989,
+            0.893,
+            0.989
+          ],
+          "cue_a_max": 1.47,
+          "partner_a_max": [
+            1.141,
+            0.938,
+            1.128
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9575,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.893
+          ],
+          "cue_a_max": 1.502,
+          "partner_a_max": [
+            1.154,
+            1.481,
+            0.938
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8577,
+          "partner_p": [
+            0.99,
+            0.594,
+            0.99
+          ],
+          "cue_a_max": 1.481,
+          "partner_a_max": [
+            1.154,
+            0.865,
+            1.502
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9525,
+          "partner_p": [
+            0.99,
+            0.976,
+            0.892
+          ],
+          "cue_a_max": 1.486,
+          "partner_a_max": [
+            1.154,
+            1.02,
+            0.938
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4087,
+          "partner_p": [
+            0.893,
+            0.129,
+            0.204
+          ],
+          "cue_a_max": 1.398,
+          "partner_a_max": [
+            0.938,
+            0.771,
+            0.794
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.672,
+          "partner_p": [
+            0.986,
+            0.974,
+            0.057
+          ],
+          "cue_a_max": 1.453,
+          "partner_a_max": [
+            1.065,
+            1.013,
+            0.731
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9656,
+          "partner_p": [
+            0.968,
+            0.989,
+            0.94
+          ],
+          "cue_a_max": 1.426,
+          "partner_a_max": [
+            1.0,
+            1.125,
+            0.967
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9407,
+          "partner_p": [
+            0.99,
+            0.843,
+            0.99
+          ],
+          "cue_a_max": 1.498,
+          "partner_a_max": [
+            1.231,
+            0.919,
+            1.159
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9408,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.843
+          ],
+          "cue_a_max": 1.497,
+          "partner_a_max": [
+            1.181,
+            1.501,
+            0.919
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.6804,
+          "partner_p": [
+            0.99,
+            0.061,
+            0.99
+          ],
+          "cue_a_max": 1.501,
+          "partner_a_max": [
+            1.181,
+            0.734,
+            1.497
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9693,
+          "partner_p": [
+            0.99,
+            0.978,
+            0.94
+          ],
+          "cue_a_max": 1.472,
+          "partner_a_max": [
+            1.181,
+            1.025,
+            0.967
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2942,
+          "partner_p": [
+            0.843,
+            0.028,
+            0.012
+          ],
+          "cue_a_max": 1.393,
+          "partner_a_max": [
+            0.919,
+            0.69,
+            0.605
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 4,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6382,
+          "partner_p": [
+            0.976,
+            0.923,
+            0.015
+          ],
+          "cue_a_max": 1.413,
+          "partner_a_max": [
+            1.021,
+            0.954,
+            0.643
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9586,
+          "partner_p": [
+            0.981,
+            0.989,
+            0.906
+          ],
+          "cue_a_max": 1.437,
+          "partner_a_max": [
+            1.039,
+            1.109,
+            0.945
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9645,
+          "partner_p": [
+            0.989,
+            0.916,
+            0.988
+          ],
+          "cue_a_max": 1.467,
+          "partner_a_max": [
+            1.13,
+            0.95,
+            1.1
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9642,
+          "partner_p": [
+            0.986,
+            0.99,
+            0.916
+          ],
+          "cue_a_max": 1.493,
+          "partner_a_max": [
+            1.074,
+            1.496,
+            0.95
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7411,
+          "partner_p": [
+            0.986,
+            0.247,
+            0.99
+          ],
+          "cue_a_max": 1.496,
+          "partner_a_max": [
+            1.074,
+            0.804,
+            1.493
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9565,
+          "partner_p": [
+            0.986,
+            0.977,
+            0.906
+          ],
+          "cue_a_max": 1.461,
+          "partner_a_max": [
+            1.074,
+            1.023,
+            0.945
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3291,
+          "partner_p": [
+            0.916,
+            0.01,
+            0.061
+          ],
+          "cue_a_max": 1.421,
+          "partner_a_max": [
+            0.95,
+            0.494,
+            0.734
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6672,
+          "partner_p": [
+            0.989,
+            0.98,
+            0.033
+          ],
+          "cue_a_max": 1.468,
+          "partner_a_max": [
+            1.129,
+            1.032,
+            0.7
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9594,
+          "partner_p": [
+            0.982,
+            0.989,
+            0.907
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.044,
+            1.129,
+            0.945
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9866,
+          "partner_p": [
+            0.99,
+            0.982,
+            0.987
+          ],
+          "cue_a_max": 1.474,
+          "partner_a_max": [
+            1.204,
+            1.044,
+            1.089
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9874,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.982
+          ],
+          "cue_a_max": 1.515,
+          "partner_a_max": [
+            1.212,
+            1.519,
+            1.044
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9784,
+          "partner_p": [
+            0.99,
+            0.955,
+            0.99
+          ],
+          "cue_a_max": 1.519,
+          "partner_a_max": [
+            1.212,
+            0.982,
+            1.515
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9615,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.907
+          ],
+          "cue_a_max": 1.494,
+          "partner_a_max": [
+            1.212,
+            1.092,
+            0.945
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.7371,
+          "partner_p": [
+            0.982,
+            0.845,
+            0.384
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.044,
+            0.92,
+            0.831
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6531,
+          "partner_p": [
+            0.989,
+            0.955,
+            0.015
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.149,
+            0.982,
+            0.637
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9579,
+          "partner_p": [
+            0.95,
+            0.988,
+            0.936
+          ],
+          "cue_a_max": 1.434,
+          "partner_a_max": [
+            0.976,
+            1.093,
+            0.964
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9846,
+          "partner_p": [
+            0.99,
+            0.974,
+            0.99
+          ],
+          "cue_a_max": 1.481,
+          "partner_a_max": [
+            1.216,
+            1.015,
+            1.167
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9848,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.974
+          ],
+          "cue_a_max": 1.518,
+          "partner_a_max": [
+            1.24,
+            1.537,
+            1.015
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9532,
+          "partner_p": [
+            0.99,
+            0.88,
+            0.99
+          ],
+          "cue_a_max": 1.537,
+          "partner_a_max": [
+            1.24,
+            0.933,
+            1.518
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9714,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.936
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.24,
+            1.102,
+            0.964
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.7226,
+          "partner_p": [
+            0.974,
+            0.618,
+            0.575
+          ],
+          "cue_a_max": 1.437,
+          "partner_a_max": [
+            1.015,
+            0.87,
+            0.862
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6671,
+          "partner_p": [
+            0.99,
+            0.844,
+            0.167
+          ],
+          "cue_a_max": 1.459,
+          "partner_a_max": [
+            1.189,
+            0.92,
+            0.784
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.986,
+          "partner_p": [
+            0.986,
+            0.989,
+            0.982
+          ],
+          "cue_a_max": 1.476,
+          "partner_a_max": [
+            1.073,
+            1.147,
+            1.043
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9828,
+          "partner_p": [
+            0.99,
+            0.97,
+            0.989
+          ],
+          "cue_a_max": 1.451,
+          "partner_a_max": [
+            1.154,
+            1.004,
+            1.133
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9829,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.97
+          ],
+          "cue_a_max": 1.5,
+          "partner_a_max": [
+            1.129,
+            1.516,
+            1.004
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9092,
+          "partner_p": [
+            0.989,
+            0.748,
+            0.99
+          ],
+          "cue_a_max": 1.516,
+          "partner_a_max": [
+            1.129,
+            0.895,
+            1.5
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9865,
+          "partner_p": [
+            0.989,
+            0.988,
+            0.982
+          ],
+          "cue_a_max": 1.461,
+          "partner_a_max": [
+            1.129,
+            1.102,
+            1.043
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.6436,
+          "partner_p": [
+            0.97,
+            0.436,
+            0.525
+          ],
+          "cue_a_max": 1.424,
+          "partner_a_max": [
+            1.004,
+            0.84,
+            0.854
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.4566,
+          "partner_p": [
+            0.977,
+            0.339,
+            0.054
+          ],
+          "cue_a_max": 1.427,
+          "partner_a_max": [
+            1.023,
+            0.823,
+            0.728
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9707,
+          "partner_p": [
+            0.939,
+            0.988,
+            0.985
+          ],
+          "cue_a_max": 1.453,
+          "partner_a_max": [
+            0.966,
+            1.106,
+            1.062
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9812,
+          "partner_p": [
+            0.99,
+            0.964,
+            0.99
+          ],
+          "cue_a_max": 1.492,
+          "partner_a_max": [
+            1.19,
+            0.994,
+            1.155
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9813,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.964
+          ],
+          "cue_a_max": 1.521,
+          "partner_a_max": [
+            1.178,
+            1.504,
+            0.994
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7965,
+          "partner_p": [
+            0.99,
+            0.41,
+            0.99
+          ],
+          "cue_a_max": 1.504,
+          "partner_a_max": [
+            1.178,
+            0.835,
+            1.521
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9881,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.985
+          ],
+          "cue_a_max": 1.501,
+          "partner_a_max": [
+            1.178,
+            1.138,
+            1.062
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3987,
+          "partner_p": [
+            0.964,
+            0.173,
+            0.059
+          ],
+          "cue_a_max": 1.41,
+          "partner_a_max": [
+            0.994,
+            0.785,
+            0.732
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6417,
+          "partner_p": [
+            0.97,
+            0.935,
+            0.02
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.005,
+            0.963,
+            0.668
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9385,
+          "partner_p": [
+            0.889,
+            0.989,
+            0.938
+          ],
+          "cue_a_max": 1.427,
+          "partner_a_max": [
+            0.937,
+            1.122,
+            0.965
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9599,
+          "partner_p": [
+            0.99,
+            0.901,
+            0.989
+          ],
+          "cue_a_max": 1.474,
+          "partner_a_max": [
+            1.184,
+            0.942,
+            1.115
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9604,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.901
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.216,
+            1.509,
+            0.942
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7515,
+          "partner_p": [
+            0.99,
+            0.274,
+            0.99
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.216,
+            0.81,
+            1.489
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9719,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.938
+          ],
+          "cue_a_max": 1.482,
+          "partner_a_max": [
+            1.216,
+            1.105,
+            0.965
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3173,
+          "partner_p": [
+            0.901,
+            0.025,
+            0.025
+          ],
+          "cue_a_max": 1.383,
+          "partner_a_max": [
+            0.942,
+            0.685,
+            0.684
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6007,
+          "partner_p": [
+            0.988,
+            0.77,
+            0.044
+          ],
+          "cue_a_max": 1.434,
+          "partner_a_max": [
+            1.089,
+            0.9,
+            0.717
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8963,
+          "partner_p": [
+            0.98,
+            0.989,
+            0.72
+          ],
+          "cue_a_max": 1.433,
+          "partner_a_max": [
+            1.034,
+            1.119,
+            0.889
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9821,
+          "partner_p": [
+            0.99,
+            0.967,
+            0.989
+          ],
+          "cue_a_max": 1.478,
+          "partner_a_max": [
+            1.197,
+            1.0,
+            1.136
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.982,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.967
+          ],
+          "cue_a_max": 1.503,
+          "partner_a_max": [
+            1.114,
+            1.518,
+            1.0
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7621,
+          "partner_p": [
+            0.989,
+            0.308,
+            0.99
+          ],
+          "cue_a_max": 1.518,
+          "partner_a_max": [
+            1.114,
+            0.817,
+            1.503
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.8942,
+          "partner_p": [
+            0.989,
+            0.974,
+            0.72
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.114,
+            1.014,
+            0.889
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4754,
+          "partner_p": [
+            0.967,
+            0.433,
+            0.026
+          ],
+          "cue_a_max": 1.421,
+          "partner_a_max": [
+            1.0,
+            0.839,
+            0.685
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 5,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5338,
+          "partner_p": [
+            0.982,
+            0.571,
+            0.048
+          ],
+          "cue_a_max": 1.416,
+          "partner_a_max": [
+            1.043,
+            0.862,
+            0.722
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8468,
+          "partner_p": [
+            0.567,
+            0.99,
+            0.983
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            0.861,
+            1.17,
+            1.05
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9708,
+          "partner_p": [
+            0.99,
+            0.933,
+            0.99
+          ],
+          "cue_a_max": 1.475,
+          "partner_a_max": [
+            1.203,
+            0.961,
+            1.175
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9709,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.933
+          ],
+          "cue_a_max": 1.52,
+          "partner_a_max": [
+            1.182,
+            1.528,
+            0.961
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9817,
+          "partner_p": [
+            0.99,
+            0.965,
+            0.99
+          ],
+          "cue_a_max": 1.528,
+          "partner_a_max": [
+            1.182,
+            0.996,
+            1.52
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9862,
+          "partner_p": [
+            0.99,
+            0.985,
+            0.983
+          ],
+          "cue_a_max": 1.469,
+          "partner_a_max": [
+            1.182,
+            1.065,
+            1.05
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4916,
+          "partner_p": [
+            0.933,
+            0.068,
+            0.474
+          ],
+          "cue_a_max": 1.406,
+          "partner_a_max": [
+            0.961,
+            0.739,
+            0.846
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.655,
+          "partner_p": [
+            0.988,
+            0.962,
+            0.015
+          ],
+          "cue_a_max": 1.464,
+          "partner_a_max": [
+            1.101,
+            0.991,
+            0.638
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9477,
+          "partner_p": [
+            0.865,
+            0.99,
+            0.988
+          ],
+          "cue_a_max": 1.443,
+          "partner_a_max": [
+            0.927,
+            1.194,
+            1.104
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9865,
+          "partner_p": [
+            0.99,
+            0.98,
+            0.989
+          ],
+          "cue_a_max": 1.482,
+          "partner_a_max": [
+            1.206,
+            1.035,
+            1.133
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9868,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.98
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.21,
+            1.512,
+            1.035
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9809,
+          "partner_p": [
+            0.99,
+            0.963,
+            0.99
+          ],
+          "cue_a_max": 1.512,
+          "partner_a_max": [
+            1.21,
+            0.992,
+            1.51
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9873,
+          "partner_p": [
+            0.99,
+            0.984,
+            0.988
+          ],
+          "cue_a_max": 1.487,
+          "partner_a_max": [
+            1.21,
+            1.051,
+            1.104
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5265,
+          "partner_p": [
+            0.98,
+            0.195,
+            0.404
+          ],
+          "cue_a_max": 1.42,
+          "partner_a_max": [
+            1.035,
+            0.792,
+            0.834
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5783,
+          "partner_p": [
+            0.988,
+            0.66,
+            0.086
+          ],
+          "cue_a_max": 1.425,
+          "partner_a_max": [
+            1.109,
+            0.877,
+            0.751
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9844,
+          "partner_p": [
+            0.984,
+            0.99,
+            0.98
+          ],
+          "cue_a_max": 1.463,
+          "partner_a_max": [
+            1.053,
+            1.154,
+            1.031
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9836,
+          "partner_p": [
+            0.99,
+            0.971,
+            0.99
+          ],
+          "cue_a_max": 1.507,
+          "partner_a_max": [
+            1.25,
+            1.007,
+            1.174
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9836,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.971
+          ],
+          "cue_a_max": 1.536,
+          "partner_a_max": [
+            1.191,
+            1.522,
+            1.007
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9793,
+          "partner_p": [
+            0.99,
+            0.958,
+            0.99
+          ],
+          "cue_a_max": 1.522,
+          "partner_a_max": [
+            1.191,
+            0.986,
+            1.536
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9863,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.98
+          ],
+          "cue_a_max": 1.494,
+          "partner_a_max": [
+            1.191,
+            1.167,
+            1.031
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4745,
+          "partner_p": [
+            0.971,
+            0.166,
+            0.287
+          ],
+          "cue_a_max": 1.404,
+          "partner_a_max": [
+            1.007,
+            0.783,
+            0.813
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6512,
+          "partner_p": [
+            0.988,
+            0.937,
+            0.028
+          ],
+          "cue_a_max": 1.43,
+          "partner_a_max": [
+            1.109,
+            0.964,
+            0.691
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9829,
+          "partner_p": [
+            0.972,
+            0.99,
+            0.987
+          ],
+          "cue_a_max": 1.45,
+          "partner_a_max": [
+            1.009,
+            1.204,
+            1.08
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9725,
+          "partner_p": [
+            0.99,
+            0.938,
+            0.99
+          ],
+          "cue_a_max": 1.468,
+          "partner_a_max": [
+            1.226,
+            0.965,
+            1.155
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9725,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.938
+          ],
+          "cue_a_max": 1.494,
+          "partner_a_max": [
+            1.155,
+            1.489,
+            0.965
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7607,
+          "partner_p": [
+            0.99,
+            0.303,
+            0.99
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.155,
+            0.816,
+            1.494
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9883,
+          "partner_p": [
+            0.99,
+            0.988,
+            0.987
+          ],
+          "cue_a_max": 1.485,
+          "partner_a_max": [
+            1.155,
+            1.108,
+            1.08
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3963,
+          "partner_p": [
+            0.938,
+            0.188,
+            0.063
+          ],
+          "cue_a_max": 1.394,
+          "partner_a_max": [
+            0.965,
+            0.79,
+            0.735
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.4231,
+          "partner_p": [
+            0.976,
+            0.225,
+            0.068
+          ],
+          "cue_a_max": 1.424,
+          "partner_a_max": [
+            1.02,
+            0.799,
+            0.739
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9601,
+          "partner_p": [
+            0.984,
+            0.989,
+            0.907
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            1.055,
+            1.148,
+            0.945
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9848,
+          "partner_p": [
+            0.99,
+            0.978,
+            0.987
+          ],
+          "cue_a_max": 1.488,
+          "partner_a_max": [
+            1.213,
+            1.024,
+            1.082
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9858,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.978
+          ],
+          "cue_a_max": 1.527,
+          "partner_a_max": [
+            1.18,
+            1.517,
+            1.024
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8742,
+          "partner_p": [
+            0.99,
+            0.643,
+            0.99
+          ],
+          "cue_a_max": 1.517,
+          "partner_a_max": [
+            1.18,
+            0.874,
+            1.527
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9618,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.907
+          ],
+          "cue_a_max": 1.473,
+          "partner_a_max": [
+            1.18,
+            1.129,
+            0.945
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.531,
+          "partner_p": [
+            0.978,
+            0.555,
+            0.06
+          ],
+          "cue_a_max": 1.434,
+          "partner_a_max": [
+            1.024,
+            0.859,
+            0.733
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6475,
+          "partner_p": [
+            0.985,
+            0.934,
+            0.023
+          ],
+          "cue_a_max": 1.424,
+          "partner_a_max": [
+            1.064,
+            0.962,
+            0.678
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9825,
+          "partner_p": [
+            0.973,
+            0.989,
+            0.986
+          ],
+          "cue_a_max": 1.452,
+          "partner_a_max": [
+            1.01,
+            1.139,
+            1.066
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9807,
+          "partner_p": [
+            0.989,
+            0.963,
+            0.99
+          ],
+          "cue_a_max": 1.474,
+          "partner_a_max": [
+            1.14,
+            0.993,
+            1.155
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9808,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.963
+          ],
+          "cue_a_max": 1.514,
+          "partner_a_max": [
+            1.128,
+            1.495,
+            0.993
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9752,
+          "partner_p": [
+            0.989,
+            0.947,
+            0.99
+          ],
+          "cue_a_max": 1.495,
+          "partner_a_max": [
+            1.128,
+            0.973,
+            1.514
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9844,
+          "partner_p": [
+            0.989,
+            0.979,
+            0.986
+          ],
+          "cue_a_max": 1.486,
+          "partner_a_max": [
+            1.128,
+            1.028,
+            1.066
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.7522,
+          "partner_p": [
+            0.963,
+            0.765,
+            0.528
+          ],
+          "cue_a_max": 1.443,
+          "partner_a_max": [
+            0.993,
+            0.898,
+            0.855
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6105,
+          "partner_p": [
+            0.989,
+            0.751,
+            0.091
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.137,
+            0.895,
+            0.754
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9717,
+          "partner_p": [
+            0.963,
+            0.989,
+            0.963
+          ],
+          "cue_a_max": 1.438,
+          "partner_a_max": [
+            0.993,
+            1.135,
+            0.992
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9629,
+          "partner_p": [
+            0.99,
+            0.91,
+            0.988
+          ],
+          "cue_a_max": 1.461,
+          "partner_a_max": [
+            1.202,
+            0.947,
+            1.109
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9633,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.91
+          ],
+          "cue_a_max": 1.5,
+          "partner_a_max": [
+            1.157,
+            1.51,
+            0.947
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8186,
+          "partner_p": [
+            0.99,
+            0.476,
+            0.99
+          ],
+          "cue_a_max": 1.51,
+          "partner_a_max": [
+            1.157,
+            0.846,
+            1.5
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9806,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.963
+          ],
+          "cue_a_max": 1.499,
+          "partner_a_max": [
+            1.157,
+            1.166,
+            0.992
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3311,
+          "partner_p": [
+            0.91,
+            0.068,
+            0.015
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            0.947,
+            0.739,
+            0.637
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 6,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.4301,
+          "partner_p": [
+            0.972,
+            0.278,
+            0.04
+          ],
+          "cue_a_max": 1.411,
+          "partner_a_max": [
+            1.01,
+            0.811,
+            0.712
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8981,
+          "partner_p": [
+            0.863,
+            0.986,
+            0.845
+          ],
+          "cue_a_max": 1.433,
+          "partner_a_max": [
+            0.926,
+            1.07,
+            0.92
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.959,
+          "partner_p": [
+            0.99,
+            0.897,
+            0.99
+          ],
+          "cue_a_max": 1.472,
+          "partner_a_max": [
+            1.203,
+            0.94,
+            1.182
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.959,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.897
+          ],
+          "cue_a_max": 1.503,
+          "partner_a_max": [
+            1.177,
+            1.5,
+            0.94
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8415,
+          "partner_p": [
+            0.99,
+            0.545,
+            0.99
+          ],
+          "cue_a_max": 1.5,
+          "partner_a_max": [
+            1.177,
+            0.857,
+            1.503
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9412,
+          "partner_p": [
+            0.99,
+            0.989,
+            0.845
+          ],
+          "cue_a_max": 1.503,
+          "partner_a_max": [
+            1.177,
+            1.131,
+            0.92
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4143,
+          "partner_p": [
+            0.897,
+            0.331,
+            0.015
+          ],
+          "cue_a_max": 1.479,
+          "partner_a_max": [
+            0.94,
+            0.821,
+            0.638
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 75,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6792,
+          "partner_p": [
+            0.989,
+            0.967,
+            0.082
+          ],
+          "cue_a_max": 1.454,
+          "partner_a_max": [
+            1.135,
+            0.999,
+            0.748
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9658,
+          "partner_p": [
+            0.957,
+            0.99,
+            0.95
+          ],
+          "cue_a_max": 1.438,
+          "partner_a_max": [
+            0.985,
+            1.159,
+            0.977
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9845,
+          "partner_p": [
+            0.99,
+            0.974,
+            0.989
+          ],
+          "cue_a_max": 1.483,
+          "partner_a_max": [
+            1.208,
+            1.015,
+            1.143
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9846,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.974
+          ],
+          "cue_a_max": 1.496,
+          "partner_a_max": [
+            1.141,
+            1.495,
+            1.015
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9399,
+          "partner_p": [
+            0.989,
+            0.84,
+            0.99
+          ],
+          "cue_a_max": 1.495,
+          "partner_a_max": [
+            1.141,
+            0.919,
+            1.496
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9733,
+          "partner_p": [
+            0.989,
+            0.98,
+            0.95
+          ],
+          "cue_a_max": 1.468,
+          "partner_a_max": [
+            1.141,
+            1.033,
+            0.977
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5,
+          "partner_p": [
+            0.974,
+            0.444,
+            0.082
+          ],
+          "cue_a_max": 1.415,
+          "partner_a_max": [
+            1.015,
+            0.841,
+            0.749
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 150,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6588,
+          "partner_p": [
+            0.989,
+            0.938,
+            0.05
+          ],
+          "cue_a_max": 1.441,
+          "partner_a_max": [
+            1.123,
+            0.965,
+            0.723
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9878,
+          "partner_p": [
+            0.988,
+            0.99,
+            0.986
+          ],
+          "cue_a_max": 1.465,
+          "partner_a_max": [
+            1.09,
+            1.169,
+            1.071
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9753,
+          "partner_p": [
+            0.99,
+            0.947,
+            0.989
+          ],
+          "cue_a_max": 1.463,
+          "partner_a_max": [
+            1.188,
+            0.973,
+            1.149
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9751,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.947
+          ],
+          "cue_a_max": 1.499,
+          "partner_a_max": [
+            1.113,
+            1.509,
+            0.973
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8771,
+          "partner_p": [
+            0.989,
+            0.653,
+            0.99
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.113,
+            0.876,
+            1.499
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9875,
+          "partner_p": [
+            0.989,
+            0.988,
+            0.986
+          ],
+          "cue_a_max": 1.482,
+          "partner_a_max": [
+            1.113,
+            1.092,
+            1.071
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4234,
+          "partner_p": [
+            0.947,
+            0.252,
+            0.072
+          ],
+          "cue_a_max": 1.417,
+          "partner_a_max": [
+            0.973,
+            0.805,
+            0.742
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 300,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6256,
+          "partner_p": [
+            0.989,
+            0.869,
+            0.019
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            1.141,
+            0.928,
+            0.661
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9447,
+          "partner_p": [
+            0.86,
+            0.989,
+            0.985
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            0.925,
+            1.127,
+            1.063
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9878,
+          "partner_p": [
+            0.99,
+            0.984,
+            0.99
+          ],
+          "cue_a_max": 1.462,
+          "partner_a_max": [
+            1.182,
+            1.052,
+            1.184
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9876,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.984
+          ],
+          "cue_a_max": 1.516,
+          "partner_a_max": [
+            1.134,
+            1.514,
+            1.052
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9645,
+          "partner_p": [
+            0.989,
+            0.914,
+            0.99
+          ],
+          "cue_a_max": 1.514,
+          "partner_a_max": [
+            1.134,
+            0.949,
+            1.516
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9853,
+          "partner_p": [
+            0.989,
+            0.981,
+            0.985
+          ],
+          "cue_a_max": 1.48,
+          "partner_a_max": [
+            1.134,
+            1.039,
+            1.063
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4667,
+          "partner_p": [
+            0.984,
+            0.165,
+            0.251
+          ],
+          "cue_a_max": 1.436,
+          "partner_a_max": [
+            1.052,
+            0.783,
+            0.805
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 600,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6686,
+          "partner_p": [
+            0.99,
+            0.956,
+            0.06
+          ],
+          "cue_a_max": 1.457,
+          "partner_a_max": [
+            1.169,
+            0.983,
+            0.733
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9317,
+          "partner_p": [
+            0.909,
+            0.988,
+            0.898
+          ],
+          "cue_a_max": 1.434,
+          "partner_a_max": [
+            0.946,
+            1.103,
+            0.941
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.7496,
+          "partner_p": [
+            0.99,
+            0.27,
+            0.988
+          ],
+          "cue_a_max": 1.49,
+          "partner_a_max": [
+            1.229,
+            0.809,
+            1.106
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.75,
+          "partner_p": [
+            0.99,
+            0.99,
+            0.27
+          ],
+          "cue_a_max": 1.502,
+          "partner_a_max": [
+            1.165,
+            1.501,
+            0.809
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9505,
+          "partner_p": [
+            0.99,
+            0.872,
+            0.99
+          ],
+          "cue_a_max": 1.501,
+          "partner_a_max": [
+            1.165,
+            0.929,
+            1.502
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9575,
+          "partner_p": [
+            0.99,
+            0.985,
+            0.898
+          ],
+          "cue_a_max": 1.487,
+          "partner_a_max": [
+            1.165,
+            1.06,
+            0.941
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.1432,
+          "partner_p": [
+            0.27,
+            0.057,
+            0.102
+          ],
+          "cue_a_max": 1.402,
+          "partner_a_max": [
+            0.809,
+            0.731,
+            0.759
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 1200,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5013,
+          "partner_p": [
+            0.989,
+            0.5,
+            0.015
+          ],
+          "cue_a_max": 1.462,
+          "partner_a_max": [
+            1.143,
+            0.85,
+            0.639
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8518,
+          "partner_p": [
+            0.795,
+            0.988,
+            0.772
+          ],
+          "cue_a_max": 1.415,
+          "partner_a_max": [
+            0.906,
+            1.102,
+            0.9
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9482,
+          "partner_p": [
+            0.99,
+            0.867,
+            0.988
+          ],
+          "cue_a_max": 1.471,
+          "partner_a_max": [
+            1.169,
+            0.927,
+            1.108
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9482,
+          "partner_p": [
+            0.988,
+            0.99,
+            0.867
+          ],
+          "cue_a_max": 1.489,
+          "partner_a_max": [
+            1.098,
+            1.509,
+            0.927
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7718,
+          "partner_p": [
+            0.988,
+            0.337,
+            0.99
+          ],
+          "cue_a_max": 1.509,
+          "partner_a_max": [
+            1.098,
+            0.822,
+            1.489
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.6153,
+          "partner_p": [
+            0.988,
+            0.085,
+            0.772
+          ],
+          "cue_a_max": 1.455,
+          "partner_a_max": [
+            1.098,
+            0.751,
+            0.9
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3546,
+          "partner_p": [
+            0.867,
+            0.182,
+            0.015
+          ],
+          "cue_a_max": 1.404,
+          "partner_a_max": [
+            0.927,
+            0.788,
+            0.641
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 2400,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6433,
+          "partner_p": [
+            0.987,
+            0.894,
+            0.048
+          ],
+          "cue_a_max": 1.441,
+          "partner_a_max": [
+            1.087,
+            0.939,
+            0.722
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9239,
+          "partner_p": [
+            0.969,
+            0.99,
+            0.813
+          ],
+          "cue_a_max": 1.464,
+          "partner_a_max": [
+            1.002,
+            1.167,
+            0.911
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8948,
+          "partner_p": [
+            0.99,
+            0.705,
+            0.99
+          ],
+          "cue_a_max": 1.468,
+          "partner_a_max": [
+            1.201,
+            0.886,
+            1.184
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8948,
+          "partner_p": [
+            0.989,
+            0.99,
+            0.705
+          ],
+          "cue_a_max": 1.518,
+          "partner_a_max": [
+            1.146,
+            1.512,
+            0.886
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.749,
+          "partner_p": [
+            0.989,
+            0.268,
+            0.99
+          ],
+          "cue_a_max": 1.512,
+          "partner_a_max": [
+            1.146,
+            0.809,
+            1.518
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.6361,
+          "partner_p": [
+            0.989,
+            0.106,
+            0.813
+          ],
+          "cue_a_max": 1.484,
+          "partner_a_max": [
+            1.146,
+            0.761,
+            0.911
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.375,
+          "partner_p": [
+            0.705,
+            0.258,
+            0.162
+          ],
+          "cue_a_max": 1.405,
+          "partner_a_max": [
+            0.886,
+            0.807,
+            0.782
+          ]
+        }
+      }
+    },
+    {
+      "mode": "fresh_all",
+      "seed": 7,
+      "lag": 4800,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6534,
+          "partner_p": [
+            0.985,
+            0.925,
+            0.05
+          ],
+          "cue_a_max": 1.439,
+          "partner_a_max": [
+            1.063,
+            0.955,
+            0.724
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8664,
+          "partner_p": [
+            0.642,
+            0.988,
+            0.969
+          ],
+          "cue_a_max": 1.445,
+          "partner_a_max": [
+            0.874,
+            1.105,
+            1.003
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9693,
+          "partner_p": [
+            0.985,
+            0.934,
+            0.99
+          ],
+          "cue_a_max": 1.446,
+          "partner_a_max": [
+            1.059,
+            0.962,
+            1.161
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9707,
+          "partner_p": [
+            0.988,
+            0.99,
+            0.934
+          ],
+          "cue_a_max": 1.477,
+          "partner_a_max": [
+            1.108,
+            1.484,
+            0.962
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9606,
+          "partner_p": [
+            0.988,
+            0.903,
+            0.99
+          ],
+          "cue_a_max": 1.484,
+          "partner_a_max": [
+            1.108,
+            0.943,
+            1.477
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.8011,
+          "partner_p": [
+            0.988,
+            0.446,
+            0.969
+          ],
+          "cue_a_max": 1.464,
+          "partner_a_max": [
+            1.108,
+            0.841,
+            1.003
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3382,
+          "partner_p": [
+            0.934,
+            0.023,
+            0.058
+          ],
+          "cue_a_max": 1.397,
+          "partner_a_max": [
+            0.962,
+            0.676,
+            0.732
+          ]
+        }
+      }
+    }
+  ],
+  "shared": [
+    {
+      "mode": "shared",
+      "seed": 0,
+      "per_cue": {
+        "自己": {
+          "lag": 300,
+          "soft_recall": 0.5204,
+          "partner_p": [
+            0.988,
+            0.563,
+            0.01
+          ],
+          "cue_a_max": 1.395,
+          "partner_a_max": [
+            1.1,
+            0.86,
+            0.498
+          ]
+        },
+        "尝试": {
+          "lag": 1200,
+          "soft_recall": 0.5571,
+          "partner_p": [
+            0.633,
+            0.988,
+            0.051
+          ],
+          "cue_a_max": 1.428,
+          "partner_a_max": [
+            0.872,
+            1.09,
+            0.724
+          ]
+        },
+        "情绪": {
+          "lag": 600,
+          "soft_recall": 0.6393,
+          "partner_p": [
+            0.979,
+            0.012,
+            0.927
+          ],
+          "cue_a_max": 1.405,
+          "partner_a_max": [
+            1.028,
+            0.603,
+            0.957
+          ]
+        },
+        "感受": {
+          "lag": 150,
+          "soft_recall": 0.4377,
+          "partner_p": [
+            0.603,
+            0.691,
+            0.019
+          ],
+          "cue_a_max": 1.407,
+          "partner_a_max": [
+            0.867,
+            0.883,
+            0.664
+          ]
+        },
+        "理解": {
+          "lag": 75,
+          "soft_recall": 0.3235,
+          "partner_p": [
+            0.062,
+            0.185,
+            0.724
+          ],
+          "cue_a_max": 1.405,
+          "partner_a_max": [
+            0.734,
+            0.789,
+            0.889
+          ]
+        },
+        "谢谢": {
+          "lag": 4800,
+          "soft_recall": 0.5094,
+          "partner_p": [
+            0.834,
+            0.683,
+            0.011
+          ],
+          "cue_a_max": 1.414,
+          "partner_a_max": [
+            0.917,
+            0.881,
+            0.571
+          ]
+        },
+        "焦虑": {
+          "lag": 2400,
+          "soft_recall": 0.0211,
+          "partner_p": [
+            0.042,
+            0.01,
+            0.011
+          ],
+          "cue_a_max": 1.37,
+          "partner_a_max": [
+            0.715,
+            0.38,
+            0.572
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 1,
+      "per_cue": {
+        "自己": {
+          "lag": 75,
+          "soft_recall": 0.6198,
+          "partner_p": [
+            0.989,
+            0.852,
+            0.018
+          ],
+          "cue_a_max": 1.423,
+          "partner_a_max": [
+            1.127,
+            0.922,
+            0.658
+          ]
+        },
+        "尝试": {
+          "lag": 4800,
+          "soft_recall": 0.6691,
+          "partner_p": [
+            0.965,
+            0.989,
+            0.053
+          ],
+          "cue_a_max": 1.425,
+          "partner_a_max": [
+            0.996,
+            1.152,
+            0.726
+          ]
+        },
+        "情绪": {
+          "lag": 600,
+          "soft_recall": 0.6514,
+          "partner_p": [
+            0.987,
+            0.01,
+            0.957
+          ],
+          "cue_a_max": 1.421,
+          "partner_a_max": [
+            1.081,
+            0.433,
+            0.984
+          ]
+        },
+        "感受": {
+          "lag": 2400,
+          "soft_recall": 0.2866,
+          "partner_p": [
+            0.11,
+            0.737,
+            0.012
+          ],
+          "cue_a_max": 1.387,
+          "partner_a_max": [
+            0.763,
+            0.892,
+            0.605
+          ]
+        },
+        "理解": {
+          "lag": 150,
+          "soft_recall": 0.4544,
+          "partner_p": [
+            0.337,
+            0.073,
+            0.953
+          ],
+          "cue_a_max": 1.409,
+          "partner_a_max": [
+            0.822,
+            0.743,
+            0.98
+          ]
+        },
+        "谢谢": {
+          "lag": 1200,
+          "soft_recall": 0.2981,
+          "partner_p": [
+            0.767,
+            0.116,
+            0.012
+          ],
+          "cue_a_max": 1.397,
+          "partner_a_max": [
+            0.899,
+            0.765,
+            0.599
+          ]
+        },
+        "焦虑": {
+          "lag": 300,
+          "soft_recall": 0.0409,
+          "partner_p": [
+            0.013,
+            0.097,
+            0.013
+          ],
+          "cue_a_max": 1.348,
+          "partner_a_max": [
+            0.616,
+            0.757,
+            0.612
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 2,
+      "per_cue": {
+        "自己": {
+          "lag": 2400,
+          "soft_recall": 0.5695,
+          "partner_p": [
+            0.988,
+            0.707,
+            0.013
+          ],
+          "cue_a_max": 1.411,
+          "partner_a_max": [
+            1.105,
+            0.886,
+            0.622
+          ]
+        },
+        "尝试": {
+          "lag": 150,
+          "soft_recall": 0.8934,
+          "partner_p": [
+            0.984,
+            0.989,
+            0.706
+          ],
+          "cue_a_max": 1.444,
+          "partner_a_max": [
+            1.057,
+            1.152,
+            0.886
+          ]
+        },
+        "情绪": {
+          "lag": 75,
+          "soft_recall": 0.6584,
+          "partner_p": [
+            0.984,
+            0.012,
+            0.98
+          ],
+          "cue_a_max": 1.405,
+          "partner_a_max": [
+            1.053,
+            0.591,
+            1.032
+          ]
+        },
+        "感受": {
+          "lag": 1200,
+          "soft_recall": 0.3786,
+          "partner_p": [
+            0.453,
+            0.672,
+            0.012
+          ],
+          "cue_a_max": 1.396,
+          "partner_a_max": [
+            0.842,
+            0.879,
+            0.593
+          ]
+        },
+        "理解": {
+          "lag": 600,
+          "soft_recall": 0.0373,
+          "partner_p": [
+            0.022,
+            0.026,
+            0.064
+          ],
+          "cue_a_max": 1.352,
+          "partner_a_max": [
+            0.674,
+            0.686,
+            0.737
+          ]
+        },
+        "谢谢": {
+          "lag": 4800,
+          "soft_recall": 0.5523,
+          "partner_p": [
+            0.855,
+            0.773,
+            0.028
+          ],
+          "cue_a_max": 1.417,
+          "partner_a_max": [
+            0.923,
+            0.9,
+            0.692
+          ]
+        },
+        "焦虑": {
+          "lag": 300,
+          "soft_recall": 0.0161,
+          "partner_p": [
+            0.011,
+            0.026,
+            0.011
+          ],
+          "cue_a_max": 1.302,
+          "partner_a_max": [
+            0.567,
+            0.687,
+            0.58
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 3,
+      "per_cue": {
+        "自己": {
+          "lag": 300,
+          "soft_recall": 0.5652,
+          "partner_p": [
+            0.938,
+            0.74,
+            0.018
+          ],
+          "cue_a_max": 1.385,
+          "partner_a_max": [
+            0.965,
+            0.893,
+            0.657
+          ]
+        },
+        "尝试": {
+          "lag": 4800,
+          "soft_recall": 0.8146,
+          "partner_p": [
+            0.971,
+            0.99,
+            0.483
+          ],
+          "cue_a_max": 1.44,
+          "partner_a_max": [
+            1.007,
+            1.183,
+            0.847
+          ]
+        },
+        "情绪": {
+          "lag": 150,
+          "soft_recall": 0.6588,
+          "partner_p": [
+            0.985,
+            0.01,
+            0.981
+          ],
+          "cue_a_max": 1.411,
+          "partner_a_max": [
+            1.064,
+            0.515,
+            1.037
+          ]
+        },
+        "感受": {
+          "lag": 1200,
+          "soft_recall": 0.3399,
+          "partner_p": [
+            0.117,
+            0.891,
+            0.012
+          ],
+          "cue_a_max": 1.38,
+          "partner_a_max": [
+            0.766,
+            0.937,
+            0.595
+          ]
+        },
+        "理解": {
+          "lag": 600,
+          "soft_recall": 0.1258,
+          "partner_p": [
+            0.035,
+            0.025,
+            0.317
+          ],
+          "cue_a_max": 1.362,
+          "partner_a_max": [
+            0.704,
+            0.683,
+            0.819
+          ]
+        },
+        "谢谢": {
+          "lag": 2400,
+          "soft_recall": 0.6523,
+          "partner_p": [
+            0.984,
+            0.951,
+            0.023
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.052,
+            0.977,
+            0.676
+          ]
+        },
+        "焦虑": {
+          "lag": 75,
+          "soft_recall": 0.1016,
+          "partner_p": [
+            0.016,
+            0.276,
+            0.012
+          ],
+          "cue_a_max": 1.368,
+          "partner_a_max": [
+            0.648,
+            0.811,
+            0.603
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 4,
+      "per_cue": {
+        "自己": {
+          "lag": 150,
+          "soft_recall": 0.5743,
+          "partner_p": [
+            0.99,
+            0.706,
+            0.027
+          ],
+          "cue_a_max": 1.444,
+          "partner_a_max": [
+            1.175,
+            0.886,
+            0.688
+          ]
+        },
+        "尝试": {
+          "lag": 4800,
+          "soft_recall": 0.5096,
+          "partner_p": [
+            0.484,
+            0.981,
+            0.063
+          ],
+          "cue_a_max": 1.398,
+          "partner_a_max": [
+            0.847,
+            1.039,
+            0.736
+          ]
+        },
+        "情绪": {
+          "lag": 1200,
+          "soft_recall": 0.6585,
+          "partner_p": [
+            0.99,
+            0.01,
+            0.976
+          ],
+          "cue_a_max": 1.432,
+          "partner_a_max": [
+            1.156,
+            0.444,
+            1.019
+          ]
+        },
+        "感受": {
+          "lag": 2400,
+          "soft_recall": 0.3932,
+          "partner_p": [
+            0.443,
+            0.721,
+            0.015
+          ],
+          "cue_a_max": 1.391,
+          "partner_a_max": [
+            0.841,
+            0.889,
+            0.642
+          ]
+        },
+        "理解": {
+          "lag": 75,
+          "soft_recall": 0.525,
+          "partner_p": [
+            0.518,
+            0.089,
+            0.968
+          ],
+          "cue_a_max": 1.406,
+          "partner_a_max": [
+            0.853,
+            0.753,
+            1.002
+          ]
+        },
+        "谢谢": {
+          "lag": 300,
+          "soft_recall": 0.6548,
+          "partner_p": [
+            0.982,
+            0.948,
+            0.035
+          ],
+          "cue_a_max": 1.443,
+          "partner_a_max": [
+            1.043,
+            0.974,
+            0.704
+          ]
+        },
+        "焦虑": {
+          "lag": 600,
+          "soft_recall": 0.0149,
+          "partner_p": [
+            0.011,
+            0.02,
+            0.014
+          ],
+          "cue_a_max": 1.325,
+          "partner_a_max": [
+            0.583,
+            0.666,
+            0.627
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 5,
+      "per_cue": {
+        "自己": {
+          "lag": 75,
+          "soft_recall": 0.6557,
+          "partner_p": [
+            0.989,
+            0.967,
+            0.011
+          ],
+          "cue_a_max": 1.448,
+          "partner_a_max": [
+            1.114,
+            0.999,
+            0.589
+          ]
+        },
+        "尝试": {
+          "lag": 2400,
+          "soft_recall": 0.6266,
+          "partner_p": [
+            0.874,
+            0.987,
+            0.019
+          ],
+          "cue_a_max": 1.401,
+          "partner_a_max": [
+            0.93,
+            1.081,
+            0.662
+          ]
+        },
+        "情绪": {
+          "lag": 600,
+          "soft_recall": 0.6565,
+          "partner_p": [
+            0.984,
+            0.011,
+            0.975
+          ],
+          "cue_a_max": 1.435,
+          "partner_a_max": [
+            1.051,
+            0.554,
+            1.017
+          ]
+        },
+        "感受": {
+          "lag": 150,
+          "soft_recall": 0.5212,
+          "partner_p": [
+            0.573,
+            0.977,
+            0.014
+          ],
+          "cue_a_max": 1.409,
+          "partner_a_max": [
+            0.862,
+            1.021,
+            0.63
+          ]
+        },
+        "理解": {
+          "lag": 300,
+          "soft_recall": 0.1137,
+          "partner_p": [
+            0.015,
+            0.09,
+            0.235
+          ],
+          "cue_a_max": 1.383,
+          "partner_a_max": [
+            0.642,
+            0.753,
+            0.802
+          ]
+        },
+        "谢谢": {
+          "lag": 4800,
+          "soft_recall": 0.7157,
+          "partner_p": [
+            0.96,
+            0.923,
+            0.265
+          ],
+          "cue_a_max": 1.435,
+          "partner_a_max": [
+            0.988,
+            0.954,
+            0.808
+          ]
+        },
+        "焦虑": {
+          "lag": 1200,
+          "soft_recall": 0.0412,
+          "partner_p": [
+            0.088,
+            0.022,
+            0.013
+          ],
+          "cue_a_max": 1.356,
+          "partner_a_max": [
+            0.752,
+            0.676,
+            0.614
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 6,
+      "per_cue": {
+        "自己": {
+          "lag": 300,
+          "soft_recall": 0.6055,
+          "partner_p": [
+            0.987,
+            0.818,
+            0.011
+          ],
+          "cue_a_max": 1.408,
+          "partner_a_max": [
+            1.086,
+            0.912,
+            0.566
+          ]
+        },
+        "尝试": {
+          "lag": 600,
+          "soft_recall": 0.6726,
+          "partner_p": [
+            0.95,
+            0.989,
+            0.079
+          ],
+          "cue_a_max": 1.428,
+          "partner_a_max": [
+            0.976,
+            1.128,
+            0.747
+          ]
+        },
+        "情绪": {
+          "lag": 2400,
+          "soft_recall": 0.6438,
+          "partner_p": [
+            0.986,
+            0.01,
+            0.935
+          ],
+          "cue_a_max": 1.423,
+          "partner_a_max": [
+            1.074,
+            0.509,
+            0.963
+          ]
+        },
+        "感受": {
+          "lag": 1200,
+          "soft_recall": 0.3659,
+          "partner_p": [
+            0.137,
+            0.951,
+            0.01
+          ],
+          "cue_a_max": 1.393,
+          "partner_a_max": [
+            0.774,
+            0.977,
+            0.494
+          ]
+        },
+        "理解": {
+          "lag": 75,
+          "soft_recall": 0.3565,
+          "partner_p": [
+            0.129,
+            0.514,
+            0.426
+          ],
+          "cue_a_max": 1.385,
+          "partner_a_max": [
+            0.771,
+            0.852,
+            0.838
+          ]
+        },
+        "谢谢": {
+          "lag": 150,
+          "soft_recall": 0.8019,
+          "partner_p": [
+            0.989,
+            0.989,
+            0.428
+          ],
+          "cue_a_max": 1.474,
+          "partner_a_max": [
+            1.111,
+            1.119,
+            0.838
+          ]
+        },
+        "焦虑": {
+          "lag": 4800,
+          "soft_recall": 0.0124,
+          "partner_p": [
+            0.012,
+            0.015,
+            0.01
+          ],
+          "cue_a_max": 1.347,
+          "partner_a_max": [
+            0.607,
+            0.638,
+            0.505
+          ]
+        }
+      }
+    },
+    {
+      "mode": "shared",
+      "seed": 7,
+      "per_cue": {
+        "自己": {
+          "lag": 1200,
+          "soft_recall": 0.4851,
+          "partner_p": [
+            0.989,
+            0.454,
+            0.012
+          ],
+          "cue_a_max": 1.434,
+          "partner_a_max": [
+            1.133,
+            0.842,
+            0.608
+          ]
+        },
+        "尝试": {
+          "lag": 150,
+          "soft_recall": 0.8902,
+          "partner_p": [
+            0.983,
+            0.99,
+            0.698
+          ],
+          "cue_a_max": 1.449,
+          "partner_a_max": [
+            1.046,
+            1.161,
+            0.884
+          ]
+        },
+        "情绪": {
+          "lag": 75,
+          "soft_recall": 0.6602,
+          "partner_p": [
+            0.988,
+            0.011,
+            0.981
+          ],
+          "cue_a_max": 1.432,
+          "partner_a_max": [
+            1.104,
+            0.58,
+            1.038
+          ]
+        },
+        "感受": {
+          "lag": 300,
+          "soft_recall": 0.2882,
+          "partner_p": [
+            0.035,
+            0.808,
+            0.022
+          ],
+          "cue_a_max": 1.388,
+          "partner_a_max": [
+            0.704,
+            0.909,
+            0.673
+          ]
+        },
+        "理解": {
+          "lag": 2400,
+          "soft_recall": 0.091,
+          "partner_p": [
+            0.012,
+            0.2,
+            0.06
+          ],
+          "cue_a_max": 1.402,
+          "partner_a_max": [
+            0.61,
+            0.793,
+            0.733
+          ]
+        },
+        "谢谢": {
+          "lag": 4800,
+          "soft_recall": 0.3429,
+          "partner_p": [
+            0.781,
+            0.238,
+            0.01
+          ],
+          "cue_a_max": 1.374,
+          "partner_a_max": [
+            0.902,
+            0.802,
+            0.507
+          ]
+        },
+        "焦虑": {
+          "lag": 600,
+          "soft_recall": 0.0252,
+          "partner_p": [
+            0.012,
+            0.053,
+            0.011
+          ],
+          "cue_a_max": 1.365,
+          "partner_a_max": [
+            0.593,
+            0.727,
+            0.575
+          ]
+        }
+      }
+    }
+  ],
+  "assign": {
+    "0": {
+      "自己": 300,
+      "尝试": 1200,
+      "情绪": 600,
+      "感受": 150,
+      "理解": 75,
+      "谢谢": 4800,
+      "焦虑": 2400
+    },
+    "1": {
+      "自己": 75,
+      "尝试": 4800,
+      "情绪": 600,
+      "感受": 2400,
+      "理解": 150,
+      "谢谢": 1200,
+      "焦虑": 300
+    },
+    "2": {
+      "自己": 2400,
+      "尝试": 150,
+      "情绪": 75,
+      "感受": 1200,
+      "理解": 600,
+      "谢谢": 4800,
+      "焦虑": 300
+    },
+    "3": {
+      "自己": 300,
+      "尝试": 4800,
+      "情绪": 150,
+      "感受": 1200,
+      "理解": 600,
+      "谢谢": 2400,
+      "焦虑": 75
+    },
+    "4": {
+      "自己": 150,
+      "尝试": 4800,
+      "情绪": 1200,
+      "感受": 2400,
+      "理解": 75,
+      "谢谢": 300,
+      "焦虑": 600
+    },
+    "5": {
+      "自己": 75,
+      "尝试": 2400,
+      "情绪": 600,
+      "感受": 150,
+      "理解": 300,
+      "谢谢": 4800,
+      "焦虑": 1200
+    },
+    "6": {
+      "自己": 300,
+      "尝试": 600,
+      "情绪": 2400,
+      "感受": 1200,
+      "理解": 75,
+      "谢谢": 150,
+      "焦虑": 4800
+    },
+    "7": {
+      "自己": 1200,
+      "尝试": 150,
+      "情绪": 75,
+      "感受": 300,
+      "理解": 2400,
+      "谢谢": 4800,
+      "焦虑": 600
+    }
+  },
+  "summary": {
+    "75": {
+      "fresh_single_mean": 0.488,
+      "fresh_single_std": 0.193,
+      "fresh_all_mean": 0.86,
+      "fresh_all_std": 0.177,
+      "shared_mean": 0.488,
+      "shared_std": 0.193,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    },
+    "150": {
+      "fresh_single_mean": 0.647,
+      "fresh_single_std": 0.176,
+      "fresh_all_mean": 0.849,
+      "fresh_all_std": 0.198,
+      "shared_mean": 0.654,
+      "shared_std": 0.175,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    },
+    "300": {
+      "fresh_single_mean": 0.374,
+      "fresh_single_std": 0.269,
+      "fresh_all_mean": 0.823,
+      "fresh_all_std": 0.204,
+      "shared_mean": 0.351,
+      "shared_std": 0.25,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    },
+    "600": {
+      "fresh_single_mean": 0.349,
+      "fresh_single_std": 0.302,
+      "fresh_all_mean": 0.768,
+      "fresh_all_std": 0.246,
+      "shared_mean": 0.353,
+      "shared_std": 0.304,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    },
+    "1200": {
+      "fresh_single_mean": 0.313,
+      "fresh_single_std": 0.238,
+      "fresh_all_mean": 0.789,
+      "fresh_all_std": 0.206,
+      "shared_mean": 0.391,
+      "shared_std": 0.174,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    },
+    "2400": {
+      "fresh_single_mean": 0.412,
+      "fresh_single_std": 0.252,
+      "fresh_all_mean": 0.79,
+      "fresh_all_std": 0.206,
+      "shared_mean": 0.411,
+      "shared_std": 0.238,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    },
+    "4800": {
+      "fresh_single_mean": 0.517,
+      "fresh_single_std": 0.264,
+      "fresh_all_mean": 0.798,
+      "fresh_all_std": 0.217,
+      "shared_mean": 0.516,
+      "shared_std": 0.234,
+      "n_fs": 8,
+      "n_fa": 56,
+      "n_sh": 8
+    }
+  },
+  "partner_activation": {
+    "75": {
+      "fs_partner_a": 0.848,
+      "fa_partner_a": 1.077,
+      "sh_partner_a": 0.848,
+      "fs_cue_a": 1.409,
+      "fa_cue_a": 1.472,
+      "sh_cue_a": 1.409
+    },
+    "150": {
+      "fs_partner_a": 0.916,
+      "fa_partner_a": 1.07,
+      "sh_partner_a": 0.92,
+      "fs_cue_a": 1.429,
+      "fa_cue_a": 1.472,
+      "sh_cue_a": 1.431
+    },
+    "300": {
+      "fs_partner_a": 0.79,
+      "fa_partner_a": 1.05,
+      "sh_partner_a": 0.773,
+      "fs_cue_a": 1.391,
+      "fa_cue_a": 1.465,
+      "sh_cue_a": 1.381
+    },
+    "600": {
+      "fs_partner_a": 0.769,
+      "fa_partner_a": 1.034,
+      "sh_partner_a": 0.776,
+      "fs_cue_a": 1.382,
+      "fa_cue_a": 1.464,
+      "sh_cue_a": 1.387
+    },
+    "1200": {
+      "fs_partner_a": 0.761,
+      "fa_partner_a": 1.031,
+      "sh_partner_a": 0.794,
+      "fs_cue_a": 1.391,
+      "fa_cue_a": 1.462,
+      "sh_cue_a": 1.402
+    },
+    "2400": {
+      "fs_partner_a": 0.792,
+      "fa_partner_a": 1.036,
+      "sh_partner_a": 0.791,
+      "fs_cue_a": 1.4,
+      "fa_cue_a": 1.466,
+      "sh_cue_a": 1.404
+    },
+    "4800": {
+      "fs_partner_a": 0.841,
+      "fa_partner_a": 1.027,
+      "sh_partner_a": 0.839,
+      "fs_cue_a": 1.412,
+      "fa_cue_a": 1.458,
+      "sh_cue_a": 1.406
+    }
+  }
+}

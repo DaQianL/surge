@@ -1,0 +1,339 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.neuron.2017.05.039\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 5,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "28772119",
+        "source": "MED",
+        "pmid": "28772119",
+        "pmcid": "PMC5657245",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC5657245"
+          ]
+        },
+        "doi": "10.1016/j.neuron.2017.05.039",
+        "title": "The Biology of Forgetting-A Perspective.",
+        "authorString": "Davis RL, Zhong Y.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Davis RL",
+              "lastName": "Davis",
+              "firstName": "Ronald L",
+              "initials": "RL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Neuroscience, The Scripps Research Institute Florida, Jupiter, FL, USA. Electronic address: rdavis@scripps.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhong Y",
+              "lastName": "Zhong",
+              "firstName": "Yi",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7927-5976"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Tsinghua-Peking Center for Life Sciences, School for Life Sciences, Tsinghua University, Beijing, China. Electronic address: zhongyi@tsinghua.edu.cn."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7927-5976"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "related_data",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "95",
+          "journalIssueId": 2583416,
+          "dateOfPublication": "2017 Aug",
+          "monthOfPublication": 8,
+          "yearOfPublication": 2017,
+          "journal": {
+            "medlineAbbreviation": "Neuron",
+            "title": "Neuron",
+            "essn": "1097-4199",
+            "issn": "0896-6273",
+            "isoabbreviation": "Neuron",
+            "nlmid": "8809320"
+          },
+          "printPublicationDate": "2017-08-01"
+        },
+        "pubYear": "2017",
+        "pageInfo": "490-503",
+        "abstractText": "Pioneering research studies, beginning with those using Drosophila, have identified several molecular and cellular mechanisms for active forgetting. The currently known mechanisms for active forgetting include neurogenesis-based forgetting, interference-based forgetting, and intrinsic forgetting, the latter term describing the brain's chronic signaling systems that function to slowly degrade molecular and cellular memory traces. The best-characterized pathway for intrinsic forgetting includes \"forgetting cells\" that release dopamine onto engram cells, mobilizing a signaling pathway that terminates in the activation of Rac1/Cofilin to effect changes in the actin cytoskeleton and neuron/synapse structure. Intrinsic forgetting may be the default state of the brain, constantly promoting memory erasure and competing with processes that promote memory stability like consolidation. A better understanding of active forgetting will provide insights into the brain's memory management system and human brain disorders that alter active forgetting mechanisms.",
+        "affiliation": "Department of Neuroscience, The Scripps Research Institute Florida, Jupiter, FL, USA. Electronic address: rdavis@scripps.edu.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NINDS",
+              "grantId": "5R01NS052351",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS NIH HHS",
+              "acronym": "NS",
+              "grantId": "R01 NS019904",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS NIH HHS",
+              "acronym": "NS",
+              "grantId": "R01 NS052351",
+              "orderIn": 0
+            },
+            {
+              "agency": "973 program of the Ministry of Science and Technology of China",
+              "grantId": "2013cb835100",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS",
+              "grantId": "1R35NS097224",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS",
+              "grantId": "4R37NS019904",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS NIH HHS",
+              "acronym": "NS",
+              "grantId": "R37 NS019904",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Science Foundation of China",
+              "grantId": "91332207",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS NIH HHS",
+              "acronym": "NS",
+              "grantId": "R35 NS097224",
+              "orderIn": 0
+            },
+            {
+              "agency": "Beijing Municipal Science &amp; Technology Commission",
+              "grantId": "Z161100002616010",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neurons",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Synapses",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Memory Disorders",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PP",
+                    "qualifierName": "physiopathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Memory",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neurogenesis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Memory",
+            "Dopamine",
+            "Consolidation",
+            "Rac1",
+            "Hippocampal Neurogenesis",
+            "Active Forgetting",
+            "Intrinsic Forgetting"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.neuron.2017.05.039"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5657245"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5657245?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.neuron.2017.05.039"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 222,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS881449",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2017-09-14",
+        "dateOfCreation": "2017-08-04",
+        "dateOfRevision": "2018-11-13",
+        "firstPublicationDate": "2017-08-01",
+        "firstIndexDate": "2017-08-04",
+        "fullTextReceivedDate": "2025-02-05",
+        "embargoDate": "2018-08-02",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

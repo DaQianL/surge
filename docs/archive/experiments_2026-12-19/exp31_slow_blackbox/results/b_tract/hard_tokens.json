@@ -1,0 +1,261 @@
+{
+  "method": "layer-0 last-token embedding mean(warm-cold) over 40 train pairs; scores = E @ d0 (Qwen input embedding rows); top/bottom after stop/content/template/punct/latin/digit filters; 4 tokens each",
+  "d0_norm": 0.0,
+  "warm_tokens": [
+    "広く",
+    "ായി",
+    "べく",
+    "会い"
+  ],
+  "cold_tokens": [
+    "広く",
+    "ായി",
+    "べく",
+    "会い"
+  ],
+  "top30": [
+    {
+      "tok": "!",
+      "score": 0.0
+    },
+    {
+      "tok": "広く",
+      "score": 0.0
+    },
+    {
+      "tok": "póź",
+      "score": 0.0
+    },
+    {
+      "tok": "früher",
+      "score": 0.0
+    },
+    {
+      "tok": "ıda",
+      "score": 0.0
+    },
+    {
+      "tok": "būt",
+      "score": 0.0
+    },
+    {
+      "tok": "čís",
+      "score": 0.0
+    },
+    {
+      "tok": "ായി",
+      "score": 0.0
+    },
+    {
+      "tok": "красот",
+      "score": 0.0
+    },
+    {
+      "tok": "военно",
+      "score": 0.0
+    },
+    {
+      "tok": "Pug",
+      "score": 0.0
+    },
+    {
+      "tok": "โมชั่น",
+      "score": 0.0
+    },
+    {
+      "tok": "べく",
+      "score": 0.0
+    },
+    {
+      "tok": "bergement",
+      "score": 0.0
+    },
+    {
+      "tok": "会い",
+      "score": 0.0
+    },
+    {
+      "tok": "ansir",
+      "score": 0.0
+    },
+    {
+      "tok": "bata",
+      "score": 0.0
+    },
+    {
+      "tok": "cair",
+      "score": 0.0
+    },
+    {
+      "tok": "ankelijk",
+      "score": 0.0
+    },
+    {
+      "tok": "удовлет",
+      "score": 0.0
+    },
+    {
+      "tok": "많은",
+      "score": 0.0
+    },
+    {
+      "tok": "spedes",
+      "score": 0.0
+    },
+    {
+      "tok": "ковано",
+      "score": 0.0
+    },
+    {
+      "tok": "σιμοποι",
+      "score": 0.0
+    },
+    {
+      "tok": "специалист",
+      "score": 0.0
+    },
+    {
+      "tok": "propried",
+      "score": 0.0
+    },
+    {
+      "tok": "cér",
+      "score": 0.0
+    },
+    {
+      "tok": "มูล",
+      "score": 0.0
+    },
+    {
+      "tok": "σταση",
+      "score": 0.0
+    },
+    {
+      "tok": "คลากร",
+      "score": 0.0
+    }
+  ],
+  "bottom30": [
+    {
+      "tok": "!",
+      "score": 0.0
+    },
+    {
+      "tok": "広く",
+      "score": 0.0
+    },
+    {
+      "tok": "póź",
+      "score": 0.0
+    },
+    {
+      "tok": "früher",
+      "score": 0.0
+    },
+    {
+      "tok": "ıda",
+      "score": 0.0
+    },
+    {
+      "tok": "būt",
+      "score": 0.0
+    },
+    {
+      "tok": "čís",
+      "score": 0.0
+    },
+    {
+      "tok": "ായി",
+      "score": 0.0
+    },
+    {
+      "tok": "красот",
+      "score": 0.0
+    },
+    {
+      "tok": "военно",
+      "score": 0.0
+    },
+    {
+      "tok": "Pug",
+      "score": 0.0
+    },
+    {
+      "tok": "โมชั่น",
+      "score": 0.0
+    },
+    {
+      "tok": "べく",
+      "score": 0.0
+    },
+    {
+      "tok": "bergement",
+      "score": 0.0
+    },
+    {
+      "tok": "会い",
+      "score": 0.0
+    },
+    {
+      "tok": "ansir",
+      "score": 0.0
+    },
+    {
+      "tok": "bata",
+      "score": 0.0
+    },
+    {
+      "tok": "cair",
+      "score": 0.0
+    },
+    {
+      "tok": "ankelijk",
+      "score": 0.0
+    },
+    {
+      "tok": "удовлет",
+      "score": 0.0
+    },
+    {
+      "tok": "많은",
+      "score": 0.0
+    },
+    {
+      "tok": "spedes",
+      "score": 0.0
+    },
+    {
+      "tok": "ковано",
+      "score": 0.0
+    },
+    {
+      "tok": "σιμοποι",
+      "score": 0.0
+    },
+    {
+      "tok": "специалист",
+      "score": 0.0
+    },
+    {
+      "tok": "propried",
+      "score": 0.0
+    },
+    {
+      "tok": "cér",
+      "score": 0.0
+    },
+    {
+      "tok": "มูล",
+      "score": 0.0
+    },
+    {
+      "tok": "σταση",
+      "score": 0.0
+    },
+    {
+      "tok": "คลากร",
+      "score": 0.0
+    }
+  ],
+  "stoplist_size": 44
+}

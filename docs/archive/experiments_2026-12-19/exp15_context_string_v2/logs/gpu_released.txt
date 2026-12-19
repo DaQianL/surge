@@ -1,0 +1,13 @@
+exp15 GPU window / release record (Asia/Shanghai, 2026-12-18)
+================================================================
+19:59  nvidia-smi check: idle (691 MiB baseline; no Qwen/training)
+20:08:38-20:09:43  exp15 A probe-check on probes_cand (Qwen loaded once, ~65s); GPU idle after
+20:10:14-20:13:0x  training attempt 1 (batch4): killed before step 50 due to VRAM thrash (~7.76GB used, 90s+ no step50; logs/train_msctx_natural_best_run1_vram_thrash.log). GPU released.
+20:13:30-20:19:0x  training attempt 2 (batch3): slow due to 7.2GB peak / CPU contention + exp17 run_real_smoke.py (PID 15504/7064, 20:19:48-20:20:0x) sharing GPU; killed at ~step 150 before first eval; log run2. GPU released.
+20:19:02-20:33:44  training FINAL run (batch2, eval-batch2, prompt cap, 2400 steps; 4,800 rows; 880.8s train_seconds; peak 6.31GB; single Qwen). Done. Checkpoint checkpoints/msctx_natural_best.pt (step 2400).
+20:34:23-20:34:5x  eval_main first attempt (64-token natural generation was ~2.7s/item); aborted during D natural gen; no results used. GPU released.
+20:34:40-20:43:10  eval final: eval_nll (6 conditions x 4 datasets, no gen, 98s) + eval_gen_core (D,C,A,D_shuf; probes 35 + synth 32, max_new 32, 319s). Single Qwen.
+20:43:10-20:43:48  release=msctx_v2_natural.pt copy + release selfcheck --with-qwen (stub + product runtime; prefix match max|err|=1.49e-8; real rt.generate; observe). logged in logs/selfcheck_release.log.
+20:43:48  exp15 GPU released. No exp15 python/Qwen process remains. (exp17 then took GPU per lead queue; not exp15.)
+----------------------------------------------------------------
+Note: exp9/exp_full test was never read. exp15 did not modify product/APP/old experiments/old data; all writes under experiments/exp15_context_string_v2/.

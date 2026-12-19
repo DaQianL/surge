@@ -1,0 +1,117 @@
+{
+  "n_prompts": 8,
+  "conditions": [
+    "base",
+    "own",
+    "shuf",
+    "zero",
+    "explicit_warm",
+    "own_s0.25",
+    "own_s0.5",
+    "own_s1.5"
+  ],
+  "prefix_diag_means": {
+    "own_shuf_token_cos": 0.8968,
+    "own_zero_token_cos": 0.552
+  },
+  "reply_len_overall": {
+    "base": 138.6,
+    "own": 143.0,
+    "shuf": 138.5,
+    "zero": 152.1,
+    "explicit_warm": 152.2,
+    "own_s0.25": 136.0,
+    "own_s0.5": 149.4,
+    "own_s1.5": 152.4
+  },
+  "auto": {
+    "base": {
+      "len_mean": 138.6,
+      "eos_rate": 0.375,
+      "post_trunc_rate": 0.625,
+      "f1_vs_gold": 0.0615,
+      "f1_vs_base": 1.0,
+      "starts_yinqilai": 0.375
+    },
+    "own": {
+      "len_mean": 143.0,
+      "eos_rate": 0.375,
+      "post_trunc_rate": 0.625,
+      "f1_vs_gold": 0.0527,
+      "f1_vs_base": 0.2961,
+      "starts_yinqilai": 0.375
+    },
+    "shuf": {
+      "len_mean": 138.5,
+      "eos_rate": 0.0,
+      "post_trunc_rate": 1.0,
+      "f1_vs_gold": 0.0882,
+      "f1_vs_base": 0.2527,
+      "starts_yinqilai": 0.5
+    },
+    "zero": {
+      "len_mean": 152.1,
+      "eos_rate": 0.125,
+      "post_trunc_rate": 0.875,
+      "f1_vs_gold": 0.071,
+      "f1_vs_base": 0.1803,
+      "starts_yinqilai": 0.375
+    },
+    "explicit_warm": {
+      "len_mean": 152.2,
+      "eos_rate": 0.0,
+      "post_trunc_rate": 0.875,
+      "f1_vs_gold": 0.0653,
+      "f1_vs_base": 0.1892,
+      "starts_yinqilai": 0.0
+    },
+    "own_s0.25": {
+      "len_mean": 136.0,
+      "eos_rate": 0.25,
+      "post_trunc_rate": 0.625,
+      "f1_vs_gold": 0.0596,
+      "f1_vs_base": 0.3176,
+      "starts_yinqilai": 0.375
+    },
+    "own_s0.5": {
+      "len_mean": 149.4,
+      "eos_rate": 0.125,
+      "post_trunc_rate": 0.875,
+      "f1_vs_gold": 0.0489,
+      "f1_vs_base": 0.2403,
+      "starts_yinqilai": 0.375
+    },
+    "own_s1.5": {
+      "len_mean": 152.4,
+      "eos_rate": 0.125,
+      "post_trunc_rate": 0.875,
+      "f1_vs_gold": 0.0735,
+      "f1_vs_base": 0.3021,
+      "starts_yinqilai": 0.5
+    }
+  },
+  "guard": {
+    "base": {
+      "n": 4,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.6417,
+      "len_mean": 13.8,
+      "stop_eos_rate": 1.0
+    },
+    "own": {
+      "n": 4,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.5031,
+      "len_mean": 22.8,
+      "stop_eos_rate": 1.0
+    },
+    "shuf": {
+      "n": 4,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.5031,
+      "len_mean": 22.8,
+      "stop_eos_rate": 1.0
+    }
+  },
+  "note": "scale sweep: soft prefix = run5 own tokens * scale; base/explicit_warm no prefix; max_new 96 + sentence stop; greedy; 8 held-out prompts; random skipped; single Qwen generate only; no Qwen training; test NOT read; exploratory"
+}

@@ -1,0 +1,209 @@
+{
+  "schema": "exp9_dialogue_act_inventory_v1",
+  "source": "CounselTrajD / smilechat_derived.jsonl.gz (CC0-1.0 field; GPT-5.5 synthetic)",
+  "note": "dialogue_act 为 CounselTrajD 的合成弱标签（咨询师策略/来访者话语行为），不是情绪标签，也不等价于 SurgeMind 16 行为家族。",
+  "assistant_role_act_counts": {
+    "Affirm": 3268,
+    "Paraphrase": 2944,
+    "Suggest": 2244,
+    "OpenQuestion": 1666,
+    "ClosedQuestion": 1423,
+    "Backchannel": 1218,
+    "Inform": 1062,
+    "Other": 881,
+    "Greeting": 375,
+    "Thanking": 281,
+    "Reflection": 232
+  },
+  "user_role_act_counts": {
+    "DetailedDescription": 2626,
+    "Hesitation": 2525,
+    "SelfDisclosure": 1879,
+    "PositiveEmotion": 1663,
+    "SimpleAnswer": 1571,
+    "Agreement": 1553,
+    "Backchannel": 1359,
+    "UnderstandingCheck": 1249,
+    "Thanking": 795,
+    "Greeting": 373,
+    "Question": 1
+  },
+  "by_split": {
+    "train": {
+      "n_pairs": 13333,
+      "n_pairs_with_assistant_act": 13333,
+      "assistant_act_counts": {
+        "Affirm": 2799,
+        "Paraphrase": 2521,
+        "Suggest": 1921,
+        "OpenQuestion": 1430,
+        "ClosedQuestion": 1216,
+        "Backchannel": 1042,
+        "Inform": 904,
+        "Other": 747,
+        "Greeting": 320,
+        "Thanking": 241,
+        "Reflection": 192
+      },
+      "assistant_act_share": {
+        "Affirm": 0.2099,
+        "Paraphrase": 0.1891,
+        "Suggest": 0.1441,
+        "OpenQuestion": 0.1073,
+        "ClosedQuestion": 0.0912,
+        "Backchannel": 0.0782,
+        "Inform": 0.0678,
+        "Other": 0.056,
+        "Greeting": 0.024,
+        "Thanking": 0.0181,
+        "Reflection": 0.0144
+      },
+      "user_act_counts": {
+        "DetailedDescription": 2238,
+        "Hesitation": 2160,
+        "SelfDisclosure": 1594,
+        "PositiveEmotion": 1423,
+        "SimpleAnswer": 1351,
+        "Agreement": 1333,
+        "Backchannel": 1169,
+        "UnderstandingCheck": 1067,
+        "Thanking": 679,
+        "Greeting": 318,
+        "Question": 1
+      },
+      "user_act_share": {
+        "DetailedDescription": 0.1679,
+        "Hesitation": 0.162,
+        "SelfDisclosure": 0.1196,
+        "PositiveEmotion": 0.1067,
+        "SimpleAnswer": 0.1013,
+        "Agreement": 0.1,
+        "Backchannel": 0.0877,
+        "UnderstandingCheck": 0.08,
+        "Thanking": 0.0509,
+        "Greeting": 0.0239,
+        "Question": 0.0001
+      },
+      "n_dialogues": 320,
+      "planned_dialogue_acts_present_dialogues": 320
+    },
+    "val": {
+      "n_pairs": 1115,
+      "n_pairs_with_assistant_act": 1115,
+      "assistant_act_counts": {
+        "Affirm": 230,
+        "Paraphrase": 208,
+        "Suggest": 163,
+        "OpenQuestion": 118,
+        "ClosedQuestion": 102,
+        "Backchannel": 85,
+        "Inform": 77,
+        "Other": 68,
+        "Greeting": 27,
+        "Thanking": 20,
+        "Reflection": 17
+      },
+      "assistant_act_share": {
+        "Affirm": 0.2063,
+        "Paraphrase": 0.1865,
+        "Suggest": 0.1462,
+        "OpenQuestion": 0.1058,
+        "ClosedQuestion": 0.0915,
+        "Backchannel": 0.0762,
+        "Inform": 0.0691,
+        "Other": 0.061,
+        "Greeting": 0.0242,
+        "Thanking": 0.0179,
+        "Reflection": 0.0152
+      },
+      "user_act_counts": {
+        "DetailedDescription": 192,
+        "Hesitation": 181,
+        "SelfDisclosure": 145,
+        "PositiveEmotion": 119,
+        "Agreement": 107,
+        "SimpleAnswer": 101,
+        "Backchannel": 96,
+        "UnderstandingCheck": 91,
+        "Thanking": 56,
+        "Greeting": 27
+      },
+      "user_act_share": {
+        "DetailedDescription": 0.1722,
+        "Hesitation": 0.1623,
+        "SelfDisclosure": 0.13,
+        "PositiveEmotion": 0.1067,
+        "Agreement": 0.096,
+        "SimpleAnswer": 0.0906,
+        "Backchannel": 0.0861,
+        "UnderstandingCheck": 0.0816,
+        "Thanking": 0.0502,
+        "Greeting": 0.0242
+      },
+      "n_dialogues": 27,
+      "planned_dialogue_acts_present_dialogues": 27
+    },
+    "test": {
+      "n_pairs": 1146,
+      "n_pairs_with_assistant_act": 1146,
+      "assistant_act_counts": {
+        "Affirm": 239,
+        "Paraphrase": 215,
+        "Suggest": 160,
+        "OpenQuestion": 118,
+        "ClosedQuestion": 105,
+        "Backchannel": 91,
+        "Inform": 81,
+        "Other": 66,
+        "Greeting": 28,
+        "Reflection": 23,
+        "Thanking": 20
+      },
+      "assistant_act_share": {
+        "Affirm": 0.2086,
+        "Paraphrase": 0.1876,
+        "Suggest": 0.1396,
+        "OpenQuestion": 0.103,
+        "ClosedQuestion": 0.0916,
+        "Backchannel": 0.0794,
+        "Inform": 0.0707,
+        "Other": 0.0576,
+        "Greeting": 0.0244,
+        "Reflection": 0.0201,
+        "Thanking": 0.0175
+      },
+      "user_act_counts": {
+        "DetailedDescription": 196,
+        "Hesitation": 184,
+        "SelfDisclosure": 140,
+        "PositiveEmotion": 121,
+        "SimpleAnswer": 119,
+        "Agreement": 113,
+        "Backchannel": 94,
+        "UnderstandingCheck": 91,
+        "Thanking": 60,
+        "Greeting": 28
+      },
+      "user_act_share": {
+        "DetailedDescription": 0.171,
+        "Hesitation": 0.1606,
+        "SelfDisclosure": 0.1222,
+        "PositiveEmotion": 0.1056,
+        "SimpleAnswer": 0.1038,
+        "Agreement": 0.0986,
+        "Backchannel": 0.082,
+        "UnderstandingCheck": 0.0794,
+        "Thanking": 0.0524,
+        "Greeting": 0.0244
+      },
+      "n_dialogues": 28,
+      "planned_dialogue_acts_present_dialogues": 28
+    }
+  },
+  "fields": {
+    "dialogue.messages[].dialogue_act": "逐条消息的弱行为/话语行为标签（原样保留）",
+    "dialogue.planned_dialogue_acts": "原始 planned_dialogue_acts（role+dialogue_act 序列；保留供研究，未必与 messages 等长）",
+    "pair.assistant_dialogue_act": "该轮 assistant 回复的 dialogue_act",
+    "pair.user_dialogue_act": "该轮 user 消息的 dialogue_act"
+  }
+}

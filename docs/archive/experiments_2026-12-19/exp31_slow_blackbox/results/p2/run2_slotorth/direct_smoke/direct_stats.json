@@ -1,0 +1,51 @@
+{
+  "schema": "exp31_slow_blackbox_p2_direct_v1",
+  "ckpt": "results\\p2\\run2_slotorth\\p2_model.pt",
+  "n_tone_prompts": 1,
+  "n_cf": 0,
+  "n_guard": 0,
+  "conditions": [
+    "base",
+    "own",
+    "shuf",
+    "zero",
+    "random",
+    "explicit_warm"
+  ],
+  "decoding": {
+    "greedy": true,
+    "seed": 20261219,
+    "max_new_tokens": 64,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "history_in_prompt": false,
+    "prefix_len": 6,
+    "prefix_space": "Qwen input embedding 2048"
+  },
+  "tone_prompt_ids": [
+    "aux-CounselTrajD_seed_06378__idx06377#t1"
+  ],
+  "tone_dialogues": [
+    "aux-CounselTrajD_seed_06378__idx06377"
+  ],
+  "prefix_diag_means": {
+    "own_shuf_token_cos": 1.0,
+    "own_zero_token_cos": 0.976,
+    "A_B_token_cos_cf": null
+  },
+  "reply_len_overall": {
+    "base": 115.0,
+    "own": 106.0,
+    "shuf": 106.0,
+    "zero": 95.0,
+    "random": 113.0,
+    "explicit_warm": 112.0
+  },
+  "guard_stats": null,
+  "guard_samples": [],
+  "elapsed_s": 23.8,
+  "peak_alloc_gb": 3.58,
+  "note": "direct tone generation only; judge/human separate; no test; history not in prompt; prefix from slow model"
+}

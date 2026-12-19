@@ -1,0 +1,360 @@
+{
+  "config": {
+    "train_n": 12000,
+    "val_n": 1600,
+    "epochs": 24,
+    "batch": 256,
+    "lr": 0.002,
+    "seed": 20261218,
+    "threads": 2
+  },
+  "class_counts": {
+    "name": 38,
+    "pref": 40,
+    "plan": 40,
+    "entity": 53
+  },
+  "ages": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "results": {
+    "chance": {
+      "majority_name": 0.02631578947368421,
+      "note": "random guess ~1/40 for name/pref/plan; 1/53 entity"
+    },
+    "last_turn": {
+      "kind": "last_turn",
+      "tag": "control: only last history turn",
+      "params": 38571,
+      "best_epoch": 5,
+      "val_acc": 0.0737,
+      "val_acc_by_type": {
+        "name": 0.0196,
+        "pref": 0.0733,
+        "plan": 0.1582,
+        "entity": 0.048
+      },
+      "val_acc_by_age": {
+        "1": 0.0725,
+        "2": 0.0625,
+        "4": 0.065,
+        "6": 0.095
+      },
+      "eval32_seen24_acc": 0.0417,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0644,
+      "tau": null,
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "single_ema_tau1": {
+      "kind": "single",
+      "tag": "single EMA tau=1.0 turns",
+      "params": 38571,
+      "best_epoch": 3,
+      "val_acc": 0.0719,
+      "val_acc_by_type": {
+        "name": 0.0269,
+        "pref": 0.0916,
+        "plan": 0.1378,
+        "entity": 0.036
+      },
+      "val_acc_by_age": {
+        "1": 0.0375,
+        "2": 0.09,
+        "4": 0.08,
+        "6": 0.08
+      },
+      "eval32_seen24_acc": 0.0417,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0613,
+      "tau": {
+        "fixed": [
+          1.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "single_ema_tau2": {
+      "kind": "single",
+      "tag": "single EMA tau=2.0 turns",
+      "params": 38571,
+      "best_epoch": 5,
+      "val_acc": 0.0662,
+      "val_acc_by_type": {
+        "name": 0.0269,
+        "pref": 0.0916,
+        "plan": 0.1301,
+        "entity": 0.0216
+      },
+      "val_acc_by_age": {
+        "1": 0.08,
+        "2": 0.0425,
+        "4": 0.0625,
+        "6": 0.08
+      },
+      "eval32_seen24_acc": 0.0417,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0631,
+      "tau": {
+        "fixed": [
+          2.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "single_ema_tau4": {
+      "kind": "single",
+      "tag": "single EMA tau=4.0 turns",
+      "params": 38571,
+      "best_epoch": 4,
+      "val_acc": 0.0681,
+      "val_acc_by_type": {
+        "name": 0.0269,
+        "pref": 0.0785,
+        "plan": 0.1352,
+        "entity": 0.036
+      },
+      "val_acc_by_age": {
+        "1": 0.09,
+        "2": 0.045,
+        "4": 0.065,
+        "6": 0.0725
+      },
+      "eval32_seen24_acc": 0.0417,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0619,
+      "tau": {
+        "fixed": [
+          4.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "single_ema_tau8": {
+      "kind": "single",
+      "tag": "single EMA tau=8.0 turns",
+      "params": 38571,
+      "best_epoch": 1,
+      "val_acc": 0.0662,
+      "val_acc_by_type": {
+        "name": 0.0196,
+        "pref": 0.0602,
+        "plan": 0.1378,
+        "entity": 0.0504
+      },
+      "val_acc_by_age": {
+        "1": 0.0875,
+        "2": 0.03,
+        "4": 0.06,
+        "6": 0.0875
+      },
+      "eval32_seen24_acc": 0.0417,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0662,
+      "tau": {
+        "fixed": [
+          8.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "single_ema_tau16": {
+      "kind": "single",
+      "tag": "single EMA tau=16.0 turns",
+      "params": 38571,
+      "best_epoch": 9,
+      "val_acc": 0.07,
+      "val_acc_by_type": {
+        "name": 0.0269,
+        "pref": 0.0916,
+        "plan": 0.1301,
+        "entity": 0.036
+      },
+      "val_acc_by_age": {
+        "1": 0.09,
+        "2": 0.045,
+        "4": 0.065,
+        "6": 0.08
+      },
+      "eval32_seen24_acc": 0.0417,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0625,
+      "tau": {
+        "fixed": [
+          16.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "single_ema_tau32": {
+      "kind": "single",
+      "tag": "single EMA tau=32.0 turns",
+      "params": 38571,
+      "best_epoch": 16,
+      "val_acc": 0.0662,
+      "val_acc_by_type": {
+        "name": 0.0269,
+        "pref": 0.0916,
+        "plan": 0.1301,
+        "entity": 0.0216
+      },
+      "val_acc_by_age": {
+        "1": 0.08,
+        "2": 0.0425,
+        "4": 0.0625,
+        "6": 0.08
+      },
+      "eval32_seen24_acc": 0.0833,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0644,
+      "tau": {
+        "fixed": [
+          32.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "multiscale_fixed": {
+      "kind": "multiscale_fixed",
+      "tag": "K=6 log-spaced tau fixed",
+      "params": 120491,
+      "best_epoch": 24,
+      "val_acc": 0.2581,
+      "val_acc_by_type": {
+        "name": 0.3154,
+        "pref": 0.2356,
+        "plan": 0.3444,
+        "entity": 0.1415
+      },
+      "val_acc_by_age": {
+        "1": 0.3,
+        "2": 0.3175,
+        "4": 0.2225,
+        "6": 0.1925
+      },
+      "eval32_seen24_acc": 0.125,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0344,
+      "tau": {
+        "fixed": [
+          0.5,
+          1.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0
+        ]
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "multiscale_learn": {
+      "kind": "multiscale_learn",
+      "tag": "K=6 per-dim continuous learnable tau",
+      "params": 121259,
+      "best_epoch": 24,
+      "val_acc": 0.4156,
+      "val_acc_by_type": {
+        "name": 0.6284,
+        "pref": 0.3979,
+        "plan": 0.4362,
+        "entity": 0.2038
+      },
+      "val_acc_by_age": {
+        "1": 0.455,
+        "2": 0.43,
+        "4": 0.3875,
+        "6": 0.39
+      },
+      "eval32_seen24_acc": 0.1667,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0356,
+      "tau": {
+        "per_head_mean": [
+          0.458,
+          2.104,
+          6.281,
+          6.499,
+          6.698,
+          7.169
+        ],
+        "min": 0.312,
+        "max": 12.126
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "multiscale_learn_gru": {
+      "kind": "multiscale_learn_gru",
+      "tag": "K=6 learnable tau + GRU(128) black-box string",
+      "params": 236715,
+      "best_epoch": 24,
+      "val_acc": 0.8731,
+      "val_acc_by_type": {
+        "name": 0.9951,
+        "pref": 0.9817,
+        "plan": 0.7679,
+        "entity": 0.753
+      },
+      "val_acc_by_age": {
+        "1": 0.8225,
+        "2": 0.9,
+        "4": 0.8975,
+        "6": 0.8725
+      },
+      "eval32_seen24_acc": 0.25,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0338,
+      "tau": {
+        "per_head_mean": [
+          0.325,
+          0.736,
+          4.257,
+          5.914,
+          6.377,
+          7.327
+        ],
+        "min": 0.197,
+        "max": 12.543
+      },
+      "train_n": 12000,
+      "val_n": 1600
+    },
+    "gru_only": {
+      "kind": "gru_only",
+      "tag": "GRU(128) black-box only",
+      "params": 137643,
+      "best_epoch": 24,
+      "val_acc": 0.9006,
+      "val_acc_by_type": {
+        "name": 0.9804,
+        "pref": 0.9843,
+        "plan": 0.8342,
+        "entity": 0.8082
+      },
+      "val_acc_by_age": {
+        "1": 0.8825,
+        "2": 0.9375,
+        "4": 0.8825,
+        "6": 0.9
+      },
+      "eval32_seen24_acc": 0.25,
+      "eval32_seen24_n": 24,
+      "shuffled_state_val_acc": 0.0325,
+      "tau": null,
+      "train_n": 12000,
+      "val_n": 1600
+    }
+  },
+  "elapsed_s": 83.9
+}

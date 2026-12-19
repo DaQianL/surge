@@ -1,0 +1,7 @@
+{
+  "_readme": "把本文件复制为 config/my_config.json，改 model.path 为你机器上的 Qwen3.5-2B 官方权重目录，然后：start_surgechat.bat --config config\\my_config.json。本文件只是示例，不要直接改 product/surge_chat_v0/config/default.json（除非你明确想改 CLI 的默认）。注意：GUI 设置里保存过的旋钮（gui_overrides.json）会覆盖 --config 中同名字段；若想完全以本文件为准，先重置 GUI 设置为档位默认值。",
+  "model": {
+    "path": "D:\\path\\to\\qwen3.5-2b-official",
+    "device": "cuda"
+  }
+}

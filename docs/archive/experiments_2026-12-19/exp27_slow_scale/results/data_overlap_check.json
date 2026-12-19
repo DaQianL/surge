@@ -1,0 +1,65 @@
+{
+  "evals": {
+    "eval_natural_val": 160,
+    "eval_natural_long": 88,
+    "eval_synth32": 32,
+    "eval_fact_long": 64
+  },
+  "devs": {
+    "dev_natural": 64,
+    "dev_synth": 64,
+    "dev_fact": 64
+  },
+  "train": {
+    "n": 36013,
+    "natural": 24899,
+    "synth": 11114
+  },
+  "pair_overlap": {
+    "eval_natural_val": {
+      "natural": 0,
+      "synth": 0
+    },
+    "eval_natural_long": {
+      "natural": 0,
+      "synth": 0
+    },
+    "eval_synth32": {
+      "natural": 0,
+      "synth": 0
+    },
+    "eval_fact_long": {
+      "natural": 0,
+      "synth": 0
+    }
+  },
+  "current_overlap": {
+    "eval_natural_val": {
+      "natural": 61,
+      "synth": 0
+    },
+    "eval_natural_long": {
+      "natural": 26,
+      "synth": 0
+    },
+    "eval_synth32": {
+      "natural": 0,
+      "synth": 0
+    },
+    "eval_fact_long": {
+      "natural": 0,
+      "synth": 655
+    }
+  },
+  "dev_pair_overlap": {
+    "dev_natural": 0,
+    "dev_synth": 0,
+    "dev_fact": 0
+  },
+  "dev_fact_in_train": 0,
+  "test_copied": false,
+  "note": "exact pair = (current, gold) after strip; current overlap is weak (short generic current strings can recur); train rows only.",
+  "all_eval_pair_overlap_zero": true,
+  "all_dev_pair_overlap_zero": true,
+  "elapsed_s": 2.8
+}

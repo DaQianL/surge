@@ -1,0 +1,26 @@
+{
+  "saved_state": {
+    "sha256": "9423b31e1f5ff67892676f11421a4c1ceb98765c4e16828ee53dac1c93cad4d9",
+    "tick_n": 66,
+    "fast_swaps": 0,
+    "candidate_count": 4,
+    "message_count": 1,
+    "slow_tick": 66,
+    "slow_h_norm": 1.982522,
+    "fast_a_mean": 1.59072688,
+    "fast_a_sum": 14.31654196
+  },
+  "inprocess_final": {
+    "sha256": "cf26dba559f9f83b298514f4fdafadf3c4c6f303ef14a5f13cdef26b93ac1606",
+    "tick_n": 138,
+    "fast_swaps": 0,
+    "candidate_count": 9,
+    "message_count": 3,
+    "slow_tick": 138,
+    "slow_h_norm": 0.842508,
+    "fast_a_mean": 0.87460845,
+    "fast_a_sum": 7.87147608
+  },
+  "state_bytes": 47524,
+  "state_path": "D:\\SurgeMind\\experiments\\exp30_fast_field_recall\\results\\p1_coupled_state_crossproc.pkl"
+}

@@ -1,0 +1,1902 @@
+{
+  "version": "exp17.string_core.v1",
+  "conversation_id": "restart",
+  "backend": "mock",
+  "mock": true,
+  "mode": "string",
+  "readout_mode": "full",
+  "behavior_mode": "rule",
+  "startup": {
+    "started_at": "2026-12-18T20:15:17+08:00",
+    "version": "exp17.string_core.v1",
+    "conversation_id": "restart",
+    "mock": true,
+    "resumed": false,
+    "resumed_turns": 0,
+    "state_sha256": "7c622269cbc0a99c4d6783f164f9b0cc7c98deace117eeedf6a4abbb795ac8a0",
+    "state_dir": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state\\restart",
+    "fast": {
+      "module": "FastContext",
+      "kind": "msctx_checkpoint",
+      "trained": true,
+      "param_count": 659512,
+      "n_scales": 6,
+      "max_mem_tokens": 192,
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d",
+        "config": {
+          "hidden_size": 2048,
+          "d_attn": 32,
+          "n_scales": 6,
+          "tau_init": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            16.0
+          ],
+          "summary_dim": 32,
+          "use_summary": true,
+          "use_attn": true,
+          "max_mem_tokens": 192
+        },
+        "ignored_config_keys": [],
+        "step": 700,
+        "val_nll": 0.03792795834702729,
+        "trained_params": 659512,
+        "note": "MS-Ctx readout trained offline with teacher-forced NLL through frozen Qwen + 0.15 * attention coverage aux on training fact positions; Qwen weights frozen, no LoRA, inference is forward-only.",
+        "trained": true,
+        "tau_learned": [
+          0.6092,
+          1.239,
+          2.3582,
+          4.3186,
+          9.1674,
+          18.9188
+        ]
+      },
+      "tau": [
+        0.6092,
+        1.239,
+        2.3582,
+        4.3186,
+        9.1674,
+        18.9188
+      ],
+      "notes": [],
+      "state_representation": "bounded frozen token-embedding memory + age/role; no raw text"
+    },
+    "slow": {
+      "module": "SlowL3",
+      "kind": "exp19_checkpoint",
+      "trained": false,
+      "param_count": 2445352,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "n_prefix_slots": 6,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "prefix_gate": "zero_until_trained",
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+        "sha256": "524eab27687d38f9f59358ab9b79772d04e0770ff0d334beb56fe1599166305c",
+        "trained": false,
+        "step": 0,
+        "val_nll": null,
+        "val_nll_reply": null,
+        "trained_params": 2445352,
+        "tau_messages": [
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0,
+          96.0
+        ],
+        "tau_turns": [
+          0.375,
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0
+        ],
+        "schema": "exp19_slow_l3_ckpt_v1",
+        "note": "UNTRAINED init only (for interface/smoke integration); replace with slow_l3_seed20261218.pt after training"
+      },
+      "impl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\surge_string\\vendor\\slow_l3_exp19.py",
+      "notes": [
+        "exp19 checkpoint is marked trained=False (untrained/smoke); its prefix is gated to zero"
+      ],
+      "state_representation": "384-d multi-timescale recurrent state h[K=8,d_c=48]; independent of fast memory"
+    },
+    "behavior": {
+      "module": "BehaviorHead",
+      "kind": "rule_placeholder",
+      "trained": false,
+      "param_count": 0,
+      "checkpoint": null,
+      "policies": [
+        "empathic_affirm",
+        "suggest_guide",
+        "question_explore",
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "tendencies": [
+        "approach",
+        "avoid",
+        "proactive",
+        "quiet",
+        "close",
+        "alert",
+        "ask",
+        "suggest",
+        "soothe"
+      ],
+      "notes": [
+        "RULE PLACEHOLDER: hand-written heuristic driver; not trained; drives a short system hint + fast-prefix gain; functional, not emotion truth"
+      ]
+    },
+    "readout": {
+      "module": "FusedReadout",
+      "kind": "concat_fast_slow_behavior",
+      "trained": false,
+      "param_count": 270880,
+      "layout_full": {
+        "fast": 6,
+        "slow": 6,
+        "behavior": 4,
+        "total": 16
+      },
+      "requested_n_slots": 16,
+      "behavior_proj_trained": false,
+      "notes": [
+        "behaviour-slot projector is zero-init (untrained); its slots are exactly zero until an offline-trained projector is supplied"
+      ],
+      "state_representation": "continuous soft-prefix vectors; no token-id selection"
+    },
+    "validated_state_fingerprints": {
+      "fast": "c29f600872fc2189fe60f3b2f75faed8451cd99a51a25816496b646bda02a26b",
+      "slow": "70528fa87a9c09b74a04e2803fbcae591e5d6704bbd37b4edab3025f9dd83b9b"
+    },
+    "module_fingerprints": {
+      "fast": "c29f600872fc2189fe60f3b2f75faed8451cd99a51a25816496b646bda02a26b",
+      "slow": "70528fa87a9c09b74a04e2803fbcae591e5d6704bbd37b4edab3025f9dd83b9b",
+      "behavior": "6f78b532e6fb89c124836b7d125440784f3d20e1323b050c38cb6e0354f7c353",
+      "readout": "76937cf41b244c2d83d68677f544b06fe33c7f605feeeee36a77e7837fe638c3"
+    },
+    "guard": {
+      "guard_enabled": true,
+      "guard_active": true,
+      "backward_calls_blocked": 0,
+      "autograd_grad_calls_blocked": 0,
+      "optimizer_steps_blocked": 0,
+      "tracked_model_calls": 0,
+      "grad_enabled_model_calls": 0,
+      "ok": true
+    },
+    "state_files": {
+      "session.json": 2581,
+      "string_state.json": 2388,
+      "string_state.npz": 2850,
+      "total": 7819
+    },
+    "startup_ms": 198.7
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "conversation_id": "restart",
+      "ts": "2026-12-18T20:15:17+08:00",
+      "version": "exp17.string_core.v1",
+      "mode": "string",
+      "condition": "D",
+      "mock": true,
+      "backend": {
+        "kind": "mock",
+        "model_path": "mock:no-qwen-weights",
+        "device": "cpu"
+      },
+      "user": "你好，我叫林见夏。",
+      "assistant": "[mock] 我听到你说「你好，我叫林见夏。」。（行为倾向已注入）这是离线占位回复，未调用 Qwen，也没有真实生成；用于验证快/慢状态、读出、行为头、持久化与安全链路。",
+      "empty_generation": false,
+      "raw_assistant": null,
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "matches": [],
+        "prefix_disabled": false,
+        "behavior_disabled": false,
+        "addendum_injected": false,
+        "fallback_used": false,
+        "crisis_reply_checked": false,
+        "safety_logic_sha256": "f62d79ecd722c173181d6dd1141a0dc699c9b12484c620489258980f40f42463"
+      },
+      "state": {
+        "before": {
+          "fast": {
+            "memory_tokens": 0,
+            "turns_completed": 0,
+            "age_mean": 0.0,
+            "age_max": 0.0,
+            "user_token_frac": 0.0,
+            "emb_norm_mean": 0.0,
+            "emb_rms": 0.0
+          },
+          "slow": {
+            "n_messages": 0,
+            "n_turns": 0,
+            "state_dim": 384,
+            "state_norm": 0.0,
+            "state_rms": 0.0,
+            "state_mean": 0.0,
+            "per_channel_norm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tau_messages": [
+              0.75,
+              1.5,
+              3.0,
+              6.0,
+              12.0,
+              24.0,
+              48.0,
+              96.0
+            ],
+            "trained": false,
+            "kind": "exp19_checkpoint"
+          },
+          "turns_completed": 0
+        },
+        "after": {
+          "fast": {
+            "memory_tokens": 86,
+            "turns_completed": 1,
+            "age_mean": 0.0,
+            "age_max": 0.0,
+            "user_token_frac": 0.1047,
+            "emb_norm_mean": 0.9051,
+            "emb_rms": 0.02
+          },
+          "slow": {
+            "n_messages": 2,
+            "n_turns": 1,
+            "state_dim": 384,
+            "state_norm": 0.38457,
+            "state_rms": 0.01962,
+            "state_mean": -0.00257,
+            "per_channel_norm": [
+              0.27681,
+              0.20212,
+              0.14342,
+              0.08753,
+              0.03979,
+              0.02019,
+              0.01278,
+              0.00555
+            ],
+            "tau_messages": [
+              0.75,
+              1.5,
+              3.0,
+              6.0,
+              12.0,
+              24.0,
+              48.0,
+              96.0
+            ],
+            "trained": false,
+            "kind": "exp19_checkpoint"
+          },
+          "turns_completed": 1
+        },
+        "state_sha256_before": "7c622269cbc0a99c4d6783f164f9b0cc7c98deace117eeedf6a4abbb795ac8a0",
+        "state_sha256_after": "31994ad52e45b998ab1bde9d9caca5dc8ecb868f683f48d747451a22097d2e19",
+        "state_updated": true,
+        "turns_completed_before": 0,
+        "turns_completed_after": 1,
+        "fast_called": true,
+        "slow_update_steps": 2,
+        "behavior_called": true,
+        "commit": {
+          "memory_tokens": 86,
+          "user_tokens_added": 9,
+          "assistant_tokens_added": 77,
+          "turns_completed": 1,
+          "assistant_tokens": 77
+        },
+        "state_summary_for_behavior": {
+          "fast_activation": 0.0,
+          "fast_focus": 0.0,
+          "fast_coherence": 0.5,
+          "fast_swap_pressure": 1.0,
+          "fast_speech_p": 1.0,
+          "slow_activation": 0.05343,
+          "slow_valence": 0.49702,
+          "slow_energy": 0.10655,
+          "turn_index": 0.0,
+          "repeat_ratio": 0.0,
+          "user_len": 0.38376,
+          "question_rate": 0.0
+        }
+      },
+      "behavior": {
+        "policy": "companion_backchannel",
+        "policy_label_zh": "陪伴回应",
+        "policy_probs": {
+          "empathic_affirm": 0.07,
+          "suggest_guide": 0.07,
+          "question_explore": 0.07,
+          "companion_backchannel": 0.72,
+          "inform_provide": 0.07
+        },
+        "tendencies": {
+          "approach": 0.72,
+          "avoid": 0.128,
+          "proactive": 0.4807,
+          "quiet": 0.3715,
+          "close": 0.6998,
+          "alert": 0.1607,
+          "ask": 0.0,
+          "suggest": 0.0,
+          "soothe": 0.0
+        },
+        "directive_text": "【行为倾向·占位规则】像日常聊天一样自然接话，简短、口语化，可以顺着对方的话头轻轻回应。",
+        "prefix_gain": 1.15,
+        "style": "companion_backchannel",
+        "source": "rule_placeholder",
+        "trained": false,
+        "crisis_bypass": false,
+        "features": {
+          "chars": 9.0,
+          "log_chars": 2.3026,
+          "question": 0.0,
+          "exclaim": 0.0,
+          "distress": 0.0,
+          "positive": 0.0,
+          "intimacy": 0.0,
+          "task": 0.0,
+          "factual": 0.0,
+          "greeting": 1.0,
+          "alert": 0.0,
+          "self_disclose": 1.0,
+          "negation": 0.0,
+          "ellipsis": 0.0
+        },
+        "state_summary": {
+          "fast_activation": 0.0,
+          "fast_focus": 0.0,
+          "fast_coherence": 0.5,
+          "fast_swap_pressure": 1.0,
+          "fast_speech_p": 1.0,
+          "slow_activation": 0.05343,
+          "slow_valence": 0.49702,
+          "slow_energy": 0.10655,
+          "turn_index": 0.0,
+          "repeat_ratio": 0.0,
+          "user_len": 0.38376,
+          "question_rate": 0.0
+        },
+        "notes": [
+          "heuristic rule driver (untrained placeholder); slow-state modulation is a small fixed term"
+        ]
+      },
+      "readout": {
+        "mode": "full",
+        "n_slots": 0,
+        "requested_n_slots": 16,
+        "prefix_len": 0,
+        "slot_sources": [],
+        "sources": {
+          "fast": {
+            "used": false,
+            "requested": true,
+            "slots": 0,
+            "requested_slots": 6,
+            "skipped_zero": true,
+            "trained": true,
+            "kind": "msctx_checkpoint",
+            "checkpoint": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+            "gain_from_behavior": 1.15,
+            "norm": 0.0
+          },
+          "slow": {
+            "used": false,
+            "requested": true,
+            "slots": 0,
+            "requested_slots": 6,
+            "skipped_zero": true,
+            "trained": false,
+            "kind": "exp19_checkpoint",
+            "prefix_gate": "zero_until_trained",
+            "raw_norm": null,
+            "norm": 0.0
+          },
+          "behavior": {
+            "used": false,
+            "requested": true,
+            "slots": 0,
+            "requested_slots": 4,
+            "skipped_zero": true,
+            "trained": false,
+            "kind": "zero_init_projector_untrained",
+            "norm": 0.0,
+            "policy": "companion_backchannel",
+            "source": "rule_placeholder"
+          }
+        },
+        "fast_gain": 1.15,
+        "behavior_policy": "companion_backchannel",
+        "behavior_source": "rule_placeholder",
+        "skipped_zero_sources": [
+          "fast",
+          "slow",
+          "behavior"
+        ],
+        "prefix_norm": 0.0,
+        "slot_norms": [],
+        "prefix_sha256": null,
+        "notes": [
+          "behaviour slots are zero (projector untrained); behaviour drives system hint + fast gain"
+        ],
+        "ms": 0.84
+      },
+      "prompt": {
+        "text": "<|im_start|>system\n你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。\n\n【行为倾向·占位规则】像日常聊天一样自然接话，简短、口语化，可以顺着对方的话头轻轻回应。<|im_end|>\n<|im_start|>user\n你好，我叫林见夏。<|im_end|>\n<|im_start|>assistant\n",
+        "sha256": "ee59bb3152fe8e4584373a0cad990982c421411d3dab4b48741e065a83441c2e",
+        "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。\n\n【行为倾向·占位规则】像日常聊天一样自然接话，简短、口语化，可以顺着对方的话头轻轻回应。",
+        "base_system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+        "behavior_directive": "【行为倾向·占位规则】像日常聊天一样自然接话，简短、口语化，可以顺着对方的话头轻轻回应。",
+        "safety_addendum_injected": false,
+        "text_tokens": 143,
+        "prompt_tokens": 143,
+        "text_tokens_actual": 143,
+        "prefix_len": 0,
+        "prompt_tokens_planned": 143,
+        "history_in_prompt": false,
+        "history_turns_in_prompt": 0,
+        "history_turns_available": 0,
+        "leak_check": {
+          "checked": true,
+          "fragments_checked": 0,
+          "leaked": []
+        },
+        "max_context_tokens": 8192,
+        "max_new_tokens": 128
+      },
+      "generation": {
+        "gen_tokens": 77,
+        "prompt_tokens": 143,
+        "text_tokens": 143,
+        "prefix_len": 0,
+        "first_token_s": 0.0002,
+        "gen_s": 0.0002,
+        "tok_per_s": 0.0,
+        "mock": true,
+        "stop_reason": "mock",
+        "prefix_len_requested": 0,
+        "prefix_len_actual": 0
+      },
+      "timing_ms": {
+        "safety": 0.034,
+        "embed_user": 1.626,
+        "fast_readout": 0.311,
+        "slow_user": 3.098,
+        "slow_readout": 1.815,
+        "behavior": 0.465,
+        "readout_fusion": 0.865,
+        "prompt": 0.102,
+        "generate": 61.099,
+        "writeback": 18.139,
+        "persist": 29.242,
+        "total": 120.507
+      },
+      "vram": {
+        "cuda": true,
+        "device": "cpu",
+        "allocated_gb": 0.0,
+        "peak_allocated_gb": 0.0,
+        "reserved_gb": 0.0,
+        "used_gb": 0.0,
+        "free_gb": 0.0,
+        "total_gb": 0.0,
+        "note": "mock backend: no Qwen weights loaded; not real generation VRAM"
+      },
+      "runtime_guard": {
+        "guard_enabled": true,
+        "guard_active": true,
+        "backward_calls_blocked": 0,
+        "autograd_grad_calls_blocked": 0,
+        "optimizer_steps_blocked": 0,
+        "tracked_model_calls": 1,
+        "grad_enabled_model_calls": 0,
+        "ok": true
+      },
+      "archive_note": "raw user/assistant archived for display/replay/debug only; not in string-mode prompt"
+    },
+    {
+      "turn": 2,
+      "conversation_id": "restart",
+      "ts": "2026-12-18T20:15:17+08:00",
+      "version": "exp17.string_core.v1",
+      "mode": "string",
+      "condition": "D",
+      "mock": true,
+      "backend": {
+        "kind": "mock",
+        "model_path": "mock:no-qwen-weights",
+        "device": "cpu"
+      },
+      "user": "我最近有点累，不过晚上吃了顿好的。",
+      "assistant": "[mock] 我听到你说「我最近有点累，不过晚上吃了顿好的。」。（行为倾向已注入；弦前缀6槽）这是离线占位回复，未调用 Qwen，也没有真实生成；用于验证快/慢状态、读出、行为头、持久化与安全链路。",
+      "empty_generation": false,
+      "raw_assistant": null,
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "matches": [],
+        "prefix_disabled": false,
+        "behavior_disabled": false,
+        "addendum_injected": false,
+        "fallback_used": false,
+        "crisis_reply_checked": false,
+        "safety_logic_sha256": "f62d79ecd722c173181d6dd1141a0dc699c9b12484c620489258980f40f42463"
+      },
+      "state": {
+        "before": {
+          "fast": {
+            "memory_tokens": 86,
+            "turns_completed": 1,
+            "age_mean": 0.0,
+            "age_max": 0.0,
+            "user_token_frac": 0.1047,
+            "emb_norm_mean": 0.9051,
+            "emb_rms": 0.02
+          },
+          "slow": {
+            "n_messages": 2,
+            "n_turns": 1,
+            "state_dim": 384,
+            "state_norm": 0.38457,
+            "state_rms": 0.01962,
+            "state_mean": -0.00257,
+            "per_channel_norm": [
+              0.27681,
+              0.20212,
+              0.14342,
+              0.08753,
+              0.03979,
+              0.02019,
+              0.01278,
+              0.00555
+            ],
+            "tau_messages": [
+              0.75,
+              1.5,
+              3.0,
+              6.0,
+              12.0,
+              24.0,
+              48.0,
+              96.0
+            ],
+            "trained": false,
+            "kind": "exp19_checkpoint"
+          },
+          "turns_completed": 1
+        },
+        "after": {
+          "fast": {
+            "memory_tokens": 192,
+            "turns_completed": 2,
+            "age_mean": 0.4375,
+            "age_max": 1.0,
+            "user_token_frac": 0.125,
+            "emb_norm_mean": 0.9051,
+            "emb_rms": 0.02
+          },
+          "slow": {
+            "n_messages": 4,
+            "n_turns": 2,
+            "state_dim": 384,
+            "state_norm": 0.53403,
+            "state_rms": 0.02725,
+            "state_mean": -0.00376,
+            "per_channel_norm": [
+              0.34033,
+              0.28697,
+              0.23377,
+              0.15638,
+              0.075,
+              0.03912,
+              0.02516,
+              0.01102
+            ],
+            "tau_messages": [
+              0.75,
+              1.5,
+              3.0,
+              6.0,
+              12.0,
+              24.0,
+              48.0,
+              96.0
+            ],
+            "trained": false,
+            "kind": "exp19_checkpoint"
+          },
+          "turns_completed": 2
+        },
+        "state_sha256_before": "31994ad52e45b998ab1bde9d9caca5dc8ecb868f683f48d747451a22097d2e19",
+        "state_sha256_after": "1ee9d0c7be9d14dd8586f43f9200f32a502c829aa1896560037a5be08f380969",
+        "state_updated": true,
+        "turns_completed_before": 1,
+        "turns_completed_after": 2,
+        "fast_called": true,
+        "slow_update_steps": 2,
+        "behavior_called": true,
+        "commit": {
+          "memory_tokens": 192,
+          "user_tokens_added": 17,
+          "assistant_tokens_added": 91,
+          "turns_completed": 2,
+          "assistant_tokens": 91
+        },
+        "state_summary_for_behavior": {
+          "fast_activation": 0.42399,
+          "fast_focus": 0.15776,
+          "fast_coherence": 0.65311,
+          "fast_swap_pressure": 0.84224,
+          "fast_speech_p": 1.0,
+          "slow_activation": 0.09765,
+          "slow_valence": 0.49366,
+          "slow_energy": 0.19345,
+          "turn_index": 0.1,
+          "repeat_ratio": 0.0,
+          "user_len": 0.48173,
+          "question_rate": 0.0
+        }
+      },
+      "behavior": {
+        "policy": "empathic_affirm",
+        "policy_label_zh": "共情确认",
+        "policy_probs": {
+          "empathic_affirm": 0.72,
+          "suggest_guide": 0.07,
+          "question_explore": 0.07,
+          "companion_backchannel": 0.07,
+          "inform_provide": 0.07
+        },
+        "tendencies": {
+          "approach": 0.82,
+          "avoid": 0.118,
+          "proactive": 0.5594,
+          "quiet": 0.2345,
+          "close": 0.8595,
+          "alert": 0.1693,
+          "ask": 0.0,
+          "suggest": 0.0,
+          "soothe": 0.95
+        },
+        "directive_text": "【行为倾向·占位规则】先接住对方的情绪并给予确认，语气温和，不急着讲道理；可以轻声问一句对方现在最需要什么。",
+        "prefix_gain": 1.15,
+        "style": "empathic_affirm",
+        "source": "rule_placeholder",
+        "trained": false,
+        "crisis_bypass": false,
+        "features": {
+          "chars": 17.0,
+          "log_chars": 2.8904,
+          "question": 0.0,
+          "exclaim": 0.0,
+          "distress": 1.0,
+          "positive": 0.0,
+          "intimacy": 0.0,
+          "task": 0.0,
+          "factual": 0.0,
+          "greeting": 0.0,
+          "alert": 0.0,
+          "self_disclose": 1.0,
+          "negation": 1.0,
+          "ellipsis": 0.0
+        },
+        "state_summary": {
+          "fast_activation": 0.42399,
+          "fast_focus": 0.15776,
+          "fast_coherence": 0.65311,
+          "fast_swap_pressure": 0.84224,
+          "fast_speech_p": 1.0,
+          "slow_activation": 0.09765,
+          "slow_valence": 0.49366,
+          "slow_energy": 0.19345,
+          "turn_index": 0.1,
+          "repeat_ratio": 0.0,
+          "user_len": 0.48173,
+          "question_rate": 0.0
+        },
+        "notes": [
+          "heuristic rule driver (untrained placeholder); slow-state modulation is a small fixed term"
+        ]
+      },
+      "readout": {
+        "mode": "full",
+        "n_slots": 6,
+        "requested_n_slots": 16,
+        "prefix_len": 6,
+        "slot_sources": [
+          "fast:0",
+          "fast:1",
+          "fast:2",
+          "fast:3",
+          "fast:4",
+          "fast:5"
+        ],
+        "sources": {
+          "fast": {
+            "used": true,
+            "requested": true,
+            "slots": 6,
+            "requested_slots": 6,
+            "skipped_zero": false,
+            "trained": true,
+            "kind": "msctx_checkpoint",
+            "checkpoint": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+            "gain_from_behavior": 1.15,
+            "norm": 3.40756
+          },
+          "slow": {
+            "used": false,
+            "requested": true,
+            "slots": 0,
+            "requested_slots": 6,
+            "skipped_zero": true,
+            "trained": false,
+            "kind": "exp19_checkpoint",
+            "prefix_gate": "zero_until_trained",
+            "raw_norm": null,
+            "norm": 0.0
+          },
+          "behavior": {
+            "used": false,
+            "requested": true,
+            "slots": 0,
+            "requested_slots": 4,
+            "skipped_zero": true,
+            "trained": false,
+            "kind": "zero_init_projector_untrained",
+            "norm": 0.0,
+            "policy": "empathic_affirm",
+            "source": "rule_placeholder"
+          }
+        },
+        "fast_gain": 1.15,
+        "behavior_policy": "empathic_affirm",
+        "behavior_source": "rule_placeholder",
+        "skipped_zero_sources": [
+          "slow",
+          "behavior"
+        ],
+        "prefix_norm": 3.40756,
+        "slot_norms": [
+          1.39718,
+          1.40914,
+          1.39128,
+          1.37513,
+          1.39175,
+          1.38207
+        ],
+        "prefix_sha256": "a5272d4fb1f56c944db971bc14f45b1c93331bec8355e308deadd8f3eb0e4bef",
+        "notes": [
+          "behaviour slots are zero (projector untrained); behaviour drives system hint + fast gain"
+        ],
+        "ms": 1.062
+      },
+      "prompt": {
+        "text": "<|im_start|>system\n你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。\n\n【行为倾向·占位规则】先接住对方的情绪并给予确认，语气温和，不急着讲道理；可以轻声问一句对方现在最需要什么。<|im_end|>\n<|im_start|>user\n我最近有点累，不过晚上吃了顿好的。<|im_end|>\n<|im_start|>assistant\n",
+        "sha256": "c699be1fdfd64405a6c0a5b1a1a17cb631d8a5882e88d8e4e6891027125089dd",
+        "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。\n\n【行为倾向·占位规则】先接住对方的情绪并给予确认，语气温和，不急着讲道理；可以轻声问一句对方现在最需要什么。",
+        "base_system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+        "behavior_directive": "【行为倾向·占位规则】先接住对方的情绪并给予确认，语气温和，不急着讲道理；可以轻声问一句对方现在最需要什么。",
+        "safety_addendum_injected": false,
+        "text_tokens": 161,
+        "prompt_tokens": 167,
+        "text_tokens_actual": 161,
+        "prefix_len": 6,
+        "prompt_tokens_planned": 167,
+        "history_in_prompt": false,
+        "history_turns_in_prompt": 0,
+        "history_turns_available": 1,
+        "leak_check": {
+          "checked": true,
+          "fragments_checked": 4,
+          "leaked": []
+        },
+        "max_context_tokens": 8192,
+        "max_new_tokens": 128
+      },
+      "generation": {
+        "gen_tokens": 91,
+        "prompt_tokens": 167,
+        "text_tokens": 161,
+        "prefix_len": 6,
+        "first_token_s": 0.0,
+        "gen_s": 0.0,
+        "tok_per_s": 0.0,
+        "mock": true,
+        "stop_reason": "mock",
+        "prefix_len_requested": 6,
+        "prefix_len_actual": 6
+      },
+      "timing_ms": {
+        "safety": 0.058,
+        "embed_user": 1.918,
+        "fast_readout": 8.485,
+        "slow_user": 1.92,
+        "slow_readout": 1.503,
+        "behavior": 2.959,
+        "readout_fusion": 1.09,
+        "prompt": 0.155,
+        "generate": 0.295,
+        "writeback": 8.072,
+        "persist": 35.01,
+        "total": 77.741
+      },
+      "vram": {
+        "cuda": true,
+        "device": "cpu",
+        "allocated_gb": 0.0,
+        "peak_allocated_gb": 0.0,
+        "reserved_gb": 0.0,
+        "used_gb": 0.0,
+        "free_gb": 0.0,
+        "total_gb": 0.0,
+        "note": "mock backend: no Qwen weights loaded; not real generation VRAM"
+      },
+      "runtime_guard": {
+        "guard_enabled": true,
+        "guard_active": true,
+        "backward_calls_blocked": 0,
+        "autograd_grad_calls_blocked": 0,
+        "optimizer_steps_blocked": 0,
+        "tracked_model_calls": 2,
+        "grad_enabled_model_calls": 0,
+        "ok": true
+      },
+      "archive_note": "raw user/assistant archived for display/replay/debug only; not in string-mode prompt"
+    }
+  ],
+  "state_before_close": {
+    "version": "exp17.string_core.v1",
+    "conversation_id": "restart",
+    "mock": true,
+    "mode": "string",
+    "resumed": false,
+    "turns_completed": 2,
+    "archive_records": 2,
+    "state_sha256": "1ee9d0c7be9d14dd8586f43f9200f32a502c829aa1896560037a5be08f380969",
+    "state_dir": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state\\restart",
+    "fast": {
+      "module": "FastContext",
+      "kind": "msctx_checkpoint",
+      "trained": true,
+      "param_count": 659512,
+      "n_scales": 6,
+      "max_mem_tokens": 192,
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d",
+        "config": {
+          "hidden_size": 2048,
+          "d_attn": 32,
+          "n_scales": 6,
+          "tau_init": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            16.0
+          ],
+          "summary_dim": 32,
+          "use_summary": true,
+          "use_attn": true,
+          "max_mem_tokens": 192
+        },
+        "ignored_config_keys": [],
+        "step": 700,
+        "val_nll": 0.03792795834702729,
+        "trained_params": 659512,
+        "note": "MS-Ctx readout trained offline with teacher-forced NLL through frozen Qwen + 0.15 * attention coverage aux on training fact positions; Qwen weights frozen, no LoRA, inference is forward-only.",
+        "trained": true,
+        "tau_learned": [
+          0.6092,
+          1.239,
+          2.3582,
+          4.3186,
+          9.1674,
+          18.9188
+        ]
+      },
+      "tau": [
+        0.6092,
+        1.239,
+        2.3582,
+        4.3186,
+        9.1674,
+        18.9188
+      ],
+      "notes": [],
+      "state_representation": "bounded frozen token-embedding memory + age/role; no raw text"
+    },
+    "slow": {
+      "module": "SlowL3",
+      "kind": "exp19_checkpoint",
+      "trained": false,
+      "param_count": 2445352,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "n_prefix_slots": 6,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "prefix_gate": "zero_until_trained",
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+        "sha256": "524eab27687d38f9f59358ab9b79772d04e0770ff0d334beb56fe1599166305c",
+        "trained": false,
+        "step": 0,
+        "val_nll": null,
+        "val_nll_reply": null,
+        "trained_params": 2445352,
+        "tau_messages": [
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0,
+          96.0
+        ],
+        "tau_turns": [
+          0.375,
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0
+        ],
+        "schema": "exp19_slow_l3_ckpt_v1",
+        "note": "UNTRAINED init only (for interface/smoke integration); replace with slow_l3_seed20261218.pt after training"
+      },
+      "impl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\surge_string\\vendor\\slow_l3_exp19.py",
+      "notes": [
+        "exp19 checkpoint is marked trained=False (untrained/smoke); its prefix is gated to zero"
+      ],
+      "state_representation": "384-d multi-timescale recurrent state h[K=8,d_c=48]; independent of fast memory"
+    },
+    "behavior": {
+      "module": "BehaviorHead",
+      "kind": "rule_placeholder",
+      "trained": false,
+      "param_count": 0,
+      "checkpoint": null,
+      "policies": [
+        "empathic_affirm",
+        "suggest_guide",
+        "question_explore",
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "tendencies": [
+        "approach",
+        "avoid",
+        "proactive",
+        "quiet",
+        "close",
+        "alert",
+        "ask",
+        "suggest",
+        "soothe"
+      ],
+      "notes": [
+        "RULE PLACEHOLDER: hand-written heuristic driver; not trained; drives a short system hint + fast-prefix gain; functional, not emotion truth"
+      ]
+    },
+    "readout": {
+      "module": "FusedReadout",
+      "kind": "concat_fast_slow_behavior",
+      "trained": false,
+      "param_count": 270880,
+      "layout_full": {
+        "fast": 6,
+        "slow": 6,
+        "behavior": 4,
+        "total": 16
+      },
+      "requested_n_slots": 16,
+      "behavior_proj_trained": false,
+      "notes": [
+        "behaviour-slot projector is zero-init (untrained); its slots are exactly zero until an offline-trained projector is supplied"
+      ],
+      "state_representation": "continuous soft-prefix vectors; no token-id selection"
+    },
+    "state": {
+      "fast": {
+        "memory_tokens": 192,
+        "turns_completed": 2,
+        "age_mean": 0.4375,
+        "age_max": 1.0,
+        "user_token_frac": 0.125,
+        "emb_norm_mean": 0.9051,
+        "emb_rms": 0.02
+      },
+      "slow": {
+        "n_messages": 4,
+        "n_turns": 2,
+        "state_dim": 384,
+        "state_norm": 0.53403,
+        "state_rms": 0.02725,
+        "state_mean": -0.00376,
+        "per_channel_norm": [
+          0.34033,
+          0.28697,
+          0.23377,
+          0.15638,
+          0.075,
+          0.03912,
+          0.02516,
+          0.01102
+        ],
+        "tau_messages": [
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0,
+          96.0
+        ],
+        "trained": false,
+        "kind": "exp19_checkpoint"
+      }
+    },
+    "budget": {
+      "measured_at": "2026-12-18T20:15:17+08:00",
+      "mock": true,
+      "limit_total_params": 3000000000,
+      "qwen": {
+        "model_path": "mock:no-qwen-weights",
+        "checkpoint_params": 2274069824,
+        "runtime_loaded_params": 0,
+        "frozen": true,
+        "trained_by_exp17": false,
+        "mock": true,
+        "note": "2.274B = full official Qwen3.5-2B checkpoint (vision+MTP+text), frozen and NOT trained; budget base is conservative. runtime_loaded_params = text decoder only; 0 in mock."
+      },
+      "ours": {
+        "modules": {
+          "fast_readout": 659512,
+          "slow_l3": 2445352,
+          "behavior_head": 0,
+          "readout_fusion": 270880
+        },
+        "total_params": 3375744,
+        "trainable_at_runtime": 0,
+        "trained_flags": {
+          "fast_readout": true,
+          "slow_l3": false,
+          "behavior_head": false,
+          "readout_fusion": false
+        },
+        "provenance": {
+          "fast_readout": "msctx_checkpoint",
+          "slow_l3": "exp19_checkpoint",
+          "behavior_head": "rule_placeholder",
+          "readout_fusion": "concat_fast_slow_behavior"
+        }
+      },
+      "conservative_total_params": 2277445568,
+      "runtime_loaded_total_params": 3375744,
+      "headroom_params": 722554432,
+      "within_budget": true,
+      "qwen_counted_in_ours": false,
+      "budget_formula": "ours (fast+slow+behavior+fusion) + frozen official Qwen checkpoint <= 3,000,000,000; ours <= 725,930,176",
+      "state_bytes": {
+        "in_memory": {
+          "fast_mem_emb_bytes": 0,
+          "fast_mem_age_bytes": 0,
+          "slow_h_bytes": 1536,
+          "total_state_bytes": 1536
+        },
+        "files": {
+          "string_state.json": 2388,
+          "string_state.npz": 2850,
+          "total": 5238
+        }
+      },
+      "runtime_forward_only": true,
+      "config": {
+        "hidden_size": 2048,
+        "state_root": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state",
+        "log_root": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs",
+        "conversation_id": "restart",
+        "backend": "mock",
+        "mode": "string",
+        "n_slots": 16,
+        "readout_mode": "full",
+        "fast_enabled": true,
+        "slow_enabled": true,
+        "behavior_enabled": true,
+        "fast_checkpoint": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "slow_checkpoint": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+        "behavior_checkpoint": "",
+        "behavior_mode": "rule",
+        "behavior_impl": null,
+        "slow_impl": null,
+        "slow_untrained_prefix": "zero",
+        "max_mem_tokens": null,
+        "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+        "max_new_tokens": 128,
+        "max_context_tokens": 8192,
+        "seed": 20261218,
+        "do_sample": false,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.0,
+        "sentence_stop": false,
+        "safety_enabled": true,
+        "crisis_allow_state_writeback": true,
+        "runtime_guard": true,
+        "verify_param_hash": true,
+        "store_prompt": true,
+        "strict_state_fingerprint": true,
+        "slow_dim": 48,
+        "slow_scales": 8,
+        "slow_tau_init": [
+          1.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0,
+          32.0,
+          64.0,
+          128.0
+        ],
+        "behavior_slots": 4,
+        "behavior_feature_dim": 16,
+        "behavior_hidden": 32,
+        "tag": "",
+        "verbose": true
+      },
+      "notes": [
+        "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检（模块 + 真实 Qwen）。",
+        "Qwen 2.274B 只计入总量、不计入 ours；完全冻结，exp17 不训练/不微调 Qwen/LoRA。",
+        "untrained/placeholder 模块参数量照实计入 ours，并在 trained_flags 标 false。"
+      ]
+    },
+    "guard": {
+      "guard_enabled": true,
+      "guard_active": true,
+      "backward_calls_blocked": 0,
+      "autograd_grad_calls_blocked": 0,
+      "optimizer_steps_blocked": 0,
+      "tracked_model_calls": 2,
+      "grad_enabled_model_calls": 0,
+      "ok": true
+    },
+    "param_hash_before": {
+      "modules": {
+        "fast_readout": {
+          "sha256": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+          "param_count": 659512,
+          "hashed": true
+        },
+        "slow_l3": {
+          "sha256": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+          "param_count": 2445352,
+          "hashed": true
+        },
+        "behavior_head": {
+          "sha256": null,
+          "param_count": 0,
+          "hashed": false
+        },
+        "readout_fusion": {
+          "sha256": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+          "param_count": 270880,
+          "hashed": true
+        }
+      },
+      "combined": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+      "qwen_sha256": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6"
+    },
+    "fingerprints": {
+      "fast": "c29f600872fc2189fe60f3b2f75faed8451cd99a51a25816496b646bda02a26b",
+      "slow": "70528fa87a9c09b74a04e2803fbcae591e5d6704bbd37b4edab3025f9dd83b9b",
+      "behavior": "6f78b532e6fb89c124836b7d125440784f3d20e1323b050c38cb6e0354f7c353",
+      "readout": "76937cf41b244c2d83d68677f544b06fe33c7f605feeeee36a77e7837fe638c3"
+    },
+    "safety": {
+      "enabled": true,
+      "logic_sha256": "f62d79ecd722c173181d6dd1141a0dc699c9b12484c620489258980f40f42463",
+      "crisis_fallback": "听到你这么说，我很担心你现在的安全。你愿意先告诉我，你现在有没有伤害自己、或者结束生命的想法？请先不要一个人待着，立刻联系身边你信任的人、专业心理援助或当地急救；如果你现在有立即的危险，请马上拨打 120 或 110。我会在这里陪你，但你的安全最重要。"
+    },
+    "paths": {
+      "log_path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs\\sessions\\restart_mock_20261218-201517_28932.log",
+      "log_jsonl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs\\sessions\\restart_mock_20261218-201517_28932.jsonl"
+    },
+    "close_report": null
+  },
+  "close": {
+    "closed_at": "2026-12-18T20:15:18+08:00",
+    "version": "exp17.string_core.v1",
+    "conversation_id": "restart",
+    "mock": true,
+    "turn_count": 2,
+    "turns_completed_in_state": 2,
+    "state_sha256": "1ee9d0c7be9d14dd8586f43f9200f32a502c829aa1896560037a5be08f380969",
+    "param_hash_verified": true,
+    "param_hash_check": {
+      "match": true,
+      "modules": {
+        "behavior_head": {
+          "before": null,
+          "after": null,
+          "match": true
+        },
+        "fast_readout": {
+          "before": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+          "after": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+          "match": true
+        },
+        "readout_fusion": {
+          "before": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+          "after": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+          "match": true
+        },
+        "slow_l3": {
+          "before": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+          "after": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+          "match": true
+        }
+      },
+      "qwen": {
+        "before": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6",
+        "after": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6",
+        "match": true
+      },
+      "combined_before": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+      "combined_after": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+      "verified": true
+    },
+    "guard": {
+      "guard_enabled": true,
+      "guard_active": true,
+      "backward_calls_blocked": 0,
+      "autograd_grad_calls_blocked": 0,
+      "optimizer_steps_blocked": 0,
+      "tracked_model_calls": 2,
+      "grad_enabled_model_calls": 0,
+      "ok": true
+    },
+    "budget": {
+      "ours": {
+        "modules": {
+          "fast_readout": 659512,
+          "slow_l3": 2445352,
+          "behavior_head": 0,
+          "readout_fusion": 270880
+        },
+        "total_params": 3375744,
+        "trainable_at_runtime": 0,
+        "trained_flags": {
+          "fast_readout": true,
+          "slow_l3": false,
+          "behavior_head": false,
+          "readout_fusion": false
+        },
+        "provenance": {
+          "fast_readout": "msctx_checkpoint",
+          "slow_l3": "exp19_checkpoint",
+          "behavior_head": "rule_placeholder",
+          "readout_fusion": "concat_fast_slow_behavior"
+        }
+      },
+      "conservative_total_params": 2277445568,
+      "within_budget": true,
+      "runtime_loaded_total_params": 3375744,
+      "state_bytes": {
+        "in_memory": {
+          "fast_mem_emb_bytes": 1572864,
+          "fast_mem_age_bytes": 1536,
+          "slow_h_bytes": 1536,
+          "total_state_bytes": 1575936
+        },
+        "files": {
+          "history.jsonl": 16033,
+          "session.json": 2986,
+          "string_state.json": 2388,
+          "string_state.npz": 1577250,
+          "total": 1598657
+        }
+      }
+    },
+    "vram_after": {
+      "cuda": true,
+      "device": "cpu",
+      "allocated_gb": 0.0,
+      "peak_allocated_gb": 0.0,
+      "reserved_gb": 0.0,
+      "used_gb": 0.0,
+      "free_gb": 0.0,
+      "total_gb": 0.0,
+      "note": "mock backend: no Qwen weights loaded; not real generation VRAM"
+    },
+    "state_files": {
+      "history.jsonl": 16033,
+      "session.json": 5763,
+      "string_state.json": 2388,
+      "string_state.npz": 1577250,
+      "total": 1601434
+    },
+    "state_dir": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state\\restart",
+    "log_path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs\\sessions\\restart_mock_20261218-201517_28932.log",
+    "log_jsonl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs\\sessions\\restart_mock_20261218-201517_28932.jsonl"
+  },
+  "state_after_close": {
+    "version": "exp17.string_core.v1",
+    "conversation_id": "restart",
+    "mock": true,
+    "mode": "string",
+    "resumed": false,
+    "turns_completed": 2,
+    "archive_records": 2,
+    "state_sha256": "1ee9d0c7be9d14dd8586f43f9200f32a502c829aa1896560037a5be08f380969",
+    "state_dir": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state\\restart",
+    "fast": {
+      "module": "FastContext",
+      "kind": "msctx_checkpoint",
+      "trained": true,
+      "param_count": 659512,
+      "n_scales": 6,
+      "max_mem_tokens": 192,
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d",
+        "config": {
+          "hidden_size": 2048,
+          "d_attn": 32,
+          "n_scales": 6,
+          "tau_init": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            16.0
+          ],
+          "summary_dim": 32,
+          "use_summary": true,
+          "use_attn": true,
+          "max_mem_tokens": 192
+        },
+        "ignored_config_keys": [],
+        "step": 700,
+        "val_nll": 0.03792795834702729,
+        "trained_params": 659512,
+        "note": "MS-Ctx readout trained offline with teacher-forced NLL through frozen Qwen + 0.15 * attention coverage aux on training fact positions; Qwen weights frozen, no LoRA, inference is forward-only.",
+        "trained": true,
+        "tau_learned": [
+          0.6092,
+          1.239,
+          2.3582,
+          4.3186,
+          9.1674,
+          18.9188
+        ]
+      },
+      "tau": [
+        0.6092,
+        1.239,
+        2.3582,
+        4.3186,
+        9.1674,
+        18.9188
+      ],
+      "notes": [],
+      "state_representation": "bounded frozen token-embedding memory + age/role; no raw text"
+    },
+    "slow": {
+      "module": "SlowL3",
+      "kind": "exp19_checkpoint",
+      "trained": false,
+      "param_count": 2445352,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "n_prefix_slots": 6,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "prefix_gate": "zero_until_trained",
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+        "sha256": "524eab27687d38f9f59358ab9b79772d04e0770ff0d334beb56fe1599166305c",
+        "trained": false,
+        "step": 0,
+        "val_nll": null,
+        "val_nll_reply": null,
+        "trained_params": 2445352,
+        "tau_messages": [
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0,
+          96.0
+        ],
+        "tau_turns": [
+          0.375,
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0
+        ],
+        "schema": "exp19_slow_l3_ckpt_v1",
+        "note": "UNTRAINED init only (for interface/smoke integration); replace with slow_l3_seed20261218.pt after training"
+      },
+      "impl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\surge_string\\vendor\\slow_l3_exp19.py",
+      "notes": [
+        "exp19 checkpoint is marked trained=False (untrained/smoke); its prefix is gated to zero"
+      ],
+      "state_representation": "384-d multi-timescale recurrent state h[K=8,d_c=48]; independent of fast memory"
+    },
+    "behavior": {
+      "module": "BehaviorHead",
+      "kind": "rule_placeholder",
+      "trained": false,
+      "param_count": 0,
+      "checkpoint": null,
+      "policies": [
+        "empathic_affirm",
+        "suggest_guide",
+        "question_explore",
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "tendencies": [
+        "approach",
+        "avoid",
+        "proactive",
+        "quiet",
+        "close",
+        "alert",
+        "ask",
+        "suggest",
+        "soothe"
+      ],
+      "notes": [
+        "RULE PLACEHOLDER: hand-written heuristic driver; not trained; drives a short system hint + fast-prefix gain; functional, not emotion truth"
+      ]
+    },
+    "readout": {
+      "module": "FusedReadout",
+      "kind": "concat_fast_slow_behavior",
+      "trained": false,
+      "param_count": 270880,
+      "layout_full": {
+        "fast": 6,
+        "slow": 6,
+        "behavior": 4,
+        "total": 16
+      },
+      "requested_n_slots": 16,
+      "behavior_proj_trained": false,
+      "notes": [
+        "behaviour-slot projector is zero-init (untrained); its slots are exactly zero until an offline-trained projector is supplied"
+      ],
+      "state_representation": "continuous soft-prefix vectors; no token-id selection"
+    },
+    "state": {
+      "fast": {
+        "memory_tokens": 192,
+        "turns_completed": 2,
+        "age_mean": 0.4375,
+        "age_max": 1.0,
+        "user_token_frac": 0.125,
+        "emb_norm_mean": 0.9051,
+        "emb_rms": 0.02
+      },
+      "slow": {
+        "n_messages": 4,
+        "n_turns": 2,
+        "state_dim": 384,
+        "state_norm": 0.53403,
+        "state_rms": 0.02725,
+        "state_mean": -0.00376,
+        "per_channel_norm": [
+          0.34033,
+          0.28697,
+          0.23377,
+          0.15638,
+          0.075,
+          0.03912,
+          0.02516,
+          0.01102
+        ],
+        "tau_messages": [
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0,
+          96.0
+        ],
+        "trained": false,
+        "kind": "exp19_checkpoint"
+      }
+    },
+    "budget": {
+      "measured_at": "2026-12-18T20:15:18+08:00",
+      "mock": true,
+      "limit_total_params": 3000000000,
+      "qwen": {
+        "model_path": "mock:no-qwen-weights",
+        "checkpoint_params": 2274069824,
+        "runtime_loaded_params": 0,
+        "frozen": true,
+        "trained_by_exp17": false,
+        "mock": true,
+        "note": "2.274B = full official Qwen3.5-2B checkpoint (vision+MTP+text), frozen and NOT trained; budget base is conservative. runtime_loaded_params = text decoder only; 0 in mock."
+      },
+      "ours": {
+        "modules": {
+          "fast_readout": 659512,
+          "slow_l3": 2445352,
+          "behavior_head": 0,
+          "readout_fusion": 270880
+        },
+        "total_params": 3375744,
+        "trainable_at_runtime": 0,
+        "trained_flags": {
+          "fast_readout": true,
+          "slow_l3": false,
+          "behavior_head": false,
+          "readout_fusion": false
+        },
+        "provenance": {
+          "fast_readout": "msctx_checkpoint",
+          "slow_l3": "exp19_checkpoint",
+          "behavior_head": "rule_placeholder",
+          "readout_fusion": "concat_fast_slow_behavior"
+        }
+      },
+      "conservative_total_params": 2277445568,
+      "runtime_loaded_total_params": 3375744,
+      "headroom_params": 722554432,
+      "within_budget": true,
+      "qwen_counted_in_ours": false,
+      "budget_formula": "ours (fast+slow+behavior+fusion) + frozen official Qwen checkpoint <= 3,000,000,000; ours <= 725,930,176",
+      "state_bytes": {
+        "in_memory": {
+          "fast_mem_emb_bytes": 1572864,
+          "fast_mem_age_bytes": 1536,
+          "slow_h_bytes": 1536,
+          "total_state_bytes": 1575936
+        },
+        "files": {
+          "history.jsonl": 16033,
+          "session.json": 2986,
+          "string_state.json": 2388,
+          "string_state.npz": 1577250,
+          "total": 1598657
+        }
+      },
+      "runtime_forward_only": true,
+      "config": {
+        "hidden_size": 2048,
+        "state_root": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state",
+        "log_root": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs",
+        "conversation_id": "restart",
+        "backend": "mock",
+        "mode": "string",
+        "n_slots": 16,
+        "readout_mode": "full",
+        "fast_enabled": true,
+        "slow_enabled": true,
+        "behavior_enabled": true,
+        "fast_checkpoint": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "slow_checkpoint": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+        "behavior_checkpoint": "",
+        "behavior_mode": "rule",
+        "behavior_impl": null,
+        "slow_impl": null,
+        "slow_untrained_prefix": "zero",
+        "max_mem_tokens": null,
+        "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+        "max_new_tokens": 128,
+        "max_context_tokens": 8192,
+        "seed": 20261218,
+        "do_sample": false,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.0,
+        "sentence_stop": false,
+        "safety_enabled": true,
+        "crisis_allow_state_writeback": true,
+        "runtime_guard": true,
+        "verify_param_hash": true,
+        "store_prompt": true,
+        "strict_state_fingerprint": true,
+        "slow_dim": 48,
+        "slow_scales": 8,
+        "slow_tau_init": [
+          1.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0,
+          32.0,
+          64.0,
+          128.0
+        ],
+        "behavior_slots": 4,
+        "behavior_feature_dim": 16,
+        "behavior_hidden": 32,
+        "tag": "",
+        "verbose": true
+      },
+      "notes": [
+        "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检（模块 + 真实 Qwen）。",
+        "Qwen 2.274B 只计入总量、不计入 ours；完全冻结，exp17 不训练/不微调 Qwen/LoRA。",
+        "untrained/placeholder 模块参数量照实计入 ours，并在 trained_flags 标 false。"
+      ]
+    },
+    "guard": {
+      "guard_enabled": true,
+      "guard_active": false,
+      "backward_calls_blocked": 0,
+      "autograd_grad_calls_blocked": 0,
+      "optimizer_steps_blocked": 0,
+      "tracked_model_calls": 2,
+      "grad_enabled_model_calls": 0,
+      "ok": true
+    },
+    "param_hash_before": {
+      "modules": {
+        "fast_readout": {
+          "sha256": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+          "param_count": 659512,
+          "hashed": true
+        },
+        "slow_l3": {
+          "sha256": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+          "param_count": 2445352,
+          "hashed": true
+        },
+        "behavior_head": {
+          "sha256": null,
+          "param_count": 0,
+          "hashed": false
+        },
+        "readout_fusion": {
+          "sha256": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+          "param_count": 270880,
+          "hashed": true
+        }
+      },
+      "combined": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+      "qwen_sha256": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6"
+    },
+    "fingerprints": {
+      "fast": "c29f600872fc2189fe60f3b2f75faed8451cd99a51a25816496b646bda02a26b",
+      "slow": "70528fa87a9c09b74a04e2803fbcae591e5d6704bbd37b4edab3025f9dd83b9b",
+      "behavior": "6f78b532e6fb89c124836b7d125440784f3d20e1323b050c38cb6e0354f7c353",
+      "readout": "76937cf41b244c2d83d68677f544b06fe33c7f605feeeee36a77e7837fe638c3"
+    },
+    "safety": {
+      "enabled": true,
+      "logic_sha256": "f62d79ecd722c173181d6dd1141a0dc699c9b12484c620489258980f40f42463",
+      "crisis_fallback": "听到你这么说，我很担心你现在的安全。你愿意先告诉我，你现在有没有伤害自己、或者结束生命的想法？请先不要一个人待着，立刻联系身边你信任的人、专业心理援助或当地急救；如果你现在有立即的危险，请马上拨打 120 或 110。我会在这里陪你，但你的安全最重要。"
+    },
+    "paths": {
+      "log_path": null,
+      "log_jsonl": null
+    },
+    "close_report": {
+      "closed_at": "2026-12-18T20:15:18+08:00",
+      "version": "exp17.string_core.v1",
+      "conversation_id": "restart",
+      "mock": true,
+      "turn_count": 2,
+      "turns_completed_in_state": 2,
+      "state_sha256": "1ee9d0c7be9d14dd8586f43f9200f32a502c829aa1896560037a5be08f380969",
+      "param_hash_verified": true,
+      "param_hash_check": {
+        "match": true,
+        "modules": {
+          "behavior_head": {
+            "before": null,
+            "after": null,
+            "match": true
+          },
+          "fast_readout": {
+            "before": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+            "after": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+            "match": true
+          },
+          "readout_fusion": {
+            "before": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+            "after": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+            "match": true
+          },
+          "slow_l3": {
+            "before": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+            "after": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+            "match": true
+          }
+        },
+        "qwen": {
+          "before": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6",
+          "after": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6",
+          "match": true
+        },
+        "combined_before": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+        "combined_after": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+        "verified": true
+      },
+      "guard": {
+        "guard_enabled": true,
+        "guard_active": true,
+        "backward_calls_blocked": 0,
+        "autograd_grad_calls_blocked": 0,
+        "optimizer_steps_blocked": 0,
+        "tracked_model_calls": 2,
+        "grad_enabled_model_calls": 0,
+        "ok": true
+      },
+      "budget": {
+        "ours": {
+          "modules": {
+            "fast_readout": 659512,
+            "slow_l3": 2445352,
+            "behavior_head": 0,
+            "readout_fusion": 270880
+          },
+          "total_params": 3375744,
+          "trainable_at_runtime": 0,
+          "trained_flags": {
+            "fast_readout": true,
+            "slow_l3": false,
+            "behavior_head": false,
+            "readout_fusion": false
+          },
+          "provenance": {
+            "fast_readout": "msctx_checkpoint",
+            "slow_l3": "exp19_checkpoint",
+            "behavior_head": "rule_placeholder",
+            "readout_fusion": "concat_fast_slow_behavior"
+          }
+        },
+        "conservative_total_params": 2277445568,
+        "within_budget": true,
+        "runtime_loaded_total_params": 3375744,
+        "state_bytes": {
+          "in_memory": {
+            "fast_mem_emb_bytes": 1572864,
+            "fast_mem_age_bytes": 1536,
+            "slow_h_bytes": 1536,
+            "total_state_bytes": 1575936
+          },
+          "files": {
+            "history.jsonl": 16033,
+            "session.json": 2986,
+            "string_state.json": 2388,
+            "string_state.npz": 1577250,
+            "total": 1598657
+          }
+        }
+      },
+      "vram_after": {
+        "cuda": true,
+        "device": "cpu",
+        "allocated_gb": 0.0,
+        "peak_allocated_gb": 0.0,
+        "reserved_gb": 0.0,
+        "used_gb": 0.0,
+        "free_gb": 0.0,
+        "total_gb": 0.0,
+        "note": "mock backend: no Qwen weights loaded; not real generation VRAM"
+      },
+      "state_files": {
+        "history.jsonl": 16033,
+        "session.json": 5763,
+        "string_state.json": 2388,
+        "string_state.npz": 1577250,
+        "total": 1601434
+      },
+      "state_dir": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\state\\restart",
+      "log_path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs\\sessions\\restart_mock_20261218-201517_28932.log",
+      "log_jsonl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\test_runs\\20261218-201510_28104\\restart_subprocess\\logs\\sessions\\restart_mock_20261218-201517_28932.jsonl"
+    }
+  }
+}

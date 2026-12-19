@@ -1,0 +1,109 @@
+{
+  "schema": "exp31_slow_blackbox_content_leak_probe_v1",
+  "seed": 20261219,
+  "note": "synthetic placeholder content topics (NOT tone/strategy labels); ridge probe from h_slow (768-d unit) to topic; no slow-model training; no Qwen; placeholder light features",
+  "corpus": {
+    "n_dialogues": 176,
+    "n_topics": 8,
+    "topics": [
+      "苹果",
+      "火车",
+      "海边",
+      "钢琴",
+      "雪山",
+      "咖啡",
+      "猫",
+      "数学"
+    ],
+    "history_turns": 3,
+    "current": "今天过得怎么样？",
+    "n_train": 120,
+    "n_test": 56
+  },
+  "probes": {
+    "full_history": {
+      "acc": 1.0,
+      "n": 56,
+      "note": "h_slow from full history + neutral current; high acc => content leaks into slow state"
+    },
+    "zero_history": {
+      "acc": 0.125,
+      "n": 56,
+      "note": "only neutral current; should be near majority/chance"
+    },
+    "shuffled_history": {
+      "acc": 0.1964,
+      "n": 56,
+      "note": "history from another-topic dialogue; target topic should not be recoverable"
+    },
+    "full_history_knn": {
+      "acc": 0.875,
+      "n": 56,
+      "k": 7,
+      "note": "cosine kNN probe (nonlinear family; no training); must also drop, not just linear ridge"
+    },
+    "zero_history_knn": {
+      "acc": 0.0536,
+      "n": 56,
+      "k": 7
+    },
+    "shuffled_history_knn": {
+      "acc": 0.1429,
+      "n": 56,
+      "k": 7
+    },
+    "orthogonalized_top2": {
+      "acc": 0.875,
+      "r": 2,
+      "n": 56,
+      "note": "state projected orthogonally to top-r train between-class content directions; refit ridge"
+    },
+    "orthogonalized_top2_knn": {
+      "acc": 0.8214,
+      "r": 2,
+      "n": 56,
+      "k": 7,
+      "note": "cosine kNN on orthogonalized states: if info truly removed, nonlinear probe should also drop"
+    },
+    "orthogonalized_top4": {
+      "acc": 0.625,
+      "r": 4,
+      "n": 56,
+      "note": "state projected orthogonally to top-r train between-class content directions; refit ridge"
+    },
+    "orthogonalized_top4_knn": {
+      "acc": 0.875,
+      "r": 4,
+      "n": 56,
+      "k": 7,
+      "note": "cosine kNN on orthogonalized states: if info truly removed, nonlinear probe should also drop"
+    },
+    "orthogonalized_top6": {
+      "acc": 0.25,
+      "r": 6,
+      "n": 56,
+      "note": "state projected orthogonally to top-r train between-class content directions; refit ridge"
+    },
+    "orthogonalized_top6_knn": {
+      "acc": 0.9107,
+      "r": 6,
+      "n": 56,
+      "k": 7,
+      "note": "cosine kNN on orthogonalized states: if info truly removed, nonlinear probe should also drop"
+    }
+  },
+  "baselines": {
+    "test_majority_acc": 0.125,
+    "zero_history_state_pairwise_cos_mean": 1.0,
+    "zero_history_state_pairwise_cos_min": 1.0,
+    "note": "zero-history states share the same neutral current; near-identical states mean the probe cannot infer topic from current alone"
+  },
+  "leak_delta": 0.8036,
+  "orth_reduction_r4": 0.375,
+  "feature_baselines": {
+    "current_only_features_acc": 0.125,
+    "history_mean_features_acc": 1.0,
+    "note": "current is identical neutral for all topics => current-only features cannot recover topic; history features can (content is in the input, P1 fixed state carries it through)"
+  },
+  "elapsed_s": 1.9
+}

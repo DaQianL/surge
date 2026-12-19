@@ -1,0 +1,215 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1371/journal.pcbi.1003146\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 5,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "23935470",
+        "source": "MED",
+        "pmid": "23935470",
+        "pmcid": "PMC3723499",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC3723499"
+          ]
+        },
+        "doi": "10.1371/journal.pcbi.1003146",
+        "title": "Efficient partitioning of memory systems and its importance for memory consolidation.",
+        "authorString": "Roxin A, Fusi S.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Roxin A",
+              "lastName": "Roxin",
+              "firstName": "Alex",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1015-8138"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Theoretical Neuroscience, Columbia University, New York, New York, United States of America."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fusi S",
+              "lastName": "Fusi",
+              "firstName": "Stefano",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3035-6652"
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3035-6652"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1015-8138"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7",
+          "volume": "9",
+          "journalIssueId": 2090704,
+          "dateOfPublication": "2013 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2013,
+          "journal": {
+            "medlineAbbreviation": "PLoS Comput Biol",
+            "title": "PLoS computational biology",
+            "essn": "1553-7358",
+            "issn": "1553-734X",
+            "isoabbreviation": "PLoS Comput Biol",
+            "nlmid": "101238922"
+          },
+          "printPublicationDate": "2013-01-01"
+        },
+        "pubYear": "2013",
+        "pageInfo": "e1003146",
+        "abstractText": "Long-term memories are likely stored in the synaptic weights of neuronal networks in the brain. The storage capacity of such networks depends on the degree of plasticity of their synapses. Highly plastic synapses allow for strong memories, but these are quickly overwritten. On the other hand, less labile synapses result in long-lasting but weak memories. Here we show that the trade-off between memory strength and memory lifetime can be overcome by partitioning the memory system into multiple regions characterized by different levels of synaptic plasticity and transferring memory information from the more to less plastic region. The improvement in memory lifetime is proportional to the number of memory regions, and the initial memory strength can be orders of magnitude larger than in a non-partitioned memory system. This model provides a fundamental computational reason for memory consolidation processes at the systems level.",
+        "affiliation": "Center for Theoretical Neuroscience, Columbia University, New York, New York, United States of America.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "2R01MH58754",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "R01 MH058754",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Nerve Net"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Synapses"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Memory"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1371/journal.pcbi.1003146"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC3723499"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC3723499?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 61,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2014-02-18",
+        "dateOfCreation": "2013-08-13",
+        "dateOfRevision": "2021-10-21",
+        "electronicPublicationDate": "2013-07-25",
+        "firstPublicationDate": "2013-07-25",
+        "firstIndexDate": "2013-08-13",
+        "fullTextReceivedDate": "2025-02-02",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

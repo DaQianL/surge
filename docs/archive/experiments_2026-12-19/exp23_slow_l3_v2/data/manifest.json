@@ -1,0 +1,620 @@
+{
+  "schema": "exp19_data_manifest_v1",
+  "created_at": "2026-12-18 20:06:39",
+  "seed": 20261218,
+  "source": {
+    "natural": "exp9/data/exp_full/dialogues_{train,val,test}.jsonl (unfiltered; structural cleaning only)",
+    "synthetic": "exp13/data/{train_synthetic,val_synthetic,eval_context_needs}.jsonl",
+    "content_filtered": false,
+    "note": "No safety/topic/text filtering was applied. Structural only: non-empty messages, user/assistant pairing, history<=16 turns, per-message<=192 tokens (head+tail), fast memory<=256 tokens, query<=256 tokens. risk_flags kept in data, only aggregate counts reported."
+  },
+  "mix": {
+    "train_natural": 9000,
+    "train_synth": 1600,
+    "synth_fraction": 0.1509
+  },
+  "summaries": {
+    "train_natural": {
+      "name": "train_natural",
+      "rows": 9000,
+      "history_turns": {
+        "min": 3,
+        "median": 5,
+        "max": 16,
+        "mean": 5.341
+      },
+      "history_tokens_slow": {
+        "min": 104,
+        "median": 333,
+        "max": 1242,
+        "mean": 362.5
+      },
+      "fast_mem_tokens": {
+        "median": 256,
+        "max": 256,
+        "frac_truncated_at_256": 0.766
+      },
+      "q_tokens": {
+        "median": 13,
+        "max": 213
+      },
+      "gold_tokens": {
+        "median": 27,
+        "mean": 30.3,
+        "max": 522
+      },
+      "topic_top": [
+        [
+          "婚恋",
+          1842
+        ],
+        [
+          "情绪",
+          1041
+        ],
+        [
+          "人际",
+          972
+        ],
+        [
+          "家庭",
+          905
+        ],
+        [
+          "治疗",
+          848
+        ],
+        [
+          "成长",
+          832
+        ],
+        [
+          "行为",
+          717
+        ],
+        [
+          "自我",
+          678
+        ]
+      ],
+      "source_counts": {
+        "soulchat": 8747,
+        "aux_counseltraj": 253
+      },
+      "risk_flags_any": 1110,
+      "risk_flags_any_frac": 0.1233,
+      "n_pairs_dist": {
+        "10": 83,
+        "11": 9,
+        "13": 2,
+        "34": 1,
+        "38": 3,
+        "39": 9,
+        "4": 553,
+        "40": 26,
+        "41": 41,
+        "42": 57,
+        "43": 54,
+        "44": 31,
+        "45": 23,
+        "46": 5,
+        "5": 2387,
+        "51": 1,
+        "52": 1,
+        "55": 1,
+        "6": 3318,
+        "7": 1606,
+        "8": 587,
+        "9": 202
+      }
+    },
+    "train_synth": {
+      "name": "train_synth",
+      "rows": 1600,
+      "history_turns": {
+        "min": 2,
+        "median": 3,
+        "max": 4,
+        "mean": 3.201
+      },
+      "history_tokens_slow": {
+        "min": 19,
+        "median": 40,
+        "max": 64,
+        "mean": 39.9
+      },
+      "fast_mem_tokens": {
+        "median": 40,
+        "max": 64,
+        "frac_truncated_at_256": 0.0
+      },
+      "q_tokens": {
+        "median": 7,
+        "max": 11
+      },
+      "gold_tokens": {
+        "median": 7,
+        "mean": 6.5,
+        "max": 10
+      },
+      "topic_top": [
+        [
+          null,
+          1600
+        ]
+      ],
+      "source_counts": {
+        "exp13_synthetic": 1600
+      },
+      "risk_flags_any": 0,
+      "risk_flags_any_frac": 0.0,
+      "n_pairs_dist": {
+        "null": 1600
+      }
+    },
+    "dev_natural": {
+      "name": "dev_natural",
+      "rows": 64,
+      "history_turns": {
+        "min": 3,
+        "median": 5,
+        "max": 16,
+        "mean": 5.219
+      },
+      "history_tokens_slow": {
+        "min": 184,
+        "median": 343,
+        "max": 838,
+        "mean": 369.1
+      },
+      "fast_mem_tokens": {
+        "median": 256,
+        "max": 256,
+        "frac_truncated_at_256": 0.812
+      },
+      "q_tokens": {
+        "median": 15,
+        "max": 49
+      },
+      "gold_tokens": {
+        "median": 30,
+        "mean": 36.5,
+        "max": 133
+      },
+      "topic_top": [
+        [
+          "婚恋",
+          18
+        ],
+        [
+          "情绪",
+          10
+        ],
+        [
+          "治疗",
+          7
+        ],
+        [
+          "人际",
+          7
+        ],
+        [
+          "职场",
+          5
+        ],
+        [
+          "自我",
+          4
+        ],
+        [
+          "成长",
+          3
+        ],
+        [
+          "社会",
+          3
+        ]
+      ],
+      "source_counts": {
+        "soulchat": 61,
+        "aux_counseltraj": 3
+      },
+      "risk_flags_any": 8,
+      "risk_flags_any_frac": 0.125,
+      "n_pairs_dist": {
+        "10": 1,
+        "4": 12,
+        "41": 1,
+        "42": 1,
+        "44": 1,
+        "5": 16,
+        "6": 20,
+        "7": 8,
+        "8": 3,
+        "9": 1
+      }
+    },
+    "eval_natural_val": {
+      "name": "eval_natural_val",
+      "rows": 160,
+      "history_turns": {
+        "min": 3,
+        "median": 5,
+        "max": 16,
+        "mean": 5.331
+      },
+      "history_tokens_slow": {
+        "min": 144,
+        "median": 351,
+        "max": 885,
+        "mean": 381.4
+      },
+      "fast_mem_tokens": {
+        "median": 256,
+        "max": 256,
+        "frac_truncated_at_256": 0.844
+      },
+      "q_tokens": {
+        "median": 15,
+        "max": 66
+      },
+      "gold_tokens": {
+        "median": 29,
+        "mean": 33.4,
+        "max": 91
+      },
+      "topic_top": [
+        [
+          "婚恋",
+          36
+        ],
+        [
+          "人际",
+          27
+        ],
+        [
+          "成长",
+          16
+        ],
+        [
+          "自我",
+          15
+        ],
+        [
+          "家庭",
+          13
+        ],
+        [
+          "情绪",
+          13
+        ],
+        [
+          "行为",
+          12
+        ],
+        [
+          "治疗",
+          9
+        ]
+      ],
+      "source_counts": {
+        "soulchat": 152,
+        "aux_counseltraj": 8
+      },
+      "risk_flags_any": 22,
+      "risk_flags_any_frac": 0.1375,
+      "n_pairs_dist": {
+        "10": 2,
+        "4": 32,
+        "40": 1,
+        "41": 3,
+        "42": 3,
+        "43": 1,
+        "5": 32,
+        "6": 48,
+        "7": 28,
+        "8": 5,
+        "9": 5
+      }
+    },
+    "eval_natural_long": {
+      "name": "eval_natural_long",
+      "rows": 88,
+      "history_turns": {
+        "min": 5,
+        "median": 6,
+        "max": 16,
+        "mean": 6.659
+      },
+      "history_tokens_slow": {
+        "min": 163,
+        "median": 386,
+        "max": 885,
+        "mean": 431.7
+      },
+      "fast_mem_tokens": {
+        "median": 256,
+        "max": 256,
+        "frac_truncated_at_256": 0.932
+      },
+      "q_tokens": {
+        "median": 12,
+        "max": 37
+      },
+      "gold_tokens": {
+        "median": 29,
+        "mean": 33.1,
+        "max": 91
+      },
+      "topic_top": [
+        [
+          "婚恋",
+          18
+        ],
+        [
+          "人际",
+          16
+        ],
+        [
+          "情绪",
+          9
+        ],
+        [
+          "家庭",
+          8
+        ],
+        [
+          "成长",
+          8
+        ],
+        [
+          "自我",
+          7
+        ],
+        [
+          "治疗",
+          5
+        ],
+        [
+          "行为",
+          4
+        ]
+      ],
+      "source_counts": {
+        "soulchat": 80,
+        "aux_counseltraj": 8
+      },
+      "risk_flags_any": 19,
+      "risk_flags_any_frac": 0.2159,
+      "n_pairs_dist": {
+        "10": 2,
+        "40": 1,
+        "41": 3,
+        "42": 3,
+        "43": 1,
+        "6": 43,
+        "7": 25,
+        "8": 5,
+        "9": 5
+      }
+    },
+    "dev_synth": {
+      "name": "dev_synth",
+      "rows": 64,
+      "history_turns": {
+        "min": 2,
+        "median": 3,
+        "max": 4,
+        "mean": 2.938
+      },
+      "history_tokens_slow": {
+        "min": 17,
+        "median": 37,
+        "max": 59,
+        "mean": 37.2
+      },
+      "fast_mem_tokens": {
+        "median": 37,
+        "max": 59,
+        "frac_truncated_at_256": 0.0
+      },
+      "q_tokens": {
+        "median": 7,
+        "max": 11
+      },
+      "gold_tokens": {
+        "median": 6,
+        "mean": 6.5,
+        "max": 10
+      },
+      "topic_top": [
+        [
+          null,
+          64
+        ]
+      ],
+      "source_counts": {
+        "exp13_synthetic": 64
+      },
+      "risk_flags_any": 0,
+      "risk_flags_any_frac": 0.0,
+      "n_pairs_dist": {
+        "null": 64
+      }
+    },
+    "eval_fact_long": {
+      "name": "eval_fact_long",
+      "rows": 64,
+      "history_turns": {
+        "min": 3,
+        "median": 3,
+        "max": 4,
+        "mean": 3.297
+      },
+      "history_tokens_slow": {
+        "min": 29,
+        "median": 40,
+        "max": 60,
+        "mean": 42.0
+      },
+      "fast_mem_tokens": {
+        "median": 40,
+        "max": 60,
+        "frac_truncated_at_256": 0.0
+      },
+      "q_tokens": {
+        "median": 6,
+        "max": 10
+      },
+      "gold_tokens": {
+        "median": 7,
+        "mean": 6.7,
+        "max": 9
+      },
+      "topic_top": [
+        [
+          null,
+          64
+        ]
+      ],
+      "source_counts": {
+        "exp13_synthetic": 64
+      },
+      "risk_flags_any": 0,
+      "risk_flags_any_frac": 0.0,
+      "n_pairs_dist": {
+        "null": 64
+      }
+    },
+    "eval_synth32": {
+      "name": "eval_synth32",
+      "rows": 32,
+      "history_turns": {
+        "min": 2,
+        "median": 2,
+        "max": 2,
+        "mean": 2.0
+      },
+      "history_tokens_slow": {
+        "min": 27,
+        "median": 34,
+        "max": 44,
+        "mean": 33.3
+      },
+      "fast_mem_tokens": {
+        "median": 34,
+        "max": 44,
+        "frac_truncated_at_256": 0.0
+      },
+      "q_tokens": {
+        "median": 7,
+        "max": 12
+      },
+      "gold_tokens": {
+        "median": 7,
+        "mean": 7.4,
+        "max": 12
+      },
+      "topic_top": [
+        [
+          null,
+          32
+        ]
+      ],
+      "source_counts": {
+        "exp13_synthetic": 32
+      },
+      "risk_flags_any": 0,
+      "risk_flags_any_frac": 0.0,
+      "n_pairs_dist": {
+        "null": 32
+      }
+    },
+    "eval_natural_test": {
+      "name": "eval_natural_test",
+      "rows": 128,
+      "history_turns": {
+        "min": 3,
+        "median": 5,
+        "max": 16,
+        "mean": 4.844
+      },
+      "history_tokens_slow": {
+        "min": 139,
+        "median": 336,
+        "max": 863,
+        "mean": 359.2
+      },
+      "fast_mem_tokens": {
+        "median": 256,
+        "max": 256,
+        "frac_truncated_at_256": 0.773
+      },
+      "q_tokens": {
+        "median": 14,
+        "max": 38
+      },
+      "gold_tokens": {
+        "median": 28,
+        "mean": 31.2,
+        "max": 111
+      },
+      "topic_top": [
+        [
+          "人际",
+          20
+        ],
+        [
+          "治疗",
+          19
+        ],
+        [
+          "婚恋",
+          19
+        ],
+        [
+          "情绪",
+          14
+        ],
+        [
+          "成长",
+          13
+        ],
+        [
+          "家庭",
+          11
+        ],
+        [
+          "行为",
+          10
+        ],
+        [
+          "自我",
+          7
+        ]
+      ],
+      "source_counts": {
+        "soulchat": 127,
+        "aux_counseltraj": 1
+      },
+      "risk_flags_any": 14,
+      "risk_flags_any_frac": 0.1094,
+      "n_pairs_dist": {
+        "4": 24,
+        "42": 1,
+        "5": 28,
+        "6": 38,
+        "7": 31,
+        "8": 4,
+        "9": 2
+      }
+    }
+  },
+  "config": {
+    "max_hist_turns": 16,
+    "max_msg_tokens": 192,
+    "fast_mem_tokens": 256,
+    "max_q_tokens": 256
+  },
+  "long_dep_count_eval_natural_val": 88
+}

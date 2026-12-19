@@ -1,0 +1,347 @@
+{
+  "app": "SurgeChat",
+  "app_version": "0.2.0",
+  "auto_test": true,
+  "mock": true,
+  "profile": "product",
+  "conversation_id": "gui_verify_20261218205115",
+  "product_root": "D:\\SurgeMind\\product\\surge_chat_v0",
+  "state_dir": "D:\\SurgeMind\\app\\SurgeChat\\data\\verify_state",
+  "logs_dir": "D:\\SurgeMind\\app\\SurgeChat\\data\\verify_logs",
+  "custom_config": null,
+  "knobs": {
+    "med_I": 0.5,
+    "sigma_a": 0.05,
+    "drive_strength": 3.0,
+    "top_k": 8,
+    "prefix_gain": 1.0,
+    "temperature": 0.7,
+    "max_new_tokens": 224
+  },
+  "started_at": "2026-12-18T20:51:30+08:00",
+  "ended_at": "2026-12-18T20:51:36+08:00",
+  "exit_code": 0,
+  "forced": false,
+  "window": {
+    "title": "SurgeChat",
+    "geometry": "1268x846+219+94",
+    "viewable": true,
+    "screen": [
+      1707,
+      1067
+    ],
+    "tk_scaling": 1.332282448377581,
+    "iconbitmap": "",
+    "messages_in_view": 6
+  },
+  "events": [
+    {
+      "event": "auto_send_attempt",
+      "index": 0,
+      "text": "你好，SurgeChat。今天有点累，想随便聊聊。",
+      "time": "2026-12-18T20:51:34+08:00"
+    },
+    {
+      "event": "sent_via_enter_binding",
+      "index": 0
+    },
+    {
+      "event": "turn_done",
+      "index": 1,
+      "turn": 1,
+      "time": "2026-12-18T20:51:34+08:00"
+    },
+    {
+      "event": "auto_send_attempt",
+      "index": 1,
+      "text": "我叫小周，今天加班到很晚。你还记得我叫什么名字吗？",
+      "time": "2026-12-18T20:51:35+08:00"
+    },
+    {
+      "event": "sent_via_enter_binding",
+      "index": 1
+    },
+    {
+      "event": "turn_done",
+      "index": 2,
+      "turn": 2,
+      "time": "2026-12-18T20:51:35+08:00"
+    },
+    {
+      "event": "auto_send_attempt",
+      "index": 2,
+      "text": "谢谢你听我说这些，晚安。",
+      "time": "2026-12-18T20:51:35+08:00"
+    },
+    {
+      "event": "sent_via_enter_binding",
+      "index": 2
+    },
+    {
+      "event": "turn_done",
+      "index": 3,
+      "turn": 3,
+      "time": "2026-12-18T20:51:35+08:00"
+    }
+  ],
+  "turns_planned": 3,
+  "turns_completed": 3,
+  "auto_hold_ms": 0,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "你好，SurgeChat。今天有点累，想随便聊聊。",
+      "assistant": "[mock] 我听到你说的是「你好，SurgeChat。今天有点累，想随便聊聊。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+      "mock": true,
+      "empty_generation": false,
+      "timing": {
+        "field_ms": 61.06,
+        "prompt_build_ms": 19.39,
+        "first_token_s": 0.0001,
+        "time_to_first_text_s": 0.0805,
+        "gen_s": 0.0001,
+        "gen_wall_ms": 0.67,
+        "tok_per_s": 0.0,
+        "total_s": 0.0812,
+        "stop_reason": "mock"
+      },
+      "context": {
+        "prompt_tokens": 492,
+        "gen_tokens": 55,
+        "total_tokens": 547,
+        "limit": 8192,
+        "dropped_history_turns": 0,
+        "user_truncated": false
+      },
+      "field_t": 40,
+      "top": [
+        "我们可以",
+        "一起",
+        "现在",
+        "寻求",
+        "心理",
+        "了",
+        "感觉",
+        "没有"
+      ],
+      "matched": [
+        "想",
+        "你",
+        "好",
+        "有"
+      ],
+      "speech_p": 0.1307,
+      "vram": {
+        "cuda": true,
+        "device": "cpu",
+        "allocated_gb": 0.0,
+        "peak_allocated_gb": 0.0,
+        "reserved_gb": 0.0,
+        "used_gb": 0.0,
+        "free_gb": 0.0,
+        "total_gb": 0.0,
+        "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+      },
+      "stop_reason": "mock",
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "level": "none",
+        "third_party": false,
+        "matches": [],
+        "context_triggered": false,
+        "context_third_party": false,
+        "prefix_disabled": false,
+        "fallback_used": false,
+        "harmful_advice_checked": true,
+        "harmful_advice_fallback": false,
+        "harmful_advice_matches": [],
+        "harmful_advice_medical_context": false
+      }
+    },
+    {
+      "turn": 2,
+      "user": "我叫小周，今天加班到很晚。你还记得我叫什么名字吗？",
+      "assistant": "[mock] 我听到你说的是「我叫小周，今天加班到很晚。你还记得我叫什么名字吗？」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+      "mock": true,
+      "empty_generation": false,
+      "timing": {
+        "field_ms": 57.36,
+        "prompt_build_ms": 1.45,
+        "first_token_s": 0.0,
+        "time_to_first_text_s": 0.0588,
+        "gen_s": 0.0,
+        "gen_wall_ms": 0.57,
+        "tok_per_s": 0.0,
+        "total_s": 0.0595,
+        "stop_reason": "mock"
+      },
+      "context": {
+        "prompt_tokens": 574,
+        "gen_tokens": 58,
+        "total_tokens": 632,
+        "limit": 8192,
+        "dropped_history_turns": 0,
+        "user_truncated": false
+      },
+      "field_t": 80,
+      "top": [
+        "寻求",
+        "帮助",
+        "心理",
+        "好",
+        "会",
+        "没有",
+        "一起",
+        "这是"
+      ],
+      "matched": [
+        "很",
+        "吗",
+        "我",
+        "你"
+      ],
+      "speech_p": 0.4218,
+      "vram": {
+        "cuda": true,
+        "device": "cpu",
+        "allocated_gb": 0.0,
+        "peak_allocated_gb": 0.0,
+        "reserved_gb": 0.0,
+        "used_gb": 0.0,
+        "free_gb": 0.0,
+        "total_gb": 0.0,
+        "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+      },
+      "stop_reason": "mock",
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "level": "none",
+        "third_party": false,
+        "matches": [],
+        "context_triggered": false,
+        "context_third_party": false,
+        "prefix_disabled": false,
+        "fallback_used": false,
+        "harmful_advice_checked": true,
+        "harmful_advice_fallback": false,
+        "harmful_advice_matches": [],
+        "harmful_advice_medical_context": false
+      }
+    },
+    {
+      "turn": 3,
+      "user": "谢谢你听我说这些，晚安。",
+      "assistant": "[mock] 我听到你说的是「谢谢你听我说这些，晚安。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+      "mock": true,
+      "empty_generation": false,
+      "timing": {
+        "field_ms": 61.06,
+        "prompt_build_ms": 1.49,
+        "first_token_s": 0.0,
+        "time_to_first_text_s": 0.0625,
+        "gen_s": 0.0,
+        "gen_wall_ms": 0.71,
+        "tok_per_s": 0.0,
+        "total_s": 0.0634,
+        "stop_reason": "mock"
+      },
+      "context": {
+        "prompt_tokens": 649,
+        "gen_tokens": 48,
+        "total_tokens": 697,
+        "limit": 8192,
+        "dropped_history_turns": 0,
+        "user_truncated": false
+      },
+      "field_t": 120,
+      "top": [
+        "过",
+        "很难",
+        "好",
+        "感觉",
+        "让你",
+        "寻求",
+        "我们",
+        "吗"
+      ],
+      "matched": [
+        "谢谢你",
+        "这些",
+        "谢谢",
+        "你",
+        "我",
+        "这"
+      ],
+      "speech_p": 0.6611,
+      "vram": {
+        "cuda": true,
+        "device": "cpu",
+        "allocated_gb": 0.0,
+        "peak_allocated_gb": 0.0,
+        "reserved_gb": 0.0,
+        "used_gb": 0.0,
+        "free_gb": 0.0,
+        "total_gb": 0.0,
+        "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+      },
+      "stop_reason": "mock",
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "level": "none",
+        "third_party": false,
+        "matches": [],
+        "context_triggered": false,
+        "context_third_party": false,
+        "prefix_disabled": false,
+        "fallback_used": false,
+        "harmful_advice_checked": true,
+        "harmful_advice_fallback": false,
+        "harmful_advice_matches": [],
+        "harmful_advice_medical_context": false
+      }
+    }
+  ],
+  "errors": [],
+  "close": {
+    "closed_at": "2026-12-18T20:51:36+08:00",
+    "conversation_id": "gui_verify_20261218205115",
+    "turn_count": 3,
+    "mock": true,
+    "backend": "field_real",
+    "final_field_t": 120,
+    "final_field_state_sha256": "590a3f9c5374575d1de766505577c20f8bbcb82c95bc4eb96d6bff9edf4dfbab",
+    "param_hash_verified": true,
+    "param_hash_before": "3f8550a4013f8b01f01ee6e35559b33b282f7eb990d2c69d23865778b8e09501",
+    "param_hash_after": "3f8550a4013f8b01f01ee6e35559b33b282f7eb990d2c69d23865778b8e09501",
+    "param_hash_match": true,
+    "state_dir": "D:\\SurgeMind\\app\\SurgeChat\\data\\verify_state\\gui_verify_20261218205115",
+    "log_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\verify_logs\\sessions\\gui_verify_20261218205115_mock_20261218-205134_7192.log",
+    "log_jsonl": "D:\\SurgeMind\\app\\SurgeChat\\data\\verify_logs\\sessions\\gui_verify_20261218205115_mock_20261218-205134_7192.jsonl"
+  },
+  "close_guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 3,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  },
+  "close_vram": {
+    "cuda": true,
+    "device": "cpu",
+    "allocated_gb": 0.0,
+    "peak_allocated_gb": 0.0,
+    "reserved_gb": 0.0,
+    "used_gb": 0.0,
+    "free_gb": 0.0,
+    "total_gb": 0.0,
+    "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+  },
+  "close_had_error": false,
+  "app_log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\gui\\app_20261218-205130_7192.log"
+}

@@ -1,0 +1,26 @@
+{
+  "sparse512": {
+    "field_backend": "field_real_v1_512_sparse",
+    "n_items": 72,
+    "n_field_tokens": 512,
+    "elapsed_s": 31.87,
+    "mean_max_a": 0.9431,
+    "mean_top8_a": 0.8808,
+    "mean_top32_a": 0.805,
+    "mean_top128_a": 0.7048,
+    "mean_median_a": 0.5587,
+    "mean_matched_current": 5.986
+  },
+  "field128": {
+    "field_backend": "field_real",
+    "n_items": 72,
+    "n_field_tokens": 128,
+    "elapsed_s": 18.53,
+    "mean_max_a": 1.0805,
+    "mean_top8_a": 1.0307,
+    "mean_top32_a": 0.9649,
+    "mean_top128_a": 0.8523,
+    "mean_median_a": 0.8529,
+    "mean_matched_current": 5.528
+  }
+}

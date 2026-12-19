@@ -1,0 +1,204 @@
+{
+  "ckpt": "checkpoints\\slow_l3_seed20261218.pt",
+  "model": {
+    "params": 2445352,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "tau_messages": [
+      0.768,
+      1.555,
+      3.0449,
+      6.1699,
+      12.2062,
+      24.3434,
+      48.8902,
+      97.4409
+    ],
+    "tau_turns": [
+      0.384,
+      0.7775,
+      1.5224,
+      3.085,
+      6.1031,
+      12.1717,
+      24.4451,
+      48.7204
+    ],
+    "alpha_per_message": [
+      0.72805,
+      0.47432,
+      0.27994,
+      0.14962,
+      0.07866,
+      0.04025,
+      0.02025,
+      0.01021
+    ],
+    "prefix_shape": [
+      6,
+      2048
+    ],
+    "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+  },
+  "latency": {
+    "cpu_update_message_ms_L20": 0.267,
+    "cpu_update_turn_ms": 0.541,
+    "cpu_readout_ms": 0.168,
+    "cpu_save_state_ms": 0.989,
+    "cpu_load_state_ms": 0.741,
+    "n_latency": 30,
+    "note": "CPU only; measured while GPU was reserved for exp15. GPU latency measured separately when free."
+  },
+  "checks": [
+    {
+      "name": "checkpoint_loads",
+      "pass": true,
+      "detail": "params=2,445,352"
+    },
+    {
+      "name": "state_dim_384",
+      "pass": true,
+      "detail": "state_dim=384"
+    },
+    {
+      "name": "prefix_shape_6x2048",
+      "pass": true,
+      "detail": "[6, 2048]"
+    },
+    {
+      "name": "params_in_2_to_5M",
+      "pass": true,
+      "detail": "2,445,352"
+    },
+    {
+      "name": "no_trainable_params",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "new_state_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "update_user_changes_state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "update_assistant_counts_turn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "update_returns_new_state_no_mutation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deterministic_update",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "update_turn_equals_two_updates",
+      "pass": true,
+      "detail": "maxdiff=0.00e+00"
+    },
+    {
+      "name": "readout_shape_and_dtype",
+      "pass": true,
+      "detail": "(6, 2048) torch.float32"
+    },
+    {
+      "name": "readout_finite",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "state_vec_384",
+      "pass": true,
+      "detail": "(384,)"
+    },
+    {
+      "name": "state_vec_matches_h",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_param_update_during_update_readout",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "forward_only_no_grad_outputs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reset_zero_state_keeps_dialogue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "save_load_state_exact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "save_load_continue_identical",
+      "pass": true,
+      "detail": "maxdiff=0.00e+00"
+    },
+    {
+      "name": "long_dialogue_24turn_resume_consistent",
+      "pass": true,
+      "detail": "maxdiff=0.00e+00; n_messages=48"
+    },
+    {
+      "name": "state_changes_across_turns",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shuffled_state_changes_readout",
+      "pass": true,
+      "detail": "maxdiff=0.3347; own_norm=24.6024"
+    },
+    {
+      "name": "padding_mask_invariance",
+      "pass": true,
+      "detail": "maxdiff=0.00e+00"
+    },
+    {
+      "name": "bf16_embedding_input_ok",
+      "pass": true,
+      "detail": "maxdiff=6.208e-04"
+    },
+    {
+      "name": "reject_wrong_state_schema",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "latency_update_lt_100ms_cpu",
+      "pass": true,
+      "detail": "0.27 ms/message"
+    },
+    {
+      "name": "latency_readout_lt_100ms_cpu",
+      "pass": true,
+      "detail": "0.17 ms"
+    },
+    {
+      "name": "fresh_process_load_state",
+      "pass": true,
+      "detail": "{'n_messages': 2, 'n_turns': 1, 'norm': 0.96226, 'dialogue_id': 'conv_test'}"
+    }
+  ],
+  "n_checks": 29,
+  "n_pass": 29,
+  "all_pass": true,
+  "note": "SlowL3Runtime interface/persistence test; CPU; no Qwen weights required."
+}

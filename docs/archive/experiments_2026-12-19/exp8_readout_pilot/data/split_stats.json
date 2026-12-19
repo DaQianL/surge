@@ -1,0 +1,113 @@
+{
+  "source": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\soulchat\\SoulChatCorpus-sft-multi-Turn.json",
+  "source_sha256": "c604f4a8a0bed0498f26f9405045b37c36b61e6f81b4f7e288aef87281a6cdb1",
+  "exp7_exclusion": {
+    "scenario_file": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+    "n_user_texts": 239,
+    "overlap_pairs_dropped": 0
+  },
+  "split_rule": "conversation-level sha1(conv content); bucket<8 test, <16 val, else train; no exp7 texts used",
+  "filters": {
+    "topic_excluded": [
+      "性心理"
+    ],
+    "user_chars": [
+      4,
+      300
+    ],
+    "assistant_chars": [
+      8,
+      400
+    ],
+    "crisis_regex": "(自杀|自残|轻生|割腕|跳楼|不想活|结束生命|活着没意思|安眠药|吞药)",
+    "url_phone_regex": "(https?://|www\\.)|(\\b1[3-9]\\d{9}\\b)",
+    "dedup": "exact pair hash; exact conversation hash; val/test user texts disjoint from train"
+  },
+  "scan_stats": {
+    "conversations_seen": 258353,
+    "pairs_total": 1488170,
+    "skip_crisis": 14605,
+    "skip_user_len": 8304,
+    "skip_asst_len": 2354,
+    "skip_dup_conv": 141,
+    "skip_bad_msgs": 151,
+    "skip_dup_pair": 92,
+    "skip_topic_sexual": 172,
+    "skip_url_phone": 15,
+    "drop_val_user_overlap_train": 8885,
+    "drop_test_user_overlap_train": 8957
+  },
+  "counts": {
+    "train": 8000,
+    "val": 800,
+    "test": 1000
+  },
+  "sampling": {
+    "seed": 20261218,
+    "requested": {
+      "train": 8000,
+      "val": 800,
+      "test": 1000
+    },
+    "note": "train JSONL order is the fixed shuffled order; subsets are nested prefixes"
+  },
+  "topic_counts_chosen": {
+    "train": {
+      "治疗": 764,
+      "婚恋": 1709,
+      "行为": 621,
+      "人际": 909,
+      "成长": 760,
+      "社会": 325,
+      "情绪": 990,
+      "家庭": 779,
+      "自我": 653,
+      "心理学知识": 181,
+      "职场": 286,
+      "未明确": 23
+    },
+    "val": {
+      "人际": 112,
+      "情绪": 95,
+      "婚恋": 159,
+      "治疗": 79,
+      "社会": 22,
+      "成长": 84,
+      "自我": 59,
+      "心理学知识": 16,
+      "行为": 64,
+      "职场": 28,
+      "家庭": 76,
+      "未明确": 6
+    },
+    "test": {
+      "行为": 89,
+      "成长": 111,
+      "情绪": 100,
+      "自我": 77,
+      "家庭": 99,
+      "婚恋": 198,
+      "治疗": 109,
+      "人际": 112,
+      "社会": 38,
+      "心理学知识": 25,
+      "未明确": 5,
+      "职场": 37
+    }
+  },
+  "conv_ids_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "char_len_mean": {
+    "train": 39.83,
+    "val": 40.3,
+    "test": 39.72
+  },
+  "asst_len_mean": {
+    "train": 88.6,
+    "val": 91.26,
+    "test": 90.19
+  }
+}

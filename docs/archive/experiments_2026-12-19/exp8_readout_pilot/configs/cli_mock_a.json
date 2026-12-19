@@ -1,0 +1,23 @@
+{
+  "product": "SurgeChat",
+  "conversation_id": "exp8_mock_a",
+  "readout": {
+    "mode": "head",
+    "top_k": 8,
+    "min_amplitude": 0.0,
+    "prefix_gain": 1.0,
+    "text_hint_enabled": false,
+    "head": {
+      "checkpoint": "D:/SurgeMind/experiments/exp8_readout_pilot/checkpoints/exp8_head_a.pt",
+      "gain": 1.0
+    }
+  },
+  "runtime": {
+    "mock": true,
+    "state_dir": "D:/SurgeMind/experiments/exp8_readout_pilot/results/cli_mock_a/state",
+    "logs_dir": "D:/SurgeMind/experiments/exp8_readout_pilot/results/cli_mock_a/logs",
+    "measured_runtime_file": "D:/SurgeMind/experiments/exp8_readout_pilot/results/cli_mock_a/measured_runtime.json",
+    "verify_param_hash": true,
+    "runtime_guard": true
+  }
+}

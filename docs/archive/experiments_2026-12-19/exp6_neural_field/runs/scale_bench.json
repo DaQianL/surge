@@ -1,0 +1,122 @@
+{
+  "device": "cuda",
+  "budget_bytes": 726000000,
+  "configs": [
+    {
+      "hidden": 32,
+      "local_hidden": 24,
+      "param_count": 6835,
+      "param_breakdown": {
+        "pair_trunk": 1600,
+        "pair_heads": 132,
+        "pair_skips": 44,
+        "token_bias": 256,
+        "local_heads": 4803
+      },
+      "eval_ms_per_tick_b1": 17.96,
+      "eval_ms_per_tick_b1_per_seed": 17.96,
+      "eval_ms_per_tick_b8": 6.39,
+      "eval_ms_per_tick_b8_per_seed": 0.8,
+      "eval_peak_alloc_mb": 51.0,
+      "train_ms_per_tick_b1_soft": 46.59,
+      "train_step_est_s_T140_B4": 26.1,
+      "train_peak_alloc_mb": 148.0,
+      "trunk_macs_per_pair": 1536,
+      "name": "S0_h32_l24",
+      "fraction_of_726m_budget_pct": 0.00094
+    },
+    {
+      "hidden": 64,
+      "local_hidden": 48,
+      "param_count": 22275,
+      "param_breakdown": {
+        "pair_trunk": 5248,
+        "pair_heads": 260,
+        "pair_skips": 44,
+        "token_bias": 256,
+        "local_heads": 16467
+      },
+      "eval_ms_per_tick_b1": 5.94,
+      "eval_ms_per_tick_b1_per_seed": 5.94,
+      "eval_ms_per_tick_b8": 8.14,
+      "eval_ms_per_tick_b8_per_seed": 1.02,
+      "eval_peak_alloc_mb": 93.0,
+      "train_ms_per_tick_b1_soft": 18.51,
+      "train_step_est_s_T140_B4": 10.4,
+      "train_peak_alloc_mb": 240.0,
+      "trunk_macs_per_pair": 5120,
+      "name": "S1_h64_l48",
+      "fraction_of_726m_budget_pct": 0.00307
+    },
+    {
+      "hidden": 128,
+      "local_hidden": 96,
+      "param_count": 80035,
+      "param_breakdown": {
+        "pair_trunk": 18688,
+        "pair_heads": 516,
+        "pair_skips": 44,
+        "token_bias": 256,
+        "local_heads": 60531
+      },
+      "eval_ms_per_tick_b1": 6.41,
+      "eval_ms_per_tick_b1_per_seed": 6.41,
+      "eval_ms_per_tick_b8": 8.91,
+      "eval_ms_per_tick_b8_per_seed": 1.11,
+      "eval_peak_alloc_mb": 161.0,
+      "train_ms_per_tick_b1_soft": 19.9,
+      "train_step_est_s_T140_B4": 11.1,
+      "train_peak_alloc_mb": 425.0,
+      "trunk_macs_per_pair": 18432,
+      "name": "S2_h128_l96",
+      "fraction_of_726m_budget_pct": 0.01102
+    },
+    {
+      "hidden": 256,
+      "local_hidden": 128,
+      "param_count": 176739,
+      "param_breakdown": {
+        "pair_trunk": 70144,
+        "pair_heads": 1028,
+        "pair_skips": 44,
+        "token_bias": 256,
+        "local_heads": 105267
+      },
+      "eval_ms_per_tick_b1": 6.43,
+      "eval_ms_per_tick_b1_per_seed": 6.43,
+      "eval_ms_per_tick_b8": 13.56,
+      "eval_ms_per_tick_b8_per_seed": 1.7,
+      "eval_peak_alloc_mb": 295.0,
+      "train_ms_per_tick_b1_soft": 18.2,
+      "train_step_est_s_T140_B4": 10.2,
+      "train_peak_alloc_mb": 790.0,
+      "trunk_macs_per_pair": 69632,
+      "name": "S3_h256_l128",
+      "fraction_of_726m_budget_pct": 0.02434
+    },
+    {
+      "hidden": 512,
+      "local_hidden": 256,
+      "param_count": 680803,
+      "param_breakdown": {
+        "pair_trunk": 271360,
+        "pair_heads": 2052,
+        "pair_skips": 44,
+        "token_bias": 256,
+        "local_heads": 407091
+      },
+      "eval_ms_per_tick_b1": 8.27,
+      "eval_ms_per_tick_b1_per_seed": 8.27,
+      "eval_ms_per_tick_b8": 28.2,
+      "eval_ms_per_tick_b8_per_seed": 3.52,
+      "eval_peak_alloc_mb": 566.0,
+      "train_ms_per_tick_b1_soft": 22.33,
+      "train_step_est_s_T140_B4": 12.5,
+      "train_peak_alloc_mb": 1526.0,
+      "trunk_macs_per_pair": 270336,
+      "name": "S4_h512_l256",
+      "fraction_of_726m_budget_pct": 0.09377
+    }
+  ],
+  "note": "T=10 B=1 training proxy; T=140 B=4 step cost is a linear extrapolation, not measured."
+}

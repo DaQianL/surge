@@ -1,0 +1,35 @@
+[
+  {
+    "backend": "sparse_512",
+    "phase": "intro",
+    "fact_type": "entity",
+    "n_items": 23,
+    "any_topk": "76.8% [65.6, 85.2]",
+    "topk_frac": "0.105 [0.080, 0.127]",
+    "top1_is_fact": "53.6% [42.0, 64.9]",
+    "a_max_anchor": "0.752 [0.683, 0.810]",
+    "s_max_anchor": "0.743 [0.687, 0.787]"
+  },
+  {
+    "backend": "sparse_512",
+    "phase": "intro",
+    "fact_type": "plan",
+    "n_items": 24,
+    "any_topk": "72.2% [61.0, 81.2]",
+    "topk_frac": "0.101 [0.075, 0.128]",
+    "top1_is_fact": "55.6% [44.1, 66.5]",
+    "a_max_anchor": "0.786 [0.712, 0.864]",
+    "s_max_anchor": "0.794 [0.754, 0.829]"
+  },
+  {
+    "backend": "sparse_512",
+    "phase": "intro",
+    "fact_type": "pref",
+    "n_items": 20,
+    "any_topk": "70.0% [57.5, 80.1]",
+    "topk_frac": "0.087 [0.062, 0.106]",
+    "top1_is_fact": "70.0% [57.5, 80.1]",
+    "a_max_anchor": "0.718 [0.653, 0.781]",
+    "s_max_anchor": "0.771 [0.747, 0.794]"
+  }
+]

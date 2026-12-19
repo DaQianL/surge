@@ -1,0 +1,256 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss_epoch_mean": 0.8885338581167161,
+      "steps": 128,
+      "val": {
+        "loss_total": 0.7574280612170696,
+        "feat_cos_loss": 0.09037098987028003,
+        "len": 0.8440899215638638,
+        "q": 0.3598200734704733,
+        "style": 0.5060466844588518,
+        "cont": 0.10617044381797314,
+        "next_feat_cosine": 0.9096290208399296,
+        "len_acc": 0.6154647134244442,
+        "qmark_acc": 0.8665927983820438,
+        "style_acc": 0.8223967216908932,
+        "cont_acc": 0.9648377411067486,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.8786078999983147,
+      "elapsed_s": 6.1449686999985715
+    },
+    {
+      "epoch": 2,
+      "train_loss_epoch_mean": 0.7396244504489005,
+      "steps": 256,
+      "val": {
+        "loss_total": 0.7093222551047802,
+        "feat_cos_loss": 0.08729683235287666,
+        "len": 0.7794467248022556,
+        "q": 0.3426724476739764,
+        "style": 0.47892430797219276,
+        "cont": 0.10045139258727431,
+        "next_feat_cosine": 0.9127031601965427,
+        "len_acc": 0.6586565710604191,
+        "qmark_acc": 0.8665927983820438,
+        "style_acc": 0.8238928616046906,
+        "cont_acc": 0.9654620848596096,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.35879759999807,
+      "elapsed_s": 9.53318500000023
+    },
+    {
+      "epoch": 3,
+      "train_loss_epoch_mean": 0.7035149456933141,
+      "steps": 384,
+      "val": {
+        "loss_total": 0.6809267960488796,
+        "feat_cos_loss": 0.08601046819239855,
+        "len": 0.7387726306915283,
+        "q": 0.32776520401239395,
+        "style": 0.46885946951806545,
+        "cont": 0.09659565472975373,
+        "next_feat_cosine": 0.9139895588159561,
+        "len_acc": 0.6835850141942501,
+        "qmark_acc": 0.8689573109149933,
+        "style_acc": 0.8261762633919716,
+        "cont_acc": 0.9664780870079994,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.1791694999992615,
+      "elapsed_s": 12.725852299998223
+    },
+    {
+      "epoch": 4,
+      "train_loss_epoch_mean": 0.6753354701213539,
+      "steps": 512,
+      "val": {
+        "loss_total": 0.6678499467670918,
+        "feat_cos_loss": 0.08501552511006594,
+        "len": 0.7250134274363518,
+        "q": 0.317939180880785,
+        "style": 0.46281670220196247,
+        "cont": 0.08947431109845638,
+        "next_feat_cosine": 0.9149844832718372,
+        "len_acc": 0.685165748000145,
+        "qmark_acc": 0.8709557205438614,
+        "style_acc": 0.8262205645442009,
+        "cont_acc": 0.9711091034114361,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.521250499994494,
+      "elapsed_s": 16.25927529999899
+    },
+    {
+      "epoch": 5,
+      "train_loss_epoch_mean": 0.6594083420932293,
+      "steps": 640,
+      "val": {
+        "loss_total": 0.6498556844890118,
+        "feat_cos_loss": 0.08376824948936701,
+        "len": 0.6964123360812664,
+        "q": 0.3139815805479884,
+        "style": 0.4584919195622206,
+        "cont": 0.08768683858215809,
+        "next_feat_cosine": 0.9162317737936974,
+        "len_acc": 0.6997969262301922,
+        "qmark_acc": 0.8706777989864349,
+        "style_acc": 0.8267539367079735,
+        "cont_acc": 0.9719328843057156,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.41284760000417,
+      "elapsed_s": 19.68341099999816
+    },
+    {
+      "epoch": 6,
+      "train_loss_epoch_mean": 0.6512116068042815,
+      "steps": 768,
+      "val": {
+        "loss_total": 0.6412628963589668,
+        "feat_cos_loss": 0.08315371163189411,
+        "len": 0.6828067637979984,
+        "q": 0.3121268069371581,
+        "style": 0.45651244558393955,
+        "cont": 0.08663352020084858,
+        "next_feat_cosine": 0.9168462976813316,
+        "len_acc": 0.7084470875561237,
+        "qmark_acc": 0.8701081052422523,
+        "style_acc": 0.8262464851140976,
+        "cont_acc": 0.9727785401046276,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.1989777000053436,
+      "elapsed_s": 22.895387099997606
+    },
+    {
+      "epoch": 7,
+      "train_loss_epoch_mean": 0.6438813493587077,
+      "steps": 896,
+      "val": {
+        "loss_total": 0.6382978521287441,
+        "feat_cos_loss": 0.08271372132003307,
+        "len": 0.6791325286030769,
+        "q": 0.3117051273584366,
+        "style": 0.4545643925666809,
+        "cont": 0.08653756743296981,
+        "next_feat_cosine": 0.9172862879931927,
+        "len_acc": 0.7118538729846478,
+        "qmark_acc": 0.870078805834055,
+        "style_acc": 0.8262802176177502,
+        "cont_acc": 0.9705775417387486,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.434815799999342,
+      "elapsed_s": 26.338283400000364
+    },
+    {
+      "epoch": 8,
+      "train_loss_epoch_mean": 0.6413186439312994,
+      "steps": 1024,
+      "val": {
+        "loss_total": 0.6356954798102379,
+        "feat_cos_loss": 0.08254992123693228,
+        "len": 0.6740922853350639,
+        "q": 0.31087318155914545,
+        "style": 0.4566111173480749,
+        "cont": 0.08470721310004592,
+        "next_feat_cosine": 0.9174500778317451,
+        "len_acc": 0.712251603603363,
+        "qmark_acc": 0.8713374882936478,
+        "style_acc": 0.8268629796802998,
+        "cont_acc": 0.9721078053116798,
+        "dialogues": 512
+      },
+      "epoch_time_s": 3.6432703000027686,
+      "elapsed_s": 29.993941300002916
+    }
+  ],
+  "config": {
+    "experiment": "SurgeMind exp1 third-layer black-box P0",
+    "run_name": "p1_gru_h256_qwenhidden_e8_s0_retry1",
+    "model": "gru",
+    "args": {
+      "feature_key": "hidden_feats",
+      "model": "gru",
+      "run_name": "p1_gru_h256_qwenhidden_e8_s0_retry1",
+      "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+      "epochs": 8,
+      "batch_size": 32,
+      "eval_batch_size": 32,
+      "hidden": 256,
+      "rank": 8,
+      "lr": 0.001,
+      "core_lr": 0.0003,
+      "slow_lr": 1e-05,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "seed": 0,
+      "device": "auto",
+      "no_noise": false,
+      "max_train_dialogues": 0,
+      "max_val_dialogues": 512,
+      "exclude_train_topics": "",
+      "eval_every": 200,
+      "w_feat": 1.0,
+      "w_len": 0.5,
+      "w_q": 0.2,
+      "w_style": 0.3,
+      "w_cont": 0.2,
+      "comment": "",
+      "weights": {
+        "feat": 1.0,
+        "len": 0.5,
+        "q": 0.2,
+        "style": 0.3,
+        "cont": 0.2
+      }
+    },
+    "data_path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_qwen_hidden_main5120.npz",
+    "feature_key": "hidden_feats",
+    "target_feature": "hidden_feats",
+    "feature_normalization": "L2-normalized per message (unit cosine target)",
+    "param_count": 1453323,
+    "param_groups": [
+      {
+        "name": "L2_fast_io_noise_heads",
+        "lr": 0.001,
+        "n_params": 1054475,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "L2_recurrent_core",
+        "lr": 0.0003,
+        "n_params": 394752,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "L3_low_rank_slow",
+        "lr": 1e-05,
+        "n_params": 4096,
+        "weight_decay": 0.01
+      }
+    ],
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "environment": {
+      "python": "3.12.10",
+      "numpy": "1.26.4",
+      "platform": "Windows-11-10.0.26300-SP0"
+    },
+    "data_stats": {
+      "train_dialogues": 4096,
+      "val_dialogues": 512,
+      "test_dialogues": 512,
+      "messages_total": 60393,
+      "exclude_train_topics": []
+    },
+    "started_at": "2026-12-17T23:04:53+08:00",
+    "comment": ""
+  }
+}

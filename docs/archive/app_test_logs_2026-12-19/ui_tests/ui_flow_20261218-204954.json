@@ -1,0 +1,400 @@
+{
+  "started_at": "2026-12-18T20:49:46+08:00",
+  "tmp": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_flow_test",
+  "checks": [
+    {
+      "name": "window title SurgeChat",
+      "ok": true,
+      "detail": "SurgeChat"
+    },
+    {
+      "name": "window viewable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "icon assets present + header image loaded",
+      "ok": true,
+      "detail": "ico=True header=pyimage1"
+    },
+    {
+      "name": "engine ready mock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "composer enabled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "history starts empty (fresh conv)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chat empty state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sidebar mapped",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sidebar scrollbar visible",
+      "ok": true,
+      "detail": "10x646"
+    },
+    {
+      "name": "suggestion chips rendered",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "chip click sent the chip text",
+      "ok": true,
+      "detail": "今天有点累，想随便聊聊"
+    },
+    {
+      "name": "assistant bubble non-empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "messages rendered as user+assistant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "composer cleared after send",
+      "ok": true,
+      "detail": "''"
+    },
+    {
+      "name": "chat mode active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ribbon turns updated",
+      "ok": true,
+      "detail": "1 轮"
+    },
+    {
+      "name": "sidebar field top tokens present",
+      "ok": true,
+      "detail": "我们可以 · 一起 · 寻求 · 心理 · 现在 · 帮助 · 了 · 或"
+    },
+    {
+      "name": "Shift+Enter inserts newline + Enter sends",
+      "ok": true,
+      "detail": "'第一行\\n第二行'"
+    },
+    {
+      "name": "composer cleared after multiline send",
+      "ok": true,
+      "detail": "''"
+    },
+    {
+      "name": "send button click sends text",
+      "ok": true,
+      "detail": "点发送按钮的消息"
+    },
+    {
+      "name": "composer cleared after button send",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "3 turns in engine history",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "settings dialog opened",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "settings title",
+      "ok": true,
+      "detail": "设置 · SurgeChat"
+    },
+    {
+      "name": "profile switch fills experimental defaults",
+      "ok": true,
+      "detail": "entry=10"
+    },
+    {
+      "name": "gui_overrides.json saved profile experimental",
+      "ok": true,
+      "detail": "experimental"
+    },
+    {
+      "name": "only differing knobs saved",
+      "ok": true,
+      "detail": "{'med_I': 0.55, 'temperature': 0.85, 'max_new_tokens': 160}"
+    },
+    {
+      "name": "engine reloaded with experimental profile",
+      "ok": true,
+      "detail": "experimental"
+    },
+    {
+      "name": "experimental top_k default applied",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "experimental drive_ticks applied",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "saved med_I override applied",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "saved temperature override applied",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "saved max_new_tokens override applied",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "history restored after reload",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "chat view restored after reload",
+      "ok": true,
+      "detail": "mode=chat n=7"
+    },
+    {
+      "name": "profile pill shows experimental",
+      "ok": true,
+      "detail": "EXPERIMENTAL · 实验探索档"
+    },
+    {
+      "name": "composer enabled after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sidebar hidden after toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sidebar_open persisted false",
+      "ok": true,
+      "detail": "{'last_conversation_id': 'gui_ui_flow', 'sidebar_open': False, 'updated_at': '2026-12-18T20:49:52+08:00'}"
+    },
+    {
+      "name": "sidebar shown again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new session id is timestamped gui-*",
+      "ok": true,
+      "detail": "gui-20261218-204953"
+    },
+    {
+      "name": "new engine history empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new chat view empty state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "old session state dir kept",
+      "ok": true,
+      "detail": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_flow_test\\state\\gui_ui_flow"
+    },
+    {
+      "name": "old session has 3 turns on disk",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new state dir created",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gui_state last_conversation_id updated",
+      "ok": true,
+      "detail": "{'last_conversation_id': 'gui-20261218-204953', 'sidebar_open': True, 'updated_at': '2026-12-18T20:49:54+08:00'}"
+    },
+    {
+      "name": "experimental profile kept on new session",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new session turn persisted",
+      "ok": true,
+      "detail": "新会话里的第一句话"
+    }
+  ],
+  "events": [
+    {
+      "t": 4.913,
+      "event": "ready",
+      "conv": "gui_ui_flow",
+      "profile": "product",
+      "mock": true
+    },
+    {
+      "t": 4.96,
+      "event": "click_chip",
+      "text": "今天有点累，想随便聊聊",
+      "x": 288.0,
+      "y": 430.0
+    },
+    {
+      "t": 5.208,
+      "event": "chip_turn_done",
+      "turn": 1,
+      "user": "今天有点累，想随便聊聊",
+      "assistant_chars": 82
+    },
+    {
+      "t": 5.24,
+      "event": "shift_enter_binding_ok",
+      "text": "'第一行\\n'"
+    },
+    {
+      "t": 5.383,
+      "event": "multiline_turn_done",
+      "user": "'第一行\\n第二行'",
+      "assistant_chars": 78
+    },
+    {
+      "t": 5.411,
+      "event": "click_send_button",
+      "x": 814,
+      "y": 48,
+      "rect": [
+        762,
+        28,
+        866,
+        68
+      ]
+    },
+    {
+      "t": 5.54,
+      "event": "send_button_turn_done",
+      "user": "点发送按钮的消息"
+    },
+    {
+      "t": 5.597,
+      "event": "settings_open",
+      "title": "设置 · SurgeChat",
+      "profile": "product",
+      "order": [
+        "med_I",
+        "sigma_a",
+        "drive_strength",
+        "top_k",
+        "prefix_gain",
+        "temperature",
+        "max_new_tokens"
+      ]
+    },
+    {
+      "t": 5.677,
+      "event": "settings_fill",
+      "values": {
+        "med_I": "0.55",
+        "sigma_a": "0.055",
+        "drive_strength": "3.30",
+        "top_k": "10",
+        "prefix_gain": "1.05",
+        "temperature": "0.85",
+        "max_new_tokens": "160"
+      }
+    },
+    {
+      "t": 5.766,
+      "event": "settings_saved_clicked"
+    },
+    {
+      "t": 6.901,
+      "event": "reload_done",
+      "saved": {
+        "schema": 1,
+        "profile": "experimental",
+        "knobs": {
+          "med_I": 0.55,
+          "temperature": 0.85,
+          "max_new_tokens": 160
+        },
+        "note": "SurgeChat 桌面端自己的设置覆盖（位于 app/SurgeChat/config/）。只保存与档位默认值不同的旋钮；不改写 product/surge_chat_v0/config/default.json。重启 SurgeChat 或在设置里保存（空闲时自动重载引擎）后生效。",
+        "updated_at": "2026-12-18T20:49:51+08:00"
+      },
+      "meta_profile": "experimental",
+      "knobs": {
+        "med_I": 0.55,
+        "sigma_a": 0.055,
+        "drive_strength": 3.3,
+        "top_k": 10,
+        "prefix_gain": 1.05,
+        "temperature": 0.85,
+        "max_new_tokens": 160
+      },
+      "history": 3,
+      "messages": 7
+    },
+    {
+      "t": 8.104,
+      "event": "new_session_ready",
+      "old": "gui_ui_flow",
+      "new": "gui-20261218-204953",
+      "history": 0,
+      "mode": "empty"
+    },
+    {
+      "t": 8.333,
+      "event": "new_session_turn_done",
+      "user": "新会话里的第一句话",
+      "turn": 1
+    },
+    {
+      "t": 8.333,
+      "event": "request_close"
+    }
+  ],
+  "errors": [],
+  "close": {
+    "turn_count": 1,
+    "final_field_t": 48,
+    "param_hash_match": true,
+    "param_hash_verified": true,
+    "mock": true,
+    "conversation_id": "gui-20261218-204953"
+  },
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 1,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  },
+  "ok": true,
+  "ended_at": "2026-12-18T20:49:54+08:00"
+}

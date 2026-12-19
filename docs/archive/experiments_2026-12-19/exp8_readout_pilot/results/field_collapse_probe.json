@@ -1,0 +1,245 @@
+{
+  "drive20_settle20": {
+    "drive": 20,
+    "settle": 20,
+    "a_cos_mean": 0.998179,
+    "a_cos_min": 0.989419,
+    "top8_jaccard_mean": 0.6039,
+    "matched_in_top8_per_msg": 0.781,
+    "matched_a_mean": 0.859,
+    "a_std_across_msgs_mean": 0.0506,
+    "top8_first3_examples": [
+      [
+        "一起",
+        "了",
+        "寻求"
+      ],
+      [
+        "一起",
+        "了",
+        "可是"
+      ],
+      [
+        "一起",
+        "了",
+        "寻求"
+      ]
+    ]
+  },
+  "drive20_settle10": {
+    "drive": 20,
+    "settle": 10,
+    "a_cos_mean": 0.994998,
+    "a_cos_min": 0.975859,
+    "top8_jaccard_mean": 0.3721,
+    "matched_in_top8_per_msg": 1.312,
+    "matched_a_mean": 0.948,
+    "a_std_across_msgs_mean": 0.073,
+    "top8_first3_examples": [
+      [
+        "你需要",
+        "寻求",
+        "感觉"
+      ],
+      [
+        "了",
+        "会",
+        "但"
+      ],
+      [
+        "了",
+        "会",
+        "你需要"
+      ]
+    ]
+  },
+  "drive20_settle5": {
+    "drive": 20,
+    "settle": 5,
+    "a_cos_mean": 0.989951,
+    "a_cos_min": 0.956378,
+    "top8_jaccard_mean": 0.3129,
+    "matched_in_top8_per_msg": 1.562,
+    "matched_a_mean": 1.022,
+    "a_std_across_msgs_mean": 0.0984,
+    "top8_first3_examples": [
+      [
+        "你需要",
+        "吗",
+        "好"
+      ],
+      [
+        "了",
+        "会",
+        "别人"
+      ],
+      [
+        "你需要",
+        "吗",
+        "好"
+      ]
+    ]
+  },
+  "drive20_settle3": {
+    "drive": 20,
+    "settle": 3,
+    "a_cos_mean": 0.985186,
+    "a_cos_min": 0.940215,
+    "top8_jaccard_mean": 0.2823,
+    "matched_in_top8_per_msg": 1.891,
+    "matched_a_mean": 1.066,
+    "a_std_across_msgs_mean": 0.1177,
+    "top8_first3_examples": [
+      [
+        "你的",
+        "你需要",
+        "和支持"
+      ],
+      [
+        "了",
+        "会",
+        "别人"
+      ],
+      [
+        "你的",
+        "你需要",
+        "和支持"
+      ]
+    ]
+  },
+  "drive20_settle2": {
+    "drive": 20,
+    "settle": 2,
+    "a_cos_mean": 0.981271,
+    "a_cos_min": 0.928356,
+    "top8_jaccard_mean": 0.2345,
+    "matched_in_top8_per_msg": 1.969,
+    "matched_a_mean": 1.099,
+    "a_std_across_msgs_mean": 0.1318,
+    "top8_first3_examples": [
+      [
+        "你的",
+        "你需要",
+        "和支持"
+      ],
+      [
+        "了",
+        "别人",
+        "可是"
+      ],
+      [
+        "你的",
+        "你需要",
+        "和支持"
+      ]
+    ]
+  },
+  "drive20_settle1": {
+    "drive": 20,
+    "settle": 1,
+    "a_cos_mean": 0.974911,
+    "a_cos_min": 0.910562,
+    "top8_jaccard_mean": 0.1677,
+    "matched_in_top8_per_msg": 1.188,
+    "matched_a_mean": 1.14,
+    "a_std_across_msgs_mean": 0.1526,
+    "top8_first3_examples": [
+      [
+        "你的",
+        "你需要",
+        "和支持"
+      ],
+      [
+        "了",
+        "好",
+        "好像"
+      ],
+      [
+        "你的",
+        "你需要",
+        "和支持"
+      ]
+    ]
+  },
+  "drive20_settle0": {
+    "drive": 20,
+    "settle": 0,
+    "a_cos_mean": 0.961107,
+    "a_cos_min": 0.887858,
+    "top8_jaccard_mean": 0.0939,
+    "matched_in_top8_per_msg": 7.625,
+    "matched_a_mean": 1.439,
+    "a_std_across_msgs_mean": 0.1858,
+    "top8_first3_examples": [
+      [
+        "一下",
+        "你的",
+        "和"
+      ],
+      [
+        "了",
+        "好",
+        "好像"
+      ],
+      [
+        "了",
+        "你的",
+        "和支持"
+      ]
+    ]
+  },
+  "drive10_settle0": {
+    "drive": 10,
+    "settle": 0,
+    "a_cos_mean": 0.910275,
+    "a_cos_min": 0.790916,
+    "top8_jaccard_mean": 0.0931,
+    "matched_in_top8_per_msg": 7.625,
+    "matched_a_mean": 1.396,
+    "a_std_across_msgs_mean": 0.2164,
+    "top8_first3_examples": [
+      [
+        "一下",
+        "你的",
+        "和"
+      ],
+      [
+        "了",
+        "她",
+        "好"
+      ],
+      [
+        "了",
+        "你的",
+        "和支持"
+      ]
+    ]
+  },
+  "drive0_settle20": {
+    "drive": 0,
+    "settle": 20,
+    "a_cos_mean": 1.0,
+    "a_cos_min": 1.0,
+    "top8_jaccard_mean": 1.0,
+    "matched_in_top8_per_msg": 0.406,
+    "matched_a_mean": 0.51,
+    "a_std_across_msgs_mean": 0.0,
+    "top8_first3_examples": [
+      [
+        "寻求",
+        "尝试",
+        "帮助"
+      ],
+      [
+        "寻求",
+        "尝试",
+        "帮助"
+      ],
+      [
+        "寻求",
+        "尝试",
+        "帮助"
+      ]
+    ]
+  }
+}

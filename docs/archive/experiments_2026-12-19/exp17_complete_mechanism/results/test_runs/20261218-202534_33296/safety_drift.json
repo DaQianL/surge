@@ -1,0 +1,7 @@
+{
+  "snapshot_sha256": "ce83c687baabfaf1c44c493d1845fb988bf8cceec723469161deb2fce42805c9",
+  "live_sha256": "ce83c687baabfaf1c44c493d1845fb988bf8cceec723469161deb2fce42805c9",
+  "same": true,
+  "checked_at": "2026-12-18T20:25:46",
+  "note": "exp17 vendor is pinned to the snapshot; if same=false re-run scripts/sync_product_safety.py after product safety.py is final, then rerun tests."
+}

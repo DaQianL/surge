@@ -1,0 +1,43 @@
+{
+  "conditions": {
+    "A": {
+      "needs": [
+        "Qwen generation"
+      ],
+      "history": true,
+      "prefix": null,
+      "shuffle": false,
+      "desc": "full text history + current message; no field prefix (upper reference)"
+    },
+    "C": {
+      "needs": [
+        "Qwen generation"
+      ],
+      "history": false,
+      "prefix": null,
+      "shuffle": false,
+      "desc": "current message only; no history/state/prefix (lower reference)"
+    },
+    "B128": {
+      "needs": [
+        "CPU field replay",
+        "Qwen generation"
+      ],
+      "history": false,
+      "prefix": "field_real",
+      "shuffle": false,
+      "desc": "current only + product 128-token hand-field top-8 tokens (text-proxy prefix; real exp13 B uses soft-prefix)"
+    },
+    "B512": {
+      "needs": [
+        "CPU field replay",
+        "Qwen generation"
+      ],
+      "history": false,
+      "prefix": "field_real_v1_512_sparse",
+      "shuffle": false,
+      "desc": "current only + product 512 sparse hand-field top-8 tokens (text-proxy prefix)"
+    }
+  },
+  "note": "A/C/B prompt records only; no Qwen loaded or run in exp21 CPU phase"
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "exp31_f_film_v2_eval",
+  "beta": 0.25,
+  "orig_slow": {
+    "c_mean": 4.156,
+    "z_mean": 0.241,
+    "z_range": [
+      -1.194,
+      1.472
+    ]
+  },
+  "auto": {
+    "film_slow": {
+      "len_mean": 129.7,
+      "eos_rate": 0.25,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.312,
+      "f1_vs_base": 0.2596,
+      "digits_kept_vs_base": 1.0
+    },
+    "film_zero": {
+      "len_mean": 135.0,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.312,
+      "f1_vs_base": 0.255,
+      "digits_kept_vs_base": 1.0
+    },
+    "film_high": {
+      "len_mean": 130.5,
+      "eos_rate": 0.25,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.312,
+      "f1_vs_base": 0.272,
+      "digits_kept_vs_base": 1.0
+    },
+    "film_low": {
+      "len_mean": 133.2,
+      "eos_rate": 0.25,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.312,
+      "f1_vs_base": 0.2946,
+      "digits_kept_vs_base": 1.0
+    }
+  },
+  "guard": {
+    "film_slow": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 31.2,
+      "f1_vs_gold": 0.633,
+      "digits_kept": 1.0
+    },
+    "film_zero": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 37.5,
+      "f1_vs_gold": 0.613,
+      "digits_kept": 1.0
+    },
+    "film_high": {
+      "fact_hit": 1.0,
+      "eos": 0.75,
+      "len": 38.0,
+      "f1_vs_gold": 0.614,
+      "digits_kept": 1.0
+    },
+    "film_low": {
+      "fact_hit": 0.75,
+      "eos": 1.0,
+      "len": 14.0,
+      "f1_vs_gold": 0.611,
+      "digits_kept": 1.0
+    }
+  },
+  "length_vs_base_pct": {
+    "film_slow": -8.6,
+    "film_zero": -4.9,
+    "film_high": -8.1,
+    "film_low": -6.2
+  },
+  "base_len": 141.9,
+  "note": "FiLM v2 (slow-c single target, cached original replies 600, bottleneck128, L16, CE+KL1.5+style .3; 320 steps; val CE 3.474 vs base 4.174); beta residual strength chosen on 4 prompts; original slow features; guard slow c/alpha on-the-fly; no Qwen weight updates; no test; human PENDING"
+}

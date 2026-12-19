@@ -1,0 +1,218 @@
+{
+  "generated_at": "2026-12-18 22:29:23",
+  "seed": 20261218,
+  "pools": {
+    "stage_a": {
+      "name": "stage_a",
+      "rows": 2940,
+      "mem_tokens": 131842,
+      "pos_tokens": 24882,
+      "fact_tokens": 15210,
+      "rel_tokens": 9672,
+      "old_tokens": 473,
+      "rows_with_pos": 2940,
+      "rows_with_fact": 2940,
+      "by_fact_type": {
+        "age": {
+          "rows": 1540,
+          "pos_rate": 0.1955,
+          "fact_rate": 0.1262,
+          "rel_rate": 0.0693,
+          "rows_with_pos": 1540
+        },
+        "entity": {
+          "rows": 400,
+          "pos_rate": 0.1782,
+          "fact_rate": 0.1026,
+          "rel_rate": 0.0756,
+          "rows_with_pos": 400
+        },
+        "multi_fact": {
+          "rows": 10,
+          "pos_rate": 0.16,
+          "fact_rate": 0.0919,
+          "rel_rate": 0.0681,
+          "rows_with_pos": 10
+        },
+        "name": {
+          "rows": 380,
+          "pos_rate": 0.2131,
+          "fact_rate": 0.1391,
+          "rel_rate": 0.074,
+          "rows_with_pos": 380
+        },
+        "negation": {
+          "rows": 10,
+          "pos_rate": 0.128,
+          "fact_rate": 0.0494,
+          "rel_rate": 0.0786,
+          "rows_with_pos": 10
+        },
+        "plan": {
+          "rows": 190,
+          "pos_rate": 0.1417,
+          "fact_rate": 0.0546,
+          "rel_rate": 0.0871,
+          "rows_with_pos": 190
+        },
+        "pref": {
+          "rows": 380,
+          "pos_rate": 0.1732,
+          "fact_rate": 0.0917,
+          "rel_rate": 0.0815,
+          "rows_with_pos": 380
+        },
+        "relation": {
+          "rows": 30,
+          "pos_rate": 0.1606,
+          "fact_rate": 0.0773,
+          "rel_rate": 0.0833,
+          "rows_with_pos": 30
+        }
+      },
+      "pos_rate": 0.1887,
+      "fact_rate": 0.1154,
+      "rel_rate": 0.0734
+    },
+    "stage_b": {
+      "name": "stage_b",
+      "rows": 9800,
+      "mem_tokens": 836815,
+      "pos_tokens": 77104,
+      "fact_tokens": 40049,
+      "rel_tokens": 37055,
+      "old_tokens": 20527,
+      "rows_with_pos": 9800,
+      "rows_with_fact": 9800,
+      "by_fact_type": {
+        "entity": {
+          "rows": 2950,
+          "pos_rate": 0.1199,
+          "fact_rate": 0.066,
+          "rel_rate": 0.0539,
+          "rows_with_pos": 2950
+        },
+        "multi_fact": {
+          "rows": 900,
+          "pos_rate": 0.0772,
+          "fact_rate": 0.0364,
+          "rel_rate": 0.0407,
+          "rows_with_pos": 900
+        },
+        "name": {
+          "rows": 950,
+          "pos_rate": 0.1985,
+          "fact_rate": 0.1372,
+          "rel_rate": 0.0612,
+          "rows_with_pos": 950
+        },
+        "negation": {
+          "rows": 900,
+          "pos_rate": 0.063,
+          "fact_rate": 0.0298,
+          "rel_rate": 0.0331,
+          "rows_with_pos": 900
+        },
+        "plan": {
+          "rows": 1600,
+          "pos_rate": 0.0814,
+          "fact_rate": 0.0298,
+          "rel_rate": 0.0516,
+          "rows_with_pos": 1600
+        },
+        "pref": {
+          "rows": 1800,
+          "pos_rate": 0.0908,
+          "fact_rate": 0.0512,
+          "rel_rate": 0.0396,
+          "rows_with_pos": 1800
+        },
+        "relation": {
+          "rows": 700,
+          "pos_rate": 0.0659,
+          "fact_rate": 0.0325,
+          "rel_rate": 0.0333,
+          "rows_with_pos": 700
+        }
+      },
+      "pos_rate": 0.0921,
+      "fact_rate": 0.0479,
+      "rel_rate": 0.0443
+    },
+    "natural": {
+      "name": "natural",
+      "rows": 23996,
+      "mem_tokens": 5902580,
+      "pos_tokens": 539528,
+      "fact_tokens": 0,
+      "rel_tokens": 539528,
+      "old_tokens": 0,
+      "rows_with_pos": 22701,
+      "rows_with_fact": 0,
+      "by_fact_type": {
+        "natural": {
+          "rows": 23996,
+          "pos_rate": 0.0914,
+          "fact_rate": 0.0,
+          "rel_rate": 0.0914,
+          "rows_with_pos": 22701
+        }
+      },
+      "pos_rate": 0.0914,
+      "fact_rate": 0.0,
+      "rel_rate": 0.0914
+    }
+  },
+  "prompt_cap_drop": {
+    "stage_a": 0,
+    "stage_b": 0,
+    "natural": 4
+  },
+  "eval": {
+    "probes": {
+      "n": 35,
+      "mem_tokens": 4330,
+      "pos_rate": 0.1069,
+      "fact_rate": 0.0212,
+      "rel_rate": 0.0857,
+      "rows_with_pos": 35,
+      "rows_with_fact": 35,
+      "mem_tokens_mean": 123.7
+    },
+    "synth": {
+      "n": 32,
+      "mem_tokens": 1065,
+      "pos_rate": 0.2545,
+      "fact_rate": 0.1333,
+      "rel_rate": 0.1211,
+      "rows_with_pos": 32,
+      "rows_with_fact": 32,
+      "mem_tokens_mean": 33.3
+    },
+    "natural": {
+      "n": 96,
+      "mem_tokens": 25486,
+      "pos_rate": 0.0932,
+      "fact_rate": 0.0,
+      "rel_rate": 0.0932,
+      "rows_with_pos": 93,
+      "rows_with_fact": 0,
+      "mem_tokens_mean": 265.5
+    },
+    "fact_long": {
+      "n": 64,
+      "mem_tokens": 2688,
+      "pos_rate": 0.1455,
+      "fact_rate": 0.083,
+      "rel_rate": 0.0625,
+      "rows_with_pos": 64,
+      "rows_with_fact": 64,
+      "mem_tokens_mean": 42.0
+    }
+  },
+  "leak_check_row_level": {
+    "pair_overlap": 0,
+    "current_overlap": 0
+  },
+  "note": "all pools selected from exp26 train_mix_scale (already decontaminated against eval); labels added by exp29."
+}

@@ -1,0 +1,69 @@
+{
+  "val": {
+    "n": 5730,
+    "n_classes_with_support": 5,
+    "accuracy": 0.9318,
+    "macro_f1": 0.9194,
+    "weighted_f1": 0.9321,
+    "per_class": [
+      {
+        "class": 0,
+        "support": 2358,
+        "tp": 2212,
+        "fp": 114,
+        "fn": 146,
+        "precision": 0.951,
+        "recall": 0.9381,
+        "f1": 0.9445,
+        "name": "empathic_affirm"
+      },
+      {
+        "class": 1,
+        "support": 841,
+        "tp": 774,
+        "fp": 50,
+        "fn": 67,
+        "precision": 0.9393,
+        "recall": 0.9203,
+        "f1": 0.9297,
+        "name": "suggest_guide"
+      },
+      {
+        "class": 2,
+        "support": 1127,
+        "tp": 1124,
+        "fp": 9,
+        "fn": 3,
+        "precision": 0.9921,
+        "recall": 0.9973,
+        "f1": 0.9947,
+        "name": "question_explore"
+      },
+      {
+        "class": 3,
+        "support": 684,
+        "tp": 640,
+        "fp": 57,
+        "fn": 44,
+        "precision": 0.9182,
+        "recall": 0.9357,
+        "f1": 0.9269,
+        "name": "companion_backchannel"
+      },
+      {
+        "class": 4,
+        "support": 720,
+        "tp": 589,
+        "fp": 161,
+        "fn": 131,
+        "precision": 0.7853,
+        "recall": 0.8181,
+        "f1": 0.8014,
+        "name": "inform_provide"
+      }
+    ]
+  },
+  "param_count": 1575237,
+  "best_epoch": 2,
+  "seconds": 13.0
+}

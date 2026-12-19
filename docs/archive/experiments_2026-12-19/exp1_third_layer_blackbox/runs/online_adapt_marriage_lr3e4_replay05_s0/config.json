@@ -1,0 +1,49 @@
+{
+  "run_name": "online_adapt_marriage_lr3e4_replay05_s0",
+  "pretrained_run": "p0_gru_h256_holdout_marriage_e5_s0_retry1",
+  "topic": "婚恋",
+  "heldout_topic_dialogues": 1360,
+  "stream_dialogues": 680,
+  "future_eval_dialogues": 680,
+  "other_val_eval_dialogues": 600,
+  "args": {
+    "run_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs\\p0_gru_h256_holdout_marriage_e5_s0_retry1",
+    "run_name": "online_adapt_marriage_lr3e4_replay05_s0",
+    "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+    "data": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_turns.npz",
+    "topic": "婚恋",
+    "online_batch": 16,
+    "lr_fast": 0.0003,
+    "lr_core": 0.0001,
+    "lr_slow": 1e-05,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "eval_every": 10,
+    "replay_weight": 0.5,
+    "seed": 0,
+    "device": "cpu",
+    "comment": ""
+  },
+  "param_count": 501195,
+  "param_groups": [
+    {
+      "name": "L2_fast_io_noise_heads",
+      "lr": 0.0003,
+      "n_params": 102347,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "L2_recurrent_core",
+      "lr": 0.0001,
+      "n_params": 394752,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "L3_low_rank_slow",
+      "lr": 1e-05,
+      "n_params": 4096,
+      "weight_decay": 0.01
+    }
+  ],
+  "started_at": "2026-12-17T22:45:24+08:00"
+}

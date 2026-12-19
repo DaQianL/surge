@@ -1,0 +1,17 @@
+{
+  "ckpt": "checkpoints\\slow_l3_untrained.pt",
+  "device": "cpu",
+  "n": 20,
+  "tokens_per_message": 20,
+  "params": 2445352,
+  "state_dim": 384,
+  "update_message_ms": 0.42,
+  "update_turn_ms": 0.759,
+  "readout_ms": 0.237,
+  "readout_plus_to_device_ms": 0.082,
+  "save_state_ms": 0.672,
+  "load_state_ms": 1.054,
+  "gpu_model_alloc_mb": null,
+  "gpu_peak_alloc_mb": null,
+  "note": "runtime only (no Qwen loaded); measured with torch.cuda.synchronize for CUDA; state h kept on device; readout returns CPU float32 tensor."
+}

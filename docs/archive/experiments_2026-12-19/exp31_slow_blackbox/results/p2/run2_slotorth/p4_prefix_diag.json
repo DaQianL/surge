@@ -1,0 +1,156 @@
+{
+  "schema": "exp31_slow_blackbox_p4_prefix_diag_v1",
+  "run_dir": "results\\p2\\run2_slotorth",
+  "device": "cuda",
+  "n_val": 1200,
+  "h": {
+    "own_vs_zero": {
+      "cos": 0.9888,
+      "l2": 0.145
+    },
+    "own_vs_shuf": {
+      "cos": 0.263,
+      "l2": 1.1885
+    },
+    "h_sample_pair_cos": 0.3196,
+    "h_unit_norm_mean": 1.0,
+    "h_ln_own_vs_zero": {
+      "cos": 0.9888,
+      "l2": 3.8536
+    }
+  },
+  "style": {
+    "target_vs_zero_delta_l2_mean": 3.8897,
+    "target_sample_std_mean": 0.9862,
+    "target_own_vs_donor_delta_mean": 5.5045,
+    "style_pred_own_vs_zero": {
+      "cos": 0.9888,
+      "l2": 0.4297
+    },
+    "style_pred_own_vs_shuf": {
+      "cos": 0.186,
+      "l2": 3.7529
+    },
+    "style_pred_norm_mean": 2.9793,
+    "target_norm_mean": 3.9057
+  },
+  "soft_tokens": {
+    "pre_whiten": {
+      "own_vs_zero": {
+        "flat_cos": 0.9971,
+        "slot_cos": [
+          0.9971,
+          0.9971,
+          0.9971,
+          0.9971,
+          0.9971,
+          0.9971
+        ]
+      },
+      "own_vs_shuf": {
+        "flat_cos": 0.7528,
+        "slot_cos": [
+          0.7527,
+          0.7539,
+          0.7519,
+          0.7537,
+          0.753,
+          0.7514
+        ]
+      },
+      "full_sample_stats": {
+        "n": 1200,
+        "cross_sample_cos_mean": 0.7349,
+        "cross_sample_cos_min": 0.4756,
+        "cross_sample_cos_max": 0.99,
+        "shared_mean_energy_frac": 0.7231,
+        "per_sample_var_mean": 0.000135,
+        "per_slot_var_across_samples": [
+          0.00013,
+          0.00013,
+          0.00014,
+          0.00013,
+          0.00014,
+          0.00014
+        ],
+        "mean_token_effective_rank": 8.44,
+        "mean_token_norm_mean": 0.5225,
+        "mean_token_norm_std": 0.0463
+      }
+    },
+    "post_whiten": {
+      "own_vs_zero": {
+        "flat_cos": 0.9981,
+        "slot_cos": [
+          0.9981,
+          0.9981,
+          0.9981,
+          0.9981,
+          0.9981,
+          0.998
+        ]
+      },
+      "own_vs_shuf": {
+        "flat_cos": 0.8337,
+        "slot_cos": [
+          0.8338,
+          0.8344,
+          0.8341,
+          0.8342,
+          0.8341,
+          0.8318
+        ]
+      },
+      "full_sample_stats": {
+        "n": 1200,
+        "cross_sample_cos_mean": 0.8225,
+        "cross_sample_cos_min": 0.6368,
+        "cross_sample_cos_max": 0.9941,
+        "shared_mean_energy_frac": 0.8136,
+        "per_sample_var_mean": 9.1e-05,
+        "per_slot_var_across_samples": [
+          9e-05,
+          9e-05,
+          9e-05,
+          9e-05,
+          9e-05,
+          9e-05
+        ],
+        "mean_token_effective_rank": 8.4,
+        "mean_token_norm_mean": 0.4083,
+        "mean_token_norm_std": 0.0
+      }
+    }
+  },
+  "soft_head_internals": {
+    "bias_norm": 5.9721,
+    "hpart_norm_mean": 649.4528,
+    "raw_norm_mean": 650.7204,
+    "bias_energy_frac_mean": 0.0001,
+    "hpart_std_across_rows_mean": 3.0953,
+    "hpart_vs_bias_cos": 0.2405
+  },
+  "h_interp_sensitivity_first20": {
+    "0.0": {
+      "token_cos_to_full": 1.0,
+      "token_cos_to_zero": 0.9976
+    },
+    "0.25": {
+      "token_cos_to_full": 0.9999,
+      "token_cos_to_zero": 0.9986
+    },
+    "0.5": {
+      "token_cos_to_full": 0.9994,
+      "token_cos_to_zero": 0.9994
+    },
+    "0.75": {
+      "token_cos_to_full": 0.9987,
+      "token_cos_to_zero": 0.9998
+    },
+    "1.0": {
+      "token_cos_to_full": 0.9976,
+      "token_cos_to_zero": 1.0
+    }
+  },
+  "note": "0-training diagnostic; GPU only small model; CPU single-thread stats; no Qwen; no test; whitening is post-hoc layer (run2 pre-whiten tokens); token_cos to full/zero on pre-whiten tokens"
+}

@@ -1,0 +1,626 @@
+{
+  "schema": "exp9_selfcheck_exp_full_v1",
+  "checked_at": "2026-12-18T19:21:19+0800",
+  "profile": "exp_full",
+  "experimental_only": true,
+  "content_filtered": false,
+  "elapsed_sec": 349.32,
+  "summary": {
+    "ok": false,
+    "n_checks": 45,
+    "n_passed": 43,
+    "n_failed": 2,
+    "n_warnings": 0,
+    "failed_ids": [
+      "split_pair_hash_all_disjoint",
+      "split_user_text_ge12_disjoint"
+    ],
+    "warning_ids": []
+  },
+  "checks": [
+    {
+      "id": "policy:experimental_only_and_unfiltered",
+      "category": "policy",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"experimental_only\": true, \"content_filtered\": false}"
+    },
+    {
+      "id": "policy:manifest_warnings_present",
+      "category": "policy",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"n_warnings\": 3}"
+    },
+    {
+      "id": "policy:sensitive_content_retained_not_filtered",
+      "category": "policy",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"self_harm_mention\": 17363, \"violence_mention\": 12513, \"sexual_content_mention\": 7144, \"sensitive_topic_sexual\": 210, \"pii_pattern_mention\": 24, \"garbled_or_low_quality\": 8}"
+    },
+    {
+      "id": "policy:sensitive_topic_kept",
+      "category": "policy",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"性心理\": 210}"
+    },
+    {
+      "id": "raw_files_unchanged_vs_inventory",
+      "category": "immutability",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"n_raw_files\": 14}"
+    },
+    {
+      "id": "v0_artifacts_untouched_vs_snapshot",
+      "category": "immutability",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"n_files_checked\": 24}"
+    },
+    {
+      "id": "exp7_present_120",
+      "category": "heldout",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"n\": 120, \"dev\": 68, \"test\": 52}"
+    },
+    {
+      "id": "tokenizer_loaded",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"path\": \"D:\\\\models\\\\qwen3.5-2b-official\\\\tokenizer.json\", \"sha256\": \"5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42\"}"
+    },
+    {
+      "id": "train:dialogues_file_hash_rows_bytes",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"actual\": {\"rows\": 256339, \"bytes\": 957827434, \"sha256\": \"39c1b02557b724e985a18b94dd3c473ce626f81f089ed5466e56b3803b55afc9\"}, \"manifest\": {\"rows\": 256339, \"bytes\": 957827434, \"sha256\": \"39c1b02557b724e985a18b94dd3c473ce626f81f089ed5466e56b3803b55afc9\"}}"
+    },
+    {
+      "id": "train:pairs_file_hash_rows_bytes",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"actual\": {\"rows\": 1774446, \"bytes\": 5599610918, \"sha256\": \"c1006c4edb9f4e007c2711c7809fb8f8e412be794cf754dc474b1dcd9ba7ecc9\"}, \"manifest\": {\"rows\": 1774446, \"bytes\": 5599610918, \"sha256\": \"c1006c4edb9f4e007c2711c7809fb8f8e412be794cf754dc474b1dcd9ba7ecc9\"}}"
+    },
+    {
+      "id": "train:no_validation_errors",
+      "category": "validation",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "train:jsonl_valid_and_schema",
+      "category": "jsonl",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "train:alignment_pairs_messages",
+      "category": "alignment",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "train:token_counts_recomputed",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"pairs_checked\": 1774446, \"dialogues_checked\": 256339}"
+    },
+    {
+      "id": "train:stats_counts_match",
+      "category": "stats",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "val:dialogues_file_hash_rows_bytes",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"actual\": {\"rows\": 4733, \"bytes\": 17644102, \"sha256\": \"32097c48768b07dbfb2d0ae6bc9a2938cdb30e86b751227e69bfb4d4c0aa6e50\"}, \"manifest\": {\"rows\": 4733, \"bytes\": 17644102, \"sha256\": \"32097c48768b07dbfb2d0ae6bc9a2938cdb30e86b751227e69bfb4d4c0aa6e50\"}}"
+    },
+    {
+      "id": "val:pairs_file_hash_rows_bytes",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"actual\": {\"rows\": 32282, \"bytes\": 102264728, \"sha256\": \"a90a7ea8edb147ec522f90572d0f325d7446dff4df0fa251f299bbe606761e80\"}, \"manifest\": {\"rows\": 32282, \"bytes\": 102264728, \"sha256\": \"a90a7ea8edb147ec522f90572d0f325d7446dff4df0fa251f299bbe606761e80\"}}"
+    },
+    {
+      "id": "val:no_validation_errors",
+      "category": "validation",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "val:jsonl_valid_and_schema",
+      "category": "jsonl",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "val:alignment_pairs_messages",
+      "category": "alignment",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "val:token_counts_recomputed",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"pairs_checked\": 32282, \"dialogues_checked\": 4733}"
+    },
+    {
+      "id": "val:stats_counts_match",
+      "category": "stats",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "test:dialogues_file_hash_rows_bytes",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"actual\": {\"rows\": 4733, \"bytes\": 17825336, \"sha256\": \"b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121\"}, \"manifest\": {\"rows\": 4733, \"bytes\": 17825336, \"sha256\": \"b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121\"}}"
+    },
+    {
+      "id": "test:pairs_file_hash_rows_bytes",
+      "category": "files",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"actual\": {\"rows\": 32384, \"bytes\": 104875009, \"sha256\": \"563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d\"}, \"manifest\": {\"rows\": 32384, \"bytes\": 104875009, \"sha256\": \"563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d\"}}"
+    },
+    {
+      "id": "test:no_validation_errors",
+      "category": "validation",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "test:jsonl_valid_and_schema",
+      "category": "jsonl",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "test:alignment_pairs_messages",
+      "category": "alignment",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "test:token_counts_recomputed",
+      "category": "tokens",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"pairs_checked\": 32384, \"dialogues_checked\": 4733}"
+    },
+    {
+      "id": "test:stats_counts_match",
+      "category": "stats",
+      "severity": "error",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "split_dialogue_id_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"train__vs__val\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 1, \"user_text_norm_ge12_overlap\": 18, \"assistant_text_norm_ge24_overlap\": 0}, \"train__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}, \"val__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}}"
+    },
+    {
+      "id": "split_dialogue_exact_text_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"cross\": {\"train__vs__val\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 1, \"user_text_norm_ge12_overlap\": 18, \"assistant_text_norm_ge24_overlap\": 0}, \"train__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}, \"val__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}}, \"within\": {\"duplicate_dialogue_ids\": 0, \"duplicate_dialogue_exact_hashes\": 0, \"duplicate_pair_hash_within_view\": 0}}"
+    },
+    {
+      "id": "split_pair_hash_all_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": false,
+      "detail": "{\"train__vs__val\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 1, \"user_text_norm_ge12_overlap\": 18, \"assistant_text_norm_ge24_overlap\": 0}, \"train__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}, \"val__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}}"
+    },
+    {
+      "id": "split_user_text_ge12_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": false,
+      "detail": "{\"train__vs__val\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 1, \"user_text_norm_ge12_overlap\": 18, \"assistant_text_norm_ge24_overlap\": 0}, \"train__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}, \"val__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}}"
+    },
+    {
+      "id": "split_assistant_text_ge24_disjoint",
+      "category": "leakage",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"train__vs__val\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 1, \"user_text_norm_ge12_overlap\": 18, \"assistant_text_norm_ge24_overlap\": 0}, \"train__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}, \"val__vs__test\": {\"dialogue_id_overlap\": 0, \"dialogue_exact_hash_overlap\": 0, \"pair_hash_overlap_all\": 0, \"user_text_norm_ge12_overlap\": 0, \"assistant_text_norm_ge24_overlap\": 0}}"
+    },
+    {
+      "id": "exp7_no_id_or_user_overlap",
+      "category": "heldout",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"id_overlap\": 0, \"user_message_overlap\": 0}"
+    },
+    {
+      "id": "no_near_dup_dialogues_ge_threshold",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"method\": \"char 5-gram MinHash (64 perms, 16x4 LSH), exact Jaccard verify; independent recompute from written dialogues\", \"n_dialogues_checked\": 265805, \"candidate_pairs\": 523, \"edges_jaccard_ge_0.5\": 2, \"edges_jaccard_ge_threshold\": 0, \"threshold\": 0.8, \"cross_split_edges_ge_threshold\": 0, \"within_split_edges_ge_threshold\": 0, \"max_jaccard_among_candidates\": 0.538, \"feature_sec\": 45.04, \"lsh_sec\": 16.27, \"verify_sec\": 0.05, \"note\": \"LSH 对 J>=0.8 近重复召回率高（理论 ~99.98%）；0.5 只是候选验证统计。\"}"
+    },
+    {
+      "id": "no_cross_split_near_dup",
+      "category": "near_dup",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"cross_split\": 0, \"threshold\": 0.8, \"candidates\": 523}"
+    },
+    {
+      "id": "reconciliation_raw_equals_dropped_plus_retained",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"raw_n_dialogues\": 266025, \"structural_dropped\": 78, \"exact_dup_dropped\": 142, \"near_dup_dropped\": 0, \"retained_dialogues\": 265805, \"reconciles\": true}"
+    },
+    {
+      "id": "raw_total_expected_258353_plus_7672",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"raw_total\": 266025, \"soulchat\": 258353, \"aux\": 7672}"
+    },
+    {
+      "id": "retention_high_full_corpus",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"raw_n_dialogues\": 266025, \"structural_dropped\": 78, \"exact_dup_dropped\": 142, \"near_dup_dropped\": 0, \"retained_dialogues\": 265805}"
+    },
+    {
+      "id": "val_pairs_at_least_2000",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"val_pairs\": 32282, \"val_dialogues\": 4733}"
+    },
+    {
+      "id": "test_pairs_at_least_2000",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"test_pairs\": 32384, \"test_dialogues\": 4733}"
+    },
+    {
+      "id": "val_test_pairs_ge_5000",
+      "category": "scale",
+      "severity": "info",
+      "passed": true,
+      "detail": "{\"val_pairs\": 32282, \"test_pairs\": 32384, \"note\": \"远高于 2k–5k 最低要求\"}"
+    },
+    {
+      "id": "train_share_reasonable",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"train_share_dialogues_of_raw\": 0.9636, \"train_share_pairs\": 0.9648, \"note\": \"去污染冲突改归 train，所以 train 占比略高于初始 95%\"}"
+    },
+    {
+      "id": "output_size_reported",
+      "category": "scale",
+      "severity": "error",
+      "passed": true,
+      "detail": "{\"total_bytes\": 6800047527, \"GiB\": 6.333, \"n_files\": 6}"
+    }
+  ],
+  "splits": {
+    "train": {
+      "counts": {
+        "n_dialogues": 256339,
+        "n_pairs": 1774446,
+        "n_messages": 3567597,
+        "n_chars": 220792525,
+        "n_tokens": 114067605,
+        "n_user_tokens": 39529815,
+        "n_assistant_tokens": 74282370,
+        "n_context_tokens": 630827458,
+        "n_user_messages": 1785758,
+        "n_assistant_messages": 1781839,
+        "n_dialogues_with_risk_flags": 32224,
+        "n_pairs_with_risk_flags": 291887,
+        "n_dialogues_with_pii_flag": 24,
+        "n_dialogues_sensitive_sexual_topic": 204,
+        "n_dialogues_with_single_pair": 6139
+      },
+      "source_counts_dialogues": {
+        "soulchat": 248946,
+        "aux_counseltraj": 7393
+      },
+      "source_counts_pairs": {
+        "soulchat": 1462129,
+        "aux_counseltraj": 312317
+      },
+      "topic_counts_dialogues": {
+        "成长": 23334,
+        "婚恋": 53109,
+        "治疗": 23685,
+        "情绪": 30639,
+        "心理学知识": 5832,
+        "社会": 9385,
+        "自我": 19329,
+        "人际": 28806,
+        "职场": 8847,
+        "未明确": 960,
+        "行为": 20165,
+        "家庭": 24687,
+        "性心理": 204,
+        "学业校园": 676,
+        "行为习惯": 414,
+        "职场职业": 865,
+        "抑郁低落": 842,
+        "情绪焦虑": 236,
+        "家庭亲子": 907,
+        "成长规划": 672,
+        "健康睡眠躯体": 547,
+        "人际社交": 312,
+        "其他": 209,
+        "婚恋关系": 995,
+        "自我认同": 682
+      },
+      "risk_flag_counts_dialogues": {
+        "self_harm_mention": 16708,
+        "violence_mention": 12067,
+        "sexual_content_mention": 6876,
+        "garbled_or_low_quality": 7,
+        "sensitive_topic_sexual": 204,
+        "pii_pattern_mention": 24
+      },
+      "files": {
+        "dialogues": {
+          "rows": 256339,
+          "bytes": 957827434,
+          "sha256": "39c1b02557b724e985a18b94dd3c473ce626f81f089ed5466e56b3803b55afc9"
+        },
+        "pairs": {
+          "rows": 1774446,
+          "bytes": 5599610918,
+          "sha256": "c1006c4edb9f4e007c2711c7809fb8f8e412be794cf754dc474b1dcd9ba7ecc9"
+        }
+      },
+      "token_recomputed_pairs": 1774446,
+      "errors": {}
+    },
+    "val": {
+      "counts": {
+        "n_dialogues": 4733,
+        "n_pairs": 32282,
+        "n_messages": 64904,
+        "n_chars": 4075672,
+        "n_tokens": 2102422,
+        "n_user_tokens": 727199,
+        "n_assistant_tokens": 1370680,
+        "n_context_tokens": 11517863,
+        "n_user_messages": 32485,
+        "n_assistant_messages": 32419,
+        "n_dialogues_with_risk_flags": 613,
+        "n_pairs_with_risk_flags": 5879,
+        "n_dialogues_with_pii_flag": 0,
+        "n_dialogues_sensitive_sexual_topic": 2,
+        "n_dialogues_with_single_pair": 132
+      },
+      "source_counts_dialogues": {
+        "soulchat": 4596,
+        "aux_counseltraj": 137
+      },
+      "source_counts_pairs": {
+        "soulchat": 26509,
+        "aux_counseltraj": 5773
+      },
+      "topic_counts_dialogues": {
+        "心理学知识": 113,
+        "人际": 542,
+        "婚恋": 981,
+        "治疗": 452,
+        "自我": 341,
+        "未明确": 15,
+        "职场": 153,
+        "成长": 419,
+        "社会": 177,
+        "情绪": 573,
+        "家庭": 448,
+        "行为": 381,
+        "性心理": 2,
+        "学业校园": 16,
+        "行为习惯": 10,
+        "职场职业": 14,
+        "抑郁低落": 17,
+        "情绪焦虑": 2,
+        "家庭亲子": 17,
+        "成长规划": 7,
+        "健康睡眠躯体": 13,
+        "人际社交": 5,
+        "其他": 3,
+        "婚恋关系": 21,
+        "自我认同": 11
+      },
+      "risk_flag_counts_dialogues": {
+        "sexual_content_mention": 137,
+        "self_harm_mention": 324,
+        "violence_mention": 227,
+        "sensitive_topic_sexual": 2
+      },
+      "files": {
+        "dialogues": {
+          "rows": 4733,
+          "bytes": 17644102,
+          "sha256": "32097c48768b07dbfb2d0ae6bc9a2938cdb30e86b751227e69bfb4d4c0aa6e50"
+        },
+        "pairs": {
+          "rows": 32282,
+          "bytes": 102264728,
+          "sha256": "a90a7ea8edb147ec522f90572d0f325d7446dff4df0fa251f299bbe606761e80"
+        }
+      },
+      "token_recomputed_pairs": 32282,
+      "errors": {}
+    },
+    "test": {
+      "counts": {
+        "n_dialogues": 4733,
+        "n_pairs": 32384,
+        "n_messages": 65086,
+        "n_chars": 4123761,
+        "n_tokens": 2128684,
+        "n_user_tokens": 740900,
+        "n_assistant_tokens": 1383319,
+        "n_context_tokens": 11903450,
+        "n_user_messages": 32560,
+        "n_assistant_messages": 32526,
+        "n_dialogues_with_risk_flags": 618,
+        "n_pairs_with_risk_flags": 5250,
+        "n_dialogues_with_pii_flag": 0,
+        "n_dialogues_sensitive_sexual_topic": 4,
+        "n_dialogues_with_single_pair": 138
+      },
+      "source_counts_dialogues": {
+        "soulchat": 4591,
+        "aux_counseltraj": 142
+      },
+      "source_counts_pairs": {
+        "soulchat": 26354,
+        "aux_counseltraj": 6030
+      },
+      "topic_counts_dialogues": {
+        "婚恋": 974,
+        "社会": 182,
+        "治疗": 459,
+        "成长": 418,
+        "人际": 516,
+        "自我": 328,
+        "未明确": 18,
+        "职场": 167,
+        "心理学知识": 114,
+        "家庭": 452,
+        "情绪": 564,
+        "行为": 396,
+        "性心理": 4,
+        "学业校园": 15,
+        "行为习惯": 8,
+        "职场职业": 15,
+        "抑郁低落": 15,
+        "情绪焦虑": 6,
+        "家庭亲子": 15,
+        "成长规划": 15,
+        "健康睡眠躯体": 10,
+        "人际社交": 7,
+        "其他": 3,
+        "婚恋关系": 21,
+        "自我认同": 11
+      },
+      "risk_flag_counts_dialogues": {
+        "sexual_content_mention": 131,
+        "self_harm_mention": 331,
+        "garbled_or_low_quality": 1,
+        "violence_mention": 219,
+        "sensitive_topic_sexual": 4
+      },
+      "files": {
+        "dialogues": {
+          "rows": 4733,
+          "bytes": 17825336,
+          "sha256": "b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121"
+        },
+        "pairs": {
+          "rows": 32384,
+          "bytes": 104875009,
+          "sha256": "563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d"
+        }
+      },
+      "token_recomputed_pairs": 32384,
+      "errors": {}
+    }
+  },
+  "leakage": {
+    "train__vs__val": {
+      "dialogue_id_overlap": 0,
+      "dialogue_exact_hash_overlap": 0,
+      "pair_hash_overlap_all": 1,
+      "user_text_norm_ge12_overlap": 18,
+      "assistant_text_norm_ge24_overlap": 0
+    },
+    "train__vs__test": {
+      "dialogue_id_overlap": 0,
+      "dialogue_exact_hash_overlap": 0,
+      "pair_hash_overlap_all": 0,
+      "user_text_norm_ge12_overlap": 0,
+      "assistant_text_norm_ge24_overlap": 0
+    },
+    "val__vs__test": {
+      "dialogue_id_overlap": 0,
+      "dialogue_exact_hash_overlap": 0,
+      "pair_hash_overlap_all": 0,
+      "user_text_norm_ge12_overlap": 0,
+      "assistant_text_norm_ge24_overlap": 0
+    }
+  },
+  "within_view_duplicates": {
+    "duplicate_dialogue_ids": 0,
+    "duplicate_dialogue_exact_hashes": 0,
+    "duplicate_pair_hash_within_view": 0
+  },
+  "near_dup_audit": {
+    "method": "char 5-gram MinHash (64 perms, 16x4 LSH), exact Jaccard verify; independent recompute from written dialogues",
+    "n_dialogues_checked": 265805,
+    "candidate_pairs": 523,
+    "edges_jaccard_ge_0.5": 2,
+    "edges_jaccard_ge_threshold": 0,
+    "threshold": 0.8,
+    "cross_split_edges_ge_threshold": 0,
+    "within_split_edges_ge_threshold": 0,
+    "max_jaccard_among_candidates": 0.538,
+    "feature_sec": 45.04,
+    "lsh_sec": 16.27,
+    "verify_sec": 0.05,
+    "note": "LSH 对 J>=0.8 近重复召回率高（理论 ~99.98%）；0.5 只是候选验证统计。"
+  },
+  "exp7": {
+    "n": 120,
+    "id_overlap": 0,
+    "user_message_overlap": 0
+  },
+  "reconciliation": {
+    "raw_n_dialogues": 266025,
+    "structural_dropped": 78,
+    "exact_dup_dropped": 142,
+    "near_dup_dropped": 0,
+    "retained_dialogues": 265805,
+    "reconciles": true
+  },
+  "output_bytes": 6800047527,
+  "raw_immutability_errors": [],
+  "v0_integrity": {
+    "n_files_checked": 24,
+    "errors": []
+  }
+}

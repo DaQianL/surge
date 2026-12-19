@@ -1,0 +1,62 @@
+{
+  "profile": "small",
+  "description": "小版本（2-3 分钟级）：用于先跑通抽取/去重/划分/自检全链路；不是最终交付规模。",
+  "seed": 20261218,
+  "raw_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw",
+  "inventory_path": "reports/inventory_actual.json",
+  "tokenizer_path": "D:\\models\\qwen3.5-2b-official\\tokenizer.json",
+  "sources": {
+    "soulchat": {
+      "file": "soulchat/SoulChatCorpus-sft-multi-Turn.json",
+      "id_prefix": "soulchat-",
+      "source_dataset": "SoulChatCorpus",
+      "license": "research-only (SoulChat README: non-commercial research use only; do not redistribute)",
+      "license_tag": "SoulChat-research-only",
+      "topic_exclude": ["性心理"],
+      "targets": {"train": 1200, "val": 90, "test": 90},
+      "pool_multiplier": 3.0,
+      "pool_min_per_topic": 12
+    },
+    "aux_counseltraj": {
+      "file": "counseltraj/smilechat_derived.jsonl.gz",
+      "id_prefix": "aux-",
+      "source_dataset": "SmileChat (via CounselTrajD)",
+      "license": "CC0-1.0 (CounselTrajD per-record license; synthetic; handled as local research data)",
+      "license_tag": "CC0-1.0-CounselTrajD",
+      "topic_exclude": ["性心理"],
+      "targets": {"train": 40, "val": 12, "test": 12},
+      "pool_multiplier": 3.5,
+      "pool_min_per_topic": 4
+    }
+  },
+  "filters": {
+    "min_user_turns": 2,
+    "pair_min_user_chars": 4,
+    "pair_min_assistant_chars": 8,
+    "pair_min_user_norm_chars": 2,
+    "pair_min_assistant_norm_chars": 4,
+    "min_cjk_word_ratio": 0.60,
+    "max_same_char_run": 14,
+    "drop_pii": true,
+    "drop_self_harm": true,
+    "drop_explicit_sexual": true,
+    "drop_hard_violence": true,
+    "flag_violence_terms": ["家暴", "虐待", "殴打", "暴力", "打架", "霸凌", "欺凌"]
+  },
+  "dedup": {
+    "shingle_k": 5,
+    "num_perm": 64,
+    "bands": 16,
+    "rows_per_band": 4,
+    "near_dup_jaccard": 0.80,
+    "substantive_pair_user_norm_min": 6,
+    "substantive_pair_asst_norm_min": 12,
+    "union_on_pair_hash": true,
+    "union_shared_user_norm_min": null,
+    "union_shared_assistant_norm_min": null,
+    "heldout_decontamination": {"enabled": true, "user_norm_min": 12, "assistant_norm_min": 24, "pair_hash": "all"},
+    "max_bucket_size_for_pairs": 150,
+    "near_dup_report_thresholds": [0.5, 0.6, 0.7, 0.8, 0.85, 0.9]
+  },
+  "write_outputs": true
+}

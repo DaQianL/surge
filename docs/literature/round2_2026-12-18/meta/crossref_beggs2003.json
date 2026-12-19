@@ -1,0 +1,493 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        17
+      ]
+    ],
+    "date-time": "2026-12-17T00:46:13Z",
+    "timestamp": 1797468373918,
+    "version": "4.11.3"
+  },
+  "reference-count": 54,
+  "publisher": "Society for Neuroscience",
+  "issue": "35",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2004,
+            6,
+            3
+          ]
+        ],
+        "date-time": "2004-06-03T00:00:00Z",
+        "timestamp": 1086220800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 183,
+      "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "J. Neurosci."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2003,
+        12,
+        3
+      ]
+    ]
+  },
+  "abstract": "<jats:p>Networks of living neurons exhibit diverse patterns of activity, including oscillations, synchrony, and waves. Recent work in physics has shown yet another mode of activity in systems composed of many nonlinear units interacting locally. For example, avalanches, earthquakes, and forest fires all propagate in systems organized into a critical state in which event sizes show no characteristic scale and are described by power laws. We hypothesized that a similar mode of activity with complex emergent properties could exist in networks of cortical neurons. We investigated this issue in mature organotypic cultures and acute slices of rat cortex by recording spontaneous local field potentials continuously using a 60 channel multielectrode array. Here, we show that propagation of spontaneous activity in cortical networks is described by equations that govern avalanches. As predicted by theory for a critical branching process, the propagation obeys a power law with an exponent of -3/2 for event sizes, with a branching parameter close to the critical value of 1. Simulations show that a branching parameter at this value optimizes information transmission in feedforward networks, while preventing runaway network excitation. Our findings suggest that “neuronal avalanches” may be a generic property of cortical networks, and represent a mode of activity that differs profoundly from oscillatory, synchronized, or wave-like network states. In the critical state, the network may satisfy the competing demands of information transmission and network stability.</jats:p>",
+  "DOI": "10.1523/jneurosci.23-35-11167.2003",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        12
+      ]
+    ],
+    "date-time": "2018-04-12T19:25:04Z",
+    "timestamp": 1523561104000
+  },
+  "page": "11167-11177",
+  "source": "Crossref",
+  "is-referenced-by-count": 2119,
+  "title": [
+    "Neuronal Avalanches in Neocortical Circuits"
+  ],
+  "prefix": "10.1523",
+  "volume": "23",
+  "author": [
+    {
+      "given": "John M.",
+      "family": "Beggs",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dietmar",
+      "family": "Plenz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "393",
+  "published-online": {
+    "date-parts": [
+      [
+        2003,
+        12,
+        3
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2023041303041520000_23.35.11167.1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Abeles M ( 1992) Corticonics. New York: Cambridge UP.",
+      "DOI": "10.1017/CBO9780511574566"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0928-4257(97)81432-5"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Arieli A ( 1992) Novel strategies to unravel mechanisms of cortical function: from macro- to micro-electrophysiological recordings. In: Information processing in the cortex (Aertsen A, Braitenberg V, eds), pp 123-137. New York: Springer.",
+      "DOI": "10.1007/978-3-642-49967-8_6"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.59.381"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.5",
+      "doi-asserted-by": "crossref",
+      "first-page": "77",
+      "DOI": "10.3233/THC-1996-4109",
+      "volume": "4",
+      "year": "1996",
+      "journal-title": "Technol Health Care"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Braitenberg V, Schüz A ( 1991) Anatomy of the cortex. New York: Springer.",
+      "DOI": "10.1007/978-3-662-02728-8"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0006-8993(74)90007-9"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0893-6080(01)00065-X"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.9",
+      "doi-asserted-by": "crossref",
+      "first-page": "5177",
+      "DOI": "10.1088/0305-4470/28/18/009",
+      "volume": "28",
+      "year": "1995",
+      "journal-title": "J Physiol A Math Gen"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.10",
+      "doi-asserted-by": "crossref",
+      "first-page": "1695",
+      "DOI": "10.1152/jn.1988.60.5.1695",
+      "volume": "60",
+      "year": "1988",
+      "journal-title": "J Neurophysiol"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0149-7634(01)00062-8"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.74.118"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Cover TM, Thomas JA ( 1991) Elements of information theory. New York, Wiley.",
+      "DOI": "10.1002/0471200611"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0074-7742(08)60135-X"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.84.4006"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/990101"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.7638624"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S1385-299X(98)00013-0"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/35094565"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0896-6273(01)00178-7"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevE.66.066137"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.22",
+      "unstructured": "Gabbiani F, Koch C ( 1998) Principles of spike train analysis. methods in neuronal modeling. Cambridge, MA: MIT."
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3109/00016489609137908"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.24",
+      "unstructured": "Gutenberg B, Richter CF ( 1956) Seismicity of the earth. Princeton, NJ: Princeton UP."
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.25",
+      "doi-asserted-by": "crossref",
+      "first-page": "131",
+      "DOI": "10.1007/BF00253630",
+      "volume": "76",
+      "year": "1989",
+      "journal-title": "Exp Brain Res"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.26",
+      "unstructured": "Harris TE ( 1989) The theory of branching processes. New York: Dover."
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.75.1222"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0302-4598(99)00083-5"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0304-3940(96)12448-4"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Karpiak V, Plenz D ( 2002) Preparation and maintenance of organotypic cultures for multielectrode array recordings. In: Current protocols in neuroscience (Crawley JN, Gerfen CR, Rogawski MA, Sibley DR, Skolnick P, Wray S, eds) pp 1, 6.15.1-6.15.5. New York: Wiley.",
+      "DOI": "10.1002/0471142301.ns0615s19"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.21-04-01370.2001"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.23-07-03006.2003"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.17-15-05666.1997"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.15-10-06834.1995"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.281.5384.1840"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.2035024"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0304-3940(96)13001-9"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevE.53.414"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1460-9568.1993.tb00510.x"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0306-4522(95)00405-X"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.41",
+      "first-page": "4001",
+      "volume": "76",
+      "year": "1996",
+      "journal-title": "J Neurophysiol"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.18-01-00266.1998"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nn1056"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/79848"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.011518798"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.88.118102"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.18-10-03870.1998"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature01616"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1146/annurev.ne.18.030195.003011"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.18-05-01893.1998"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1523/JNEUROSCI.22-05-01956.2002"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.274.5293.1724"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1097/00001756-200211150-00005"
+    },
+    {
+      "key": "2023041303041520000_23.35.11167.54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.75.4071"
+    }
+  ],
+  "container-title": [
+    "The Journal of Neuroscience"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.1523/JNEUROSCI.23-35-11167.2003",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        4,
+        13
+      ]
+    ],
+    "date-time": "2023-04-13T11:50:14Z",
+    "timestamp": 1681386614000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.23-35-11167.2003"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2003,
+        12,
+        3
+      ]
+    ]
+  },
+  "references-count": 54,
+  "journal-issue": {
+    "issue": "35",
+    "published-online": {
+      "date-parts": [
+        [
+          2003,
+          12,
+          3
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2003,
+          12,
+          3
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1523/JNEUROSCI.23-35-11167.2003"
+  ],
+  "URL": "https://doi.org/10.1523/jneurosci.23-35-11167.2003",
+  "relation": {},
+  "ISSN": [
+    "0270-6474",
+    "1529-2401"
+  ],
+  "issn-type": [
+    {
+      "value": "0270-6474",
+      "type": "print"
+    },
+    {
+      "value": "1529-2401",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2003,
+        12,
+        3
+      ]
+    ]
+  }
+}

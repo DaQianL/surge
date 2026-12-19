@@ -1,0 +1,7712 @@
+{
+  "shared": [
+    {
+      "seed": 0,
+      "cfg": {},
+      "swaps": 36,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 421,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.5204,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 1200,
+          "soft_recall": 0.5571,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6393,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 150,
+          "soft_recall": 0.4377,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 75,
+          "soft_recall": 0.3235,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.5094,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 2400,
+          "soft_recall": 0.0211,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 23
+    },
+    {
+      "seed": 1,
+      "cfg": {},
+      "swaps": 23,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 433,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 75,
+          "soft_recall": 0.6198,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.6691,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6514,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 2400,
+          "soft_recall": 0.2866,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 150,
+          "soft_recall": 0.4544,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 1200,
+          "soft_recall": 0.2981,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0409,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 15
+    },
+    {
+      "seed": 2,
+      "cfg": {},
+      "swaps": 36,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 413,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 2400,
+          "soft_recall": 0.5695,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 150,
+          "soft_recall": 0.8934,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 75,
+          "soft_recall": 0.6584,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.3786,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.0373,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.5523,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0161,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 16
+    },
+    {
+      "seed": 3,
+      "cfg": {},
+      "swaps": 36,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 416,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.5652,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.8146,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 150,
+          "soft_recall": 0.6588,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.3399,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.1258,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 2400,
+          "soft_recall": 0.6523,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 75,
+          "soft_recall": 0.1016,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 22
+    },
+    {
+      "seed": 0,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 13,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 449,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.4307,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 1200,
+          "soft_recall": 0.5974,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6489,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 150,
+          "soft_recall": 0.196,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 75,
+          "soft_recall": 0.212,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.6065,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 2400,
+          "soft_recall": 0.0313,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 29
+    },
+    {
+      "seed": 1,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 11,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 454,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 75,
+          "soft_recall": 0.6198,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.5373,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6514,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 2400,
+          "soft_recall": 0.217,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 150,
+          "soft_recall": 0.4544,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 1200,
+          "soft_recall": 0.2981,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0409,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 21
+    },
+    {
+      "seed": 2,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 10,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 455,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 2400,
+          "soft_recall": 0.3432,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 150,
+          "soft_recall": 0.8934,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 75,
+          "soft_recall": 0.6584,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.4014,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.2376,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.64,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0251,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 22
+    },
+    {
+      "seed": 3,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 12,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 451,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.6052,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.8193,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 150,
+          "soft_recall": 0.5318,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.049,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.0924,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 2400,
+          "soft_recall": 0.6666,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 75,
+          "soft_recall": 0.1016,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 24
+    },
+    {
+      "seed": 0,
+      "cfg": {
+        "dur_eta": 0.0,
+        "swap_p0": 0.002
+      },
+      "swaps": 7,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 460,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.4307,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 1200,
+          "soft_recall": 0.8416,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6567,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 150,
+          "soft_recall": 0.196,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 75,
+          "soft_recall": 0.212,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.6331,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 2400,
+          "soft_recall": 0.0225,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 26
+    },
+    {
+      "seed": 1,
+      "cfg": {
+        "dur_eta": 0.0,
+        "swap_p0": 0.002
+      },
+      "swaps": 5,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 464,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 75,
+          "soft_recall": 0.6198,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.6131,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6514,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 2400,
+          "soft_recall": 0.1971,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 150,
+          "soft_recall": 0.4544,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 1200,
+          "soft_recall": 0.3192,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0409,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 18
+    },
+    {
+      "seed": 2,
+      "cfg": {
+        "dur_eta": 0.0,
+        "swap_p0": 0.002
+      },
+      "swaps": 8,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 459,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 2400,
+          "soft_recall": 0.3435,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 150,
+          "soft_recall": 0.8934,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 75,
+          "soft_recall": 0.6584,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.4008,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.2376,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.6328,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0251,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 18
+    },
+    {
+      "seed": 3,
+      "cfg": {
+        "dur_eta": 0.0,
+        "swap_p0": 0.002
+      },
+      "swaps": 5,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 464,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.6052,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.7785,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 150,
+          "soft_recall": 0.5318,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.0368,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.0172,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 2400,
+          "soft_recall": 0.6547,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 75,
+          "soft_recall": 0.1016,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 23
+    },
+    {
+      "seed": 0,
+      "cfg": {
+        "swap_p0": 0.001
+      },
+      "swaps": 5,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 464,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.4307,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 1200,
+          "soft_recall": 0.7779,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6489,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 150,
+          "soft_recall": 0.196,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 75,
+          "soft_recall": 0.212,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.6224,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 2400,
+          "soft_recall": 0.0318,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 27
+    },
+    {
+      "seed": 1,
+      "cfg": {
+        "swap_p0": 0.001
+      },
+      "swaps": 4,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 466,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 75,
+          "soft_recall": 0.6198,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.6297,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 600,
+          "soft_recall": 0.6514,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 2400,
+          "soft_recall": 0.1256,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 150,
+          "soft_recall": 0.4544,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 1200,
+          "soft_recall": 0.2981,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0409,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 22
+    },
+    {
+      "seed": 2,
+      "cfg": {
+        "swap_p0": 0.001
+      },
+      "swaps": 3,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 468,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 2400,
+          "soft_recall": 0.3404,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 150,
+          "soft_recall": 0.8934,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 75,
+          "soft_recall": 0.6584,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.4032,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.1299,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 4800,
+          "soft_recall": 0.6619,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 300,
+          "soft_recall": 0.0251,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 20
+    },
+    {
+      "seed": 3,
+      "cfg": {
+        "swap_p0": 0.001
+      },
+      "swaps": 7,
+      "n_orig_edges": 474,
+      "orig_edges_kept_end": 461,
+      "rows": [
+        {
+          "cue": "自己",
+          "lag": 300,
+          "soft_recall": 0.6052,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        {
+          "cue": "尝试",
+          "lag": 4800,
+          "soft_recall": 0.8081,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        {
+          "cue": "情绪",
+          "lag": 150,
+          "soft_recall": 0.5318,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        {
+          "cue": "感受",
+          "lag": 1200,
+          "soft_recall": 0.049,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        {
+          "cue": "理解",
+          "lag": 600,
+          "soft_recall": 0.0924,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        {
+          "cue": "谢谢",
+          "lag": 2400,
+          "soft_recall": 0.6547,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        {
+          "cue": "焦虑",
+          "lag": 75,
+          "soft_recall": 0.1016,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      ],
+      "idle_s_gt": 17
+    }
+  ],
+  "clean": [
+    {
+      "seed": 0,
+      "lag": 75,
+      "cfg": {},
+      "swaps": 1,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6191,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9437,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9589,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9589,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9459,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9866,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3185,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 150,
+      "cfg": {},
+      "swaps": 3,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6788,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9694,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9862,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9863,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8737,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9876,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4246,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 300,
+      "cfg": {},
+      "swaps": 5,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6256,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8912,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8405,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8395,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8994,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9724,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2135,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 600,
+      "cfg": {},
+      "swaps": 7,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6181,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9528,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.986,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9868,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9651,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9752,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3402,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 1200,
+      "cfg": {},
+      "swaps": 9,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5012,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9092,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.857,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8571,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8051,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9167,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2074,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 2400,
+      "cfg": {},
+      "swaps": 18,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.4377,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8758,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8803,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8808,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7924,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2866,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 4800,
+      "cfg": {},
+      "swaps": 31,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5916,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9387,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8545,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8552,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9137,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9426,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2148,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 75,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6679,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9699,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9832,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9833,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8003,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9685,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.6422,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 150,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7657,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9832,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9561,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9562,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8466,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9886,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3587,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 300,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.647,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8933,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9118,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9121,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7755,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9052,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4319,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 600,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6328,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9399,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.876,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8763,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7153,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.986,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2392,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 1200,
+      "cfg": {},
+      "swaps": 1,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6698,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.6369,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.937,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9372,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9574,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.665,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.41,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 2400,
+      "cfg": {},
+      "swaps": 5,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6624,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.7365,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9735,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9736,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8741,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9666,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3661,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 4800,
+      "cfg": {},
+      "swaps": 15,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5489,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.4999,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9514,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.952,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7624,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.6841,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3454,
+          "edge_present": [
+            1,
+            0,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.0,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 75,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6879,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9816,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9859,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9861,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8161,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9844,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.448,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 150,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5648,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9878,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9658,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9658,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9726,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.987,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4291,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 300,
+      "cfg": {},
+      "swaps": 3,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6693,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9617,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9833,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9834,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8623,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9708,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4813,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 600,
+      "cfg": {},
+      "swaps": 3,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.637,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9319,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8338,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8359,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7873,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9746,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2425,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 1200,
+      "cfg": {},
+      "swaps": 8,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6398,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9615,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9769,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9771,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7132,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.985,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4467,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 2400,
+      "cfg": {},
+      "swaps": 19,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6945,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9808,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9629,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9625,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9374,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9839,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.662,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 4800,
+      "cfg": {},
+      "swaps": 30,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6094,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.974,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9602,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9599,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.927,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9848,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.637,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 75,
+      "cfg": {},
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5879,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9805,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9596,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9598,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9708,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9865,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5866,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 150,
+      "cfg": {},
+      "swaps": 3,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6669,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9526,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9642,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9641,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9791,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9572,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3685,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 300,
+      "cfg": {},
+      "swaps": 6,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6608,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9485,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9228,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9229,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.94,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9844,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2834,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 600,
+      "cfg": {},
+      "swaps": 7,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5639,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9565,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.7744,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.7745,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7592,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9718,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2064,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 1200,
+      "cfg": {},
+      "swaps": 9,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5282,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8257,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9783,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9785,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7728,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9062,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.638,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 2400,
+      "cfg": {},
+      "swaps": 16,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7023,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.901,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9843,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9846,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.708,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9153,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4534,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 4800,
+      "cfg": {},
+      "swaps": 30,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7883,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9759,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9867,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9869,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9838,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9838,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.529,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 75,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6574,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9298,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9691,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9694,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8756,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9813,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4008,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 150,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 1,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6793,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9808,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9862,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9863,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9847,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9846,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.8443,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 300,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 3,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5644,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9309,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9811,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9805,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9652,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9391,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4803,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 600,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 4,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.655,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.7878,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9856,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9861,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9797,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.8077,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5571,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 1200,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 5,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.4728,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9338,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9813,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9813,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7791,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9849,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.402,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 2400,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 11,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6159,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.7939,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9674,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9674,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9839,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9035,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3481,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "lag": 4800,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 15,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5698,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9523,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8891,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8887,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7182,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9638,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2551,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 75,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6679,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9699,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9832,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9833,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8003,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9685,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.6422,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 150,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7657,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9832,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9561,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9562,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8466,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9886,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3587,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 300,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.647,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8933,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9118,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9121,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7755,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9052,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4319,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 600,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6328,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9399,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.876,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8763,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7153,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.986,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2392,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 1200,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 1,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6698,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.6369,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.937,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9372,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9574,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.665,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.41,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 2400,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 2,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6661,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.7698,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9725,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9725,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8721,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9685,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4405,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "lag": 4800,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 7,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5796,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.7922,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9637,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9641,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7575,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.8032,
+          "edge_present": [
+            1,
+            1,
+            0
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.0
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.6071,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 75,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6879,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9816,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9859,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9861,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8161,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9844,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.448,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 150,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5648,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9878,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9658,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9658,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9726,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.987,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4291,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 300,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5525,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9849,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9531,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.953,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7201,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.986,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4085,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 600,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6119,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8598,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9781,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9783,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7078,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9664,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3784,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 1200,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 3,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6055,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9498,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9881,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9882,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8171,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9719,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5012,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 2400,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 5,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.3537,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.958,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8234,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8235,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7838,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9598,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.2741,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "lag": 4800,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 8,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6312,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9485,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9008,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9011,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7483,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9571,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3613,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 75,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5879,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9805,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9596,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9598,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9708,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9865,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5866,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 150,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 0,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6582,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9238,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9611,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9635,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.8861,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9672,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4306,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 300,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 1,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6641,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8089,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9843,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9845,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9447,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.8551,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.6397,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 600,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 4,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.5983,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.9646,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.8396,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.8397,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7747,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9696,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.3706,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 1200,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 5,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.6096,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8681,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9367,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9369,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.72,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9098,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.527,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 2400,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 9,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.7016,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.8544,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9833,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9835,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.7174,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.876,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.4415,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "lag": 4800,
+      "cfg": {
+        "dur_eta": 0.0
+      },
+      "swaps": 19,
+      "per_cue": {
+        "自己": {
+          "soft_recall": 0.614,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.619,
+            0.553
+          ]
+        },
+        "尝试": {
+          "soft_recall": 0.6765,
+          "edge_present": [
+            0,
+            1,
+            1
+          ],
+          "edge_w": [
+            0.0,
+            0.829,
+            0.822
+          ]
+        },
+        "情绪": {
+          "soft_recall": 0.9755,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.715,
+            0.656
+          ]
+        },
+        "感受": {
+          "soft_recall": 0.9765,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.59,
+            0.352
+          ]
+        },
+        "理解": {
+          "soft_recall": 0.9464,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.669,
+            0.633
+          ]
+        },
+        "谢谢": {
+          "soft_recall": 0.9854,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.557,
+            0.352
+          ]
+        },
+        "焦虑": {
+          "soft_recall": 0.5239,
+          "edge_present": [
+            1,
+            1,
+            1
+          ],
+          "edge_w": [
+            1.0,
+            0.611,
+            0.473
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "shared_baseline": {
+      "swaps_mean": 32.8,
+      "orig_edges_kept_end_mean": 420.8,
+      "partner_edge_retention": 0.988,
+      "partner_edge_n": 84,
+      "mean_partner_w": 0.728,
+      "lag_mean_std": {
+        "75": [
+          0.426,
+          0.228
+        ],
+        "150": [
+          0.611,
+          0.185
+        ],
+        "300": [
+          0.286,
+          0.258
+        ],
+        "600": [
+          0.363,
+          0.284
+        ],
+        "1200": [
+          0.393,
+          0.099
+        ],
+        "2400": [
+          0.382,
+          0.249
+        ],
+        "4800": [
+          0.636,
+          0.118
+        ]
+      }
+    },
+    "shared_no_node_dur": {
+      "swaps_mean": 11.5,
+      "orig_edges_kept_end_mean": 452.2,
+      "partner_edge_retention": 1.0,
+      "partner_edge_n": 84,
+      "mean_partner_w": 0.735,
+      "lag_mean_std": {
+        "75": [
+          0.398,
+          0.245
+        ],
+        "150": [
+          0.519,
+          0.249
+        ],
+        "300": [
+          0.275,
+          0.25
+        ],
+        "600": [
+          0.408,
+          0.248
+        ],
+        "1200": [
+          0.336,
+          0.198
+        ],
+        "2400": [
+          0.315,
+          0.232
+        ],
+        "4800": [
+          0.651,
+          0.104
+        ]
+      }
+    },
+    "shared_no_node_dur_p002": {
+      "swaps_mean": 6.2,
+      "orig_edges_kept_end_mean": 461.8,
+      "partner_edge_retention": 1.0,
+      "partner_edge_n": 84,
+      "mean_partner_w": 0.735,
+      "lag_mean_std": {
+        "75": [
+          0.398,
+          0.245
+        ],
+        "150": [
+          0.519,
+          0.249
+        ],
+        "300": [
+          0.275,
+          0.25
+        ],
+        "600": [
+          0.391,
+          0.275
+        ],
+        "1200": [
+          0.4,
+          0.289
+        ],
+        "2400": [
+          0.304,
+          0.232
+        ],
+        "4800": [
+          0.664,
+          0.066
+        ]
+      }
+    },
+    "shared_base_p001": {
+      "swaps_mean": 4.8,
+      "orig_edges_kept_end_mean": 464.8,
+      "partner_edge_retention": 1.0,
+      "partner_edge_n": 84,
+      "mean_partner_w": 0.735,
+      "lag_mean_std": {
+        "75": [
+          0.398,
+          0.245
+        ],
+        "150": [
+          0.519,
+          0.249
+        ],
+        "300": [
+          0.275,
+          0.25
+        ],
+        "600": [
+          0.381,
+          0.27
+        ],
+        "1200": [
+          0.382,
+          0.262
+        ],
+        "2400": [
+          0.288,
+          0.239
+        ],
+        "4800": [
+          0.681,
+          0.075
+        ]
+      }
+    },
+    "clean_baseline": {
+      "75": {
+        "recall_mean": 0.845,
+        "recall_std": 0.19,
+        "edge_ret": 0.988,
+        "n": 28
+      },
+      "150": {
+        "recall_mean": 0.839,
+        "recall_std": 0.212,
+        "edge_ret": 0.988,
+        "n": 28
+      },
+      "300": {
+        "recall_mean": 0.798,
+        "recall_std": 0.213,
+        "edge_ret": 0.988,
+        "n": 28
+      },
+      "600": {
+        "recall_mean": 0.762,
+        "recall_std": 0.241,
+        "edge_ret": 0.988,
+        "n": 28
+      },
+      "1200": {
+        "recall_mean": 0.771,
+        "recall_std": 0.206,
+        "edge_ret": 0.988,
+        "n": 28
+      },
+      "2400": {
+        "recall_mean": 0.801,
+        "recall_std": 0.201,
+        "edge_ret": 0.988,
+        "n": 28
+      },
+      "4800": {
+        "recall_mean": 0.798,
+        "recall_std": 0.216,
+        "edge_ret": 0.976,
+        "n": 28
+      }
+    },
+    "clean_no_node_dur": {
+      "75": {
+        "recall_mean": 0.847,
+        "recall_std": 0.18,
+        "edge_ret": 1.0,
+        "n": 28
+      },
+      "150": {
+        "recall_mean": 0.856,
+        "recall_std": 0.191,
+        "edge_ret": 1.0,
+        "n": 28
+      },
+      "300": {
+        "recall_mean": 0.813,
+        "recall_std": 0.185,
+        "edge_ret": 1.0,
+        "n": 28
+      },
+      "600": {
+        "recall_mean": 0.781,
+        "recall_std": 0.206,
+        "edge_ret": 1.0,
+        "n": 28
+      },
+      "1200": {
+        "recall_mean": 0.789,
+        "recall_std": 0.196,
+        "edge_ret": 1.0,
+        "n": 28
+      },
+      "2400": {
+        "recall_mean": 0.778,
+        "recall_std": 0.217,
+        "edge_ret": 1.0,
+        "n": 28
+      },
+      "4800": {
+        "recall_mean": 0.78,
+        "recall_std": 0.197,
+        "edge_ret": 0.976,
+        "n": 28
+      }
+    }
+  }
+}

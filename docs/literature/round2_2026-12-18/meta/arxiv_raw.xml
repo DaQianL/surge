@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/c/H9/YEqmKFeTnYYUp0uX79Mg3Q</id>
+  <title>arXiv Query: search_query=&amp;id_list=2102.09124,2108.07839,2111.05498,2305.01625,2404.07143,2101.00190,2104.08691,2312.06681,2310.01405,2308.10248&amp;start=0&amp;max_results=20</title>
+  <updated>2026-12-18T06:54:26Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2102.09124,2108.07839,2111.05498,2305.01625,2404.07143,2101.00190,2104.08691,2312.06681,2310.01405,2308.10248" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>10</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2104.08691v2</id>
+    <title>The Power of Scale for Parameter-Efficient Prompt Tuning</title>
+    <updated>2021-09-02T17:34:41Z</updated>
+    <link href="https://arxiv.org/abs/2104.08691v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.08691v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we explore "prompt tuning", a simple yet effective mechanism for learning "soft prompts" to condition frozen language models to perform specific downstream tasks. Unlike the discrete text prompts used by GPT-3, soft prompts are learned through backpropagation and can be tuned to incorporate signal from any number of labeled examples. Our end-to-end learned approach outperforms GPT-3's "few-shot" learning by a large margin. More remarkably, through ablations on model size using T5, we show that prompt tuning becomes more competitive with scale: as models exceed billions of parameters, our method "closes the gap" and matches the strong performance of model tuning (where all model weights are tuned). This finding is especially relevant in that large models are costly to share and serve, and the ability to reuse one frozen model for multiple downstream tasks can ease this burden. Our method can be seen as a simplification of the recently proposed "prefix tuning" of Li and Liang (2021), and we provide a comparison to this and other similar approaches. Finally, we show that conditioning a frozen model with soft prompts confers benefits in robustness to domain transfer, as compared to full model tuning.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-18T03:19:26Z</published>
+    <arxiv:comment>Accepted to EMNLP 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Brian Lester</name>
+    </author>
+    <author>
+      <name>Rami Al-Rfou</name>
+    </author>
+    <author>
+      <name>Noah Constant</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01405v4</id>
+    <title>Representation Engineering: A Top-Down Approach to AI Transparency</title>
+    <updated>2025-03-03T06:14:14Z</updated>
+    <link href="https://arxiv.org/abs/2310.01405v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01405v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we identify and characterize the emerging area of representation engineering (RepE), an approach to enhancing the transparency of AI systems that draws on insights from cognitive neuroscience. RepE places population-level representations, rather than neurons or circuits, at the center of analysis, equipping us with novel methods for monitoring and manipulating high-level cognitive phenomena in deep neural networks (DNNs). We provide baselines and an initial analysis of RepE techniques, showing that they offer simple yet effective solutions for improving our understanding and control of large language models. We showcase how these methods can provide traction on a wide range of safety-relevant problems, including honesty, harmlessness, power-seeking, and more, demonstrating the promise of top-down transparency research. We hope that this work catalyzes further exploration of RepE and fosters advancements in the transparency and safety of AI systems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-02T17:59:07Z</published>
+    <arxiv:comment>Code is available at https://github.com/andyzoujm/representation-engineering</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Andy Zou</name>
+    </author>
+    <author>
+      <name>Long Phan</name>
+    </author>
+    <author>
+      <name>Sarah Chen</name>
+    </author>
+    <author>
+      <name>James Campbell</name>
+    </author>
+    <author>
+      <name>Phillip Guo</name>
+    </author>
+    <author>
+      <name>Richard Ren</name>
+    </author>
+    <author>
+      <name>Alexander Pan</name>
+    </author>
+    <author>
+      <name>Xuwang Yin</name>
+    </author>
+    <author>
+      <name>Mantas Mazeika</name>
+    </author>
+    <author>
+      <name>Ann-Kathrin Dombrowski</name>
+    </author>
+    <author>
+      <name>Shashwat Goel</name>
+    </author>
+    <author>
+      <name>Nathaniel Li</name>
+    </author>
+    <author>
+      <name>Michael J. Byun</name>
+    </author>
+    <author>
+      <name>Zifan Wang</name>
+    </author>
+    <author>
+      <name>Alex Mallen</name>
+    </author>
+    <author>
+      <name>Steven Basart</name>
+    </author>
+    <author>
+      <name>Sanmi Koyejo</name>
+    </author>
+    <author>
+      <name>Dawn Song</name>
+    </author>
+    <author>
+      <name>Matt Fredrikson</name>
+    </author>
+    <author>
+      <name>J. Zico Kolter</name>
+    </author>
+    <author>
+      <name>Dan Hendrycks</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.06681v4</id>
+    <title>Steering Llama 2 via Contrastive Activation Addition</title>
+    <updated>2024-07-05T15:30:45Z</updated>
+    <link href="https://arxiv.org/abs/2312.06681v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.06681v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Contrastive Activation Addition (CAA), an innovative method for steering language models by modifying their activations during forward passes. CAA computes "steering vectors" by averaging the difference in residual stream activations between pairs of positive and negative examples of a particular behavior, such as factual versus hallucinatory responses. During inference, these steering vectors are added at all token positions after the user's prompt with either a positive or negative coefficient, allowing precise control over the degree of the targeted behavior. We evaluate CAA's effectiveness on Llama 2 Chat using multiple-choice behavioral question datasets and open-ended generation tasks. We demonstrate that CAA significantly alters model behavior, is effective over and on top of traditional methods like finetuning and system prompt design, and minimally reduces capabilities. Moreover, we gain deeper insights into CAA's mechanisms by employing various activation space interpretation methods. CAA accurately steers model outputs and sheds light on how high-level concepts are represented in Large Language Models (LLMs).</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-09T04:40:46Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Nina Panickssery</name>
+    </author>
+    <author>
+      <name>Nick Gabrieli</name>
+    </author>
+    <author>
+      <name>Julian Schulz</name>
+    </author>
+    <author>
+      <name>Meg Tong</name>
+    </author>
+    <author>
+      <name>Evan Hubinger</name>
+    </author>
+    <author>
+      <name>Alexander Matt Turner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.00190v1</id>
+    <title>Prefix-Tuning: Optimizing Continuous Prompts for Generation</title>
+    <updated>2021-01-01T08:00:36Z</updated>
+    <link href="https://arxiv.org/abs/2101.00190v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.00190v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning is the de facto way to leverage large pretrained language models to perform downstream tasks. However, it modifies all the language model parameters and therefore necessitates storing a full copy for each task. In this paper, we propose prefix-tuning, a lightweight alternative to fine-tuning for natural language generation tasks, which keeps language model parameters frozen, but optimizes a small continuous task-specific vector (called the prefix). Prefix-tuning draws inspiration from prompting, allowing subsequent tokens to attend to this prefix as if it were "virtual tokens". We apply prefix-tuning to GPT-2 for table-to-text generation and to BART for summarization. We find that by learning only 0.1\% of the parameters, prefix-tuning obtains comparable performance in the full data setting, outperforms fine-tuning in low-data settings, and extrapolates better to examples with topics unseen during training.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-01T08:00:36Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xiang Lisa Li</name>
+    </author>
+    <author>
+      <name>Percy Liang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.07839v2</id>
+    <title>Memory capacity of neural network models</title>
+    <updated>2021-12-21T01:26:35Z</updated>
+    <link href="https://arxiv.org/abs/2108.07839v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.07839v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Memory is a complex phenomenon that involves several distinct mechanisms. These mechanisms operate at different spatial and temporal levels. This chapter focuses on the theoretical framework and the mathematical models that have been developed to understand how these mechanisms are orchestrated to store, preserve and retrieve a large number of memories. In particular, this chapter reviews the theoretical studies on memory capacity, in which the investigators estimated how the number of storable memories scales with the number of neurons and synapses in the neural circuitry. The memory capacity depends on the complexity of the synapses, the sparseness of the representations, the spatial and temporal correlations between memories and the specific way memories are retrieved. Complexity is important when the synapses can only be modified with a limited precision, as in the case of biological synapses, and sparseness can greatly increase memory capacity and be particularly beneficial when memories are structured (correlated to each other). The theoretical tools discussed by this chapter can be harnessed to identify the important computational principles that underlie memory storage, preservation and retrieval and provide guidance in designing and interpreting memory experiments.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-17T19:08:25Z</published>
+    <arxiv:comment>This is a chapter of the forthcoming book "Human memory", Oxford University Press, Edited by M. Kahana and A. Wagner. arXiv admin note: substantial text overlap with arXiv:1706.04946</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Stefano Fusi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.10248v5</id>
+    <title>Steering Language Models With Activation Engineering</title>
+    <updated>2024-10-10T13:20:13Z</updated>
+    <link href="https://arxiv.org/abs/2308.10248v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.10248v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompt engineering and finetuning aim to maximize language model performance on a given metric (like toxicity reduction). However, these methods do not fully elicit a model's capabilities. To reduce this gap, we introduce activation engineering: the inference-time modification of activations in order to control (or steer) model outputs. Specifically, we introduce the Activation Addition (ActAdd) technique, which contrasts the intermediate activations on prompt pairs (such as "Love" versus "Hate") to compute a steering vector (Subramani et al. 2022). By tactically adding in e.g. the "Love" - "Hate" steering vector during the forward pass, we achieve SOTA on negative-to-positive sentiment shift and detoxification using models including LLaMA-3 and OPT. ActAdd yields inference-time control over high-level output properties (like topic and sentiment) while preserving performance on off-target tasks. ActAdd is lightweight: it does not require any machine optimization and works with a single pair of data points, which enables rapid iteration over steering. ActAdd demonstrates the power of activation engineering.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-20T12:21:05Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Alexander Matt Turner</name>
+    </author>
+    <author>
+      <name>Lisa Thiergart</name>
+    </author>
+    <author>
+      <name>Gavin Leech</name>
+    </author>
+    <author>
+      <name>David Udell</name>
+    </author>
+    <author>
+      <name>Juan J. Vazquez</name>
+    </author>
+    <author>
+      <name>Ulisse Mini</name>
+    </author>
+    <author>
+      <name>Monte MacDiarmid</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.01625v3</id>
+    <title>Unlimiformer: Long-Range Transformers with Unlimited Length Input</title>
+    <updated>2023-10-30T19:44:47Z</updated>
+    <link href="https://arxiv.org/abs/2305.01625v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.01625v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Since the proposal of transformers, these models have been limited to bounded input lengths, because of their need to attend to every token in the input. In this work, we propose Unlimiformer: a general approach that wraps any existing pretrained encoder-decoder transformer, and offloads the cross-attention computation to a single k-nearest-neighbor (kNN) index, while the returned kNN distances are the attention dot-product scores. This kNN index can be kept on either the GPU or CPU memory and queried in sub-linear time; this way, we can index practically unlimited input sequences, while every attention head in every decoder layer retrieves its top-k keys, instead of attending to every key. We evaluate Unlimiformer on several long-document and book-summarization benchmarks, showing that it can process even 500k token-long inputs from the BookSum dataset, without any input truncation at test time. We demonstrate that Unlimiformer improves pretrained models such as BART and Longformer by extending them to unlimited inputs without additional learned weights and without modifying their code. We make our code and models publicly available at https://github.com/abertsch72/unlimiformer .</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-02T17:35:08Z</published>
+    <arxiv:comment>NeurIPS 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Amanda Bertsch</name>
+    </author>
+    <author>
+      <name>Uri Alon</name>
+    </author>
+    <author>
+      <name>Graham Neubig</name>
+    </author>
+    <author>
+      <name>Matthew R. Gormley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.05498v2</id>
+    <title>Attention Approximates Sparse Distributed Memory</title>
+    <updated>2022-01-17T18:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2111.05498v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.05498v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While Attention has come to be an important mechanism in deep learning, there remains limited intuition for why it works so well. Here, we show that Transformer Attention can be closely related under certain data conditions to Kanerva's Sparse Distributed Memory (SDM), a biologically plausible associative memory model. We confirm that these conditions are satisfied in pre-trained GPT2 Transformer models. We discuss the implications of the Attention-SDM map and provide new computational and biological interpretations of Attention.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-10T02:36:32Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>35th Conference on Neural Information Processing Systems (NeurIPS 2021)</arxiv:journal_ref>
+    <author>
+      <name>Trenton Bricken</name>
+    </author>
+    <author>
+      <name>Cengiz Pehlevan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.09124v2</id>
+    <title>Self-Organized Criticality in the Brain</title>
+    <updated>2021-05-15T13:37:14Z</updated>
+    <link href="https://arxiv.org/abs/2102.09124v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.09124v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-organized criticality (SOC) refers to the ability of complex systems to evolve towards a 2nd-order phase transition at which interactions between system components lead to scale-invariant events beneficial for system performance. For the last two decades, considerable experimental evidence accumulated that the mammalian cortex with its diversity in cell types and connections might exhibit SOC. Here we review experimental findings of isolated, layered cortex preparations to self-organize towards four dynamical motifs identified in the cortex in vivo: up-states, oscillations, neuronal avalanches, and coherence potentials. During up-states, the synchronization observed for nested theta/gamma-oscillations embeds scale-invariant neuronal avalanches that exhibit robust power law scaling in size with a slope of -3/2 and a critical branching parameter of 1. This dynamical coordination, tracked in the local field potential (nLFP) and pyramidal neuron activity using 2-photon imaging, emerges autonomously in superficial layers of organotypic cortex cultures and acute cortex slices, is homeostatically regulated, displays separation of time scales, and reveals unique size vs. quiet time dependencies. A threshold operation identifies coherence potentials; avalanches that in addition maintain the precise time course of propagated synchrony. Avalanches emerge under conditions of external driving. Control parameters are established by the balance of excitation and inhibition (E/I) and the neuromodulator dopamine. This rich dynamical repertoire is not observed in dissociated cortex cultures, which lack cortical layers and exhibit dynamics similar to a 1st-order phase transition. The precise interactions between up-states, nested oscillations, avalanches, and coherence potentials in superficial cortical layers provide compelling evidence for SOC in the brain.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-18T02:53:23Z</published>
+    <arxiv:comment>40 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Dietmar Plenz</name>
+      <arxiv:affiliation>Section on Critical Brain Dynamics, National Institute of Mental Health, National Institutes of Health, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tiago L. Ribeiro</name>
+      <arxiv:affiliation>Section on Critical Brain Dynamics, National Institute of Mental Health, National Institutes of Health, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Stephanie R. Miller</name>
+      <arxiv:affiliation>Section on Critical Brain Dynamics, National Institute of Mental Health, National Institutes of Health, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Patrick A. Kells</name>
+      <arxiv:affiliation>Section on Critical Brain Dynamics, National Institute of Mental Health, National Institutes of Health, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ali Vakili</name>
+      <arxiv:affiliation>Section on Critical Brain Dynamics, National Institute of Mental Health, National Institutes of Health, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Elliott L. Capek</name>
+      <arxiv:affiliation>Section on Critical Brain Dynamics, National Institute of Mental Health, National Institutes of Health, USA</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.07143v2</id>
+    <title>Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention</title>
+    <updated>2024-08-09T22:37:25Z</updated>
+    <link href="https://arxiv.org/abs/2404.07143v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.07143v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work introduces an efficient method to scale Transformer-based Large Language Models (LLMs) to infinitely long inputs with bounded memory and computation. A key component in our proposed approach is a new attention technique dubbed Infini-attention. The Infini-attention incorporates a compressive memory into the vanilla attention mechanism and builds in both masked local attention and long-term linear attention mechanisms in a single Transformer block. We demonstrate the effectiveness of our approach on long-context language modeling benchmarks, 1M sequence length passkey context block retrieval and 500K length book summarization tasks with 1B and 8B LLMs. Our approach introduces minimal bounded memory parameters and enables fast streaming inference for LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-10T16:18:42Z</published>
+    <arxiv:comment>9 pages, 4 figures, 4 tables (v2 adds: background, implementation details, recent citations and acknowledgments)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Tsendsuren Munkhdalai</name>
+    </author>
+    <author>
+      <name>Manaal Faruqui</name>
+    </author>
+    <author>
+      <name>Siddharth Gopal</name>
+    </author>
+  </entry>
+</feed>

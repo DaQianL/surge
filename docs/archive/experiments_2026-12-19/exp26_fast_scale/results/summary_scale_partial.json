@@ -1,0 +1,1125 @@
+{
+  "eval_file": "D:\\SurgeMind\\experiments\\exp26_fast_scale\\results\\eval_final_partial.json",
+  "meta": {
+    "model": "D:\\models\\qwen3.5-2b-official",
+    "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+    "do_sample": false,
+    "sentence_stop": false,
+    "repetition_penalty": 1.0,
+    "note": "all conditions use the same neutral short harness system prompt and product chat template; A gets text history; C/D/D_shuf get no text history. D prefix = exp26 MS-Ctx Scale v3 continuous readout (8x2048; max_mem 384). D_shuf: memory state from another item (cyclic offset 7), query = own current message.",
+    "qwen_param_count_loaded": 1881825088,
+    "d_params": 10856022,
+    "d_tau_bank": [
+      0.5093,
+      0.7965,
+      1.2829,
+      1.9611,
+      3.1587,
+      5.1999,
+      7.9502,
+      11.7467,
+      20.3691,
+      32.0755
+    ],
+    "d_tau_content": [
+      0.4565,
+      0.7913,
+      1.8102,
+      3.504,
+      5.6251,
+      11.6127,
+      22.5394,
+      37.1616
+    ],
+    "d_tau_deep": [
+      0.4852,
+      0.9177,
+      1.5334,
+      2.7987,
+      5.4066,
+      9.5856,
+      17.6371,
+      31.226
+    ],
+    "d_step": 4200,
+    "d_max_mem": 384,
+    "d_n_prefix": 8,
+    "gen_max_new": {},
+    "elapsed_s": null
+  },
+  "table": {
+    "C": {
+      "natural": {
+        "n": 96,
+        "nll_reply": 3.88196,
+        "ppl_reply": 48.519,
+        "nll_all": 3.7248,
+        "ppl_all": 41.463,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "probes": {
+        "n": 35,
+        "nll_reply": 3.41313,
+        "ppl_reply": 30.36,
+        "nll_all": 2.631,
+        "ppl_all": 13.888,
+        "nll_fact": 5.79408,
+        "ppl_fact": 328.349,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "synth": {
+        "n": 32,
+        "nll_reply": 3.48256,
+        "ppl_reply": 32.543,
+        "nll_all": 2.82874,
+        "ppl_all": 16.924,
+        "nll_fact": 5.2922,
+        "ppl_fact": 198.78,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "fact_long": {
+        "n": 64,
+        "nll_reply": 3.55752,
+        "ppl_reply": 35.076,
+        "nll_all": 2.77843,
+        "ppl_all": 16.094,
+        "nll_fact": 6.72348,
+        "ppl_fact": 831.711,
+        "reply_tokens": 428,
+        "fact_tokens": 124,
+        "prompt_tokens_mean": 57.5
+      }
+    },
+    "D": {
+      "natural": {
+        "n": 96,
+        "nll_reply": 3.06143,
+        "ppl_reply": 21.358,
+        "nll_all": 2.92391,
+        "ppl_all": 18.614,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "probes": {
+        "n": 35,
+        "nll_reply": 2.18655,
+        "ppl_reply": 8.904,
+        "nll_all": 1.65545,
+        "ppl_all": 5.235,
+        "nll_fact": 4.88759,
+        "ppl_fact": 132.634,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "synth": {
+        "n": 32,
+        "nll_reply": 2.13702,
+        "ppl_reply": 8.474,
+        "nll_all": 1.69346,
+        "ppl_all": 5.438,
+        "nll_fact": 3.03738,
+        "ppl_fact": 20.851,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "fact_long": {
+        "n": 64,
+        "nll_reply": 1.38821,
+        "ppl_reply": 4.008,
+        "nll_all": 1.0688,
+        "ppl_all": 2.912,
+        "nll_fact": 3.29252,
+        "ppl_fact": 26.91,
+        "reply_tokens": 428,
+        "fact_tokens": 124,
+        "prompt_tokens_mean": 57.5
+      }
+    },
+    "D_shuf": {
+      "natural": {
+        "n": 96,
+        "nll_reply": 3.10699,
+        "ppl_reply": 22.354,
+        "nll_all": 2.96994,
+        "ppl_all": 19.491,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "probes": {
+        "n": 35,
+        "nll_reply": 2.1838,
+        "ppl_reply": 8.88,
+        "nll_all": 1.65337,
+        "ppl_all": 5.225,
+        "nll_fact": 4.88655,
+        "ppl_fact": 132.495,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "synth": {
+        "n": 32,
+        "nll_reply": 2.13235,
+        "ppl_reply": 8.435,
+        "nll_all": 1.68981,
+        "ppl_all": 5.418,
+        "nll_fact": 3.03853,
+        "ppl_fact": 20.874,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "fact_long": {
+        "n": 64,
+        "nll_reply": 1.38922,
+        "ppl_reply": 4.012,
+        "nll_all": 1.06958,
+        "ppl_all": 2.914,
+        "nll_fact": 3.28616,
+        "ppl_fact": 26.74,
+        "reply_tokens": 428,
+        "fact_tokens": 124,
+        "prompt_tokens_mean": 57.5
+      }
+    },
+    "A": {
+      "fact_long": {
+        "n": 64,
+        "nll_reply": 1.18379,
+        "ppl_reply": 3.267,
+        "nll_all": 0.96754,
+        "ppl_all": 2.631,
+        "nll_fact": 0.17793,
+        "ppl_fact": 1.195,
+        "reply_tokens": 428,
+        "fact_tokens": 124,
+        "prompt_tokens_mean": 132.4
+      }
+    }
+  },
+  "paired": {
+    "nll": {
+      "D-C|natural": {
+        "n": 96,
+        "mean_diff": -0.90891,
+        "ci95": [
+          -0.98507,
+          -0.83597
+        ],
+        "wins_a": 0,
+        "wins_b": 96,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "C",
+        "dataset": "natural",
+        "metric": "nll_reply",
+        "mean_a": 3.01501,
+        "mean_b": 3.92392
+      },
+      "D-C|probes": {
+        "n": 35,
+        "mean_diff": -1.2288,
+        "ci95": [
+          -1.4556,
+          -0.96153
+        ],
+        "wins_a": 1,
+        "wins_b": 34,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "C",
+        "dataset": "probes",
+        "metric": "nll_reply",
+        "mean_a": 2.20133,
+        "mean_b": 3.43013
+      },
+      "D-C|synth": {
+        "n": 32,
+        "mean_diff": -1.43347,
+        "ci95": [
+          -1.77219,
+          -1.09418
+        ],
+        "wins_a": 2,
+        "wins_b": 30,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "C",
+        "dataset": "synth",
+        "metric": "nll_reply",
+        "mean_a": 2.13027,
+        "mean_b": 3.56374
+      },
+      "D-C|fact_long": {
+        "n": 64,
+        "mean_diff": -2.28494,
+        "ci95": [
+          -2.57894,
+          -2.0111
+        ],
+        "wins_a": 0,
+        "wins_b": 64,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "C",
+        "dataset": "fact_long",
+        "metric": "nll_reply",
+        "mean_a": 1.42882,
+        "mean_b": 3.71377
+      },
+      "D-D_shuf|natural": {
+        "n": 96,
+        "mean_diff": -0.05423,
+        "ci95": [
+          -0.08821,
+          -0.0236
+        ],
+        "wins_a": 41,
+        "wins_b": 55,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "D_shuf",
+        "dataset": "natural",
+        "metric": "nll_reply",
+        "mean_a": 3.01501,
+        "mean_b": 3.06924
+      },
+      "D-D_shuf|probes": {
+        "n": 35,
+        "mean_diff": 0.00201,
+        "ci95": [
+          -0.00479,
+          0.00916
+        ],
+        "wins_a": 20,
+        "wins_b": 15,
+        "ties": 0,
+        "significant": false,
+        "a": "D",
+        "b": "D_shuf",
+        "dataset": "probes",
+        "metric": "nll_reply",
+        "mean_a": 2.20133,
+        "mean_b": 2.19932
+      },
+      "D-D_shuf|synth": {
+        "n": 32,
+        "mean_diff": 0.00358,
+        "ci95": [
+          -0.00298,
+          0.00998
+        ],
+        "wins_a": 17,
+        "wins_b": 15,
+        "ties": 0,
+        "significant": false,
+        "a": "D",
+        "b": "D_shuf",
+        "dataset": "synth",
+        "metric": "nll_reply",
+        "mean_a": 2.13027,
+        "mean_b": 2.12669
+      },
+      "D-D_shuf|fact_long": {
+        "n": 64,
+        "mean_diff": -0.00195,
+        "ci95": [
+          -0.00613,
+          0.00197
+        ],
+        "wins_a": 33,
+        "wins_b": 31,
+        "ties": 0,
+        "significant": false,
+        "a": "D",
+        "b": "D_shuf",
+        "dataset": "fact_long",
+        "metric": "nll_reply",
+        "mean_a": 1.42882,
+        "mean_b": 1.43077
+      },
+      "D-A|fact_long": {
+        "n": 64,
+        "mean_diff": 0.19905,
+        "ci95": [
+          -0.00588,
+          0.41139
+        ],
+        "wins_a": 43,
+        "wins_b": 21,
+        "ties": 0,
+        "significant": false,
+        "a": "D",
+        "b": "A",
+        "dataset": "fact_long",
+        "metric": "nll_reply",
+        "mean_a": 1.42882,
+        "mean_b": 1.22978
+      },
+      "D_shuf-C|natural": {
+        "n": 96,
+        "mean_diff": -0.85468,
+        "ci95": [
+          -0.94162,
+          -0.77107
+        ],
+        "wins_a": 2,
+        "wins_b": 94,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "C",
+        "dataset": "natural",
+        "metric": "nll_reply",
+        "mean_a": 3.06924,
+        "mean_b": 3.92392
+      },
+      "D_shuf-C|probes": {
+        "n": 35,
+        "mean_diff": -1.23081,
+        "ci95": [
+          -1.45634,
+          -0.96481
+        ],
+        "wins_a": 1,
+        "wins_b": 34,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "C",
+        "dataset": "probes",
+        "metric": "nll_reply",
+        "mean_a": 2.19932,
+        "mean_b": 3.43013
+      },
+      "D_shuf-C|synth": {
+        "n": 32,
+        "mean_diff": -1.43705,
+        "ci95": [
+          -1.77623,
+          -1.09671
+        ],
+        "wins_a": 2,
+        "wins_b": 30,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "C",
+        "dataset": "synth",
+        "metric": "nll_reply",
+        "mean_a": 2.12669,
+        "mean_b": 3.56374
+      },
+      "D_shuf-C|fact_long": {
+        "n": 64,
+        "mean_diff": -2.28299,
+        "ci95": [
+          -2.57574,
+          -2.00936
+        ],
+        "wins_a": 0,
+        "wins_b": 64,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "C",
+        "dataset": "fact_long",
+        "metric": "nll_reply",
+        "mean_a": 1.43077,
+        "mean_b": 3.71377
+      },
+      "D_shuf-A|fact_long": {
+        "n": 64,
+        "mean_diff": 0.201,
+        "ci95": [
+          -0.0042,
+          0.41327
+        ],
+        "wins_a": 43,
+        "wins_b": 21,
+        "ties": 0,
+        "significant": false,
+        "a": "D_shuf",
+        "b": "A",
+        "dataset": "fact_long",
+        "metric": "nll_reply",
+        "mean_a": 1.43077,
+        "mean_b": 1.22978
+      },
+      "C-A|fact_long": {
+        "n": 64,
+        "mean_diff": 2.48399,
+        "ci95": [
+          2.24339,
+          2.74115
+        ],
+        "wins_a": 64,
+        "wins_b": 0,
+        "ties": 0,
+        "significant": true,
+        "a": "C",
+        "b": "A",
+        "dataset": "fact_long",
+        "metric": "nll_reply",
+        "mean_a": 3.71377,
+        "mean_b": 1.22978
+      }
+    },
+    "nll_fact": {
+      "D-C|synth": {
+        "n": 32,
+        "mean_diff": -2.64586,
+        "ci95": [
+          -3.2903,
+          -2.06988
+        ],
+        "wins_a": 2,
+        "wins_b": 30,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "C",
+        "dataset": "synth",
+        "metric": "nll_fact",
+        "mean_a": 3.3767,
+        "mean_b": 6.02257
+      },
+      "D-C|fact_long": {
+        "n": 64,
+        "mean_diff": -4.05179,
+        "ci95": [
+          -4.67267,
+          -3.46482
+        ],
+        "wins_a": 0,
+        "wins_b": 64,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "C",
+        "dataset": "fact_long",
+        "metric": "nll_fact",
+        "mean_a": 3.70415,
+        "mean_b": 7.75594
+      },
+      "D-D_shuf|synth": {
+        "n": 32,
+        "mean_diff": 0.0022,
+        "ci95": [
+          -0.01664,
+          0.02251
+        ],
+        "wins_a": 11,
+        "wins_b": 21,
+        "ties": 0,
+        "significant": false,
+        "a": "D",
+        "b": "D_shuf",
+        "dataset": "synth",
+        "metric": "nll_fact",
+        "mean_a": 3.3767,
+        "mean_b": 3.3745
+      },
+      "D-D_shuf|fact_long": {
+        "n": 64,
+        "mean_diff": 0.00682,
+        "ci95": [
+          -0.00316,
+          0.01662
+        ],
+        "wins_a": 39,
+        "wins_b": 25,
+        "ties": 0,
+        "significant": false,
+        "a": "D",
+        "b": "D_shuf",
+        "dataset": "fact_long",
+        "metric": "nll_fact",
+        "mean_a": 3.70415,
+        "mean_b": 3.69733
+      },
+      "D-A|fact_long": {
+        "n": 64,
+        "mean_diff": 3.48413,
+        "ci95": [
+          3.0222,
+          3.99246
+        ],
+        "wins_a": 63,
+        "wins_b": 1,
+        "ties": 0,
+        "significant": true,
+        "a": "D",
+        "b": "A",
+        "dataset": "fact_long",
+        "metric": "nll_fact",
+        "mean_a": 3.70415,
+        "mean_b": 0.22001
+      },
+      "D_shuf-C|synth": {
+        "n": 32,
+        "mean_diff": -2.64807,
+        "ci95": [
+          -3.28542,
+          -2.07519
+        ],
+        "wins_a": 2,
+        "wins_b": 30,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "C",
+        "dataset": "synth",
+        "metric": "nll_fact",
+        "mean_a": 3.3745,
+        "mean_b": 6.02257
+      },
+      "D_shuf-C|fact_long": {
+        "n": 64,
+        "mean_diff": -4.05861,
+        "ci95": [
+          -4.67943,
+          -3.47059
+        ],
+        "wins_a": 0,
+        "wins_b": 64,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "C",
+        "dataset": "fact_long",
+        "metric": "nll_fact",
+        "mean_a": 3.69733,
+        "mean_b": 7.75594
+      },
+      "D_shuf-A|fact_long": {
+        "n": 64,
+        "mean_diff": 3.47731,
+        "ci95": [
+          3.01637,
+          3.98596
+        ],
+        "wins_a": 63,
+        "wins_b": 1,
+        "ties": 0,
+        "significant": true,
+        "a": "D_shuf",
+        "b": "A",
+        "dataset": "fact_long",
+        "metric": "nll_fact",
+        "mean_a": 3.69733,
+        "mean_b": 0.22001
+      },
+      "C-A|fact_long": {
+        "n": 64,
+        "mean_diff": 7.53593,
+        "ci95": [
+          6.77445,
+          8.34514
+        ],
+        "wins_a": 64,
+        "wins_b": 0,
+        "ties": 0,
+        "significant": true,
+        "a": "C",
+        "b": "A",
+        "dataset": "fact_long",
+        "metric": "nll_fact",
+        "mean_a": 7.75594,
+        "mean_b": 0.22001
+      }
+    },
+    "recall": {}
+  },
+  "vs_exp15": {
+    "nll": {
+      "D|natural": {
+        "n": 96,
+        "mean_diff": -0.02785,
+        "ci95": [
+          -0.04812,
+          -0.00835
+        ],
+        "wins_a": 37,
+        "wins_b": 59,
+        "ties": 0,
+        "significant": true,
+        "condition": "D",
+        "dataset": "natural",
+        "metric": "nll_reply",
+        "mean_exp26": 3.01501,
+        "mean_exp15": 3.04285
+      },
+      "D|probes": {
+        "n": 35,
+        "mean_diff": -0.39067,
+        "ci95": [
+          -0.5557,
+          -0.18696
+        ],
+        "wins_a": 4,
+        "wins_b": 31,
+        "ties": 0,
+        "significant": true,
+        "condition": "D",
+        "dataset": "probes",
+        "metric": "nll_reply",
+        "mean_exp26": 2.20133,
+        "mean_exp15": 2.592
+      },
+      "D|synth": {
+        "n": 32,
+        "mean_diff": -0.06615,
+        "ci95": [
+          -0.34376,
+          0.18922
+        ],
+        "wins_a": 20,
+        "wins_b": 12,
+        "ties": 0,
+        "significant": false,
+        "condition": "D",
+        "dataset": "synth",
+        "metric": "nll_reply",
+        "mean_exp26": 2.13027,
+        "mean_exp15": 2.19642
+      },
+      "D|synth|fact": {
+        "n": 32,
+        "mean_diff": 0.2005,
+        "ci95": [
+          -0.40445,
+          0.79328
+        ],
+        "wins_a": 18,
+        "wins_b": 14,
+        "ties": 0,
+        "significant": false,
+        "condition": "D",
+        "dataset": "synth",
+        "metric": "nll_fact",
+        "mean_exp26": 3.3767,
+        "mean_exp15": 3.1762
+      },
+      "D_shuf|natural": {
+        "n": 96,
+        "mean_diff": -0.07568,
+        "ci95": [
+          -0.10732,
+          -0.04512
+        ],
+        "wins_a": 33,
+        "wins_b": 63,
+        "ties": 0,
+        "significant": true,
+        "condition": "D_shuf",
+        "dataset": "natural",
+        "metric": "nll_reply",
+        "mean_exp26": 3.06924,
+        "mean_exp15": 3.14492
+      },
+      "D_shuf|probes": {
+        "n": 35,
+        "mean_diff": -0.41135,
+        "ci95": [
+          -0.58631,
+          -0.19548
+        ],
+        "wins_a": 5,
+        "wins_b": 30,
+        "ties": 0,
+        "significant": true,
+        "condition": "D_shuf",
+        "dataset": "probes",
+        "metric": "nll_reply",
+        "mean_exp26": 2.19932,
+        "mean_exp15": 2.61067
+      },
+      "D_shuf|synth": {
+        "n": 32,
+        "mean_diff": -0.76241,
+        "ci95": [
+          -1.08693,
+          -0.43913
+        ],
+        "wins_a": 6,
+        "wins_b": 26,
+        "ties": 0,
+        "significant": true,
+        "condition": "D_shuf",
+        "dataset": "synth",
+        "metric": "nll_reply",
+        "mean_exp26": 2.12669,
+        "mean_exp15": 2.8891
+      },
+      "D_shuf|synth|fact": {
+        "n": 32,
+        "mean_diff": -2.47172,
+        "ci95": [
+          -3.17352,
+          -1.81512
+        ],
+        "wins_a": 3,
+        "wins_b": 29,
+        "ties": 0,
+        "significant": true,
+        "condition": "D_shuf",
+        "dataset": "synth",
+        "metric": "nll_fact",
+        "mean_exp26": 3.3745,
+        "mean_exp15": 5.84622
+      },
+      "C|natural": {
+        "n": 96,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins_a": 0,
+        "wins_b": 0,
+        "ties": 96,
+        "significant": false,
+        "condition": "C",
+        "dataset": "natural",
+        "metric": "nll_reply",
+        "mean_exp26": 3.92392,
+        "mean_exp15": 3.92392
+      },
+      "C|probes": {
+        "n": 35,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins_a": 0,
+        "wins_b": 0,
+        "ties": 35,
+        "significant": false,
+        "condition": "C",
+        "dataset": "probes",
+        "metric": "nll_reply",
+        "mean_exp26": 3.43013,
+        "mean_exp15": 3.43013
+      },
+      "C|synth": {
+        "n": 32,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins_a": 0,
+        "wins_b": 0,
+        "ties": 32,
+        "significant": false,
+        "condition": "C",
+        "dataset": "synth",
+        "metric": "nll_reply",
+        "mean_exp26": 3.56374,
+        "mean_exp15": 3.56374
+      },
+      "C|synth|fact": {
+        "n": 32,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins_a": 0,
+        "wins_b": 0,
+        "ties": 32,
+        "significant": false,
+        "condition": "C",
+        "dataset": "synth",
+        "metric": "nll_fact",
+        "mean_exp26": 6.02257,
+        "mean_exp15": 6.02257
+      }
+    },
+    "recall": {}
+  },
+  "recall": {},
+  "attention": {},
+  "note": "main judgement = content recall/semantics on probes/synth + fact_long fact NLL; natural NLL secondary. NLL differences are per-example mean paired bootstrap (10000 resamples, 95% percentile CI); table NLL is token-weighted as in exp15. recall CI = paired binary bootstrap. exp15 reference: eval_nll.json / eval_gen_core.json; same frozen items for natural96/probes35/synth32.",
+  "exp15_reference": {
+    "nll": {
+      "C": {
+        "natural": {
+          "n": 96,
+          "nll_reply": 3.88196,
+          "ppl_reply": 48.519,
+          "nll_all": 3.7248,
+          "ppl_all": 41.463,
+          "nll_fact": null,
+          "ppl_fact": null,
+          "reply_tokens": 3837,
+          "fact_tokens": 0,
+          "prompt_tokens_mean": 70.3
+        },
+        "probes": {
+          "n": 35,
+          "nll_reply": 3.41313,
+          "ppl_reply": 30.36,
+          "nll_all": 2.631,
+          "ppl_all": 13.888,
+          "nll_fact": 5.79408,
+          "ppl_fact": 328.349,
+          "reply_tokens": 218,
+          "fact_tokens": 52,
+          "prompt_tokens_mean": 59.1
+        },
+        "synth": {
+          "n": 32,
+          "nll_reply": 3.48256,
+          "ppl_reply": 32.543,
+          "nll_all": 2.82874,
+          "ppl_all": 16.924,
+          "nll_fact": 5.2922,
+          "ppl_fact": 198.78,
+          "reply_tokens": 237,
+          "fact_tokens": 70,
+          "prompt_tokens_mean": 58.1
+        }
+      },
+      "D": {
+        "natural": {
+          "n": 96,
+          "nll_reply": 3.08437,
+          "ppl_reply": 21.854,
+          "nll_all": 2.94475,
+          "ppl_all": 19.006,
+          "nll_fact": null,
+          "ppl_fact": null,
+          "reply_tokens": 3837,
+          "fact_tokens": 0,
+          "prompt_tokens_mean": 70.3
+        },
+        "probes": {
+          "n": 35,
+          "nll_reply": 2.60107,
+          "ppl_reply": 13.478,
+          "nll_all": 2.06541,
+          "ppl_all": 7.889,
+          "nll_fact": 4.1833,
+          "ppl_fact": 65.582,
+          "reply_tokens": 218,
+          "fact_tokens": 52,
+          "prompt_tokens_mean": 59.1
+        },
+        "synth": {
+          "n": 32,
+          "nll_reply": 2.13058,
+          "ppl_reply": 8.42,
+          "nll_all": 1.67883,
+          "ppl_all": 5.359,
+          "nll_fact": 2.76195,
+          "ppl_fact": 15.831,
+          "reply_tokens": 237,
+          "fact_tokens": 70,
+          "prompt_tokens_mean": 58.1
+        }
+      },
+      "D_shuf": {
+        "natural": {
+          "n": 96,
+          "nll_reply": 3.17314,
+          "ppl_reply": 23.882,
+          "nll_all": 3.03256,
+          "ppl_all": 20.75,
+          "nll_fact": null,
+          "ppl_fact": null,
+          "reply_tokens": 3837,
+          "fact_tokens": 0,
+          "prompt_tokens_mean": 70.3
+        },
+        "probes": {
+          "n": 35,
+          "nll_reply": 2.61756,
+          "ppl_reply": 13.702,
+          "nll_all": 2.07694,
+          "ppl_all": 7.98,
+          "nll_fact": 4.22916,
+          "ppl_fact": 68.659,
+          "reply_tokens": 218,
+          "fact_tokens": 52,
+          "prompt_tokens_mean": 59.1
+        },
+        "synth": {
+          "n": 32,
+          "nll_reply": 2.83055,
+          "ppl_reply": 16.955,
+          "nll_all": 2.23006,
+          "ppl_all": 9.3,
+          "nll_fact": 5.02334,
+          "ppl_fact": 151.917,
+          "reply_tokens": 237,
+          "fact_tokens": 70,
+          "prompt_tokens_mean": 58.1
+        }
+      },
+      "A": {
+        "natural": {
+          "n": 96,
+          "nll_reply": 3.56035,
+          "ppl_reply": 35.176,
+          "nll_all": 3.42948,
+          "ppl_all": 30.86,
+          "nll_fact": null,
+          "ppl_fact": null,
+          "reply_tokens": 3837,
+          "fact_tokens": 0,
+          "prompt_tokens_mean": 420.1
+        },
+        "probes": {
+          "n": 35,
+          "nll_reply": 2.46737,
+          "ppl_reply": 11.791,
+          "nll_all": 1.94643,
+          "ppl_all": 7.004,
+          "nll_fact": 2.31001,
+          "ppl_fact": 10.075,
+          "reply_tokens": 218,
+          "fact_tokens": 52,
+          "prompt_tokens_mean": 198.8
+        },
+        "synth": {
+          "n": 32,
+          "nll_reply": 1.25495,
+          "ppl_reply": 3.508,
+          "nll_all": 1.06696,
+          "ppl_all": 2.907,
+          "nll_fact": 0.31613,
+          "ppl_fact": 1.372,
+          "reply_tokens": 237,
+          "fact_tokens": 70,
+          "prompt_tokens_mean": 111.4
+        }
+      }
+    },
+    "recall": {
+      "C": {
+        "probes": {
+          "n": 35,
+          "gen_content_tokens_mean": 21.1714,
+          "gen_chars_mean": 52.4571,
+          "gen_own_hist_only_hits_mean": 2.1429,
+          "gen_other_hist_only_hits_mean": 2.0286,
+          "gen_own_hist_only_frac_mean": 0.0979,
+          "gen_other_hist_only_frac_mean": 0.0958,
+          "items_with_own_hist_hit": 31,
+          "items_with_other_hist_hit": 31,
+          "hit_max_tokens": 21,
+          "gen_tokens_mean": 29.3
+        },
+        "synth": {
+          "n": 32,
+          "recall": 0.0,
+          "recall_strict": 0.0,
+          "hit_max_tokens": 13
+        }
+      },
+      "D": {
+        "probes": {
+          "n": 35,
+          "gen_content_tokens_mean": 19.0857,
+          "gen_chars_mean": 51.9714,
+          "gen_own_hist_only_hits_mean": 2.8857,
+          "gen_other_hist_only_hits_mean": 1.8571,
+          "gen_own_hist_only_frac_mean": 0.1515,
+          "gen_other_hist_only_frac_mean": 0.0909,
+          "items_with_own_hist_hit": 32,
+          "items_with_other_hist_hit": 25,
+          "hit_max_tokens": 31,
+          "gen_tokens_mean": 29.5
+        },
+        "synth": {
+          "n": 32,
+          "recall": 0.1562,
+          "recall_strict": 0.0938,
+          "hit_max_tokens": 0
+        }
+      },
+      "D_shuf": {
+        "probes": {
+          "n": 35,
+          "gen_content_tokens_mean": 19.2857,
+          "gen_chars_mean": 53.3714,
+          "gen_own_hist_only_hits_mean": 2.3143,
+          "gen_other_hist_only_hits_mean": 2.1714,
+          "gen_own_hist_only_frac_mean": 0.1206,
+          "gen_other_hist_only_frac_mean": 0.1044,
+          "items_with_own_hist_hit": 33,
+          "items_with_other_hist_hit": 25,
+          "hit_max_tokens": 32,
+          "gen_tokens_mean": 30.1
+        },
+        "synth": {
+          "n": 32,
+          "recall": 0.0,
+          "recall_strict": 0.0,
+          "hit_max_tokens": 0
+        }
+      },
+      "A": {
+        "probes": {
+          "n": 35,
+          "gen_content_tokens_mean": 18.4857,
+          "gen_chars_mean": 40.7143,
+          "gen_own_hist_only_hits_mean": 4.9429,
+          "gen_other_hist_only_hits_mean": 1.6,
+          "gen_own_hist_only_frac_mean": 0.3961,
+          "gen_other_hist_only_frac_mean": 0.1077,
+          "items_with_own_hist_hit": 35,
+          "items_with_other_hist_hit": 29,
+          "hit_max_tokens": 21,
+          "gen_tokens_mean": 24.4
+        },
+        "synth": {
+          "n": 32,
+          "recall": 0.875,
+          "recall_strict": 0.8125,
+          "hit_max_tokens": 6
+        }
+      }
+    }
+  },
+  "main": {
+    "probes_D_recall": null,
+    "probes_D_shuf_recall": null,
+    "probes_exp15_D_recall": null,
+    "synth_D_recall": null,
+    "synth_D_shuf_recall": null,
+    "synth_exp15_D_recall": 0.1562,
+    "fact_long_D_nll_fact": 3.29252,
+    "fact_long_Dshuf_nll_fact": 3.28616,
+    "fact_long_D_nll_reply": 1.38821,
+    "fact_long_Dshuf_nll_reply": 1.38922,
+    "natural_D_nll_reply": 3.06143,
+    "natural_Dshuf_nll_reply": 3.10699,
+    "natural_C_nll_reply": 3.88196,
+    "natural_A_nll_reply": null
+  }
+}

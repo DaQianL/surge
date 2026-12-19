@@ -1,0 +1,32 @@
+{
+  "experiment": "P2 soft-prefix injection smoke (prefix only, frozen official Qwen3.5-2B)",
+  "run_name": "p2_softprefix_pilot1_retry1",
+  "args": {
+    "run_name": "p2_softprefix_pilot1_retry1",
+    "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+    "model": "D:\\models\\qwen3.5-2b-official",
+    "prefix_len": 4,
+    "epochs": 1,
+    "lr": 0.02,
+    "max_train_dial": 8,
+    "max_val_dial": 4,
+    "max_prompt_tok": 96,
+    "max_target_tok": 64,
+    "max_train_examples": 32,
+    "max_val_examples": 24,
+    "seed": 0
+  },
+  "base_model": "D:\\models\\qwen3.5-2b-official",
+  "trainable_params": 8192,
+  "prefix_shape": [
+    4,
+    2048
+  ],
+  "dataset": "SoulChat train/val selected dialogues (first N of processed subset) previous user msg -> assistant msg",
+  "train_examples": 32,
+  "val_examples": 23,
+  "eos_id": 248046,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "started_at": "2026-12-17T23:12:40+08:00"
+}

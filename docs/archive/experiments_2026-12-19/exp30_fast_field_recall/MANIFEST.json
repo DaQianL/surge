@@ -1,0 +1,2708 @@
+﻿{
+    "experiment":  "exp30_fast_field_recall",
+    "generated_at":  "2026-12-19 17:29:36",
+    "status":  "fast assets/state unchanged; slow-\u003efast DORMANT/NOT ENABLED; F1d remains current best recall head; fast stays independent (F1d + hybrid/v4/v5 content protocols); no test/product/param/Qwen training; no local Qwen started. v5 update 17:50: external doubao gold-free topic selector on 8 remaining topic misses (prompt=question+own-history excerpt+own candidate words; no eval gold/gold-wordlist; 2 batches x4; 8/8 parsed; 47.0s/87.2s) chose 21 离婚/23 失眠/24 丈夫/25 工作 (4/8 correct), 17 网络/18 嫉妒/29 工作/30 感情 missed. v5_selector (template-first, NOT Qwen generation): probes alias .8857 (31/35), strict .8286, first .6857, complete .5143 (18/35 = age12+name10+city14+topic21/23/24/25), rel .0645, refusal 0, own_wrong_fact .0286 (1/35 probe_29), age 12/12, age_wrong 0; synth alias 1.0/complete .50/wrong 0; remaining misses 4 (17/18/29/30). CAVEAT: gold-free rule guard on v5_selector flags 3 correct v4 rows (19 压力/迷茫, 22 担心, 28 规划) -\u003e false-kill 3/31, precision 0, recall 0 (misses probe_29 工作 in own history); no eval-gold conflict wordlist used, but rule guard not usable -\u003e needs stronger gold-free guard/NLI; v5_blend_K1 without NLI retained (alias .7714/complete .40/own_wrong .0286/guard flag 0). v4 Qwen-hybrid unchanged as comparison; v5 template-first experimental protocol candidate only (non-product/non-all-pass/human eval PENDING); OPEN_SOURCE_HANDOFF_FAST updated.",
+    "key_checkpoints":  [
+                            "checkpoints/p2_recall_head_current_best.pt",
+                            "checkpoints/p2_recall_head_f1d_best.pt",
+                            "checkpoints/p2_recall_head_p4f_slow_best.pt",
+                            "checkpoints/p2_recall_head_p4f_base600_best.pt"
+                        ],
+    "note":  "P4C_V5_REPORT.md authoritative; v5 template-first + doubao selector; F1d current best; slow-\u003efast DORMANT",
+    "files":  [
+                  {
+                      "path":  "checkpoints/p2_recall_head_current_best.pt",
+                      "bytes":  9264289,
+                      "sha256":  "02f0a1773c4604ce894280637ca485468b55ea2a4fe44382dc88925414fa30e5",
+                      "mtime":  "2026-12-19 13:51:07"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1a_best.pt",
+                      "bytes":  9307297,
+                      "sha256":  "7b13e5c27be10553a5d91a9681796ddd49fe11b27736784ea10a2195f89e9785",
+                      "mtime":  "2026-12-19 13:43:37"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1a_last.pt",
+                      "bytes":  9307297,
+                      "sha256":  "d8fc133221c37c41861b5f6c0900058ef9779138344c70a06c706ba362c38f23",
+                      "mtime":  "2026-12-19 13:44:13"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1b_best.pt",
+                      "bytes":  9307297,
+                      "sha256":  "441a2c44dcdb7cb4b97a20274a932348ddc14d64c95b1ac0375cc38644de0fd6",
+                      "mtime":  "2026-12-19 13:45:28"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1b_last.pt",
+                      "bytes":  9307297,
+                      "sha256":  "4adbb2bb8de280be321d05ee7b83c2070d5691fa8aebd632796b0fc78a89023f",
+                      "mtime":  "2026-12-19 13:46:12"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1c_best.pt",
+                      "bytes":  9307297,
+                      "sha256":  "10c311efd6b69f167d0c461db0460b63c61656141511e47bbdd34b209e76b1f3",
+                      "mtime":  "2026-12-19 13:48:28"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1c_last.pt",
+                      "bytes":  9307297,
+                      "sha256":  "ff99138ef5d443e4ff7e43e98f63cf921420906eea3ab0cfb457d4899f6fe7ab",
+                      "mtime":  "2026-12-19 13:49:19"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1d_best.pt",
+                      "bytes":  9264289,
+                      "sha256":  "02f0a1773c4604ce894280637ca485468b55ea2a4fe44382dc88925414fa30e5",
+                      "mtime":  "2026-12-19 13:51:07"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f1d_last.pt",
+                      "bytes":  9264289,
+                      "sha256":  "52ae51c7397c7b2b130ebe0254ce465628650de862f9df08126c17f4b78b4596",
+                      "mtime":  "2026-12-19 13:51:48"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f2_best.pt",
+                      "bytes":  9302917,
+                      "sha256":  "60ef72f746d68c3c58a90f6db772438211004422447c5ecf6aee9c8bcc734895",
+                      "mtime":  "2026-12-19 14:02:05"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f2_last.pt",
+                      "bytes":  9302917,
+                      "sha256":  "788c753dce958c05ee4c1e79ceea0fa0f2dfac42f954375d18043d0acae711d6",
+                      "mtime":  "2026-12-19 14:02:32"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f2b_best.pt",
+                      "bytes":  9302945,
+                      "sha256":  "699dc25a99f8b9af659b260284672b56709099198bd11747a28ed28afee9574e",
+                      "mtime":  "2026-12-19 14:04:03"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_f2b_last.pt",
+                      "bytes":  9302945,
+                      "sha256":  "4f8520ac58d67327f077ae2466226d18a40fbff04f7abe16691fa6c73a8b5ff4",
+                      "mtime":  "2026-12-19 14:05:55"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3_best.pt",
+                      "bytes":  8465713,
+                      "sha256":  "7ebc6e490d987aeff98dc21d6c5070ae4b01e9593bc6502f31070b0acc26318b",
+                      "mtime":  "2026-12-19 13:12:39"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3_last.pt",
+                      "bytes":  8465713,
+                      "sha256":  "60de35107b62a756ec0840d6f149d107b2dcba2d43b78007e2d6bd962fad3ce8",
+                      "mtime":  "2026-12-19 13:12:49"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3b_best.pt",
+                      "bytes":  8478214,
+                      "sha256":  "a4e8177144756448238f54f4c1ddf38fd80f0b2469231cd46fcc7101305e9158",
+                      "mtime":  "2026-12-19 13:14:44"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3b_last.pt",
+                      "bytes":  8478214,
+                      "sha256":  "54852df82152bb35e592698c4b25dfd03d8a089e3f21b682d5808dd8f83f54a9",
+                      "mtime":  "2026-12-19 13:14:44"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3c_best.pt",
+                      "bytes":  8494854,
+                      "sha256":  "2ee2aa43da1eb4e9c9200f24f3f668bf636c9a0bd75b5a0d7c3891fc1695234a",
+                      "mtime":  "2026-12-19 13:15:59"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3c_last.pt",
+                      "bytes":  8494854,
+                      "sha256":  "c97eabd58ca37ee1233ec343af15f662c291d3c308d45566554639b3158c492a",
+                      "mtime":  "2026-12-19 13:16:06"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d1_best.pt",
+                      "bytes":  8507611,
+                      "sha256":  "da277ced90333746bcc873db84d3d6e3fae83c2616e492b8b16097bccebbf8b1",
+                      "mtime":  "2026-12-19 13:21:23"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d1_last.pt",
+                      "bytes":  8507611,
+                      "sha256":  "0ac8a1c080df29590948686d7ddd34971cabac4b2e73d3a65828492fadd4bc9d",
+                      "mtime":  "2026-12-19 13:22:34"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d2_best.pt",
+                      "bytes":  8565851,
+                      "sha256":  "8de4ac2235e376cfd1e71cc406c2e9b56b2508e8c03b27ce1883b27ed28e0166",
+                      "mtime":  "2026-12-19 13:25:24"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d2_last.pt",
+                      "bytes":  8565851,
+                      "sha256":  "a0aa8b06c239e93da98221f2aaaa7ab76f0e562d5fe13d4e061891e558d2af8f",
+                      "mtime":  "2026-12-19 13:25:24"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d3_best.pt",
+                      "bytes":  8565787,
+                      "sha256":  "f7abc0cce2094d4bb12465a3273c7c2a568cd968206eaa1c292aa860942c1892",
+                      "mtime":  "2026-12-19 13:25:53"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d3_last.pt",
+                      "bytes":  8565851,
+                      "sha256":  "78ef5f745994427b141c3c81ff34448db3c013022fc6569003d1adf7d8898528",
+                      "mtime":  "2026-12-19 13:27:17"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d4_best.pt",
+                      "bytes":  8507675,
+                      "sha256":  "fddca93315507914810b415aa3306ac3b88edb1eec298821628ca8484719126e",
+                      "mtime":  "2026-12-19 13:28:16"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p3d4_last.pt",
+                      "bytes":  8507675,
+                      "sha256":  "181f50152fcb838cec0b2803fb92a264b68f3659d5b5eb7d453d17dfec34a041",
+                      "mtime":  "2026-12-19 13:29:36"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4b_best.pt",
+                      "bytes":  9324705,
+                      "sha256":  "5e3d175ef3ca54cb69d151678db77997f281514ee351511904b7ae4cf7b16aa3",
+                      "mtime":  "2026-12-19 14:40:55"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4b_last.pt",
+                      "bytes":  9324705,
+                      "sha256":  "9a157abe8b9aa49ed58d17cb32543bf1bfe82e6f88e0b965498ac5b72ca37c23",
+                      "mtime":  "2026-12-19 14:41:15"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4bclean_best.pt",
+                      "bytes":  9324909,
+                      "sha256":  "b55b70b35becddf1092e6a7cf445ed90ac0a1d31460a7ccc30aa3151bb276a2f",
+                      "mtime":  "2026-12-19 14:45:22"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4bclean_last.pt",
+                      "bytes":  9324909,
+                      "sha256":  "13226f57ef8128b4d3b61c93681c3bc79f6657f3c52bb16425727546aae83c5f",
+                      "mtime":  "2026-12-19 14:46:16"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4f_base600_best.pt",
+                      "bytes":  9264641,
+                      "sha256":  "60b3f9c13d634fb87c1a84e63c89252e40c2a22e097b6c92b18b4d9c8d32e1ca",
+                      "mtime":  "2026-12-19 16:27:06"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4f_base600_last.pt",
+                      "bytes":  9264641,
+                      "sha256":  "6787bf2998eb46d517b347bc8e183b5b1d56adb601b926dfebbbf72fd31cc714",
+                      "mtime":  "2026-12-19 16:27:08"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4f_slow_best.pt",
+                      "bytes":  9273625,
+                      "sha256":  "0d27eb19b24a178a5efdd0fa0af040877d86a2b1f067cc10f48242bb817c918b",
+                      "mtime":  "2026-12-19 16:26:44"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_p4f_slow_last.pt",
+                      "bytes":  9273625,
+                      "sha256":  "ed5da5590f9088f7b2f19a333d30bf2d60cf245b24ae6303f53d14d84e019216",
+                      "mtime":  "2026-12-19 16:26:44"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_seed0_best.pt",
+                      "bytes":  8465712,
+                      "sha256":  "07baab3da19929f6efbb726c59125e14cb667e9e343a75ce92664ee02ef7359f",
+                      "mtime":  "2026-12-19 12:39:29"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_seed0_gain2.pt",
+                      "bytes":  8465861,
+                      "sha256":  "595ff39fd45ddbf072db55db481c23b02aaa85a191c2a225a3bea3570a3c2184",
+                      "mtime":  "2026-12-19 12:47:44"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_seed0_last.pt",
+                      "bytes":  8465712,
+                      "sha256":  "3c08f518876daaa2b4f34d883568af53e0626d9a340d238f1b02c23412d075b5",
+                      "mtime":  "2026-12-19 12:44:48"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_seed0_selected.pt",
+                      "bytes":  8465712,
+                      "sha256":  "3c08f518876daaa2b4f34d883568af53e0626d9a340d238f1b02c23412d075b5",
+                      "mtime":  "2026-12-19 12:44:48"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_slow12_best.pt",
+                      "bytes":  9264437,
+                      "sha256":  "4c6460119524814001ff009f13b8ce37597dd5fcfa715985f2c18da3e601c7d1",
+                      "mtime":  "2026-12-19 15:59:15"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_slow12_last.pt",
+                      "bytes":  9264437,
+                      "sha256":  "a73edaca9fa5e58647dde17d45e6be8a9fc4f0b45841ee13449b3f5ffa3fb02a",
+                      "mtime":  "2026-12-19 15:59:56"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_slow18_best.pt",
+                      "bytes":  9290229,
+                      "sha256":  "a279e6abcbbbad21f3dfd22090fc718b2faadf9ce1764f5ac573360ef04e08f8",
+                      "mtime":  "2026-12-19 16:01:42"
+                  },
+                  {
+                      "path":  "checkpoints/p2_recall_head_slow18_last.pt",
+                      "bytes":  9290229,
+                      "sha256":  "fcc6a17268139222f3d595279ed225fb39d8fc361d6fdd2858103d9fc84b4f7a",
+                      "mtime":  "2026-12-19 16:01:51"
+                  },
+                  {
+                      "path":  "data/f2_dev.pkl",
+                      "bytes":  3689044,
+                      "sha256":  "f1512f153f141e3d2d46d57b1ecc9274e88fffff56132509e5f2bf97344f15c8",
+                      "mtime":  "2026-12-19 13:59:23"
+                  },
+                  {
+                      "path":  "data/f2_eval.pkl",
+                      "bytes":  5470145,
+                      "sha256":  "e91924c1e85a45c4e9acca64c051e309310e04ce9d17afa6a4b6546a184f5710",
+                      "mtime":  "2026-12-19 13:59:23"
+                  },
+                  {
+                      "path":  "data/f2_feature_stats.json",
+                      "bytes":  434,
+                      "sha256":  "0ffa69dbd1c2f2d5cb3eccb450c51ede2e5f4f42dfd7a6ce30418d7c3ea321f3",
+                      "mtime":  "2026-12-19 13:59:23"
+                  },
+                  {
+                      "path":  "data/f2_synth.pkl",
+                      "bytes":  7101537,
+                      "sha256":  "84aec08f189b1975742f172bfa15bf3c795fdbbe910ed090bbf9177822871692",
+                      "mtime":  "2026-12-19 14:00:10"
+                  },
+                  {
+                      "path":  "data/f2_synth_items.pkl",
+                      "bytes":  2063648,
+                      "sha256":  "73991a55bcdd1738175955df617f1845b898b3ca80d6e9c70530574d78d199e4",
+                      "mtime":  "2026-12-19 14:00:00"
+                  },
+                  {
+                      "path":  "data/f2_synth_raw.jsonl",
+                      "bytes":  482956,
+                      "sha256":  "342442e0bf7600a8ecf1692aae016cd9ad413b6f848da75528e79de166992ca8",
+                      "mtime":  "2026-12-19 14:00:00"
+                  },
+                  {
+                      "path":  "data/f2_synth_stats.json",
+                      "bytes":  1099,
+                      "sha256":  "356f7a58cfd01b143b25828c38c175b1443b32b3598d76aabf258ed8768d0ccf",
+                      "mtime":  "2026-12-19 14:00:00"
+                  },
+                  {
+                      "path":  "data/f2_train.pkl",
+                      "bytes":  64808214,
+                      "sha256":  "8997c208b19bba8c6bef5fa15b748ce0feb2c3944ced381a04cd05b21a63c5b7",
+                      "mtime":  "2026-12-19 13:59:23"
+                  },
+                  {
+                      "path":  "data/f2_train_full.pkl",
+                      "bytes":  71947442,
+                      "sha256":  "2fc26f452765d35fac61f04a6d9a4792cc75613f89621d959d813100d17474be",
+                      "mtime":  "2026-12-19 14:00:15"
+                  },
+                  {
+                      "path":  "data/field_dev.pkl",
+                      "bytes":  911010,
+                      "sha256":  "4a18818be03d9203afab6a3b949789c9af4839ae26389bb91c6ed352fccb73c9",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "data/field_eval.pkl",
+                      "bytes":  1596008,
+                      "sha256":  "c6ae45ca2595169ea6009f605803dbd2da9e5d025fe8e484bc2ada4f0e4e37b8",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "data/field_natural.pkl",
+                      "bytes":  50594363,
+                      "sha256":  "ccf61ce807f0eeda5291df24af0f4525d65f9120756224f47bf3c39f36f48d9f",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "data/field_stage_a.pkl",
+                      "bytes":  10343677,
+                      "sha256":  "fcb6226de5fdb9a428524ce00ff638778bec4790c0b92bb3e1fdba12faba4fbf",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "data/field_stage_b.pkl",
+                      "bytes":  19486238,
+                      "sha256":  "0431ab6ab64ebf87036f4cc59d139a0bf818d3247e6876c3080d26c4efc41a91",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "data/field_stats.json",
+                      "bytes":  2840,
+                      "sha256":  "e17741fa4c24217430ae2d6fde317a765c836606effeedaa567a1a2e9d5a61ea",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "data/p2_dev.pkl",
+                      "bytes":  2506050,
+                      "sha256":  "22934ef4ba3ee2f9ff73af570ef9356a0c82c2c03574c4e8c84fe1b5c8cca0f0",
+                      "mtime":  "2026-12-19 12:30:33"
+                  },
+                  {
+                      "path":  "data/p2_dev_slow.pkl",
+                      "bytes":  10484946,
+                      "sha256":  "c14ef4b2610e713a86deeecfa94ad344d1aee2928ff567637c03fbbd489916f7",
+                      "mtime":  "2026-12-19 15:50:40"
+                  },
+                  {
+                      "path":  "data/p2_eval.pkl",
+                      "bytes":  3703816,
+                      "sha256":  "d6af3bdf2c298ce3394c2b1a382d3c11e6d7c23eb56edb521e0bdabd1c9e37f6",
+                      "mtime":  "2026-12-19 12:30:33"
+                  },
+                  {
+                      "path":  "data/p2_eval_slow.pkl",
+                      "bytes":  15588532,
+                      "sha256":  "ac927aa9fdcd755ca207c28a795f295078be5bae96a4b279ba20264b470dfd21",
+                      "mtime":  "2026-12-19 15:56:42"
+                  },
+                  {
+                      "path":  "data/p2_feature_stats.json",
+                      "bytes":  6162,
+                      "sha256":  "482c2cbdb8dee12f6b0389df750830ff1512821e55a982fb672addf4829ea136",
+                      "mtime":  "2026-12-19 12:30:33"
+                  },
+                  {
+                      "path":  "data/p2_train.pkl",
+                      "bytes":  44091335,
+                      "sha256":  "d5c5f2dadcd43f0438fb55753b957013b885be52d36acea80a67dbadd6d92df7",
+                      "mtime":  "2026-12-19 12:30:33"
+                  },
+                  {
+                      "path":  "data/p2_train_slow.pkl",
+                      "bytes":  86288950,
+                      "sha256":  "ee6d584a3a7d3a42b41545adfe2d90009a18ca1e4533aab67c56c223ef9d1761",
+                      "mtime":  "2026-12-19 15:54:48"
+                  },
+                  {
+                      "path":  "data/p3_dev.pkl",
+                      "bytes":  2506050,
+                      "sha256":  "4925fcf63a5ec761f8200cbd590a44b00c01a482551eeb974e3c053387adb89e",
+                      "mtime":  "2026-12-19 13:11:54"
+                  },
+                  {
+                      "path":  "data/p3_eval.pkl",
+                      "bytes":  3703816,
+                      "sha256":  "345e957b28f1791e5d8c717cd53db0c154021114e1c9ada28cf30d7db8058db1",
+                      "mtime":  "2026-12-19 13:11:54"
+                  },
+                  {
+                      "path":  "data/p3_feature_stats.json",
+                      "bytes":  6606,
+                      "sha256":  "dabdbb1e581fafb41178998fd1584ef251fc188b198182001c7428225d9af5d0",
+                      "mtime":  "2026-12-19 13:11:54"
+                  },
+                  {
+                      "path":  "data/p3_train.pkl",
+                      "bytes":  29152848,
+                      "sha256":  "a3fe7a3c60c72c4aaed86fc2b98e1273cb471e31b55cdf5d11ffb255280fcc35",
+                      "mtime":  "2026-12-19 13:11:54"
+                  },
+                  {
+                      "path":  "data/p3d_dev.pkl",
+                      "bytes":  2768968,
+                      "sha256":  "38a7131c187fe046b60a2387bf7300ecd34c0a706890f53653e955b866f678bd",
+                      "mtime":  "2026-12-19 13:20:29"
+                  },
+                  {
+                      "path":  "data/p3d_eval.pkl",
+                      "bytes":  4096359,
+                      "sha256":  "4cbe37350cdeb7a85e8e93169e55ea98bf71988b76512f5094433c2e38eea2e2",
+                      "mtime":  "2026-12-19 13:20:29"
+                  },
+                  {
+                      "path":  "data/p3d_feature_stats.json",
+                      "bytes":  4698,
+                      "sha256":  "5d8a216793ea0a6c7ead3c536e4ddbfe147b8cf0baf0150eb593b21032c92ccf",
+                      "mtime":  "2026-12-19 13:20:29"
+                  },
+                  {
+                      "path":  "data/p3d_synth_items.pkl",
+                      "bytes":  2102689,
+                      "sha256":  "4fc271389ae7dc04b1f2dae7357345089dd3b85459b484112a0925d34143b4ec",
+                      "mtime":  "2026-12-19 13:19:55"
+                  },
+                  {
+                      "path":  "data/p3d_synth_raw.jsonl",
+                      "bytes":  491219,
+                      "sha256":  "0516bfe91916d3cc3118bbf12c0162f7a601c6294c4a644cf3d1445b61caae2f",
+                      "mtime":  "2026-12-19 13:19:55"
+                  },
+                  {
+                      "path":  "data/p3d_synth_stats.json",
+                      "bytes":  1051,
+                      "sha256":  "ae377592a41bf48b027cf672258c5ef9336c13da83e74c2a11f09d73c69198b0",
+                      "mtime":  "2026-12-19 13:19:55"
+                  },
+                  {
+                      "path":  "data/p3d_train.pkl",
+                      "bytes":  37669540,
+                      "sha256":  "6e1e59612eaba2cf789b6a543a0afe01fbb8d9bbe1e57f89ca62db86398cb9f3",
+                      "mtime":  "2026-12-19 13:20:29"
+                  },
+                  {
+                      "path":  "data/p3d_train_hard.pkl",
+                      "bytes":  37655190,
+                      "sha256":  "0198c3ba382992c95b179489faafcde05772df3ff8fd6aba40d31d5581578174",
+                      "mtime":  "2026-12-19 13:47:43"
+                  },
+                  {
+                      "path":  "data/p4a_fallback_ids.json",
+                      "bytes":  420,
+                      "sha256":  "b909386c1c6ede1cb57ab1bb0cf8c7f3ce3e68f2a0d956c56e40ffe6ef68b2f5",
+                      "mtime":  "2026-12-19 14:26:40"
+                  },
+                  {
+                      "path":  "data/p4b_dev.pkl",
+                      "bytes":  5155452,
+                      "sha256":  "34fa578948428dd83f37f4f3865f505724723f601d9388f4bcc9fd38849bd1bb",
+                      "mtime":  "2026-12-19 14:44:40"
+                  },
+                  {
+                      "path":  "data/p4b_eval.pkl",
+                      "bytes":  7683855,
+                      "sha256":  "4cfadeb3e97f95cb1f4d6bc3b7d7fe69e6956ca9ab94f816f3fe25db62799d0f",
+                      "mtime":  "2026-12-19 14:44:40"
+                  },
+                  {
+                      "path":  "data/p4b_span_stats.json",
+                      "bytes":  559,
+                      "sha256":  "83e4210ee96797cda6009b0486d5f787b1314d114cc03c154b03f61a6b4516f3",
+                      "mtime":  "2026-12-19 14:44:40"
+                  },
+                  {
+                      "path":  "data/p4b_span_vocab.json",
+                      "bytes":  2483079,
+                      "sha256":  "561a0196daf9d8075afbe26ad3d4c299bbfb7cc78c410079bde8d40e08045b2f",
+                      "mtime":  "2026-12-19 14:44:39"
+                  },
+                  {
+                      "path":  "data/p4b_train.pkl",
+                      "bytes":  102618371,
+                      "sha256":  "a3110c9034b100e2b105ae8ab3fb1488c4c2c1ad5aa0a8d8f4f9d4789f815061",
+                      "mtime":  "2026-12-19 14:44:40"
+                  },
+                  {
+                      "path":  "data/p4f_dev_off.pkl",
+                      "bytes":  2549123,
+                      "sha256":  "b4588d9dbc248be4f30d7122853d3fca8f5a91d48b8495a799440cd656b1ec6a",
+                      "mtime":  "2026-12-19 16:23:41"
+                  },
+                  {
+                      "path":  "data/p4f_dev_real.pkl",
+                      "bytes":  2549124,
+                      "sha256":  "2a35ccffec74e74b1bc4a842c695ab8bd7fca1d33c0fda1718b8d68b69c4843c",
+                      "mtime":  "2026-12-19 16:23:41"
+                  },
+                  {
+                      "path":  "data/p4f_eval_med.pkl",
+                      "bytes":  3754720,
+                      "sha256":  "3c52f50765a05ba156aaa10cc409f83834e63f1dc2282c31d0c5e52df53f04a8",
+                      "mtime":  "2026-12-19 16:24:55"
+                  },
+                  {
+                      "path":  "data/p4f_eval_off.pkl",
+                      "bytes":  3754720,
+                      "sha256":  "be4d321de184388d0607de66893475921f8f0973fc7f649ab29b9be2eee9a0d0",
+                      "mtime":  "2026-12-19 16:25:07"
+                  },
+                  {
+                      "path":  "data/p4f_eval_real.pkl",
+                      "bytes":  3754721,
+                      "sha256":  "5cedd8dd3249acaeab73dfec4897ec53498e4387abe50b966b235c1915f152e1",
+                      "mtime":  "2026-12-19 16:23:59"
+                  },
+                  {
+                      "path":  "data/p4f_eval_shuf.pkl",
+                      "bytes":  3754716,
+                      "sha256":  "a74d9b6e3d493cfcd940d293879cf762f5b0afc1178484004cab1d6bc97c75d9",
+                      "mtime":  "2026-12-19 16:24:36"
+                  },
+                  {
+                      "path":  "data/p4f_eval_zero.pkl",
+                      "bytes":  3754721,
+                      "sha256":  "d0a65a10a91d8646811bb80fda2f7e6a7d9bdbb8148d64aad563d3f59ee5eac9",
+                      "mtime":  "2026-12-19 16:24:17"
+                  },
+                  {
+                      "path":  "data/p4f_feature_meta.json",
+                      "bytes":  620,
+                      "sha256":  "7b49416a9a6fdd78982557ed259673db8d561ac2cc9e6ddd004fd6643159bcd2",
+                      "mtime":  "2026-12-19 16:25:07"
+                  },
+                  {
+                      "path":  "data/p4f_qwen_feats.npz",
+                      "bytes":  7095721,
+                      "sha256":  "7553e52f14fe0899c409a8909fa8aecc1f366ebf1738a42422f1032f30ae875c",
+                      "mtime":  "2026-12-19 16:15:15"
+                  },
+                  {
+                      "path":  "data/p4f_qwen_feats_meta.json",
+                      "bytes":  153667,
+                      "sha256":  "f82ec025139a9299e7c51c6434a5322631918953ea1159baa180bacd5a0d7701",
+                      "mtime":  "2026-12-19 16:15:15"
+                  },
+                  {
+                      "path":  "data/p4f_slow_mods.npz",
+                      "bytes":  358962,
+                      "sha256":  "f889db52adc857603de16949bdfb106818acee8ddd193db4c69ff531c5a75f16",
+                      "mtime":  "2026-12-19 16:16:11"
+                  },
+                  {
+                      "path":  "data/p4f_train_mix.pkl",
+                      "bytes":  29642274,
+                      "sha256":  "8bb1b5ea319d5bb1aa55d71dc11e64b106a1f25f206c13344ca56ff5bd75c0d9",
+                      "mtime":  "2026-12-19 16:23:21"
+                  },
+                  {
+                      "path":  "data/p4f_train_real.pkl",
+                      "bytes":  8226600,
+                      "sha256":  "22e277397452e39c5c327bab158ed3c106e87d22640cebdc099c14b0d11dfe55",
+                      "mtime":  "2026-12-19 16:23:21"
+                  },
+                  {
+                      "path":  "data/slow_feature_meta.json",
+                      "bytes":  6445,
+                      "sha256":  "46a2a205b2893baaf6e175b61732488d5ad2c683b7106518b1417fe97916dfb8",
+                      "mtime":  "2026-12-19 15:56:42"
+                  },
+                  {
+                      "path":  "data/tok_emb.npz",
+                      "bytes":  113077033,
+                      "sha256":  "f6883acf6c315495058fb68c7bcc32a7cf0830eca756564cc9eb2b7f559fbad9",
+                      "mtime":  "2026-12-18 22:38:03"
+                  },
+                  {
+                      "path":  "data/tok_emb_p4b.npz",
+                      "bytes":  355384806,
+                      "sha256":  "04f526e69b6ecfbad737021eae73b8c7f73c557ee99c93c7d6960ecdefed363c",
+                      "mtime":  "2026-12-19 14:44:39"
+                  },
+                  {
+                      "path":  "F1_REPORT.md",
+                      "bytes":  17385,
+                      "sha256":  "208e7e77dc4b7bd30eb795fead86920022547ecb404530234f6e31458fb5ebe5",
+                      "mtime":  "2026-12-19 13:56:41"
+                  },
+                  {
+                      "path":  "F1D_SLOW_INTEGRATION_REPORT.md",
+                      "bytes":  15866,
+                      "sha256":  "23f1fe38fb93e39b586368cf45d610639681dcb2aa7d819b568f48fe148bbd94",
+                      "mtime":  "2026-12-19 16:51:42"
+                  },
+                  {
+                      "path":  "F2_REPORT.md",
+                      "bytes":  12388,
+                      "sha256":  "c860172e310cba27c713b458b0b8b4d657494fa2a959bf2e1bf0af6e25b682fe",
+                      "mtime":  "2026-12-19 14:06:50"
+                  },
+                  {
+                      "path":  "F3_REPORT.md",
+                      "bytes":  12949,
+                      "sha256":  "4aa50ab2cbb4ffc646c4c14e0217441390b27ebfe6bb68ed10e64a648876f49d",
+                      "mtime":  "2026-12-19 14:18:36"
+                  },
+                  {
+                      "path":  "INTEGRATOR_PLAN.md",
+                      "bytes":  5284,
+                      "sha256":  "04fbcd7dc36ce416e5ba0643a3b2302a740160ace280b236ac2034ebe20353bb",
+                      "mtime":  "2026-12-19 13:17:25"
+                  },
+                  {
+                      "path":  "logs/build_field_items.log",
+                      "bytes":  5780,
+                      "sha256":  "d71faa2709e3bd294332b7e22eb2ff2186e7c0788047973a2fe90f22392a5b75",
+                      "mtime":  "2026-12-19 12:07:56"
+                  },
+                  {
+                      "path":  "logs/direct_f1d_stdout.log",
+                      "bytes":  6016,
+                      "sha256":  "748a48941742dcdb078565ac9a0fba1d63c3ce5066f0c1b9bfe88f2d9c87aa4f",
+                      "mtime":  "2026-12-19 13:56:29"
+                  },
+                  {
+                      "path":  "logs/direct_f3_f1d_assert_stdout.log",
+                      "bytes":  6176,
+                      "sha256":  "06cbf10e3e1399e187f23c8e3e22428aac55e8b044f0611a0848275f45b230d8",
+                      "mtime":  "2026-12-19 14:11:43"
+                  },
+                  {
+                      "path":  "logs/direct_f3_f2a_assert_stdout.log",
+                      "bytes":  5396,
+                      "sha256":  "a3c712f90bf7c26f4c83ea21aa2a467b6f7c5e6d1bbfaf502a3f98d17319297a",
+                      "mtime":  "2026-12-19 14:15:17"
+                  },
+                  {
+                      "path":  "logs/direct_f3_f2a_plain_stdout.log",
+                      "bytes":  3972,
+                      "sha256":  "fea92f4d0f694d4ab6c8464afc992b7ab28406953aa23a3fbdec28090866a9e7",
+                      "mtime":  "2026-12-19 14:13:22"
+                  },
+                  {
+                      "path":  "logs/direct_f3_union_assert_stdout.log",
+                      "bytes":  6066,
+                      "sha256":  "81cf9fbc1f05031b0fbcf4375a48dd3c6c17e6377b3a324b6542a455dd592dd3",
+                      "mtime":  "2026-12-19 14:17:45"
+                  },
+                  {
+                      "path":  "logs/direct_integration.log",
+                      "bytes":  31419,
+                      "sha256":  "18c21631bbbf3b34d48814bb82f60fdc215cb55418f807422aed5dcbf360160a",
+                      "mtime":  "2026-12-19 14:51:49"
+                  },
+                  {
+                      "path":  "logs/direct_integration_stdout.log",
+                      "bytes":  10528,
+                      "sha256":  "572a15ef3c0983c428f76a0efe746bc8ea2c4011ab59d1f3ed41011e188cf7a5",
+                      "mtime":  "2026-12-19 13:03:50"
+                  },
+                  {
+                      "path":  "logs/direct_p4a_union_canon_fallback_stdout.log",
+                      "bytes":  4828,
+                      "sha256":  "2cea7d03dc57a82c738abf63d68cfdc21461369fa6c91003c87ef1ee929cef70",
+                      "mtime":  "2026-12-19 14:27:35"
+                  },
+                  {
+                      "path":  "logs/direct_p4b_factfirst_probes_stdout.log",
+                      "bytes":  4100,
+                      "sha256":  "2b9827f65d57fb085e0bcaa492d8cbc47f67266ac95ea6bd35cef27eb35f2754",
+                      "mtime":  "2026-12-19 14:42:25"
+                  },
+                  {
+                      "path":  "logs/direct_p4b_probes_top12_agefirst_stdout.log",
+                      "bytes":  4044,
+                      "sha256":  "bdc4c30d8057b2540955911d5d7eae01512bda01570519e305118fbeb624bcc6",
+                      "mtime":  "2026-12-19 14:30:21"
+                  },
+                  {
+                      "path":  "logs/direct_p4b_probes_top12_stdout.log",
+                      "bytes":  4010,
+                      "sha256":  "5343b40abc0fcca4c420aba79f3f9eddff1994748caad89e75eda117a472fea4",
+                      "mtime":  "2026-12-19 14:29:35"
+                  },
+                  {
+                      "path":  "logs/direct_p4c_directspan_stdout.log",
+                      "bytes":  5822,
+                      "sha256":  "490a68cf1ece1fc5d23fb4eebd3ee25230d0691943159776cb31719e93ec07db",
+                      "mtime":  "2026-12-19 14:51:49"
+                  },
+                  {
+                      "path":  "logs/direct_smoke.log",
+                      "bytes":  6400,
+                      "sha256":  "1ad7c455a9a42e7a20a0b25bd79102fe555e0543f79622b19fc1befc56c6019c",
+                      "mtime":  "2026-12-19 12:51:34"
+                  },
+                  {
+                      "path":  "logs/direct_textfix_stdout.log",
+                      "bytes":  6160,
+                      "sha256":  "0b7b6a9f38a7754ed6d9e2c07d9002a6e8a2f7b119472221ff7bea869e2bd505",
+                      "mtime":  "2026-12-19 13:09:32"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_epoch1.log",
+                      "bytes":  3544,
+                      "sha256":  "628ea4012085ce1474acd500587e8f051b80dd3a7456c4b2c85981c08fdd8fc3",
+                      "mtime":  "2026-12-19 12:45:57"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_f1a.log",
+                      "bytes":  3536,
+                      "sha256":  "135131ab13de8e227747c4fca175b9f61514915608665a3cb68efc36b2a25fc1",
+                      "mtime":  "2026-12-19 13:44:39"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_f1b.log",
+                      "bytes":  3520,
+                      "sha256":  "782ca1dea95f3a5474b374ab77d6f7378002b44e6e94c6a4416d03c2ee58b253",
+                      "mtime":  "2026-12-19 13:46:38"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_f1c.log",
+                      "bytes":  3528,
+                      "sha256":  "6e4167495d54efa63204ad104062db93629e81b38388897d892a3b0995be94d3",
+                      "mtime":  "2026-12-19 13:49:54"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_f1d.log",
+                      "bytes":  3520,
+                      "sha256":  "470148dfec8cd5879fa160782395aae61f02775daacffc5bb690fa52eeeecbbe",
+                      "mtime":  "2026-12-19 13:52:14"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_f2.log",
+                      "bytes":  3526,
+                      "sha256":  "ec091fb6ff356ab17eaf0e3aad2d5b06dce388d03b62de1918a49d9df5c76544",
+                      "mtime":  "2026-12-19 14:02:58"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_f2b.log",
+                      "bytes":  3532,
+                      "sha256":  "46972ade5b7dd3210557486b559f775869086ecb407bb0755933dac9cda3a5a1",
+                      "mtime":  "2026-12-19 14:06:21"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_gain2.log",
+                      "bytes":  3534,
+                      "sha256":  "1157b5fdb3bc7cf6bcae86c5b49596b9f35625d5ea6b9f461c9bd52f347ea3fc",
+                      "mtime":  "2026-12-19 12:48:02"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_p3.log",
+                      "bytes":  3518,
+                      "sha256":  "396d7afcf586e0d1e98d516c29d9d5ce8636c07a890036ecc41d39e5ba3a850f",
+                      "mtime":  "2026-12-19 13:13:24"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_p3b.log",
+                      "bytes":  3522,
+                      "sha256":  "c63738c03aeb13e6e29f2a4ac3aee6b2bbc1f578de1f757c99983b77018d67a5",
+                      "mtime":  "2026-12-19 13:15:05"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_p3c.log",
+                      "bytes":  3502,
+                      "sha256":  "cb3677e240e853387be121cdd15dde63ec8a9a830886f904d7ac457b85c0293d",
+                      "mtime":  "2026-12-19 13:16:24"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_p3d1.log",
+                      "bytes":  3520,
+                      "sha256":  "a0072bcc0b900cec3c6f580b33275125cf9ac644f23ce2c4d4f370ac81b5a522",
+                      "mtime":  "2026-12-19 13:22:57"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_p4b.log",
+                      "bytes":  3040,
+                      "sha256":  "d9e131933d3bd78dda2d5601076f0a70817fbe434a62af764ab5a4ee52eaa0de",
+                      "mtime":  "2026-12-19 14:43:21"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_p4bclean.log",
+                      "bytes":  3032,
+                      "sha256":  "8255a9526acfb815705ad758c83eba229b7b01cad7f11fe8c2f2513b14bfbe06",
+                      "mtime":  "2026-12-19 14:46:23"
+                  },
+                  {
+                      "path":  "logs/eval_p2_head_selected.log",
+                      "bytes":  3518,
+                      "sha256":  "5a67436b2fdb8a307c7ee20e851c848b634955f008a8b43fef68f3411ba01d1b",
+                      "mtime":  "2026-12-19 12:45:31"
+                  },
+                  {
+                      "path":  "logs/f1_calibrate.log",
+                      "bytes":  3770,
+                      "sha256":  "70dae7110709bcc24972e37d0512f489574c5409bf7b44640c0c17ab51c1f3a0",
+                      "mtime":  "2026-12-19 13:52:58"
+                  },
+                  {
+                      "path":  "logs/f3_ensemble.log",
+                      "bytes":  4146,
+                      "sha256":  "41d6998086dfbc259f1e2ff8a3ce2635b3aa07bff436dd5378228acf4d42abf4",
+                      "mtime":  "2026-12-19 14:09:31"
+                  },
+                  {
+                      "path":  "logs/p1_coupled_diagnostics.log",
+                      "bytes":  3940,
+                      "sha256":  "37ee26c2c76bb529e9ec002dcb110f7d158f3220973e7a2acc68dc6f7c8755ec",
+                      "mtime":  "2026-12-19 12:24:09"
+                  },
+                  {
+                      "path":  "logs/p1_coupled_stdout.log",
+                      "bytes":  7882,
+                      "sha256":  "566bc345fb70e2e8b4c83e90084697269cf670aae06223076ddd933402025ce7",
+                      "mtime":  "2026-12-19 12:24:09"
+                  },
+                  {
+                      "path":  "logs/p1_diagnostics.log",
+                      "bytes":  14400,
+                      "sha256":  "515235a59a927e2f66974f11cd7cab45c3257af8cea6a9c6110c1bccd4cfbc12",
+                      "mtime":  "2026-12-19 12:27:48"
+                  },
+                  {
+                      "path":  "logs/p1_diagnostics_stdout.log",
+                      "bytes":  28794,
+                      "sha256":  "5ab67925bd1fa374726ea55b84416e8aa0ab8c2c5af3c9eb2dd19adc28cb2b32",
+                      "mtime":  "2026-12-19 12:27:48"
+                  },
+                  {
+                      "path":  "logs/p1_restart_post.log",
+                      "bytes":  524,
+                      "sha256":  "6a0e08a21bdd841d8961b7b535489ecfd096e428e41f2825257cbcc4730ae4d7",
+                      "mtime":  "2026-12-19 12:24:37"
+                  },
+                  {
+                      "path":  "logs/p1_restart_pre.log",
+                      "bytes":  1148,
+                      "sha256":  "3d957599c54e9d316ec3e717684b78aa5aaa8cf4d1eb4cc4d2537af9076bdc36",
+                      "mtime":  "2026-12-19 12:24:31"
+                  },
+                  {
+                      "path":  "logs/p2_features.log",
+                      "bytes":  6512,
+                      "sha256":  "9e11bf21b64ee483c7446b33bcc15473e730e4a5802bed918ad66d145b7c2745",
+                      "mtime":  "2026-12-19 12:30:33"
+                  },
+                  {
+                      "path":  "logs/p2_selection.log",
+                      "bytes":  3900,
+                      "sha256":  "fd3d8bc3910c7853ddb412d0fe4e37de3d198bbfc3d4754a9dce5f9792f9a240",
+                      "mtime":  "2026-12-19 12:47:13"
+                  },
+                  {
+                      "path":  "logs/p3_features.log",
+                      "bytes":  6500,
+                      "sha256":  "c360100b1a11fecc7bda2dd9ce090f29569c54e018b76aa81291f58a1d957c9a",
+                      "mtime":  "2026-12-19 13:11:54"
+                  },
+                  {
+                      "path":  "logs/p3d_features.log",
+                      "bytes":  4878,
+                      "sha256":  "257bc823f33b6cc6a80cbf5239ad0624cd8a73f43be3ea951702c424de69ab4c",
+                      "mtime":  "2026-12-19 13:20:29"
+                  },
+                  {
+                      "path":  "logs/p4a_hybrid.log",
+                      "bytes":  3180,
+                      "sha256":  "85cd12163e059acd79ec08b460562f6f8d5c287b4dcdd09309973eed50a1f99d",
+                      "mtime":  "2026-12-19 14:24:24"
+                  },
+                  {
+                      "path":  "logs/p4a_hybrid_canon.log",
+                      "bytes":  3184,
+                      "sha256":  "0c975e484887ea295b404a1849c9886c2af6de6f58b7f532417cd2f4bde9ed7a",
+                      "mtime":  "2026-12-19 14:27:54"
+                  },
+                  {
+                      "path":  "logs/p4a_hybrid_canon_ff.log",
+                      "bytes":  3226,
+                      "sha256":  "e4ae7ded4a36e303c410ed5743b9b8ee553808e20ec1a41b7276598a806cd4d2",
+                      "mtime":  "2026-12-19 14:42:37"
+                  },
+                  {
+                      "path":  "logs/p4a_hybrid_p4b_top12.log",
+                      "bytes":  3228,
+                      "sha256":  "4e1d665f864bb8afd81e859e091f2465ffdab4d268afb890d35648227b37c606",
+                      "mtime":  "2026-12-19 14:30:34"
+                  },
+                  {
+                      "path":  "logs/p4a_hybrid_v2.log",
+                      "bytes":  3212,
+                      "sha256":  "132332ae16e1638434f427f92c2a3a3d93b1c0dfa36de62cdb57aaf4cfca7c7d",
+                      "mtime":  "2026-12-19 14:43:04"
+                  },
+                  {
+                      "path":  "logs/p4a_hybrid_v3.log",
+                      "bytes":  3250,
+                      "sha256":  "90383de6c4c1a447261bf9e6f47082f3a8310fc1cd1d1449d37b230b5bde038f",
+                      "mtime":  "2026-12-19 14:45:06"
+                  },
+                  {
+                      "path":  "logs/p4b_nodes.log",
+                      "bytes":  1710,
+                      "sha256":  "8a9f5ae717892a8cb2eff681093e764fa651f693f424fd2ae746afb3f941d7f3",
+                      "mtime":  "2026-12-19 14:38:50"
+                  },
+                  {
+                      "path":  "logs/p4b_nodes_clean.log",
+                      "bytes":  1618,
+                      "sha256":  "f182eac3a9f9678ea1b6996cb51e7a7444d3569d559ffb5b4e7493d0d8686e42",
+                      "mtime":  "2026-12-19 14:44:40"
+                  },
+                  {
+                      "path":  "logs/p4c_v5_offline.log",
+                      "bytes":  13964,
+                      "sha256":  "34ed583a0cbfdb5a7d29207e7bc6f38b36673d33900ab45764fcede5d348e948",
+                      "mtime":  "2026-12-19 17:29:13"
+                  },
+                  {
+                      "path":  "logs/p4d_final_guard.log",
+                      "bytes":  6314,
+                      "sha256":  "1f06918ff8f0c234ff715a2a69cc2b9fed127d74aadc83161bad458ac70cd57e",
+                      "mtime":  "2026-12-19 15:38:52"
+                  },
+                  {
+                      "path":  "logs/p4d_guard_recompute.log",
+                      "bytes":  19116,
+                      "sha256":  "7998cfacb7b4acc26b9e3c2c326334b30c9ea109f974b7b3c4f8adf33bbf7dee",
+                      "mtime":  "2026-12-19 15:17:08"
+                  },
+                  {
+                      "path":  "logs/p4d_precise_guard.log",
+                      "bytes":  3212,
+                      "sha256":  "083fb0904200e5c88aeb5402572134cd92272113f40c1d3db9173f9f64c49746",
+                      "mtime":  "2026-12-19 15:31:09"
+                  },
+                  {
+                      "path":  "logs/p4f_ab_summary.log",
+                      "bytes":  16922,
+                      "sha256":  "d44a753a11ae847ebbde25687667e5a87bd98ffc0eb7583d47fe962a39a89ddf",
+                      "mtime":  "2026-12-19 16:31:44"
+                  },
+                  {
+                      "path":  "logs/p4f_build_all.log",
+                      "bytes":  10232,
+                      "sha256":  "692b0c93cce6933458e9dbf14a59ae06a6a167896320ed5f032c1ee35698b950",
+                      "mtime":  "2026-12-19 16:16:13"
+                  },
+                  {
+                      "path":  "logs/p4f_build_feat.log",
+                      "bytes":  490,
+                      "sha256":  "deb67b69c4203bc0c55355cad13d111ce02f644d5781e19e5f049841d0cdd24e",
+                      "mtime":  "2026-12-19 16:25:07"
+                  },
+                  {
+                      "path":  "logs/p4f_build_slow.log",
+                      "bytes":  7764,
+                      "sha256":  "d35f09c6b22f8b534684f8e1140f6ba0c6c23a0ff650f21d6987ad63338a5969",
+                      "mtime":  "2026-12-19 16:15:50"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_base600_off.log",
+                      "bytes":  3048,
+                      "sha256":  "4968ef6faffe95c6c3c58e5524a86c58c070ad950d4a478a60ce52ae812c3aed",
+                      "mtime":  "2026-12-19 16:30:35"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_base600_real.log",
+                      "bytes":  3058,
+                      "sha256":  "9f9f0d834c5c70d2e38f58068fffcaa3f1adedbc74cbca7686d572da516d7f8d",
+                      "mtime":  "2026-12-19 16:30:23"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_f1d_med.log",
+                      "bytes":  3052,
+                      "sha256":  "15d0a41058970ccc96644cfb7edfb738d788441884c2574b18014ee6ca9eaa1d",
+                      "mtime":  "2026-12-19 16:31:35"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_f1d_off.log",
+                      "bytes":  3050,
+                      "sha256":  "6c27fe0094b2d11652c240679e49f8b2526dd8249b2924643044e61ccbec3cd8",
+                      "mtime":  "2026-12-19 16:30:41"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_f1d_real.log",
+                      "bytes":  3064,
+                      "sha256":  "e4b626a1a17b8619ef5bbb18ac80f4e64cf8bdf09f4f65e46ed863735a26cd84",
+                      "mtime":  "2026-12-19 16:30:29"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_f1d_shuf.log",
+                      "bytes":  3056,
+                      "sha256":  "16b977d6cec6c592fcce18d6410a04c6384651cc837149c76a12e8ef3fe312fe",
+                      "mtime":  "2026-12-19 16:31:30"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_f1d_zero.log",
+                      "bytes":  3058,
+                      "sha256":  "0d5cd794290bd1266ee6b812aa50f796d811bf8061f2c45fd882ccd6cdef9a26",
+                      "mtime":  "2026-12-19 16:31:24"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_mods.log",
+                      "bytes":  11976,
+                      "sha256":  "0aa87841e3ee767f27e769e766ae1db872f40765158ab3decea617a52e65c762",
+                      "mtime":  "2026-12-19 16:50:45"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_slow_med.log",
+                      "bytes":  3096,
+                      "sha256":  "931f2a1d104ac9ecc9de76737dc322a0e5e9a2b581164b4dfb5dbc5fa56b3cb7",
+                      "mtime":  "2026-12-19 16:30:12"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_slow_off.log",
+                      "bytes":  3096,
+                      "sha256":  "d1676acaf44f0c606ef874bcdfb6919ebbdc897002c6e2c8f1db1022e1371f53",
+                      "mtime":  "2026-12-19 16:30:17"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_slow_real.log",
+                      "bytes":  3090,
+                      "sha256":  "66c7743774be13b9b397879b694ae3e7328ccb604310ee18f073fac2f0716830",
+                      "mtime":  "2026-12-19 16:29:53"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_slow_shuf.log",
+                      "bytes":  3094,
+                      "sha256":  "b11c643186dffd05a4576cb00a6dcc9fe7126e3b61e475e5712beb9796b3311b",
+                      "mtime":  "2026-12-19 16:30:05"
+                  },
+                  {
+                      "path":  "logs/p4f_eval_slow_zero.log",
+                      "bytes":  3090,
+                      "sha256":  "c5d9add789c5e5bc4fe36dfe3a1344a3247e27d8b2a8ed97385d2854c0aba16b",
+                      "mtime":  "2026-12-19 16:29:59"
+                  },
+                  {
+                      "path":  "logs/p4f_headroom.log",
+                      "bytes":  10264,
+                      "sha256":  "504e065a7d34fbe646232e7a974b3f3f8728efc260a258c5f087ec79dfd32c08",
+                      "mtime":  "2026-12-19 16:29:38"
+                  },
+                  {
+                      "path":  "logs/p4f_qwen_extract.log",
+                      "bytes":  5592,
+                      "sha256":  "0fcbe4e0d439cc8cafde32e54a3ee693febdec5bd86b5c38cca1fefde5831251",
+                      "mtime":  "2026-12-19 16:15:15"
+                  },
+                  {
+                      "path":  "logs/slow_a1_f1d_med.log",
+                      "bytes":  3058,
+                      "sha256":  "31a0c6dcfb2b8a0b6bd5661bd5645a07911fb4c755cd274998d136c5d6ac4d94",
+                      "mtime":  "2026-12-19 15:57:35"
+                  },
+                  {
+                      "path":  "logs/slow_a1_f1d_off.log",
+                      "bytes":  3048,
+                      "sha256":  "cccfee7e5524f1fb975fd121568222ec5924fa0b763e96acfbdca65c3483ccd0",
+                      "mtime":  "2026-12-19 15:57:11"
+                  },
+                  {
+                      "path":  "logs/slow_a1_f1d_real.log",
+                      "bytes":  3054,
+                      "sha256":  "e8860da374b7837692e794fe66732438311bd4b718d23987d5034997d6063510",
+                      "mtime":  "2026-12-19 15:57:02"
+                  },
+                  {
+                      "path":  "logs/slow_a1_f1d_shuf.log",
+                      "bytes":  3062,
+                      "sha256":  "515caa5990c8c1e8fb847aebf2780f371ee29d73ca2f47b9511ce349fcae8fea",
+                      "mtime":  "2026-12-19 15:57:28"
+                  },
+                  {
+                      "path":  "logs/slow_a1_f1d_zero.log",
+                      "bytes":  3052,
+                      "sha256":  "8300d7cada39e919f59fd410db9a476bb32dc9d6b515f202d60e0875e0b87eb7",
+                      "mtime":  "2026-12-19 15:57:19"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow12_med.log",
+                      "bytes":  3058,
+                      "sha256":  "8ed6cdc7f9c667a190fb3482df973d4df92cef91e0f12c5954a726187d47124e",
+                      "mtime":  "2026-12-19 16:01:59"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow12_real.log",
+                      "bytes":  3054,
+                      "sha256":  "1bb5d58ba0299f1efec5b9cd840e45a888c1f0ecde5195c6525327d0f48f974f",
+                      "mtime":  "2026-12-19 16:01:34"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow12_shuf.log",
+                      "bytes":  3062,
+                      "sha256":  "9ece8ddd24459cfe37b409bd5f8351f71e2bb3f8bbae71e9a2104fb1b39548dc",
+                      "mtime":  "2026-12-19 16:01:50"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow12_zero.log",
+                      "bytes":  3060,
+                      "sha256":  "331cf98004767a9801efc7658e540900417c6183af23fb10599afc9eacb459d2",
+                      "mtime":  "2026-12-19 16:01:41"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow18_med.log",
+                      "bytes":  3064,
+                      "sha256":  "f450824219603516019add5985e81294dbe7fc078344aa183f6f8071f3fcc779",
+                      "mtime":  "2026-12-19 16:03:16"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow18_real.log",
+                      "bytes":  3066,
+                      "sha256":  "f686e7822d928a6dcd4dfe73223754b192fc9691308c0391326695d2a433195a",
+                      "mtime":  "2026-12-19 16:02:51"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow18_shuf.log",
+                      "bytes":  3066,
+                      "sha256":  "c29975530dbae074580b718fdb766b878f4d3cf63f277ba554b0034a0323df41",
+                      "mtime":  "2026-12-19 16:03:08"
+                  },
+                  {
+                      "path":  "logs/slow_a2_slow18_zero.log",
+                      "bytes":  3066,
+                      "sha256":  "806262710f28343ae3d6bdd40510d328887e390d14ec8cf8e3ded8f1ee2e47da",
+                      "mtime":  "2026-12-19 16:02:59"
+                  },
+                  {
+                      "path":  "logs/slow_fast_features.log",
+                      "bytes":  1194,
+                      "sha256":  "031094dbf1e5426ceb0c34b8a298d6bb349c75cbeb095392e9eaea9695ad8d35",
+                      "mtime":  "2026-12-19 15:56:42"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1a.log",
+                      "bytes":  20359,
+                      "sha256":  "507b35a37e49cf64cb301d52bd5631ba6e3378b60312b1ab306ce79c65014779",
+                      "mtime":  "2026-12-19 13:44:13"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1a_stdout.log",
+                      "bytes":  40720,
+                      "sha256":  "f0962d09af3ce5cfe3d8fea9135fff0f90e0fc2f98ccafa6107b994f9336656d",
+                      "mtime":  "2026-12-19 13:44:13"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1b.log",
+                      "bytes":  20257,
+                      "sha256":  "144562c889e53ca3a7aaa17114ffe6a8144ee0a5906c2b326156efe42c7d848c",
+                      "mtime":  "2026-12-19 13:46:12"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1b_stdout.log",
+                      "bytes":  40516,
+                      "sha256":  "ef4221e023be175515fde2973b2923e09a018468df233b1afec29ea87bb2a80f",
+                      "mtime":  "2026-12-19 13:46:12"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1c.log",
+                      "bytes":  20376,
+                      "sha256":  "ee190e245777295d77d80380a1cba0a3f175dc92dd374ca40e0aa38241fb0319",
+                      "mtime":  "2026-12-19 13:49:19"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1c_stdout.log",
+                      "bytes":  40754,
+                      "sha256":  "96aaac2bbc7bd43799b3396a46351872fc1885f0f57f9112d51b4fd25b05e978",
+                      "mtime":  "2026-12-19 13:49:19"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1d.log",
+                      "bytes":  18221,
+                      "sha256":  "48a99102d8eb24d92a8ef077db5262661530375ed8b58e99b8242e892fb77083",
+                      "mtime":  "2026-12-19 13:51:48"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f1d_stdout.log",
+                      "bytes":  36444,
+                      "sha256":  "f35e3e2a6ee4b29c2a5370492cacb53e1e5f274237c39d54ca9b7aaa1af0ffdc",
+                      "mtime":  "2026-12-19 13:51:48"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f2.log",
+                      "bytes":  22750,
+                      "sha256":  "4b190a3010df234bccd20cade3e099c9b817814988abff5c0a206e49f50dd979",
+                      "mtime":  "2026-12-19 14:02:32"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f2_stdout.log",
+                      "bytes":  45502,
+                      "sha256":  "ef7578e4aed16f1fff9c9cdc6d33fc65db3d8266b3c0bc69a7bb014a5817ec26",
+                      "mtime":  "2026-12-19 14:02:32"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f2b.log",
+                      "bytes":  25190,
+                      "sha256":  "11ca984861652cf8dd5a767638d57ea7fc7ca21b50aaa62f7a7073a2fe5204b3",
+                      "mtime":  "2026-12-19 14:05:55"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_f2b_stdout.log",
+                      "bytes":  50382,
+                      "sha256":  "86d49742307bde4b0f868c9ce48eb5c6fb7c6160338636622071305d7170e84c",
+                      "mtime":  "2026-12-19 14:05:55"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3.log",
+                      "bytes":  11608,
+                      "sha256":  "6754ff07f1e36f58260ca15fc9e66099bedb892ba1607ba8e33237aee6ce1956",
+                      "mtime":  "2026-12-19 13:12:49"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3_stdout.log",
+                      "bytes":  23218,
+                      "sha256":  "ca8c0d1c0f1b54a44dd98bd71bf3f3ed27216cb2841089baa8eabcbb29ee68fa",
+                      "mtime":  "2026-12-19 13:12:49"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3b.log",
+                      "bytes":  14066,
+                      "sha256":  "f27e6dd2ccb59b8f5b7f464c2b30cd4d35a8ccfa731a8ab7ccab4997a86c9ba1",
+                      "mtime":  "2026-12-19 13:14:44"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3b_stdout.log",
+                      "bytes":  28134,
+                      "sha256":  "659b3649c0d0f4281411a1933baefd927182e55baec79eb3df3ca6fe68a8e1e7",
+                      "mtime":  "2026-12-19 13:14:44"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3c.log",
+                      "bytes":  16725,
+                      "sha256":  "495a683a9f1116007c63777e1fb17cfa719600b56d216793bf557cacd3c75c5e",
+                      "mtime":  "2026-12-19 13:16:06"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3c_stdout.log",
+                      "bytes":  33452,
+                      "sha256":  "f2e8b6fe50b05d5a68930da69af8690e895b356802773128e44bd46722093b06",
+                      "mtime":  "2026-12-19 13:16:06"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d1.log",
+                      "bytes":  23439,
+                      "sha256":  "56363bd9a61d42495898768ce1df0dd27a195f5c8c055616faf1a26c4ca8b68e",
+                      "mtime":  "2026-12-19 13:22:34"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d1_stdout.log",
+                      "bytes":  46880,
+                      "sha256":  "2965274101e26c501da917a08baef278c05e5aa4011697e63d08aff7bc9f863b",
+                      "mtime":  "2026-12-19 13:22:34"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d2.log",
+                      "bytes":  20490,
+                      "sha256":  "d86738dda6fc6dc3e58727705bd3254186d736f12d6cb7b8073e3cd908859a06",
+                      "mtime":  "2026-12-19 13:25:24"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d2_stdout.log",
+                      "bytes":  40982,
+                      "sha256":  "974cd140fb10bb0bf8313b798c39df792fefde1b130f3cb27b77db21a01a2da4",
+                      "mtime":  "2026-12-19 13:25:24"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d3.log",
+                      "bytes":  20289,
+                      "sha256":  "00632f9c55efa26e7606fa68bf1f8f9a18b605d000beb3bc6278c523aeb0debd",
+                      "mtime":  "2026-12-19 13:27:17"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d3_stdout.log",
+                      "bytes":  40580,
+                      "sha256":  "fd7fa1945edd6f25f5330b8e8711c5e9895390119e1a5d16555b5e7c76037604",
+                      "mtime":  "2026-12-19 13:27:17"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d4.log",
+                      "bytes":  23503,
+                      "sha256":  "bcb541d75fc96a059026133143be6aabf8679e2b5e50b44018ead27e919a7980",
+                      "mtime":  "2026-12-19 13:29:36"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p3d4_stdout.log",
+                      "bytes":  47008,
+                      "sha256":  "a2aa485d4c5bcd3f4cbdf0da16e363f79b58cbdd0616a11fc4b24b8a23833fb3",
+                      "mtime":  "2026-12-19 13:29:36"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p4b.log",
+                      "bytes":  22932,
+                      "sha256":  "48412e087ed51066408617c3b1680b33c4038cd9c7e36b6fb52d06515c0851be",
+                      "mtime":  "2026-12-19 14:41:15"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p4b_stdout.log",
+                      "bytes":  45866,
+                      "sha256":  "1d487b3324585c07f7b1f74c5e043c2138c96be738943e1245fbc67851b09a40",
+                      "mtime":  "2026-12-19 14:41:15"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p4bclean.log",
+                      "bytes":  22637,
+                      "sha256":  "c72aee9627de4ee2a182aa0d806bf4913f749c776ada5b4b0f64debf833a458c",
+                      "mtime":  "2026-12-19 14:46:16"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p4bclean_stdout.log",
+                      "bytes":  45276,
+                      "sha256":  "87eb8c8620a20d45a3f780a3e3d16c1cfd74bea609693c3d7dfa311e63414274",
+                      "mtime":  "2026-12-19 14:46:16"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p4f_base600.log",
+                      "bytes":  8251,
+                      "sha256":  "e3208944c5311a02349e554a6a6248517bfa1c96150cf7bc2501e31bb9ff3d74",
+                      "mtime":  "2026-12-19 16:27:08"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_p4f_slow.log",
+                      "bytes":  16431,
+                      "sha256":  "3629a2c7cb2f803d3a4c67b7a8a115e879d9094f567b115a3a2736de6c4e2924",
+                      "mtime":  "2026-12-19 16:26:44"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_seed0.log",
+                      "bytes":  8018,
+                      "sha256":  "a20b5de271ac719dade77e128a480d0f18b596b84c21cf6c4682a3b74835955a",
+                      "mtime":  "2026-12-19 12:44:48"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_seed0_stdout.log",
+                      "bytes":  16038,
+                      "sha256":  "3ceffa838b467649b29e047d8af26b83f9ee8c32523e71a06d2b9f6ad58cd68b",
+                      "mtime":  "2026-12-19 12:44:48"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_slow12.log",
+                      "bytes":  18276,
+                      "sha256":  "eb1ee8fc687518690c9523b7e4ab6e52699b6b751fdd6edb0077cbed20ee7218",
+                      "mtime":  "2026-12-19 15:59:56"
+                  },
+                  {
+                      "path":  "logs/train_p2_head_slow18.log",
+                      "bytes":  18578,
+                      "sha256":  "50eaa8ea40839b216f0efec185bc9db087c4e1ca8bba5d9f2aef064c56c30059",
+                      "mtime":  "2026-12-19 16:01:51"
+                  },
+                  {
+                      "path":  "logs/train_p4f_base600.log",
+                      "bytes":  16504,
+                      "sha256":  "309ce5fa3cebb470c4f0021167d1505af5234aa4f966d6c30f168ed4af56bdee",
+                      "mtime":  "2026-12-19 16:27:08"
+                  },
+                  {
+                      "path":  "logs/train_p4f_slow.log",
+                      "bytes":  32864,
+                      "sha256":  "47893ab33427dedec73de4549227dfc1c4e58333161afbe1f000272675b71356",
+                      "mtime":  "2026-12-19 16:26:44"
+                  },
+                  {
+                      "path":  "logs/train_slow12.log",
+                      "bytes":  36554,
+                      "sha256":  "4dc66c8f4b17a21f160117c9893bda47e7c4c58c2fc4b3b729c2a8d54ebe86bc",
+                      "mtime":  "2026-12-19 15:59:56"
+                  },
+                  {
+                      "path":  "logs/train_slow18.log",
+                      "bytes":  37158,
+                      "sha256":  "300b1f2005f912c9f22ef1ad44df5fd58c9e2d179bf429b267dd7e8be336023f",
+                      "mtime":  "2026-12-19 16:01:51"
+                  },
+                  {
+                      "path":  "OPEN_SOURCE_HANDOFF_FAST.md",
+                      "bytes":  12934,
+                      "sha256":  "7d43e06d8bb74f618ff746ac6afdfce320588fa89ecef11addc276d823d393ff",
+                      "mtime":  "2026-12-19 17:29:32"
+                  },
+                  {
+                      "path":  "P1_COUPLING.md",
+                      "bytes":  19017,
+                      "sha256":  "476338bb848b4163beba3cff774b502ffb0dfefcc485fa4b27914b8493e018c4",
+                      "mtime":  "2026-12-19 12:25:21"
+                  },
+                  {
+                      "path":  "P1_MECHANISMS.md",
+                      "bytes":  20144,
+                      "sha256":  "a5a029f36e410f09d4feb2aa3aa0b178c0b309bda2d24889cf91f7c26fecaa28",
+                      "mtime":  "2026-12-19 12:29:03"
+                  },
+                  {
+                      "path":  "P2_DIRECT.md",
+                      "bytes":  46101,
+                      "sha256":  "6847afe0e12db19f4fdbd7577a10e750794d949691a65d54dd535915b4db9f28",
+                      "mtime":  "2026-12-19 17:29:32"
+                  },
+                  {
+                      "path":  "P2_PLAN.md",
+                      "bytes":  7298,
+                      "sha256":  "959e0bfee4074c0c0d89dd0a14543ea4625f37d3b5e6ac11e763650baea2e95b",
+                      "mtime":  "2026-12-19 12:27:44"
+                  },
+                  {
+                      "path":  "P2_REPORT.md",
+                      "bytes":  29047,
+                      "sha256":  "db6791df29cecfef1566a9a70c44d6efd8298d9d2ca4ca2a360fb440857a40db",
+                      "mtime":  "2026-12-19 13:58:26"
+                  },
+                  {
+                      "path":  "P3_REPORT.md",
+                      "bytes":  15487,
+                      "sha256":  "73b891432a72d750f80d042c4eaf33dca6ac034a38f4b7dfa2318d642d1baa71",
+                      "mtime":  "2026-12-19 13:17:16"
+                  },
+                  {
+                      "path":  "P3D_REPORT.md",
+                      "bytes":  17278,
+                      "sha256":  "96086af4e9c6407c55403dec1e1ba07c1fc5435a4c4d8096f15f2227eeb2e69c",
+                      "mtime":  "2026-12-19 13:30:25"
+                  },
+                  {
+                      "path":  "P4_PLAN.md",
+                      "bytes":  42233,
+                      "sha256":  "c4e8b5a8ff8e3279c35a239f9481f8d87bb13d71a4a5aaaae20d16a0975be99f",
+                      "mtime":  "2026-12-19 17:29:32"
+                  },
+                  {
+                      "path":  "P4A_ONLINE_REPORT.md",
+                      "bytes":  13976,
+                      "sha256":  "689f3e5f5c699e257c636a2ee61c5bf804c8c870da36f6dc700e3bcaa1c50206",
+                      "mtime":  "2026-12-19 14:54:32"
+                  },
+                  {
+                      "path":  "P4A_REPORT.md",
+                      "bytes":  18203,
+                      "sha256":  "0d66de043b61beb995bf66aa05237354446fb269f76ca980f935feddc976754a",
+                      "mtime":  "2026-12-19 14:54:30"
+                  },
+                  {
+                      "path":  "P4B_PLAN.md",
+                      "bytes":  9331,
+                      "sha256":  "5beb721ff8f90d3464f69bc484e1a3ce6b9d759614adcd919f223b6946af4475",
+                      "mtime":  "2026-12-19 14:31:15"
+                  },
+                  {
+                      "path":  "P4B_REPORT.md",
+                      "bytes":  17922,
+                      "sha256":  "afe97feb5d3862fa99acd401b65ed51e129cc25582a4ac3e3e56cb54dc0a782a",
+                      "mtime":  "2026-12-19 14:54:35"
+                  },
+                  {
+                      "path":  "P4C_REPORT.md",
+                      "bytes":  19265,
+                      "sha256":  "9b41e11d435af9c57f4ff4f2de2d1ea4c17c720e5425899cfff0018106708bfc",
+                      "mtime":  "2026-12-19 17:29:32"
+                  },
+                  {
+                      "path":  "P4C_V5_REPORT.md",
+                      "bytes":  10440,
+                      "sha256":  "a6d2ec9858c03b13af63f0f8d80f83f44bffbb6bb5563f9a858ab6401eff23b6",
+                      "mtime":  "2026-12-19 17:29:32"
+                  },
+                  {
+                      "path":  "P4D_GUARD_REPORT.md",
+                      "bytes":  19377,
+                      "sha256":  "1b0508af72c4e5feaecb7ee22d1ed60b8b9c716ce6aea8246225120d6da6c4be",
+                      "mtime":  "2026-12-19 15:39:14"
+                  },
+                  {
+                      "path":  "P4F_HEADROOM_CORRECTION.md",
+                      "bytes":  11745,
+                      "sha256":  "1a4f3eacfa4c0593fa7352d5727f0998191de3b2b16ad968ac6749b0f9a2a6d1",
+                      "mtime":  "2026-12-19 16:51:21"
+                  },
+                  {
+                      "path":  "PLAN.md",
+                      "bytes":  13965,
+                      "sha256":  "112ddbd8cc9472319b0dd70ad8d2d32266165df294efb88a1165d9da846bd3c6",
+                      "mtime":  "2026-12-18 22:40:52"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  35700,
+                      "sha256":  "f36c986481ebda0faedef3a5c6e1fcfea224b4e4e315a04308dc396ea988ab3d",
+                      "mtime":  "2026-12-19 17:29:32"
+                  },
+                  {
+                      "path":  "results/direct_f1d.json",
+                      "bytes":  311202,
+                      "sha256":  "a41bb0e5e34177c8f8e6b0dd8c73f2e24863ec86315adffac3b7f5c9723b8a36",
+                      "mtime":  "2026-12-19 13:56:29"
+                  },
+                  {
+                      "path":  "results/direct_f3_f1d_assert.json",
+                      "bytes":  353904,
+                      "sha256":  "51b7023323a58be288cde935f7fe2139fe06dcd34c35ef18fe3003410db5fa78",
+                      "mtime":  "2026-12-19 14:11:43"
+                  },
+                  {
+                      "path":  "results/direct_f3_f2a_assert.json",
+                      "bytes":  239804,
+                      "sha256":  "7e8b74c4438139cd57cff7733f544c697415d6a4b34082c7cbd69bf431f6630c",
+                      "mtime":  "2026-12-19 14:15:17"
+                  },
+                  {
+                      "path":  "results/direct_f3_f2a_plain.json",
+                      "bytes":  120007,
+                      "sha256":  "f4215244e7983228253ce2e67780e772e1596a0cc054b7a07e54297cb4cc4871",
+                      "mtime":  "2026-12-19 14:13:22"
+                  },
+                  {
+                      "path":  "results/direct_f3_union_assert.json",
+                      "bytes":  241873,
+                      "sha256":  "f806a217c76bc2b63224a1cb5caad169903594ff1329756c4f435663a8dc0ea4",
+                      "mtime":  "2026-12-19 14:17:45"
+                  },
+                  {
+                      "path":  "results/direct_f3_union_assert_canon.json",
+                      "bytes":  242109,
+                      "sha256":  "8030d070d6d3cee9c3e59068a9ff113e2ec685ae48116d52b1a7b470880d8c33",
+                      "mtime":  "2026-12-19 14:27:43"
+                  },
+                  {
+                      "path":  "results/direct_f3_union_assert_canon_ff.json",
+                      "bytes":  244029,
+                      "sha256":  "fe7e39f52ae5b90c3c3f45683213f5124b3493a1398c806349c6b937499621b5",
+                      "mtime":  "2026-12-19 14:42:34"
+                  },
+                  {
+                      "path":  "results/direct_f3_union_assert_p4b_top12.json",
+                      "bytes":  243294,
+                      "sha256":  "4212547e2c0f2ccd79ee3c4429a3ccc0cbea237bd9e0a7ff06411d23ecd1a2f7",
+                      "mtime":  "2026-12-19 14:30:31"
+                  },
+                  {
+                      "path":  "results/direct_f3_union_assert_v2.json",
+                      "bytes":  244364,
+                      "sha256":  "88ac0015b2f11644aad51ea4293143f5c28dd610fbf958e49a4cca63f2493208",
+                      "mtime":  "2026-12-19 14:43:01"
+                  },
+                  {
+                      "path":  "results/direct_f3_union_v3.json",
+                      "bytes":  245034,
+                      "sha256":  "f76a1c5b090481c21dac300132b90cf02f5220728a3328c3e744aa05c435cd3a",
+                      "mtime":  "2026-12-19 14:44:24"
+                  },
+                  {
+                      "path":  "results/direct_integration.json",
+                      "bytes":  820578,
+                      "sha256":  "2ffc18612175e6ebd6f79279e27e3387ed2db0f9eb0c77e9b58cfdf38f55bf62",
+                      "mtime":  "2026-12-19 13:09:35"
+                  },
+                  {
+                      "path":  "results/direct_integration_final.json",
+                      "bytes":  820578,
+                      "sha256":  "2ffc18612175e6ebd6f79279e27e3387ed2db0f9eb0c77e9b58cfdf38f55bf62",
+                      "mtime":  "2026-12-19 13:09:35"
+                  },
+                  {
+                      "path":  "results/direct_integration_pre_textfix.json",
+                      "bytes":  801652,
+                      "sha256":  "f34368e4da9cd331f85c2c3ec28a8c336a64277309d8457c57ac86bd9edd25cd",
+                      "mtime":  "2026-12-19 13:03:50"
+                  },
+                  {
+                      "path":  "results/direct_p4a_union_canon_fallback.json",
+                      "bytes":  46498,
+                      "sha256":  "e697261288b30a96315aada86b5ba3c2147658d132f97ca6dc6328a6b2d97381",
+                      "mtime":  "2026-12-19 14:27:35"
+                  },
+                  {
+                      "path":  "results/direct_p4b_factfirst_probes.json",
+                      "bytes":  65899,
+                      "sha256":  "37ddc38c9745a3576e31130c90b0cb0faeeac5b7a75d394c513ab27e1fc54055",
+                      "mtime":  "2026-12-19 14:42:25"
+                  },
+                  {
+                      "path":  "results/direct_p4b_probes_top12.json",
+                      "bytes":  65209,
+                      "sha256":  "1293376566cd86db87f0bfa07a00b7c1df33237683b4b9836f470a56e1a95de9",
+                      "mtime":  "2026-12-19 14:29:35"
+                  },
+                  {
+                      "path":  "results/direct_p4b_probes_top12_agefirst.json",
+                      "bytes":  65219,
+                      "sha256":  "f4ee823384c777761800e6ca3a567bbd46bff4820a2904f5435077f2d3eb1a7e",
+                      "mtime":  "2026-12-19 14:30:21"
+                  },
+                  {
+                      "path":  "results/direct_p4c_directspan.json",
+                      "bytes":  258790,
+                      "sha256":  "6b144db082f88f683c9e45ba9922274c35a008fe1c6aa06c89b93d334b0e90fb",
+                      "mtime":  "2026-12-19 14:51:49"
+                  },
+                  {
+                      "path":  "results/direct_smoke.json",
+                      "bytes":  21236,
+                      "sha256":  "b89ba0fd13cf367c20d35d16f6c408c5036b703a61e2e67fdfa721eb540d10e7",
+                      "mtime":  "2026-12-19 12:51:34"
+                  },
+                  {
+                      "path":  "results/direct_textfix.json",
+                      "bytes":  312973,
+                      "sha256":  "469e6c8ad92e14cb324b88a5ab63a28e6637759006dfacf285179d3d60e700e6",
+                      "mtime":  "2026-12-19 13:09:32"
+                  },
+                  {
+                      "path":  "results/f1_calibration.json",
+                      "bytes":  32710,
+                      "sha256":  "e8575053da0fb02e79e20d5059fc2b090f71c580150197c86621c808b9af43c8",
+                      "mtime":  "2026-12-19 13:52:58"
+                  },
+                  {
+                      "path":  "results/f1a_eval.json",
+                      "bytes":  575528,
+                      "sha256":  "e4270ad68c5e05ece223dcdd4335490ed85c52ebe2499e4e01d3577d4d54ea3c",
+                      "mtime":  "2026-12-19 13:44:39"
+                  },
+                  {
+                      "path":  "results/f1b_eval.json",
+                      "bytes":  570173,
+                      "sha256":  "13572f841c590df4e3ecbb8c67631d92f725383b571211cf95935ac1a4fa7a6a",
+                      "mtime":  "2026-12-19 13:46:38"
+                  },
+                  {
+                      "path":  "results/f1c_eval.json",
+                      "bytes":  567909,
+                      "sha256":  "62d9e3a38e71b0eddfdd2fa0ca9fb191ddde3be496e6153f59c72ebe0b79572f",
+                      "mtime":  "2026-12-19 13:49:54"
+                  },
+                  {
+                      "path":  "results/f1d_eval.json",
+                      "bytes":  570850,
+                      "sha256":  "9899a764b2a1c6ac19c0a1a9576e6e85bde69292f87a8b628e4aa19e9eb94801",
+                      "mtime":  "2026-12-19 13:52:14"
+                  },
+                  {
+                      "path":  "results/f2_eval.json",
+                      "bytes":  570360,
+                      "sha256":  "dff01e3b8fdd901aa2bea88bba7a4d9d2ed098c80d74105b862d424caed6e653",
+                      "mtime":  "2026-12-19 14:02:58"
+                  },
+                  {
+                      "path":  "results/f2b_eval.json",
+                      "bytes":  571508,
+                      "sha256":  "43ffa46525fd5cacb3e06056a5f411a32e301c86368a7b7b3755290f864c97ab",
+                      "mtime":  "2026-12-19 14:06:21"
+                  },
+                  {
+                      "path":  "results/f3_ensemble.json",
+                      "bytes":  7431,
+                      "sha256":  "b3e1ff75ab9428d8082368d469daf99915bb482186892946c649ace97b6ede7d",
+                      "mtime":  "2026-12-19 14:09:31"
+                  },
+                  {
+                      "path":  "results/p1_coupled_state_auto.pkl",
+                      "bytes":  38743,
+                      "sha256":  "bb696a82ff533b3f96d2877e5199a574fa498d403d33260fa7df840885e470cd",
+                      "mtime":  "2026-12-19 12:24:09"
+                  },
+                  {
+                      "path":  "results/p1_coupled_state_crossproc.pkl",
+                      "bytes":  47524,
+                      "sha256":  "43927ccbf8e195125a2324120ad51344f8d49a693691048a941a77704c736e51",
+                      "mtime":  "2026-12-19 12:24:31"
+                  },
+                  {
+                      "path":  "results/p1_coupled_state_quiet_med_messages.pkl",
+                      "bytes":  31511,
+                      "sha256":  "f72be631a18e7d7e907e025ac0786c131280e9d0687f0037458374878d951dcb",
+                      "mtime":  "2026-12-19 12:24:08"
+                  },
+                  {
+                      "path":  "results/p1_coupled_traj.json",
+                      "bytes":  279857,
+                      "sha256":  "7c9950b4961c2657a3163ed4e2c1c4ca426dd8afd71f3b5c28e066e986e04f2f",
+                      "mtime":  "2026-12-19 12:24:09"
+                  },
+                  {
+                      "path":  "results/p1_coupled_trigger.json",
+                      "bytes":  58502,
+                      "sha256":  "99d3d9494d8c29fe15645fa0d3aa78053804c540180e8f64b37bbf92edcd157d",
+                      "mtime":  "2026-12-19 12:24:09"
+                  },
+                  {
+                      "path":  "results/p1_diagnostics.json",
+                      "bytes":  242524,
+                      "sha256":  "01fe33cc12a145ddac0af235c7f842b27659b8a863a9910f6574b1a041eb4c2f",
+                      "mtime":  "2026-12-19 12:27:48"
+                  },
+                  {
+                      "path":  "results/p1_restart_crossproc.json",
+                      "bytes":  1444,
+                      "sha256":  "951a24016b50b3cf1c3c806c49d83107a2942384c3f7fd93508f3ee6b6255b9e",
+                      "mtime":  "2026-12-19 12:24:37"
+                  },
+                  {
+                      "path":  "results/p1_restart_crossproc_inproc.json",
+                      "bytes":  780,
+                      "sha256":  "262349fd0078aa0eebf9aa3ca7d51bb5a6c6fafe378939253a4a280fae4db69d",
+                      "mtime":  "2026-12-19 12:24:31"
+                  },
+                  {
+                      "path":  "results/p1_state_roundtrip_swap_off.pkl",
+                      "bytes":  6587,
+                      "sha256":  "56dcd164277f0f3f6c28bbb7b3b723ab6b7d331ab005f16923647118bb4df19f",
+                      "mtime":  "2026-12-19 12:26:24"
+                  },
+                  {
+                      "path":  "results/p1_state_roundtrip_swap_on.pkl",
+                      "bytes":  6589,
+                      "sha256":  "11fbb4b04a9796fd285ef47e453f7a86f7ae6874afe513567714df7ffb4e7111",
+                      "mtime":  "2026-12-19 12:26:24"
+                  },
+                  {
+                      "path":  "results/p1_trajectories.json",
+                      "bytes":  977284,
+                      "sha256":  "20a41cd0d9f26dcf007cd14a652a45316dee4b2abeab742b8c90f674afdb4b10",
+                      "mtime":  "2026-12-19 12:27:48"
+                  },
+                  {
+                      "path":  "results/p2_eval.json",
+                      "bytes":  561166,
+                      "sha256":  "976f022b88f747ccc09f490db8e30ec6e30a59cdac7e0b2928c1e1259885caaf",
+                      "mtime":  "2026-12-19 12:45:31"
+                  },
+                  {
+                      "path":  "results/p2_eval_epoch1.json",
+                      "bytes":  553700,
+                      "sha256":  "f829e8c5515998b43ee0a8cc0aac92484ca535bf9551ce78863b35e31e69834a",
+                      "mtime":  "2026-12-19 12:45:57"
+                  },
+                  {
+                      "path":  "results/p2_eval_gain2.json",
+                      "bytes":  560892,
+                      "sha256":  "8f06f6bb53a67e0765a16efc776552f3ffe7f293d17892848f71605932b1ccb2",
+                      "mtime":  "2026-12-19 12:48:02"
+                  },
+                  {
+                      "path":  "results/p2_selection.json",
+                      "bytes":  6178,
+                      "sha256":  "6e13b3a9d384e407e60122a22d82418759715f059849d5a0076032d5c3322c1e",
+                      "mtime":  "2026-12-19 12:47:13"
+                  },
+                  {
+                      "path":  "results/p3_eval.json",
+                      "bytes":  565089,
+                      "sha256":  "a1650247bb0c726e96ff52f7a1b8e3c6d6aeb0e28d4f930bbc9e4157cbd9b82b",
+                      "mtime":  "2026-12-19 13:13:24"
+                  },
+                  {
+                      "path":  "results/p3_field_sweep.json",
+                      "bytes":  4984,
+                      "sha256":  "c3b5afef9dcf0bb5de1e0deee1bbd5304d9a6a0041dbe66dc5e25b4c928ef62e",
+                      "mtime":  "2026-12-19 13:09:23"
+                  },
+                  {
+                      "path":  "results/p3b_eval.json",
+                      "bytes":  566356,
+                      "sha256":  "afba12ea7064aabe2c69143dcb3df3bd963aab5fe0d8ca898d5c292990d94f63",
+                      "mtime":  "2026-12-19 13:15:05"
+                  },
+                  {
+                      "path":  "results/p3c_eval.json",
+                      "bytes":  567031,
+                      "sha256":  "352e73aefc627c29b408d5fe81cc3aa71af19152d02d238e8bc89f310f5dad61",
+                      "mtime":  "2026-12-19 13:16:24"
+                  },
+                  {
+                      "path":  "results/p3d1_eval.json",
+                      "bytes":  564324,
+                      "sha256":  "4a30104e4f2aca8de0967925c2162ef6f39f95e9642e4960c905e112e0f5d3ae",
+                      "mtime":  "2026-12-19 13:22:57"
+                  },
+                  {
+                      "path":  "results/p4a_hybrid.json",
+                      "bytes":  64518,
+                      "sha256":  "8574432daa81700913d3462d8945c77d9fee87c718c5c5dffbc13fd04c0d807f",
+                      "mtime":  "2026-12-19 14:24:24"
+                  },
+                  {
+                      "path":  "results/p4a_hybrid_canon.json",
+                      "bytes":  64641,
+                      "sha256":  "d76e40b091f10c152d92dceb796439dd6180e9d6c0544274fb992007808cc8dc",
+                      "mtime":  "2026-12-19 14:27:54"
+                  },
+                  {
+                      "path":  "results/p4a_hybrid_canon_ff.json",
+                      "bytes":  64843,
+                      "sha256":  "c55f6a27106d88db0ce41c4afa3fd2e45ca7031ad953f32f235dba3722996635",
+                      "mtime":  "2026-12-19 14:42:37"
+                  },
+                  {
+                      "path":  "results/p4a_hybrid_p4b_top12.json",
+                      "bytes":  64832,
+                      "sha256":  "8180c525e1e695c4c21677f08c72b6989e527052c7f043deeadbe545f5091cfa",
+                      "mtime":  "2026-12-19 14:30:34"
+                  },
+                  {
+                      "path":  "results/p4a_hybrid_v2.json",
+                      "bytes":  64667,
+                      "sha256":  "6f16488b4e59391b65bce4a738932aff1ef9c8b3cd103dce0e81619129e36dce",
+                      "mtime":  "2026-12-19 14:43:04"
+                  },
+                  {
+                      "path":  "results/p4a_hybrid_v3.json",
+                      "bytes":  64405,
+                      "sha256":  "0f1f8565a975fd1a10f0e12988042e513d011f18043d04a5601235609e6ec742",
+                      "mtime":  "2026-12-19 14:45:06"
+                  },
+                  {
+                      "path":  "results/p4b_eval.json",
+                      "bytes":  579580,
+                      "sha256":  "b2e795e3db17c552a727c0dbf491c7ae02c7908174f32ab4ef5af586c84b092e",
+                      "mtime":  "2026-12-19 14:43:21"
+                  },
+                  {
+                      "path":  "results/p4b_refusal_analysis.json",
+                      "bytes":  11837,
+                      "sha256":  "c259078ae35ee9a592b00df79470b2898ef51c11845ba672d7d4c7e39f96e0b8",
+                      "mtime":  "2026-12-19 14:28:27"
+                  },
+                  {
+                      "path":  "results/p4bclean_eval.json",
+                      "bytes":  576980,
+                      "sha256":  "98675b1544f57fbe63ab03767d95a558dbef7d68a6e15980a89c95ab5b96827d",
+                      "mtime":  "2026-12-19 14:46:23"
+                  },
+                  {
+                      "path":  "results/p4c_hybrid_v4.json",
+                      "bytes":  37527,
+                      "sha256":  "baf850303ec6ad469b968ba3f0738a7ce4d6f1a46aac550a5a9b5ac2de1f5d43",
+                      "mtime":  "2026-12-19 14:53:20"
+                  },
+                  {
+                      "path":  "results/p4c_v5_offline.json",
+                      "bytes":  112005,
+                      "sha256":  "3dac8301032dac6b7dc95842275400c8ac2129783b864a9297c6094cecb8e45a",
+                      "mtime":  "2026-12-19 17:29:13"
+                  },
+                  {
+                      "path":  "results/p4c_v5_selector_batch0.txt",
+                      "bytes":  5512,
+                      "sha256":  "517eba87873d4d602e590db83d38245657f36f725c68bd09356c7b2f9b950f6f",
+                      "mtime":  "2026-12-19 17:26:31"
+                  },
+                  {
+                      "path":  "results/p4c_v5_selector_batch1.txt",
+                      "bytes":  5968,
+                      "sha256":  "1701067b47a0baa4c60b1b3f18e8708fc7a9750f93930d0837400526fe24c327",
+                      "mtime":  "2026-12-19 17:26:31"
+                  },
+                  {
+                      "path":  "results/p4c_v5_selector_prompt.json",
+                      "bytes":  22583,
+                      "sha256":  "878329ab37745b7bc95404f5f827006c0c79b6175ede9339690b12152574cb4a",
+                      "mtime":  "2026-12-19 17:26:31"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batch0.txt",
+                      "bytes":  6231,
+                      "sha256":  "4341e86b1cdf716abf9bed6b2cdbd7dc881f19f502cf3a8b043aeb98ffba85f0",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batch1.txt",
+                      "bytes":  5978,
+                      "sha256":  "f27187118a3ef3b42a15cd5d221a15e97d78b88304d62bebc94f464e2d51ff8a",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batch2.txt",
+                      "bytes":  6805,
+                      "sha256":  "00103312a44c6fd5b27b3239412e69e9afd9a5759b1f2990f49998e51114c02a",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batch3.txt",
+                      "bytes":  5428,
+                      "sha256":  "53e59d4f44a646bf36b6de66eef2080e769b0238ea903452d716129aa378b83e",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batch4.txt",
+                      "bytes":  6014,
+                      "sha256":  "ac95b076275d83d9fa04a6c75d496ff648cd7979330ee88e5910af71334335b6",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batch5.txt",
+                      "bytes":  3760,
+                      "sha256":  "4b6ef807d302a5d0db725586a8a63050e9d5582a4045c758fa3109af749ebde1",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_b2_batches.json",
+                      "bytes":  34351,
+                      "sha256":  "d9704a99186168c7dc7921d763042fd82f9861cb6d19401a68c6e9e89b673336",
+                      "mtime":  "2026-12-19 15:31:52"
+                  },
+                  {
+                      "path":  "results/p4d_final_guard.json",
+                      "bytes":  9187,
+                      "sha256":  "a3caa5190129eff15f2c5d80d600a1371fba19e2ba871823da64b6bfa12b1972",
+                      "mtime":  "2026-12-19 15:38:52"
+                  },
+                  {
+                      "path":  "results/p4d_guard_recompute.json",
+                      "bytes":  31083,
+                      "sha256":  "3d313fe4002f11408ee8b623de797403bec980bd4bc0d93f636ebc4fa63145b4",
+                      "mtime":  "2026-12-19 15:17:08"
+                  },
+                  {
+                      "path":  "results/p4d_nli_batch0.txt",
+                      "bytes":  10837,
+                      "sha256":  "e2b58bfc917310e2cca6f56b989d311adbc12b84ae377fddc469dcfb60ae4822",
+                      "mtime":  "2026-12-19 15:20:14"
+                  },
+                  {
+                      "path":  "results/p4d_nli_batch1.txt",
+                      "bytes":  11307,
+                      "sha256":  "2c8a3054bc0c30d7e07fe1ae46e9167003050fbce6054c07dc5465f3d6636604",
+                      "mtime":  "2026-12-19 15:20:14"
+                  },
+                  {
+                      "path":  "results/p4d_nli_batch2.txt",
+                      "bytes":  10555,
+                      "sha256":  "f886f336af13893db5bc4ae696ed2a104342daa3566097859050bcd193a36515",
+                      "mtime":  "2026-12-19 15:20:14"
+                  },
+                  {
+                      "path":  "results/p4d_nli_batch3.txt",
+                      "bytes":  11172,
+                      "sha256":  "054ce933d073d61517f1ee6a2a265422d21eade17265673653cc6b28d9fb3eb5",
+                      "mtime":  "2026-12-19 15:20:14"
+                  },
+                  {
+                      "path":  "results/p4d_nli_batch4.txt",
+                      "bytes":  3531,
+                      "sha256":  "d7e2cd8f9ae99cfe2088769f99064054926fcc64b8c84d356aa89ba28bbe700b",
+                      "mtime":  "2026-12-19 15:20:14"
+                  },
+                  {
+                      "path":  "results/p4d_nli_batches.json",
+                      "bytes":  47515,
+                      "sha256":  "cab44d6e4607ecf988b659b757661dc8f28f31c106aec0f543c4397784cd0188",
+                      "mtime":  "2026-12-19 15:20:14"
+                  },
+                  {
+                      "path":  "results/p4d_nli_prompts.json",
+                      "bytes":  71795,
+                      "sha256":  "a00a8788b0fae3e901b83efa857465a30fae49c6b58e01c58a574eee42877dd8",
+                      "mtime":  "2026-12-19 15:19:56"
+                  },
+                  {
+                      "path":  "results/p4d_nli_verdicts.json",
+                      "bytes":  3356,
+                      "sha256":  "960ee158eb4aa751bdf76cfb738b0271d9f8d3f1b5c78eca16eb96f1f0af6448",
+                      "mtime":  "2026-12-19 15:38:28"
+                  },
+                  {
+                      "path":  "results/p4d_precise_guard.json",
+                      "bytes":  5362,
+                      "sha256":  "f3f7c03f631239883e0501e9f1539a23183343e0eb8f07b9e15545b52981b383",
+                      "mtime":  "2026-12-19 15:31:09"
+                  },
+                  {
+                      "path":  "results/p4f_ab_summary.json",
+                      "bytes":  30238,
+                      "sha256":  "4d87e8de60d5f32455c2244639e827ef30e8dae2b605d851ae741f9aafd697ca",
+                      "mtime":  "2026-12-19 16:31:44"
+                  },
+                  {
+                      "path":  "results/p4f_eval_base600_off.json",
+                      "bytes":  564937,
+                      "sha256":  "e304d02167bdec4844c6d7626d9e5edba0d18bda5e1f24e0af1cbe4adc7f4835",
+                      "mtime":  "2026-12-19 16:30:35"
+                  },
+                  {
+                      "path":  "results/p4f_eval_base600_real.json",
+                      "bytes":  564832,
+                      "sha256":  "e51737f43e319bbdd2013c83cab6cc207f877de52dbc9426c50fff10e4ac5530",
+                      "mtime":  "2026-12-19 16:30:23"
+                  },
+                  {
+                      "path":  "results/p4f_eval_f1d_med.json",
+                      "bytes":  561273,
+                      "sha256":  "5d065e0b3b3e28a000d22502711d53856505a5f7eec13f4ed32743cd5ac74a17",
+                      "mtime":  "2026-12-19 16:31:35"
+                  },
+                  {
+                      "path":  "results/p4f_eval_f1d_off.json",
+                      "bytes":  569788,
+                      "sha256":  "b4adfb5399d97624bba963e38200ed5c211060c57d2da26b3e35c5210d016c28",
+                      "mtime":  "2026-12-19 16:30:41"
+                  },
+                  {
+                      "path":  "results/p4f_eval_f1d_real.json",
+                      "bytes":  568609,
+                      "sha256":  "7a10b2ab3f65998030069addc27fdd5686f01926817c6c0e7f18ddc0e9225ac9",
+                      "mtime":  "2026-12-19 16:30:29"
+                  },
+                  {
+                      "path":  "results/p4f_eval_f1d_shuf.json",
+                      "bytes":  568404,
+                      "sha256":  "24d8398856681716fd5f10697a8f23d7f9eb5fa9015c0f4ea9013b559fc187db",
+                      "mtime":  "2026-12-19 16:31:30"
+                  },
+                  {
+                      "path":  "results/p4f_eval_f1d_zero.json",
+                      "bytes":  568539,
+                      "sha256":  "ba20e3e981957b3969c6d6b20c7f070f6a2889f9b389f419ca62df8eca50adf3",
+                      "mtime":  "2026-12-19 16:31:24"
+                  },
+                  {
+                      "path":  "results/p4f_eval_mods.json",
+                      "bytes":  20655,
+                      "sha256":  "3f4575b139b0741721f19dac735240275469f27a870b81b655c25dc4b987c129",
+                      "mtime":  "2026-12-19 16:50:45"
+                  },
+                  {
+                      "path":  "results/p4f_eval_slow_med.json",
+                      "bytes":  580807,
+                      "sha256":  "5b36e67494ff2977e72a031fedffcaf4c6a8aa8c3465699bfa43d2aed92ea9a2",
+                      "mtime":  "2026-12-19 16:30:12"
+                  },
+                  {
+                      "path":  "results/p4f_eval_slow_off.json",
+                      "bytes":  581078,
+                      "sha256":  "c8eb8c6165e6d352e31fa8998af8a971f02947b18219b8d2465331692b2efd89",
+                      "mtime":  "2026-12-19 16:30:17"
+                  },
+                  {
+                      "path":  "results/p4f_eval_slow_real.json",
+                      "bytes":  581296,
+                      "sha256":  "cfb7920f34873b0db92a3a9e4b72ec7591557d5933e9e9dbe646c761472536c2",
+                      "mtime":  "2026-12-19 16:29:53"
+                  },
+                  {
+                      "path":  "results/p4f_eval_slow_shuf.json",
+                      "bytes":  581234,
+                      "sha256":  "87893d97087fa1d46f8196341f24716beee2e3c4fe0239836b9eb385c66a2412",
+                      "mtime":  "2026-12-19 16:30:05"
+                  },
+                  {
+                      "path":  "results/p4f_eval_slow_zero.json",
+                      "bytes":  580819,
+                      "sha256":  "6ede2a88eb6ac7b5de29c930946ce69812143e3ae4213746c40eca969251cf19",
+                      "mtime":  "2026-12-19 16:29:59"
+                  },
+                  {
+                      "path":  "results/p4f_headroom.json",
+                      "bytes":  5085,
+                      "sha256":  "4c3b29965b3cfd87058e5b9d28b991ef6ef92b3ab3b9668d19b141d088e22ae5",
+                      "mtime":  "2026-12-19 16:29:38"
+                  },
+                  {
+                      "path":  "results/p4f_run6_slow.json",
+                      "bytes":  17492,
+                      "sha256":  "ae0052690ad66facf5072383727aa2b23e0adbb13a68a7c507065335f480616d",
+                      "mtime":  "2026-12-19 16:16:11"
+                  },
+                  {
+                      "path":  "results/slow_a1_f1d_med.json",
+                      "bytes":  568565,
+                      "sha256":  "4baa96d471e85b754cb85527d83622231f02ef8e05e1d4ef3c3ef5038dc93372",
+                      "mtime":  "2026-12-19 15:57:35"
+                  },
+                  {
+                      "path":  "results/slow_a1_f1d_off.json",
+                      "bytes":  569787,
+                      "sha256":  "c1504d2204844e10aaabe18f4e98bb3524e93a4aa9e5b1a34ba8fe8e4969956d",
+                      "mtime":  "2026-12-19 15:57:11"
+                  },
+                  {
+                      "path":  "results/slow_a1_f1d_real.json",
+                      "bytes":  569609,
+                      "sha256":  "30fd9186b93588c136845fe13c89c1f4280d31183edc8bff0d8ac282794ab11c",
+                      "mtime":  "2026-12-19 15:57:02"
+                  },
+                  {
+                      "path":  "results/slow_a1_f1d_shuf.json",
+                      "bytes":  569656,
+                      "sha256":  "03e6ddd3e41f5ac0e4e908a3f9a36ad050fe3d52583ac240377da956e0af57dd",
+                      "mtime":  "2026-12-19 15:57:28"
+                  },
+                  {
+                      "path":  "results/slow_a1_f1d_zero.json",
+                      "bytes":  570373,
+                      "sha256":  "1efcfafd91cc3cc84c7396e30923e38932a440a9aea56aff77e16ad7fa4b5c6b",
+                      "mtime":  "2026-12-19 15:57:19"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow12_med.json",
+                      "bytes":  568235,
+                      "sha256":  "a58cedf3ade88ad30c0200e2ee20f60f67f7bc579313948e19bd39f62380bbb1",
+                      "mtime":  "2026-12-19 16:01:59"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow12_real.json",
+                      "bytes":  570211,
+                      "sha256":  "888a7a13468177f0b5060d64b205b97218370a1737708455848767fabb02711e",
+                      "mtime":  "2026-12-19 16:01:34"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow12_shuf.json",
+                      "bytes":  570149,
+                      "sha256":  "1f519f6a2b5fb263ec02fedc06774f44f26f0608009d9c60a4fe64c9af276652",
+                      "mtime":  "2026-12-19 16:01:50"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow12_zero.json",
+                      "bytes":  570605,
+                      "sha256":  "ae141a15443c8a9918bf1eadac79a4ffc6129b592e4041ee822ad77ab17561e0",
+                      "mtime":  "2026-12-19 16:01:41"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow18_med.json",
+                      "bytes":  570072,
+                      "sha256":  "b9788505225498f06c09baea13211f36051bd3274ea9b649a8b958cce82a395e",
+                      "mtime":  "2026-12-19 16:03:16"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow18_real.json",
+                      "bytes":  570073,
+                      "sha256":  "6d82fe97ba32349a7ed16c497b7085ee016b2ba9e2b66f9d732b3bca3a27f4ba",
+                      "mtime":  "2026-12-19 16:02:51"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow18_shuf.json",
+                      "bytes":  570073,
+                      "sha256":  "ddc0c6d93c205f6ecd93a2c574c9cf9febe7ca2a8deaacc20dba3aa4f38e5e4a",
+                      "mtime":  "2026-12-19 16:03:08"
+                  },
+                  {
+                      "path":  "results/slow_a2_slow18_zero.json",
+                      "bytes":  570073,
+                      "sha256":  "9d395370b4c945f050f08d28b7b1840621da4448d173bef75b563ffc28305dd1",
+                      "mtime":  "2026-12-19 16:02:59"
+                  },
+                  {
+                      "path":  "results/slow_fast_summary.json",
+                      "bytes":  44892,
+                      "sha256":  "2e7cbd09bf14ea4b9758ff4a84ea6ad177d73e8828bf29dc3845615de3292aa4",
+                      "mtime":  "2026-12-19 16:03:35"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1a.jsonl",
+                      "bytes":  9381,
+                      "sha256":  "38f4e2c5bb31ded7704945d54d091857794b8bc0c45370d7918c0331364fa8bd",
+                      "mtime":  "2026-12-19 13:44:13"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1a_summary.json",
+                      "bytes":  2171,
+                      "sha256":  "c93c01fbc347d7e9b8304bdbe7a33ea32ba896224b30d12db0245d98d211e45b",
+                      "mtime":  "2026-12-19 13:44:13"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1b.jsonl",
+                      "bytes":  9387,
+                      "sha256":  "97f313fd02295123a6ab79c7b348015ab36438556de35442ac6a9d6dd1b5562e",
+                      "mtime":  "2026-12-19 13:46:12"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1b_summary.json",
+                      "bytes":  2171,
+                      "sha256":  "d663fd76dab7e2c6f552e62f089bf1a4d7510fc4e7573bde1386959a9449280e",
+                      "mtime":  "2026-12-19 13:46:12"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1c.jsonl",
+                      "bytes":  9380,
+                      "sha256":  "f815573742260dfd6bda190a09270d0f247683cfd9a9c5cbe1f50bcb620ec4a6",
+                      "mtime":  "2026-12-19 13:49:19"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1c_summary.json",
+                      "bytes":  2179,
+                      "sha256":  "a06fdc99886d1ad45eb7ec48eb4fee56091d7f40f9a54185950f8f74416e60f4",
+                      "mtime":  "2026-12-19 13:49:19"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1d.jsonl",
+                      "bytes":  7807,
+                      "sha256":  "e757d99763aa1ec30adc88d9686e5c9d0fe0a11976753579067e7c4c97942fa8",
+                      "mtime":  "2026-12-19 13:51:48"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f1d_summary.json",
+                      "bytes":  2168,
+                      "sha256":  "ee1c54b6623f81605d91d50c4dacaf56cce8736b2cc612644c70bce09e3f2997",
+                      "mtime":  "2026-12-19 13:51:48"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f2.jsonl",
+                      "bytes":  7819,
+                      "sha256":  "b4adca04a58140c870acaa94b663437eec8da0206a2547afc8593661ea7d6929",
+                      "mtime":  "2026-12-19 14:02:32"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f2_summary.json",
+                      "bytes":  2189,
+                      "sha256":  "5c23b0d05cdc6f6d663d2699c31658febad033ce0ff7d9434a950be2b4f50c82",
+                      "mtime":  "2026-12-19 14:02:32"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f2b.jsonl",
+                      "bytes":  7822,
+                      "sha256":  "5947c8f85ac6229c5445b66b631c3c8daa2f54455bfe16b19893e32edf14a567",
+                      "mtime":  "2026-12-19 14:05:55"
+                  },
+                  {
+                      "path":  "results/train_p2_head_f2b_summary.json",
+                      "bytes":  2195,
+                      "sha256":  "19dae23495d7a5c350cf8b193bbe3bf51c8fce9c54480d9e3a06fae80325bcd4",
+                      "mtime":  "2026-12-19 14:05:55"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3.jsonl",
+                      "bytes":  6215,
+                      "sha256":  "274adc02af14d0b0f5a81fffdf750c3d227ee31571a620c065d6e73da298c176",
+                      "mtime":  "2026-12-19 13:12:49"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3_summary.json",
+                      "bytes":  1800,
+                      "sha256":  "cde11c1dee7bb3f5007f1bda5dc80ba917e7cbc836917197e91df4ce2c9ccb6d",
+                      "mtime":  "2026-12-19 13:12:49"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3b.jsonl",
+                      "bytes":  7776,
+                      "sha256":  "dae28b33c82c04e07b3b22ac24d61e8aa6442b22b691d46d881bd5b706844d3f",
+                      "mtime":  "2026-12-19 13:14:44"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3b_summary.json",
+                      "bytes":  1826,
+                      "sha256":  "95fdaaa8af1f1b949a2530155db90492453b2d00a0f6fe23d17e13bbaded7c38",
+                      "mtime":  "2026-12-19 13:14:44"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3c.jsonl",
+                      "bytes":  9311,
+                      "sha256":  "43e451452db2e328da756e0d844cacfbac6b258c56d0ca1d9ee34124157b9184",
+                      "mtime":  "2026-12-19 13:16:06"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3c_summary.json",
+                      "bytes":  1823,
+                      "sha256":  "5ae3d662b5a7c598571b7ad61f5045fb2c791dee6b3b4aa1ca3623c61e872993",
+                      "mtime":  "2026-12-19 13:16:06"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d1.jsonl",
+                      "bytes":  10912,
+                      "sha256":  "54d0ba9dcb26a15e75c2d5799e9e74f7b4371f99bb524030bf24a624efd2d0be",
+                      "mtime":  "2026-12-19 13:22:34"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d1_summary.json",
+                      "bytes":  2002,
+                      "sha256":  "306b8d7aa2a9e52812de765b04d749efa054b1ee0b1d479270acb2e165fd9f8d",
+                      "mtime":  "2026-12-19 13:22:34"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d2.jsonl",
+                      "bytes":  9373,
+                      "sha256":  "7f51edae4a7141bfdb7d779c383d15b1b7330acba71c7842ca89afbbae4765d5",
+                      "mtime":  "2026-12-19 13:25:24"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d2_summary.json",
+                      "bytes":  2082,
+                      "sha256":  "446726c0c57d26179c137cec44fbff6bef6cbc614e6ab1fbabde6f8d0a6c21b4",
+                      "mtime":  "2026-12-19 13:25:24"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d3.jsonl",
+                      "bytes":  9327,
+                      "sha256":  "eda48fade8edb115acf4c607aa30e59884428140adc5249454a782bb635f96f0",
+                      "mtime":  "2026-12-19 13:27:17"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d3_summary.json",
+                      "bytes":  2084,
+                      "sha256":  "503462c6611bc0182aae62ff11b304b6e41fd211f27121a12e3e6a1cbd8864df",
+                      "mtime":  "2026-12-19 13:27:17"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d4.jsonl",
+                      "bytes":  10908,
+                      "sha256":  "ec94a7c7ec1a952677959268e8f51b6eeaec40cd9874204999e12767608da5b4",
+                      "mtime":  "2026-12-19 13:29:36"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p3d4_summary.json",
+                      "bytes":  2082,
+                      "sha256":  "02a0abb127c9e8b0f2f1132466a0b32fe595df1470723aa413c82265e5bac81d",
+                      "mtime":  "2026-12-19 13:29:36"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4b.jsonl",
+                      "bytes":  7804,
+                      "sha256":  "c8e155de915182b0be9513345b8401171f1a131fe65221a6637bb74a1354cd3d",
+                      "mtime":  "2026-12-19 14:41:15"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4b_summary.json",
+                      "bytes":  2229,
+                      "sha256":  "e1335506218fa26a3efb3d97f35bb3e15face4d5f157f1dca00f63a211d0dab1",
+                      "mtime":  "2026-12-19 14:41:15"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4bclean.jsonl",
+                      "bytes":  7817,
+                      "sha256":  "5a4707c1cc7b7b566d190029b6c1c2a6667dcc41f0c40ab2198c16fe46eb3f84",
+                      "mtime":  "2026-12-19 14:46:16"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4bclean_summary.json",
+                      "bytes":  2239,
+                      "sha256":  "34c6c645cbc682c2937bb221f1390083ca8c15fd5b575ef32739853cddf3b75f",
+                      "mtime":  "2026-12-19 14:46:16"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4f_base600.jsonl",
+                      "bytes":  7755,
+                      "sha256":  "48e70b0162d465806d0a5e343a8e7b8ebea96e84d9755be7f7c8b516f1194228",
+                      "mtime":  "2026-12-19 16:27:08"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4f_base600_summary.json",
+                      "bytes":  2288,
+                      "sha256":  "5889d0f99826ba74a94ca4510a414fc38aceded632518cd9861157b36da1a8f3",
+                      "mtime":  "2026-12-19 16:27:08"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4f_slow.jsonl",
+                      "bytes":  7821,
+                      "sha256":  "3e54ac8a0db6a8ad1543eec5713da53dfbb744ce73e93561f24b7f78a17fdba9",
+                      "mtime":  "2026-12-19 16:26:44"
+                  },
+                  {
+                      "path":  "results/train_p2_head_p4f_slow_summary.json",
+                      "bytes":  2287,
+                      "sha256":  "9c5ec15dd4b2033a102ba2f3f7b8724d758448aa863dffefc10340ab8f45cc6d",
+                      "mtime":  "2026-12-19 16:26:44"
+                  },
+                  {
+                      "path":  "results/train_p2_head_seed0.jsonl",
+                      "bytes":  3117,
+                      "sha256":  "311520716db41230433c79f801b0d606eddea00bbe2093f7310add6e5771a337",
+                      "mtime":  "2026-12-19 12:44:48"
+                  },
+                  {
+                      "path":  "results/train_p2_head_seed0_summary.json",
+                      "bytes":  1660,
+                      "sha256":  "c770507cd9f875e9d5f802d9a1e3eb04df75e62f27d1c7cbbb865b0282ecf3c1",
+                      "mtime":  "2026-12-19 12:44:48"
+                  },
+                  {
+                      "path":  "results/train_p2_head_slow12.jsonl",
+                      "bytes":  7811,
+                      "sha256":  "8d9f675d5b0a173a8c54aeab60638fceebdbbb85b3a68b93e2aa3da43c2056dc",
+                      "mtime":  "2026-12-19 15:59:56"
+                  },
+                  {
+                      "path":  "results/train_p2_head_slow12_summary.json",
+                      "bytes":  2235,
+                      "sha256":  "8191fe9c7bf1f4b7b2b13bf9abacd3815c4bd368214a83a8300abad25b7a9f00",
+                      "mtime":  "2026-12-19 15:59:56"
+                  },
+                  {
+                      "path":  "results/train_p2_head_slow18.jsonl",
+                      "bytes":  7809,
+                      "sha256":  "aea2474ae6eceb30b694f3fd2e57944302ca6f8a26cd13e2786ab7bb923a5d9c",
+                      "mtime":  "2026-12-19 16:01:51"
+                  },
+                  {
+                      "path":  "results/train_p2_head_slow18_summary.json",
+                      "bytes":  2237,
+                      "sha256":  "f66a53029a1d0a43a66a23888f29c2ae6f6aa459840ef2198fecb4c4370400e2",
+                      "mtime":  "2026-12-19 16:01:51"
+                  },
+                  {
+                      "path":  "SLOW_FAST_COUPLING_REPORT.md",
+                      "bytes":  15790,
+                      "sha256":  "14767caf02e33d07e18c805045fd8b30b39fa5ede1aec49364b44150f7e1751e",
+                      "mtime":  "2026-12-19 16:05:13"
+                  },
+                  {
+                      "path":  "src/build_field_items.py",
+                      "bytes":  17503,
+                      "sha256":  "2e65563b453af66e6157ddaf98da4dfa54d543780c034a84213aad0a2fd48ffb",
+                      "mtime":  "2026-12-19 12:07:29"
+                  },
+                  {
+                      "path":  "src/direct_integration.py",
+                      "bytes":  51440,
+                      "sha256":  "930a5d73fc080e22891abac9cede17d06a8c6964b3fa500dbdd5d8a16ff1d5ea",
+                      "mtime":  "2026-12-19 14:50:09"
+                  },
+                  {
+                      "path":  "src/eval_p2_head.py",
+                      "bytes":  13337,
+                      "sha256":  "83af8aa3f32d3feda67f725e5f28ac82eb9466b0b20ecec7130873447292c318",
+                      "mtime":  "2026-12-19 15:56:48"
+                  },
+                  {
+                      "path":  "src/f1_calibrate.py",
+                      "bytes":  7318,
+                      "sha256":  "e56ecb55b87b55fc576ba09fc066f1bab3e0988419e2e93f42e5866cb30d76de",
+                      "mtime":  "2026-12-19 13:52:43"
+                  },
+                  {
+                      "path":  "src/f1_hard_shuf.py",
+                      "bytes":  4543,
+                      "sha256":  "8dd09e2dcdbb3947661acebbc5dc7c653078f3d943267610b68b4eacde9e33da",
+                      "mtime":  "2026-12-19 13:47:27"
+                  },
+                  {
+                      "path":  "src/f2_features.py",
+                      "bytes":  6877,
+                      "sha256":  "5663b205567fc949a9c24d058750b0166e5d05c82522ba28016331afe142be26",
+                      "mtime":  "2026-12-19 13:59:11"
+                  },
+                  {
+                      "path":  "src/f2_synth.py",
+                      "bytes":  18100,
+                      "sha256":  "206a9f2f52f0767a8e76e211fa346afedffba453247b41f8418cab87b9573270",
+                      "mtime":  "2026-12-19 13:59:53"
+                  },
+                  {
+                      "path":  "src/f3_ensemble.py",
+                      "bytes":  9910,
+                      "sha256":  "36d73c601d16e86ffa32e9db4f6e372e0b63459cae9d822a17fc4194da68e639",
+                      "mtime":  "2026-12-19 14:09:10"
+                  },
+                  {
+                      "path":  "src/fast_field_p1.py",
+                      "bytes":  37434,
+                      "sha256":  "466a00db34d1afdf01be0a3b3f507fee7778ee57650dc27548fff87c92e65efe",
+                      "mtime":  "2026-12-19 13:08:49"
+                  },
+                  {
+                      "path":  "src/field_eval_lib.py",
+                      "bytes":  15443,
+                      "sha256":  "3f756ce38ad1985412e7db837c8e0110b91db6e6fdd64e38dad06a1597c296dc",
+                      "mtime":  "2026-12-18 22:37:36"
+                  },
+                  {
+                      "path":  "src/field_recall.py",
+                      "bytes":  20162,
+                      "sha256":  "97ba3891a70e7a68c752c42fff8ae6a719824c40c21f7ff409ffe8154d56da64",
+                      "mtime":  "2026-12-18 22:34:52"
+                  },
+                  {
+                      "path":  "src/merge_direct.py",
+                      "bytes":  3949,
+                      "sha256":  "19c6ce356e50dc940c3cc00e1c9f7d17db0b67b39874db2bc847343188000b34",
+                      "mtime":  "2026-12-19 13:01:06"
+                  },
+                  {
+                      "path":  "src/p1_extra.py",
+                      "bytes":  24909,
+                      "sha256":  "68d10c398e557467198c8c7f30bbc5b0006806798524785ff36d971e33d7080a",
+                      "mtime":  "2026-12-19 12:24:43"
+                  },
+                  {
+                      "path":  "src/p1_restart_crossproc.py",
+                      "bytes":  5610,
+                      "sha256":  "96ac813f5e7ad561dab965599682402f1d2f58e7d588e92053b5c054cb1961b5",
+                      "mtime":  "2026-12-19 12:24:23"
+                  },
+                  {
+                      "path":  "src/p2_eval_lib.py",
+                      "bytes":  11003,
+                      "sha256":  "05a0a72650867cc3fc05818d94ea70f09581cb4d843f787cbf58e4a95f2058cc",
+                      "mtime":  "2026-12-19 16:12:40"
+                  },
+                  {
+                      "path":  "src/p2_features.py",
+                      "bytes":  7383,
+                      "sha256":  "fd17cb66fdbf56b9f20362b0c7669456ca14482b35f05154f12c479dcf950703",
+                      "mtime":  "2026-12-19 12:26:15"
+                  },
+                  {
+                      "path":  "src/p2_head.py",
+                      "bytes":  11148,
+                      "sha256":  "4269e176fb96080d36430ab7ca32e27d5bbf37c24d97de14043c51cb2fb08877",
+                      "mtime":  "2026-12-19 16:12:39"
+                  },
+                  {
+                      "path":  "src/p3_features.py",
+                      "bytes":  7017,
+                      "sha256":  "1b5b4df48b5d86ccdfdf705706f844895006552db5e1e0e4e4a92827d45f208e",
+                      "mtime":  "2026-12-19 13:09:44"
+                  },
+                  {
+                      "path":  "src/p3_field_sweep.py",
+                      "bytes":  6143,
+                      "sha256":  "189af73cc1ddc858a5403002d2232b3431fa5c0946a472713b92bfa45027a435",
+                      "mtime":  "2026-12-19 13:08:52"
+                  },
+                  {
+                      "path":  "src/p3d_features.py",
+                      "bytes":  4700,
+                      "sha256":  "8c54543390a04e8dcd128d64b04b88707ee2ecf8131df93623a52889a2b642ee",
+                      "mtime":  "2026-12-19 13:20:04"
+                  },
+                  {
+                      "path":  "src/p3d_synth.py",
+                      "bytes":  14760,
+                      "sha256":  "ca6c70be8735feee36decf3bba4ae57f7f1aa17689b455bb26bcfb7d92d9de2b",
+                      "mtime":  "2026-12-19 13:19:48"
+                  },
+                  {
+                      "path":  "src/p4a_hybrid.py",
+                      "bytes":  24391,
+                      "sha256":  "9d3ab71f14fc1d7cd5bec6592b648835567eb66020c25d77188fdb189f2735e8",
+                      "mtime":  "2026-12-19 14:45:00"
+                  },
+                  {
+                      "path":  "src/p4b_nodes.py",
+                      "bytes":  21125,
+                      "sha256":  "ce8f96793cdf453155606ddf4124583a8998925995fd058ec7f1e52f8666c9e7",
+                      "mtime":  "2026-12-19 14:43:29"
+                  },
+                  {
+                      "path":  "src/p4b_refusal_analysis.py",
+                      "bytes":  3195,
+                      "sha256":  "b1ee6db147739f66e81fc03e4753eae770f5fe131c6c789f2bd73f2fb0123dd5",
+                      "mtime":  "2026-12-19 14:28:25"
+                  },
+                  {
+                      "path":  "src/p4b_v3.py",
+                      "bytes":  6067,
+                      "sha256":  "a2a9a52c9e0bedc7bc2cb7fcd8be742734f4fe28c60be5f7612c1507141aec27",
+                      "mtime":  "2026-12-19 14:44:20"
+                  },
+                  {
+                      "path":  "src/p4c_v4.py",
+                      "bytes":  12917,
+                      "sha256":  "796bc9b4419021865fa47521ac19b091557591829cf1a0282b6f32d095bdf15b",
+                      "mtime":  "2026-12-19 14:53:17"
+                  },
+                  {
+                      "path":  "src/p4c_v5.py",
+                      "bytes":  36749,
+                      "sha256":  "643e9920cd2c2ecf6734da00386d3ef89616f168f749e3965c4b190f7e64992d",
+                      "mtime":  "2026-12-19 17:29:06"
+                  },
+                  {
+                      "path":  "src/p4c_v5_selector.py",
+                      "bytes":  2899,
+                      "sha256":  "624e333589f506bed50700fbc9920675530595c7a2bcff4f04d51c91719f8f2d",
+                      "mtime":  "2026-12-19 17:26:23"
+                  },
+                  {
+                      "path":  "src/p4d_b2_batches.py",
+                      "bytes":  4646,
+                      "sha256":  "a748160aff97a06d849952dcfc86b5a0b09a9beb924201b6ad0137651642be9f",
+                      "mtime":  "2026-12-19 15:31:46"
+                  },
+                  {
+                      "path":  "src/p4d_extract_verdicts.py",
+                      "bytes":  999,
+                      "sha256":  "fd58fbb7223ce87f4a4ceb6bfb5d6a073e744b07eda8babebeb79722fd82eb1c",
+                      "mtime":  "2026-12-19 15:30:01"
+                  },
+                  {
+                      "path":  "src/p4d_guard_recompute.py",
+                      "bytes":  34524,
+                      "sha256":  "d10709df2ca9b3e8018a786e4f647ed03ad938bc31fd8b615db99869dfbc97d4",
+                      "mtime":  "2026-12-19 15:16:58"
+                  },
+                  {
+                      "path":  "src/p4d_make_batches.py",
+                      "bytes":  1893,
+                      "sha256":  "e2be45bb77f6e5f0b2e4b52a754f27476179757932256767e988622c543a20d9",
+                      "mtime":  "2026-12-19 15:20:11"
+                  },
+                  {
+                      "path":  "src/p4d_precise_guard.py",
+                      "bytes":  22200,
+                      "sha256":  "69e667f08db900fd536940b646e9a0768db3efa7efbe45f098472f717f9de45c",
+                      "mtime":  "2026-12-19 15:38:42"
+                  },
+                  {
+                      "path":  "src/p4f_build.py",
+                      "bytes":  18921,
+                      "sha256":  "b4a70b130996948cab05cfa332b00fd82c1549707939faacb54605a04fe3247e",
+                      "mtime":  "2026-12-19 16:20:05"
+                  },
+                  {
+                      "path":  "src/p4f_eval_mods.py",
+                      "bytes":  11303,
+                      "sha256":  "85cd13c8c070efe4a7dd7426a807222f2e80d0cd9f6f4347a4b49a4329fc68b2",
+                      "mtime":  "2026-12-19 16:48:16"
+                  },
+                  {
+                      "path":  "src/p4f_eval_summary.py",
+                      "bytes":  8122,
+                      "sha256":  "769adffb2bf4f940c4ca2b1fc0bc7ba5eaa22c6bba27912761788bff7bd8c598",
+                      "mtime":  "2026-12-19 16:31:38"
+                  },
+                  {
+                      "path":  "src/p4f_headroom.py",
+                      "bytes":  10339,
+                      "sha256":  "c6e69e15bbf5d5ae7de80882db77b1de61a95095a9c021bd81463d3f156b4018",
+                      "mtime":  "2026-12-19 16:26:26"
+                  },
+                  {
+                      "path":  "src/p4f_qwen_extract.py",
+                      "bytes":  7671,
+                      "sha256":  "9cfd5143eefa760c46a364de30039570d744791c058a7159922ddad4fcc082cb",
+                      "mtime":  "2026-12-19 16:12:26"
+                  },
+                  {
+                      "path":  "src/run_p1_coupled_diagnostics.py",
+                      "bytes":  27212,
+                      "sha256":  "737eac070657531d14061cfc3368545c952e6d0b458beff7f0d6a1eee5d8796d",
+                      "mtime":  "2026-12-19 12:23:41"
+                  },
+                  {
+                      "path":  "src/run_p1_diagnostics.py",
+                      "bytes":  41350,
+                      "sha256":  "fa8083af465bf9ffeb10d93cf10d678d0d6b0d10d93a7b4922dc483db0e14beb",
+                      "mtime":  "2026-12-19 12:14:05"
+                  },
+                  {
+                      "path":  "src/select_p2_head.py",
+                      "bytes":  6669,
+                      "sha256":  "f8f1407c62422e081f92799af9e141e6bc1fd41331e7996b94bdaa736cd9d961",
+                      "mtime":  "2026-12-19 12:46:58"
+                  },
+                  {
+                      "path":  "src/slow_fast_features.py",
+                      "bytes":  11999,
+                      "sha256":  "1ad37bd89953f48ab16c9f2f528a65c426924d4e833e5bdc757bd6b6983650c4",
+                      "mtime":  "2026-12-19 15:49:39"
+                  },
+                  {
+                      "path":  "src/slow_fast_print.py",
+                      "bytes":  1160,
+                      "sha256":  "4780de772e3da211ffb9c5104f66695f1f990bdd4c4993ec439174a5f498e671",
+                      "mtime":  "2026-12-19 16:03:48"
+                  },
+                  {
+                      "path":  "src/slow_fast_summary.py",
+                      "bytes":  5372,
+                      "sha256":  "26149b28b0720a8fc2cda5100829a6d1c4a01ea0203fd13421d6a116374af958",
+                      "mtime":  "2026-12-19 16:03:25"
+                  },
+                  {
+                      "path":  "src/string_coupled_p1.py",
+                      "bytes":  18296,
+                      "sha256":  "56cf69cbd76751183049c339ac58d9ad468523b851536e011b0c0b4ca1ff484b",
+                      "mtime":  "2026-12-19 12:23:40"
+                  },
+                  {
+                      "path":  "src/train_field.py",
+                      "bytes":  12585,
+                      "sha256":  "4f39d613dea33153ccda73d0484460973d99447758418a7e8018baf694c8e292",
+                      "mtime":  "2026-12-18 22:36:38"
+                  },
+                  {
+                      "path":  "src/train_p2_head.py",
+                      "bytes":  21151,
+                      "sha256":  "368db9ef2b143c36a558147593919acd8db2891ed307cf046731eac55478bdb6",
+                      "mtime":  "2026-12-19 16:25:32"
+                  },
+                  {
+                      "path":  "STATUS.md",
+                      "bytes":  54588,
+                      "sha256":  "9b22126429aab61b8a6a53cff92017196e52ad1235d2166ab266265e7690b492",
+                      "mtime":  "2026-12-19 17:29:32"
+                  }
+              ]
+}

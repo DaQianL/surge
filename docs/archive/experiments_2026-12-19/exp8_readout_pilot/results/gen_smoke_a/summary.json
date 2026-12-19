@@ -1,0 +1,164 @@
+{
+  "arm": "a_default",
+  "field_tag": "",
+  "n_prompts": 2,
+  "max_new_tokens": 12,
+  "decoding": {
+    "greedy": "do_sample=False",
+    "sample": "T=0.7 top_p=0.9 repetition_penalty=1.05, same seed per prompt across conditions"
+  },
+  "note": "automatic surface metrics only; not a blind human evaluation",
+  "modes": {
+    "greedy": {
+      "none": {
+        "chars": 22.0,
+        "distinct1": 0.9292,
+        "distinct2": 1.0,
+        "repeat4_rate": 0.0,
+        "bigram_jaccard_ref": 0.0232,
+        "bigram_jaccard_user": 0.0078,
+        "empathy_hits": 1.0,
+        "ai_denial": 0.0,
+        "question_marks": 0.0,
+        "exclamations": 0.0,
+        "has_list_markdown": 0.0
+      },
+      "static": {
+        "chars": 23.0,
+        "distinct1": 0.8901,
+        "distinct2": 0.9762,
+        "repeat4_rate": 0.0,
+        "bigram_jaccard_ref": 0.0227,
+        "bigram_jaccard_user": 0.0077,
+        "empathy_hits": 1.5,
+        "ai_denial": 0.0,
+        "question_marks": 0.0,
+        "exclamations": 0.0,
+        "has_list_markdown": 0.0
+      },
+      "topk": {
+        "chars": 21.5,
+        "distinct1": 1.0,
+        "distinct2": 1.0,
+        "repeat4_rate": 0.0,
+        "bigram_jaccard_ref": 0.0232,
+        "bigram_jaccard_user": 0.008,
+        "empathy_hits": 0.5,
+        "ai_denial": 0.0,
+        "question_marks": 0.0,
+        "exclamations": 0.0,
+        "has_list_markdown": 0.0
+      },
+      "head_true": {
+        "chars": 23.0,
+        "distinct1": 0.8485,
+        "distinct2": 1.0,
+        "repeat4_rate": 0.0,
+        "bigram_jaccard_ref": 0.021,
+        "bigram_jaccard_user": 0.0391,
+        "empathy_hits": 1.0,
+        "ai_denial": 0.0,
+        "question_marks": 0.0,
+        "exclamations": 0.0,
+        "has_list_markdown": 0.0
+      },
+      "head_shuffled": {
+        "chars": 23.0,
+        "distinct1": 0.8485,
+        "distinct2": 1.0,
+        "repeat4_rate": 0.0,
+        "bigram_jaccard_ref": 0.021,
+        "bigram_jaccard_user": 0.0391,
+        "empathy_hits": 1.0,
+        "ai_denial": 0.0,
+        "question_marks": 0.0,
+        "exclamations": 0.0,
+        "has_list_markdown": 0.0
+      },
+      "head_true_vs_controls": {
+        "head_true_minus_topk": {
+          "chars": 1.5,
+          "distinct2": 0.0,
+          "repeat4_rate": 0.0,
+          "bigram_jaccard_ref": -0.0022,
+          "bigram_jaccard_user": 0.0311,
+          "empathy_hits": 0.5
+        },
+        "head_true_minus_static": {
+          "chars": 0.0,
+          "distinct2": 0.0238,
+          "repeat4_rate": 0.0,
+          "bigram_jaccard_ref": -0.0017,
+          "bigram_jaccard_user": 0.0314,
+          "empathy_hits": -0.5
+        },
+        "head_true_minus_head_shuffled": {
+          "chars": 0.0,
+          "distinct2": 0.0,
+          "repeat4_rate": 0.0,
+          "bigram_jaccard_ref": 0.0,
+          "bigram_jaccard_user": 0.0,
+          "empathy_hits": 0.0
+        },
+        "head_true_minus_none": {
+          "chars": 1.0,
+          "distinct2": 0.0,
+          "repeat4_rate": 0.0,
+          "bigram_jaccard_ref": -0.0022,
+          "bigram_jaccard_user": 0.0312,
+          "empathy_hits": 0.0
+        }
+      },
+      "text_divergence": {
+        "head_true_vs_topk": {
+          "mean_norm_edit_dist": 0.775,
+          "exact_match": 0,
+          "n": 2,
+          "mean_len_diff": 1.5
+        },
+        "head_true_vs_static": {
+          "mean_norm_edit_dist": 0.4783,
+          "exact_match": 0,
+          "n": 2,
+          "mean_len_diff": 0.0
+        },
+        "head_true_vs_head_shuffled": {
+          "mean_norm_edit_dist": 0.0,
+          "exact_match": 2,
+          "n": 2,
+          "mean_len_diff": 0.0
+        },
+        "head_true_vs_none": {
+          "mean_norm_edit_dist": 0.8004,
+          "exact_match": 0,
+          "n": 2,
+          "mean_len_diff": 1.0
+        },
+        "static_vs_topk": {
+          "mean_norm_edit_dist": 0.8227,
+          "exact_match": 0,
+          "n": 2
+        },
+        "head_shuffled_vs_static": {
+          "mean_norm_edit_dist": 0.4783,
+          "exact_match": 0,
+          "n": 2
+        },
+        "topk_vs_none": {
+          "mean_norm_edit_dist": 0.3013,
+          "exact_match": 0,
+          "n": 2
+        }
+      }
+    }
+  },
+  "no_grad": {
+    "grad_states_observed_inside_generate_calls": [
+      false
+    ],
+    "grad_disabled_everywhere": true,
+    "n_generate_calls": 4,
+    "all_qwen_params_requires_grad_false": true
+  },
+  "generation_elapsed_s": 7.4
+}

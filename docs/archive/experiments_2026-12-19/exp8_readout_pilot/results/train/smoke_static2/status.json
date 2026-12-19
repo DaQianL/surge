@@ -1,0 +1,30 @@
+{
+  "run": "smoke_static2",
+  "mode": "static",
+  "state": "failed",
+  "started_at": "2026-12-18 18:32:41",
+  "args": {
+    "mode": "static",
+    "field_tag": "",
+    "train_n": 64,
+    "epochs": 1,
+    "batch_max": 4,
+    "token_budget": 400,
+    "lr": 0.01,
+    "wd": 0.0,
+    "head_hidden": 32,
+    "residual_std": 0.001,
+    "static_init": "",
+    "out": "smoke_static2",
+    "seed": 0,
+    "eval_every": 3,
+    "val_n": 24,
+    "max_steps": 6,
+    "max_prompt_tok": 128,
+    "max_target_tok": 80,
+    "hash_base": false,
+    "save_every": 0
+  },
+  "error": "ValueError: can't optimize a non-leaf Tensor",
+  "finished_at": "2026-12-18 18:32:52"
+}

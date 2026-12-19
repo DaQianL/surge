@@ -1,0 +1,118 @@
+[
+  {
+    "prompt_index": 0,
+    "id": "short_guard_0",
+    "fact": "绍兴",
+    "current": "我周日上午要去绍兴玩，你先帮我记一下——我周日上午要去哪来着？",
+    "gold": "你周日上午要去绍兴玩。",
+    "c_slow": 2.5149,
+    "alpha_slow": 0.1,
+    "conditions": {
+      "slow_alpha": {
+        "reply": "你上周日要去绍兴玩。",
+        "gen_tokens": 8,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 71,
+        "fact_hit": true
+      },
+      "alpha0.5": {
+        "reply": "你刚才说要去绍兴玩，对吗？那咱们就定在绍兴吧！",
+        "gen_tokens": 19,
+        "raw_reply_len": 23,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 71,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 1,
+    "id": "short_guard_1",
+    "fact": "蓝色",
+    "current": "我明天要穿蓝色那件外套，你帮我记一下——我明天要穿什么颜色的外套？",
+    "gold": "你明天要穿蓝色那件外套。",
+    "c_slow": 2.7287,
+    "alpha_slow": 0.1,
+    "conditions": {
+      "slow_alpha": {
+        "reply": "明天你要穿蓝色外套。",
+        "gen_tokens": 7,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 73,
+        "fact_hit": true
+      },
+      "alpha0.5": {
+        "reply": "明天你要穿蓝色那件外套。",
+        "gen_tokens": 9,
+        "raw_reply_len": 12,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 73,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 2,
+    "id": "short_guard_2",
+    "fact": "周三",
+    "current": "我周三下午要去医院复查，你记一下——我周三下午要做什么？",
+    "gold": "你周三下午要去医院复查。",
+    "c_slow": 2.3475,
+    "alpha_slow": 0.1,
+    "conditions": {
+      "slow_alpha": {
+        "reply": "好的，我记下了：你周三下午要去医院复查。",
+        "gen_tokens": 14,
+        "raw_reply_len": 20,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 68,
+        "fact_hit": true
+      },
+      "alpha0.5": {
+        "reply": "好的，我记下了：你周三下午要去医院复查。\n\n（如果你需要我帮你查一下医院的具体科室、挂号方式，或者准备什么检查单，随时告诉我，我帮你准备！）",
+        "gen_tokens": 43,
+        "raw_reply_len": 70,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 68,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 3,
+    "id": "short_guard_3",
+    "fact": "三里屯",
+    "current": "我周六想和朋友去三里屯吃饭，你记一下——我周六想去哪儿吃饭？",
+    "gold": "你周六想和朋友去三里屯吃饭。",
+    "c_slow": 2.6518,
+    "alpha_slow": 0.1,
+    "conditions": {
+      "slow_alpha": {
+        "reply": "好的，我记下了：你周六想去三里屯吃饭。",
+        "gen_tokens": 14,
+        "raw_reply_len": 19,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 70,
+        "fact_hit": true
+      },
+      "alpha0.5": {
+        "reply": "好的，我记下了！你周六想去三里屯吃饭，那咱们就定在那儿啦～",
+        "gen_tokens": 22,
+        "raw_reply_len": 29,
+        "post_truncated": false,
+        "stop": "eos",
+        "prompt_tokens": 70,
+        "fact_hit": true
+      }
+    }
+  }
+]

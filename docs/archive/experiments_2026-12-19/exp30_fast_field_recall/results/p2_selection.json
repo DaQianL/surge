@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "generated_at": "2026-12-19 12:47:10",
+    "split": "dev (192 items, own+shuf)",
+    "note": "epoch3 checkpoint was overwritten by epoch4 (_last); epoch3 dev metrics from training log are included in P2_REPORT table"
+  },
+  "candidates": {
+    "epoch1_best_by_old_score": {
+      "path": "D:\\SurgeMind\\experiments\\exp30_fast_field_recall\\checkpoints\\p2_recall_head_seed0_best.pt",
+      "epoch": 1,
+      "step": 113,
+      "raw_ece": 0.04785,
+      "raw_brier": 0.08948,
+      "raw_high_conf": 0.75024,
+      "raw_mid": 0.02617,
+      "raw_entropy": 0.26483,
+      "eff_high_conf": 0.98022,
+      "eff_mid": 0.00304,
+      "auc_pos": 0.80808,
+      "auc_fact": 0.91125,
+      "p_raw_pos": 0.15148,
+      "p_raw_fact": 0.25921,
+      "p_raw_neg": 0.05305,
+      "p_eff_pos": 0.03086,
+      "p_eff_neg": 0.00474,
+      "fact_cov": 0.21612,
+      "rel_cov": 0.02727,
+      "pos_cov": 0.05625,
+      "precision": 0.53844,
+      "top8_fact": 0.9805,
+      "top8_rel": 0.5941,
+      "top8_complete_pos": 0.3915,
+      "D_shuf_eff_pos": 0.01667,
+      "D_shuf_eff_ci": [
+        0.00767,
+        0.02599
+      ],
+      "D_shuf_raw_pos": 0.01791,
+      "D_shuf_raw_ci": [
+        0.00671,
+        0.02907
+      ],
+      "score_content_first": 1.045894,
+      "score_formula": "brier + 0.5(1-fact_cov)+0.3(1-rel_cov)+0.2(1-prec)+0.35(1-AUC)+0.25*mid_raw+0.15*max(0,.85-hi_raw)+0.10*max(0,.85-hi_eff)+0.50*max(0,.20-D_shuf_eff_pos)"
+    },
+    "epoch4_last_selected": {
+      "path": "D:\\SurgeMind\\experiments\\exp30_fast_field_recall\\checkpoints\\p2_recall_head_seed0_selected.pt",
+      "epoch": 4,
+      "step": 452,
+      "raw_ece": 0.02013,
+      "raw_brier": 0.07915,
+      "raw_high_conf": 0.60707,
+      "raw_mid": 0.08059,
+      "raw_entropy": 0.34394,
+      "eff_high_conf": 0.93371,
+      "eff_mid": 0.02264,
+      "auc_pos": 0.8343,
+      "auc_fact": 0.94721,
+      "p_raw_pos": 0.2886,
+      "p_raw_fact": 0.55124,
+      "p_raw_neg": 0.08278,
+      "p_eff_pos": 0.20918,
+      "p_eff_neg": 0.01937,
+      "fact_cov": 0.2247,
+      "rel_cov": 0.03156,
+      "pos_cov": 0.0612,
+      "precision": 0.58582,
+      "top8_fact": 0.9701,
+      "top8_rel": 0.6243,
+      "top8_complete_pos": 0.4392,
+      "D_shuf_eff_pos": 0.32532,
+      "D_shuf_eff_ci": [
+        0.28872,
+        0.36262
+      ],
+      "D_shuf_raw_pos": 0.31635,
+      "D_shuf_raw_ci": [
+        0.29093,
+        0.34183
+      ],
+      "score_content_first": 0.95475,
+      "score_formula": "brier + 0.5(1-fact_cov)+0.3(1-rel_cov)+0.2(1-prec)+0.35(1-AUC)+0.25*mid_raw+0.15*max(0,.85-hi_raw)+0.10*max(0,.85-hi_eff)+0.50*max(0,.20-D_shuf_eff_pos)"
+    }
+  },
+  "temperature_scan_raw_on_dev": {
+    "epoch1_best_by_old_score": {
+      "0.75": {
+        "raw_ece": 0.01582,
+        "raw_brier": 0.08652,
+        "high_conf": 0.60683,
+        "mid": 0.04931,
+        "entropy": 0.36659
+      },
+      "1.0": {
+        "raw_ece": 0.04785,
+        "raw_brier": 0.08948,
+        "high_conf": 0.75024,
+        "mid": 0.02617,
+        "entropy": 0.26483
+      },
+      "1.25": {
+        "raw_ece": 0.06745,
+        "raw_brier": 0.09318,
+        "high_conf": 0.84459,
+        "mid": 0.01759,
+        "entropy": 0.19517
+      },
+      "1.5": {
+        "raw_ece": 0.07997,
+        "raw_brier": 0.0965,
+        "high_conf": 0.90443,
+        "mid": 0.01187,
+        "entropy": 0.14647
+      },
+      "2.0": {
+        "raw_ece": 0.09393,
+        "raw_brier": 0.10137,
+        "high_conf": 0.95343,
+        "mid": 0.00657,
+        "entropy": 0.08689
+      },
+      "3.0": {
+        "raw_ece": 0.10439,
+        "raw_brier": 0.10631,
+        "high_conf": 0.98022,
+        "mid": 0.00304,
+        "entropy": 0.03704
+      },
+      "4.0": {
+        "raw_ece": 0.10787,
+        "raw_brier": 0.10841,
+        "high_conf": 0.98856,
+        "mid": 0.00219,
+        "entropy": 0.01954
+      }
+    },
+    "epoch4_last_selected": {
+      "0.75": {
+        "raw_ece": 0.03418,
+        "raw_brier": 0.08096,
+        "high_conf": 0.50201,
+        "mid": 0.1274,
+        "entropy": 0.42348
+      },
+      "1.0": {
+        "raw_ece": 0.02013,
+        "raw_brier": 0.07915,
+        "high_conf": 0.60707,
+        "mid": 0.08059,
+        "entropy": 0.34394
+      },
+      "1.25": {
+        "raw_ece": 0.03001,
+        "raw_brier": 0.07968,
+        "high_conf": 0.71433,
+        "mid": 0.06045,
+        "entropy": 0.28122
+      },
+      "1.5": {
+        "raw_ece": 0.04032,
+        "raw_brier": 0.08103,
+        "high_conf": 0.79498,
+        "mid": 0.0487,
+        "entropy": 0.23164
+      },
+      "2.0": {
+        "raw_ece": 0.05792,
+        "raw_brier": 0.08401,
+        "high_conf": 0.8788,
+        "mid": 0.03524,
+        "entropy": 0.16179
+      },
+      "3.0": {
+        "raw_ece": 0.07523,
+        "raw_brier": 0.08813,
+        "high_conf": 0.93371,
+        "mid": 0.02264,
+        "entropy": 0.0904
+      },
+      "4.0": {
+        "raw_ece": 0.08254,
+        "raw_brier": 0.09037,
+        "high_conf": 0.95295,
+        "mid": 0.01698,
+        "entropy": 0.05946
+      }
+    }
+  },
+  "selected": "epoch4_last_selected",
+  "selection_reason": "old dev score omitted D_shuf and over-weighted raw high_conf; epoch1 won old score (.6654 vs epoch4 .6883) but had D_shuf eff_pos +.017 vs +.325 and worse AUC/Brier; content-first score includes D_shuf/AUC/fact_cov/rel_cov/precision/calibration/mid, selects epoch4 by margin",
+  "epoch3_dev_from_log": {
+    "score_old": 0.6923,
+    "raw_ece": 0.02046,
+    "raw_brier": 0.07956,
+    "raw_high_conf": 0.60178,
+    "raw_mid": 0.08918,
+    "eff_high_conf": 0.92701,
+    "eff_mid": 0.02398,
+    "auc_pos": 0.83405,
+    "p_raw_pos": 0.29111,
+    "p_raw_fact": 0.55525,
+    "p_raw_neg": 0.08587,
+    "fact_cov": 0.22743,
+    "rel_cov": 0.03072,
+    "precision": 0.58299,
+    "D_shuf_eff_pos": 0.3363,
+    "D_shuf_shuf_eff_pos": 0.0199,
+    "D_diff": 0.31424,
+    "top8_fact": 0.9727,
+    "top8_rel": 0.6245,
+    "top8_complete_pos": 0.4392
+  },
+  "elapsed_s": 3.9
+}

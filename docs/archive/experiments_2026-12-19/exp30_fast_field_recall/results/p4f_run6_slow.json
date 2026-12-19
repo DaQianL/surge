@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "run6_ckpt": "D:\\SurgeMind\\experiments\\exp31_slow_blackbox\\results\\p2\\run6_flatcos\\p2_model.pt",
+    "slow_mod_source": "run6_flatcos P2SlowNet learned slow_mod (75% P1 formula + 25% learned head); frozen Qwen z_ctx/z_cur (forward only, 600 train + 419 dev/eval); persistent natural states; no labels/gold",
+    "sm_names": [
+      "gain_a",
+      "noise_amp",
+      "med_I",
+      "attention_temp",
+      "swap_rate",
+      "trigger_bias"
+    ],
+    "elapsed_s": 3.0
+  },
+  "splits": {
+    "train": {
+      "n": 600,
+      "n_natural": 198,
+      "n_synth": 402,
+      "real_mean": {
+        "gain_a": 0.996,
+        "noise_amp": 1.5212,
+        "med_I": 0.9738,
+        "attention_temp": 1.0406,
+        "swap_rate": 1.4742,
+        "trigger_bias": -0.4883
+      },
+      "real_std": {
+        "gain_a": 0.0139,
+        "noise_amp": 0.0163,
+        "med_I": 0.0132,
+        "attention_temp": 0.0109,
+        "swap_rate": 0.0135,
+        "trigger_bias": 0.0439
+      },
+      "real_range": {
+        "gain_a": [
+          0.9675,
+          1.0547
+        ],
+        "noise_amp": [
+          1.4698,
+          1.559
+        ],
+        "med_I": [
+          0.9412,
+          1.0119
+        ],
+        "attention_temp": [
+          1.0125,
+          1.0846
+        ],
+        "swap_rate": [
+          1.4323,
+          1.5051
+        ],
+        "trigger_bias": [
+          -0.6325,
+          -0.4009
+        ]
+      },
+      "zero_mean": {
+        "gain_a": 1.0068,
+        "noise_amp": 1.5043,
+        "med_I": 0.9556,
+        "attention_temp": 1.0417,
+        "swap_rate": 1.4791,
+        "trigger_bias": -0.5231
+      },
+      "shuf_mean": {
+        "gain_a": 0.996,
+        "noise_amp": 1.5212,
+        "med_I": 0.9738,
+        "attention_temp": 1.0406,
+        "swap_rate": 1.4742,
+        "trigger_bias": -0.4883
+      },
+      "quiet_mean": {
+        "gain_a": 1.0345,
+        "noise_amp": 1.4828,
+        "med_I": 0.9927,
+        "attention_temp": 1.0585,
+        "swap_rate": 1.4583,
+        "trigger_bias": -0.4932
+      },
+      "med_mean": {
+        "gain_a": 1.5833,
+        "noise_amp": 0.9238,
+        "med_I": 1.5944,
+        "attention_temp": 1.534,
+        "swap_rate": 0.9484,
+        "trigger_bias": 0.7518
+      },
+      "real_minus_zero": {
+        "gain_a": -0.0108,
+        "noise_amp": 0.0168,
+        "med_I": 0.0181,
+        "attention_temp": -0.0011,
+        "swap_rate": -0.0049,
+        "trigger_bias": 0.0348
+      },
+      "real_minus_shuf_absmean": {
+        "gain_a": 0.0136,
+        "noise_amp": 0.0138,
+        "med_I": 0.0116,
+        "attention_temp": 0.0113,
+        "swap_rate": 0.0124,
+        "trigger_bias": 0.0329
+      },
+      "real_minus_med": {
+        "gain_a": -0.5872,
+        "noise_amp": 0.5974,
+        "med_I": -0.6206,
+        "attention_temp": -0.4934,
+        "swap_rate": 0.5258,
+        "trigger_bias": -1.2401
+      },
+      "all_variants_std_concat": {
+        "gain_a": 0.2307,
+        "noise_amp": 0.2342,
+        "med_I": 0.2487,
+        "attention_temp": 0.1958,
+        "swap_rate": 0.2096,
+        "trigger_bias": 0.5013
+      },
+      "h_cos_real_zero": 0.2141,
+      "h_cos_real_shuf": 0.5919,
+      "h_l2_real_zero": 1.2419
+    },
+    "dev": {
+      "n": 192,
+      "n_natural": 64,
+      "n_synth": 128,
+      "real_mean": {
+        "gain_a": 0.9966,
+        "noise_amp": 1.5233,
+        "med_I": 0.9742,
+        "attention_temp": 1.0386,
+        "swap_rate": 1.4713,
+        "trigger_bias": -0.5002
+      },
+      "real_std": {
+        "gain_a": 0.0135,
+        "noise_amp": 0.0173,
+        "med_I": 0.0129,
+        "attention_temp": 0.0108,
+        "swap_rate": 0.0148,
+        "trigger_bias": 0.0484
+      },
+      "real_range": {
+        "gain_a": [
+          0.9748,
+          1.0532
+        ],
+        "noise_amp": [
+          1.4708,
+          1.5522
+        ],
+        "med_I": [
+          0.9488,
+          1.0098
+        ],
+        "attention_temp": [
+          1.0168,
+          1.0755
+        ],
+        "swap_rate": [
+          1.4319,
+          1.4981
+        ],
+        "trigger_bias": [
+          -0.6254,
+          -0.4135
+        ]
+      },
+      "zero_mean": {
+        "gain_a": 1.0075,
+        "noise_amp": 1.5033,
+        "med_I": 0.9565,
+        "attention_temp": 1.0411,
+        "swap_rate": 1.4773,
+        "trigger_bias": -0.5267
+      },
+      "shuf_mean": {
+        "gain_a": 0.9966,
+        "noise_amp": 1.5233,
+        "med_I": 0.9742,
+        "attention_temp": 1.0386,
+        "swap_rate": 1.4713,
+        "trigger_bias": -0.5002
+      },
+      "quiet_mean": {
+        "gain_a": 1.0332,
+        "noise_amp": 1.4835,
+        "med_I": 0.9903,
+        "attention_temp": 1.0583,
+        "swap_rate": 1.4604,
+        "trigger_bias": -0.4974
+      },
+      "med_mean": {
+        "gain_a": 1.5822,
+        "noise_amp": 0.9244,
+        "med_I": 1.5931,
+        "attention_temp": 1.5337,
+        "swap_rate": 0.9496,
+        "trigger_bias": 0.7495
+      },
+      "real_minus_zero": {
+        "gain_a": -0.0109,
+        "noise_amp": 0.0199,
+        "med_I": 0.0177,
+        "attention_temp": -0.0025,
+        "swap_rate": -0.0059,
+        "trigger_bias": 0.0265
+      },
+      "real_minus_shuf_absmean": {
+        "gain_a": 0.0132,
+        "noise_amp": 0.0128,
+        "med_I": 0.01,
+        "attention_temp": 0.0115,
+        "swap_rate": 0.0133,
+        "trigger_bias": 0.0378
+      },
+      "real_minus_med": {
+        "gain_a": -0.5857,
+        "noise_amp": 0.5989,
+        "med_I": -0.6189,
+        "attention_temp": -0.4951,
+        "swap_rate": 0.5217,
+        "trigger_bias": -1.2497
+      },
+      "all_variants_std_concat": {
+        "gain_a": 0.2302,
+        "noise_amp": 0.2344,
+        "med_I": 0.2482,
+        "attention_temp": 0.1962,
+        "swap_rate": 0.2086,
+        "trigger_bias": 0.5037
+      },
+      "h_cos_real_zero": 0.2858,
+      "h_cos_real_shuf": 0.5916,
+      "h_l2_real_zero": 1.188
+    },
+    "eval:probes": {
+      "n": 35,
+      "n_natural": 0,
+      "n_synth": 35,
+      "real_mean": {
+        "gain_a": 0.9895,
+        "noise_amp": 1.5225,
+        "med_I": 0.9732,
+        "attention_temp": 1.0301,
+        "swap_rate": 1.4608,
+        "trigger_bias": -0.5327
+      },
+      "real_std": {
+        "gain_a": 0.0122,
+        "noise_amp": 0.0132,
+        "med_I": 0.0055,
+        "attention_temp": 0.0059,
+        "swap_rate": 0.0079,
+        "trigger_bias": 0.0234
+      },
+      "real_range": {
+        "gain_a": [
+          0.9704,
+          1.0185
+        ],
+        "noise_amp": [
+          1.4945,
+          1.5506
+        ],
+        "med_I": [
+          0.9614,
+          0.985
+        ],
+        "attention_temp": [
+          1.0199,
+          1.047
+        ],
+        "swap_rate": [
+          1.4448,
+          1.4769
+        ],
+        "trigger_bias": [
+          -0.578,
+          -0.4858
+        ]
+      },
+      "zero_mean": {
+        "gain_a": 1.0048,
+        "noise_amp": 1.5037,
+        "med_I": 0.9567,
+        "attention_temp": 1.0386,
+        "swap_rate": 1.4734,
+        "trigger_bias": -0.5284
+      },
+      "shuf_mean": {
+        "gain_a": 0.9895,
+        "noise_amp": 1.5225,
+        "med_I": 0.9732,
+        "attention_temp": 1.0301,
+        "swap_rate": 1.4608,
+        "trigger_bias": -0.5327
+      },
+      "quiet_mean": {
+        "gain_a": 1.0327,
+        "noise_amp": 1.4806,
+        "med_I": 0.9935,
+        "attention_temp": 1.0567,
+        "swap_rate": 1.46,
+        "trigger_bias": -0.4879
+      },
+      "med_mean": {
+        "gain_a": 1.5827,
+        "noise_amp": 0.923,
+        "med_I": 1.5943,
+        "attention_temp": 1.5331,
+        "swap_rate": 0.9488,
+        "trigger_bias": 0.7524
+      },
+      "real_minus_zero": {
+        "gain_a": -0.0153,
+        "noise_amp": 0.0188,
+        "med_I": 0.0165,
+        "attention_temp": -0.0085,
+        "swap_rate": -0.0126,
+        "trigger_bias": -0.0042
+      },
+      "real_minus_shuf_absmean": {
+        "gain_a": 0.0161,
+        "noise_amp": 0.0174,
+        "med_I": 0.006,
+        "attention_temp": 0.007,
+        "swap_rate": 0.0086,
+        "trigger_bias": 0.0291
+      },
+      "real_minus_med": {
+        "gain_a": -0.5932,
+        "noise_amp": 0.5995,
+        "med_I": -0.6211,
+        "attention_temp": -0.503,
+        "swap_rate": 0.512,
+        "trigger_bias": -1.2851
+      },
+      "all_variants_std_concat": {
+        "gain_a": 0.2322,
+        "noise_amp": 0.2345,
+        "med_I": 0.2484,
+        "attention_temp": 0.1981,
+        "swap_rate": 0.2062,
+        "trigger_bias": 0.5102
+      },
+      "h_cos_real_zero": 0.5133,
+      "h_cos_real_shuf": 0.7237,
+      "h_l2_real_zero": 0.9725
+    },
+    "eval:synth": {
+      "n": 32,
+      "n_natural": 0,
+      "n_synth": 32,
+      "real_mean": {
+        "gain_a": 0.9964,
+        "noise_amp": 1.5342,
+        "med_I": 0.9648,
+        "attention_temp": 1.0439,
+        "swap_rate": 1.4842,
+        "trigger_bias": -0.4694
+      },
+      "real_std": {
+        "gain_a": 0.0098,
+        "noise_amp": 0.0107,
+        "med_I": 0.008,
+        "attention_temp": 0.0102,
+        "swap_rate": 0.0082,
+        "trigger_bias": 0.0226
+      },
+      "real_range": {
+        "gain_a": [
+          0.9761,
+          1.0245
+        ],
+        "noise_amp": [
+          1.5034,
+          1.5498
+        ],
+        "med_I": [
+          0.9499,
+          0.9836
+        ],
+        "attention_temp": [
+          1.0272,
+          1.0648
+        ],
+        "swap_rate": [
+          1.4633,
+          1.5021
+        ],
+        "trigger_bias": [
+          -0.5085,
+          -0.4293
+        ]
+      },
+      "zero_mean": {
+        "gain_a": 1.0057,
+        "noise_amp": 1.5075,
+        "med_I": 0.9533,
+        "attention_temp": 1.0434,
+        "swap_rate": 1.4812,
+        "trigger_bias": -0.5213
+      },
+      "shuf_mean": {
+        "gain_a": 0.9964,
+        "noise_amp": 1.5342,
+        "med_I": 0.9648,
+        "attention_temp": 1.0439,
+        "swap_rate": 1.4842,
+        "trigger_bias": -0.4694
+      },
+      "quiet_mean": {
+        "gain_a": 1.0334,
+        "noise_amp": 1.4809,
+        "med_I": 0.9952,
+        "attention_temp": 1.057,
+        "swap_rate": 1.4606,
+        "trigger_bias": -0.4971
+      },
+      "med_mean": {
+        "gain_a": 1.5831,
+        "noise_amp": 0.9226,
+        "med_I": 1.5952,
+        "attention_temp": 1.5336,
+        "swap_rate": 0.9492,
+        "trigger_bias": 0.7491
+      },
+      "real_minus_zero": {
+        "gain_a": -0.0093,
+        "noise_amp": 0.0267,
+        "med_I": 0.0115,
+        "attention_temp": 0.0005,
+        "swap_rate": 0.003,
+        "trigger_bias": 0.0518
+      },
+      "real_minus_shuf_absmean": {
+        "gain_a": 0.011,
+        "noise_amp": 0.0131,
+        "med_I": 0.0077,
+        "attention_temp": 0.0131,
+        "swap_rate": 0.0101,
+        "trigger_bias": 0.0264
+      },
+      "real_minus_med": {
+        "gain_a": -0.5867,
+        "noise_amp": 0.6116,
+        "med_I": -0.6304,
+        "attention_temp": -0.4897,
+        "swap_rate": 0.535,
+        "trigger_bias": -1.2185
+      },
+      "all_variants_std_concat": {
+        "gain_a": 0.2307,
+        "noise_amp": 0.2377,
+        "med_I": 0.2508,
+        "attention_temp": 0.1949,
+        "swap_rate": 0.2117,
+        "trigger_bias": 0.4963
+      },
+      "h_cos_real_zero": 0.2701,
+      "h_cos_real_shuf": 0.6418,
+      "h_l2_real_zero": 1.2029
+    },
+    "eval:natural": {
+      "n": 96,
+      "n_natural": 96,
+      "n_synth": 0,
+      "real_mean": {
+        "gain_a": 1.0049,
+        "noise_amp": 1.5036,
+        "med_I": 0.9889,
+        "attention_temp": 1.0414,
+        "swap_rate": 1.4571,
+        "trigger_bias": -0.5491
+      },
+      "real_std": {
+        "gain_a": 0.0183,
+        "noise_amp": 0.0123,
+        "med_I": 0.0102,
+        "attention_temp": 0.0138,
+        "swap_rate": 0.0134,
+        "trigger_bias": 0.0459
+      },
+      "real_range": {
+        "gain_a": [
+          0.9753,
+          1.0601
+        ],
+        "noise_amp": [
+          1.4733,
+          1.5287
+        ],
+        "med_I": [
+          0.9468,
+          1.0143
+        ],
+        "attention_temp": [
+          1.0134,
+          1.0808
+        ],
+        "swap_rate": [
+          1.4307,
+          1.4989
+        ],
+        "trigger_bias": [
+          -0.6423,
+          -0.4331
+        ]
+      },
+      "zero_mean": {
+        "gain_a": 1.0122,
+        "noise_amp": 1.4981,
+        "med_I": 0.9609,
+        "attention_temp": 1.041,
+        "swap_rate": 1.4757,
+        "trigger_bias": -0.5352
+      },
+      "shuf_mean": {
+        "gain_a": 1.0049,
+        "noise_amp": 1.5036,
+        "med_I": 0.9889,
+        "attention_temp": 1.0414,
+        "swap_rate": 1.4571,
+        "trigger_bias": -0.5491
+      },
+      "quiet_mean": {
+        "gain_a": 1.0339,
+        "noise_amp": 1.4828,
+        "med_I": 0.9932,
+        "attention_temp": 1.0568,
+        "swap_rate": 1.4594,
+        "trigger_bias": -0.5023
+      },
+      "med_mean": {
+        "gain_a": 1.5831,
+        "noise_amp": 0.9237,
+        "med_I": 1.5945,
+        "attention_temp": 1.5332,
+        "swap_rate": 0.9489,
+        "trigger_bias": 0.749
+      },
+      "real_minus_zero": {
+        "gain_a": -0.0072,
+        "noise_amp": 0.0055,
+        "med_I": 0.028,
+        "attention_temp": 0.0004,
+        "swap_rate": -0.0186,
+        "trigger_bias": -0.0139
+      },
+      "real_minus_shuf_absmean": {
+        "gain_a": 0.0223,
+        "noise_amp": 0.0144,
+        "med_I": 0.0114,
+        "attention_temp": 0.0167,
+        "swap_rate": 0.0159,
+        "trigger_bias": 0.0495
+      },
+      "real_minus_med": {
+        "gain_a": -0.5782,
+        "noise_amp": 0.58,
+        "med_I": -0.6056,
+        "attention_temp": -0.4918,
+        "swap_rate": 0.5082,
+        "trigger_bias": -1.2981
+      },
+      "all_variants_std_concat": {
+        "gain_a": 0.2283,
+        "noise_amp": 0.2297,
+        "med_I": 0.2451,
+        "attention_temp": 0.1956,
+        "swap_rate": 0.2058,
+        "trigger_bias": 0.5146
+      },
+      "h_cos_real_zero": 0.2405,
+      "h_cos_real_shuf": 0.3446,
+      "h_l2_real_zero": 1.2194
+    },
+    "eval:fact_long": {
+      "n": 64,
+      "n_natural": 0,
+      "n_synth": 64,
+      "real_mean": {
+        "gain_a": 0.9949,
+        "noise_amp": 1.5325,
+        "med_I": 0.9669,
+        "attention_temp": 1.0413,
+        "swap_rate": 1.4793,
+        "trigger_bias": -0.4636
+      },
+      "real_std": {
+        "gain_a": 0.0097,
+        "noise_amp": 0.0103,
+        "med_I": 0.0065,
+        "attention_temp": 0.0087,
+        "swap_rate": 0.0088,
+        "trigger_bias": 0.0264
+      },
+      "real_range": {
+        "gain_a": [
+          0.9775,
+          1.0197
+        ],
+        "noise_amp": [
+          1.5097,
+          1.5509
+        ],
+        "med_I": [
+          0.9497,
+          0.9783
+        ],
+        "attention_temp": [
+          1.0174,
+          1.0615
+        ],
+        "swap_rate": [
+          1.4575,
+          1.4989
+        ],
+        "trigger_bias": [
+          -0.5145,
+          -0.4139
+        ]
+      },
+      "zero_mean": {
+        "gain_a": 1.0055,
+        "noise_amp": 1.5063,
+        "med_I": 0.954,
+        "attention_temp": 1.0426,
+        "swap_rate": 1.479,
+        "trigger_bias": -0.5183
+      },
+      "shuf_mean": {
+        "gain_a": 0.9949,
+        "noise_amp": 1.5325,
+        "med_I": 0.9669,
+        "attention_temp": 1.0413,
+        "swap_rate": 1.4793,
+        "trigger_bias": -0.4636
+      },
+      "quiet_mean": {
+        "gain_a": 1.0303,
+        "noise_amp": 1.4841,
+        "med_I": 0.9918,
+        "attention_temp": 1.0565,
+        "swap_rate": 1.46,
+        "trigger_bias": -0.5015
+      },
+      "med_mean": {
+        "gain_a": 1.5811,
+        "noise_amp": 0.9246,
+        "med_I": 1.5935,
+        "attention_temp": 1.533,
+        "swap_rate": 0.9495,
+        "trigger_bias": 0.7471
+      },
+      "real_minus_zero": {
+        "gain_a": -0.0106,
+        "noise_amp": 0.0262,
+        "med_I": 0.0129,
+        "attention_temp": -0.0013,
+        "swap_rate": 0.0003,
+        "trigger_bias": 0.0547
+      },
+      "real_minus_shuf_absmean": {
+        "gain_a": 0.0109,
+        "noise_amp": 0.0124,
+        "med_I": 0.0073,
+        "attention_temp": 0.0107,
+        "swap_rate": 0.0097,
+        "trigger_bias": 0.0337
+      },
+      "real_minus_med": {
+        "gain_a": -0.5862,
+        "noise_amp": 0.6078,
+        "med_I": -0.6266,
+        "attention_temp": -0.4916,
+        "swap_rate": 0.5298,
+        "trigger_bias": -1.2107
+      },
+      "all_variants_std_concat": {
+        "gain_a": 0.2304,
+        "noise_amp": 0.2366,
+        "med_I": 0.2499,
+        "attention_temp": 0.1953,
+        "swap_rate": 0.2103,
+        "trigger_bias": 0.4946
+      },
+      "h_cos_real_zero": 0.2782,
+      "h_cos_real_shuf": 0.6814,
+      "h_l2_real_zero": 1.1967
+    }
+  }
+}

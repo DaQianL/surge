@@ -1,0 +1,169 @@
+{
+  "schema": "exp9_manifest_v1",
+  "generated_at": "2026-12-18T18:41:33+0800",
+  "profile": "v0",
+  "config": {
+    "path": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\configs\\v0.json",
+    "sha256": "5df03897777ff37c9709b5dd80929affb09a2559ed6b2395e0e33a28482e902d"
+  },
+  "seed": 20261218,
+  "views": {
+    "soulchat": {
+      "description": "SoulChat 主集（SoulChat-only；不混入其他来源）",
+      "dialogues_by_split": {
+        "train": 14000,
+        "val": 273,
+        "test": 275
+      },
+      "pairs_by_split": {
+        "train": 83523,
+        "val": 1642,
+        "test": 1592
+      }
+    },
+    "aux_counseltraj": {
+      "description": "CounselTrajD/SmileChat 行为弱标签辅助集（可选；带 dialogue_act）",
+      "dialogues_by_split": {
+        "train": 320,
+        "val": 27,
+        "test": 28
+      },
+      "pairs_by_split": {
+        "train": 13333,
+        "val": 1115,
+        "test": 1146
+      }
+    },
+    "mixed": {
+      "description": "SoulChat + aux_counseltraj 混合视图（source/license_tag 可过滤；混合比例见 stats.json）",
+      "dialogues_by_split": {
+        "train": 14320,
+        "val": 300,
+        "test": 303
+      },
+      "pairs_by_split": {
+        "train": 96856,
+        "val": 2757,
+        "test": 2738
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "data/soulchat/dialogues_train.jsonl",
+      "n_rows": 14000,
+      "bytes": 44349016,
+      "sha256": "0665694d6a601d4854391e0453977d0cfece43ec5a609767589db0e174eacb66"
+    },
+    {
+      "path": "data/soulchat/pairs_train.jsonl",
+      "n_rows": 83523,
+      "bytes": 174176886,
+      "sha256": "3dbd5f5111a5e1aa59758594c4a82ce98a4a4ec044baae94ddd7c739abcdc824"
+    },
+    {
+      "path": "data/soulchat/dialogues_val.jsonl",
+      "n_rows": 273,
+      "bytes": 866668,
+      "sha256": "09c5ef1b2720ec82e16c4fe0385df1f0eba18c2e1b2063f8e1a643ee3e64d6ec"
+    },
+    {
+      "path": "data/soulchat/pairs_val.jsonl",
+      "n_rows": 1642,
+      "bytes": 3400219,
+      "sha256": "5f83d540969a2d53d764f571434ae1a0425b3c2e34fc6e079016596cfd69b072"
+    },
+    {
+      "path": "data/soulchat/dialogues_test.jsonl",
+      "n_rows": 275,
+      "bytes": 859820,
+      "sha256": "9bf25bc936e98762004f235b2f495fe7bb7e3fbb5d6af1b7dfeb3f7890d517a3"
+    },
+    {
+      "path": "data/soulchat/pairs_test.jsonl",
+      "n_rows": 1592,
+      "bytes": 3285398,
+      "sha256": "2037ce064fc415f20f2527538c2cf5232e769b30c8e4556573e82a79bca1bd53"
+    },
+    {
+      "path": "data/aux_counseltraj/dialogues_train.jsonl",
+      "n_rows": 320,
+      "bytes": 6754870,
+      "sha256": "e6f2ceda14ccf549d5f75a07b24e757443739e992324ecde41c612a11dc6f073"
+    },
+    {
+      "path": "data/aux_counseltraj/pairs_train.jsonl",
+      "n_rows": 13333,
+      "bytes": 106237362,
+      "sha256": "76f21457d26624e77f91018e308c6c7853b88e0ddac652d2a9b1b35ebc76264e"
+    },
+    {
+      "path": "data/aux_counseltraj/dialogues_val.jsonl",
+      "n_rows": 27,
+      "bytes": 571767,
+      "sha256": "74b8d24f59db3df0ee9318524f5de84cce1f84ac64353018d645ec90592b9a5c"
+    },
+    {
+      "path": "data/aux_counseltraj/pairs_val.jsonl",
+      "n_rows": 1115,
+      "bytes": 8834386,
+      "sha256": "02c42c08b5d224a8c93bd188165f07d6ea15de37414b9f169694d2b20f168aa9"
+    },
+    {
+      "path": "data/aux_counseltraj/dialogues_test.jsonl",
+      "n_rows": 28,
+      "bytes": 587280,
+      "sha256": "ccd8fff974ddf6e49b38a0aeb362040057ff23bc663018ad129d3efe5ff4224d"
+    },
+    {
+      "path": "data/aux_counseltraj/pairs_test.jsonl",
+      "n_rows": 1146,
+      "bytes": 9110272,
+      "sha256": "026e01aa258f588869f3cd5c27f3cc789b1eccc9199d432806b849b269915bec"
+    },
+    {
+      "path": "data/mixed/dialogues_train.jsonl",
+      "n_rows": 14320,
+      "bytes": 51103886,
+      "sha256": "9ff754dc16a96e3fc3809e3ff6b03ac58deb2ebcf47c6c100848ccadb1f844a0"
+    },
+    {
+      "path": "data/mixed/pairs_train.jsonl",
+      "n_rows": 96856,
+      "bytes": 280414248,
+      "sha256": "a6597fda62c3157fb089c7fdb1e29cdb7b1b8b0b2d895b39826366e7b0d0265a"
+    },
+    {
+      "path": "data/mixed/dialogues_val.jsonl",
+      "n_rows": 300,
+      "bytes": 1438435,
+      "sha256": "1307d5599901d12a22c63cd60af7abdd97c847c6903c2bb36279bcf865997d88"
+    },
+    {
+      "path": "data/mixed/pairs_val.jsonl",
+      "n_rows": 2757,
+      "bytes": 12234605,
+      "sha256": "749fef819c2f834a7dd5a114dc27971e28bc7898068c50114448ac9a8f9c66b6"
+    },
+    {
+      "path": "data/mixed/dialogues_test.jsonl",
+      "n_rows": 303,
+      "bytes": 1447100,
+      "sha256": "1b382d4826de8e020d2deb4e20d23a975f7901d99cd57298dbbd825070c2a12a"
+    },
+    {
+      "path": "data/mixed/pairs_test.jsonl",
+      "n_rows": 2738,
+      "bytes": 12395670,
+      "sha256": "dd14d3cc0ef68cbd52c6817448f8d7858912934a3c46cd14dd9f437fbfda3b14"
+    }
+  ],
+  "schemas": {
+    "dialogue": "exp9_dialogue_v1: {id,dialogue_id,source,source_dataset,source_id,split,topic,topic_raw,license,license_tag,messages:[{role,content[,dialogue_act]}],n_messages,n_user_turns,n_assistant_turns,n_pairs,n_chars,n_tokens,risk_flags[,planned_dialogue_acts]}",
+    "pair": "exp9_pair_v1: {id,dialogue_id,source,source_dataset,source_id,split,topic,license_tag,turn_index,context:[{role,content}],user,assistant,n_context_msgs,n_user_chars,n_assistant_chars,n_user_tokens,n_assistant_tokens,n_context_tokens,risk_flags[,user_dialogue_act,assistant_dialogue_act]}"
+  },
+  "notes": [
+    "exp7 120 场景不并入；见 stats.json held_out_external。",
+    "全部仅本地研究；不得再分发原文/近原文；SoulChat 研究-only。"
+  ]
+}

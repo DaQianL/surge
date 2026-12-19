@@ -1,0 +1,299 @@
+{
+  "source": "exp9/data/exp_full (aux_counseltraj subset, unfiltered)",
+  "note": "CounselTrajD synthetic weak labels; not emotion ground truth; no risk/topic filtering",
+  "raw_pairs_total_including_non_aux": {
+    "train": 1774595,
+    "val": 32133,
+    "test": 32384
+  },
+  "aux_pairs": {
+    "train": 312360,
+    "val": 5730,
+    "test": 6030
+  },
+  "train_exact_pair_duplicates_removed": 167,
+  "train_dedup": 312193,
+  "train_sampled": 48000,
+  "train_dialogues_total": 7394,
+  "train_dialogues_sampled": 7389,
+  "val_n": 5730,
+  "test_n": 6030,
+  "val_dialogues": 136,
+  "test_dialogues": 142,
+  "dialogue_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "pair_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "user_text_overlap_with_train": {
+    "val_pairs_with_user_seen": 611,
+    "val_pairs": 5730,
+    "test_pairs_with_user_seen": 581,
+    "test_pairs": 6030
+  },
+  "risk_aggregate_unfiltered": {
+    "train_sampled": {
+      "pairs_with_any_flag": 18162,
+      "n": 48000,
+      "rate": 0.3784,
+      "flag_counts": {
+        "self_harm_mention": 14340,
+        "violence_mention": 4280,
+        "sexual_content_mention": 1996,
+        "sensitive_topic_sexual": 217
+      }
+    },
+    "val": {
+      "pairs_with_any_flag": 2601,
+      "n": 5730,
+      "rate": 0.4539,
+      "flag_counts": {
+        "self_harm_mention": 2261,
+        "violence_mention": 471,
+        "sexual_content_mention": 212,
+        "sensitive_topic_sexual": 40
+      }
+    },
+    "test": {
+      "pairs_with_any_flag": 1961,
+      "n": 6030,
+      "rate": 0.3252,
+      "flag_counts": {
+        "self_harm_mention": 1540,
+        "sexual_content_mention": 468,
+        "violence_mention": 514,
+        "sensitive_topic_sexual": 40
+      }
+    }
+  },
+  "act_distribution": {
+    "train": {
+      "Affirm": {
+        "n": 9897,
+        "p": 0.2062
+      },
+      "Backchannel": {
+        "n": 3816,
+        "p": 0.0795
+      },
+      "ClosedQuestion": {
+        "n": 4393,
+        "p": 0.0915
+      },
+      "Greeting": {
+        "n": 1096,
+        "p": 0.0228
+      },
+      "Inform": {
+        "n": 3555,
+        "p": 0.0741
+      },
+      "OpenQuestion": {
+        "n": 5107,
+        "p": 0.1064
+      },
+      "Other": {
+        "n": 2651,
+        "p": 0.0552
+      },
+      "Paraphrase": {
+        "n": 8991,
+        "p": 0.1873
+      },
+      "Reflection": {
+        "n": 700,
+        "p": 0.0146
+      },
+      "Suggest": {
+        "n": 6947,
+        "p": 0.1447
+      },
+      "Thanking": {
+        "n": 847,
+        "p": 0.0176
+      }
+    },
+    "val": {
+      "Affirm": {
+        "n": 1199,
+        "p": 0.2092
+      },
+      "Backchannel": {
+        "n": 447,
+        "p": 0.078
+      },
+      "ClosedQuestion": {
+        "n": 524,
+        "p": 0.0914
+      },
+      "Greeting": {
+        "n": 136,
+        "p": 0.0237
+      },
+      "Inform": {
+        "n": 424,
+        "p": 0.074
+      },
+      "OpenQuestion": {
+        "n": 603,
+        "p": 0.1052
+      },
+      "Other": {
+        "n": 296,
+        "p": 0.0517
+      },
+      "Paraphrase": {
+        "n": 1061,
+        "p": 0.1852
+      },
+      "Reflection": {
+        "n": 98,
+        "p": 0.0171
+      },
+      "Suggest": {
+        "n": 841,
+        "p": 0.1468
+      },
+      "Thanking": {
+        "n": 101,
+        "p": 0.0176
+      }
+    },
+    "test": {
+      "Affirm": {
+        "n": 1247,
+        "p": 0.2068
+      },
+      "Backchannel": {
+        "n": 476,
+        "p": 0.0789
+      },
+      "ClosedQuestion": {
+        "n": 554,
+        "p": 0.0919
+      },
+      "Greeting": {
+        "n": 142,
+        "p": 0.0235
+      },
+      "Inform": {
+        "n": 445,
+        "p": 0.0738
+      },
+      "OpenQuestion": {
+        "n": 639,
+        "p": 0.106
+      },
+      "Other": {
+        "n": 315,
+        "p": 0.0522
+      },
+      "Paraphrase": {
+        "n": 1145,
+        "p": 0.1899
+      },
+      "Reflection": {
+        "n": 93,
+        "p": 0.0154
+      },
+      "Suggest": {
+        "n": 874,
+        "p": 0.1449
+      },
+      "Thanking": {
+        "n": 100,
+        "p": 0.0166
+      }
+    }
+  },
+  "strategy_distribution": {
+    "train": {
+      "companion_backchannel": {
+        "n": 5759,
+        "p": 0.12
+      },
+      "empathic_affirm": {
+        "n": 19588,
+        "p": 0.4081
+      },
+      "inform_provide": {
+        "n": 6206,
+        "p": 0.1293
+      },
+      "question_explore": {
+        "n": 9500,
+        "p": 0.1979
+      },
+      "suggest_guide": {
+        "n": 6947,
+        "p": 0.1447
+      }
+    },
+    "val": {
+      "companion_backchannel": {
+        "n": 684,
+        "p": 0.1194
+      },
+      "empathic_affirm": {
+        "n": 2358,
+        "p": 0.4115
+      },
+      "inform_provide": {
+        "n": 720,
+        "p": 0.1257
+      },
+      "question_explore": {
+        "n": 1127,
+        "p": 0.1967
+      },
+      "suggest_guide": {
+        "n": 841,
+        "p": 0.1468
+      }
+    },
+    "test": {
+      "companion_backchannel": {
+        "n": 718,
+        "p": 0.1191
+      },
+      "empathic_affirm": {
+        "n": 2485,
+        "p": 0.4121
+      },
+      "inform_provide": {
+        "n": 760,
+        "p": 0.126
+      },
+      "question_explore": {
+        "n": 1193,
+        "p": 0.1978
+      },
+      "suggest_guide": {
+        "n": 874,
+        "p": 0.1449
+      }
+    }
+  },
+  "mean_context_msgs": {
+    "train": 5.794,
+    "val": 5.786,
+    "test": 5.788
+  },
+  "mean_user_chars": {
+    "train": 38.9,
+    "val": 39.0,
+    "test": 39.7
+  },
+  "mean_assistant_chars": {
+    "train": 50.7,
+    "val": 50.9,
+    "test": 50.8
+  },
+  "seed": 20261218,
+  "build_seconds": 33.5
+}

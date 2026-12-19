@@ -1,0 +1,779 @@
+{
+  "meta": {
+    "ckpt": "D:\\SurgeMind\\experiments\\exp30_fast_field_recall\\checkpoints\\p2_recall_head_f1d_best.pt",
+    "score_note": "content-first score (LOWER IS BETTER; brier + penalties); NOT an F1 metric; F1d dev .9532",
+    "configs": {
+      "off": "off",
+      "trig_m1": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "real_mean": [
+        0.9959999918937683,
+        1.5219999551773071,
+        0.9739999771118164,
+        1.0390000343322754,
+        1.4700000286102295,
+        -0.49000000953674316
+      ],
+      "med1p3": [
+        1.0,
+        1.0,
+        1.2999999523162842,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "attn1p2": [
+        1.0,
+        1.0,
+        1.0,
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "gain0p9": [
+        0.8999999761581421,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    "eval_verified_once": true,
+    "note": "dev-selected constants; eval verified once; no eval tuning"
+  },
+  "splits": {
+    "probes": {
+      "off": {
+        "score": 1.21404,
+        "D_minus_Dshuf": 0.08932,
+        "fact_cov": 0.0411,
+        "rel_cov": 0.02143,
+        "precision": 0.29778,
+        "raw_high_conf": 0.62753,
+        "raw_mid": 0.10776,
+        "raw_ece": 0.0523,
+        "raw_brier": 0.10569,
+        "eff_high_conf": 0.90717,
+        "auc_raw_pos": 0.7736
+      },
+      "trig_m1": {
+        "score": 1.21394,
+        "D_minus_Dshuf": 0.08808,
+        "fact_cov": 0.0406,
+        "rel_cov": 0.02139,
+        "precision": 0.29638,
+        "raw_high_conf": 0.62489,
+        "raw_mid": 0.10307,
+        "raw_ece": 0.05088,
+        "raw_brier": 0.10502,
+        "eff_high_conf": 0.9104,
+        "auc_raw_pos": 0.77308
+      },
+      "real_mean": {
+        "score": 1.21344,
+        "D_minus_Dshuf": 0.08632,
+        "fact_cov": 0.04112,
+        "rel_cov": 0.02139,
+        "precision": 0.2974,
+        "raw_high_conf": 0.63192,
+        "raw_mid": 0.1022,
+        "raw_ece": 0.0528,
+        "raw_brier": 0.10528,
+        "eff_high_conf": 0.91215,
+        "auc_raw_pos": 0.77281
+      },
+      "med1p3": {
+        "score": 1.21639,
+        "D_minus_Dshuf": 0.09378,
+        "fact_cov": 0.04116,
+        "rel_cov": 0.02137,
+        "precision": 0.29734,
+        "raw_high_conf": 0.61288,
+        "raw_mid": 0.11362,
+        "raw_ece": 0.05045,
+        "raw_brier": 0.10631,
+        "eff_high_conf": 0.90044,
+        "auc_raw_pos": 0.77298
+      },
+      "attn1p2": {
+        "score": 1.21418,
+        "D_minus_Dshuf": 0.08946,
+        "fact_cov": 0.04136,
+        "rel_cov": 0.02142,
+        "precision": 0.29821,
+        "raw_high_conf": 0.62372,
+        "raw_mid": 0.10747,
+        "raw_ece": 0.05119,
+        "raw_brier": 0.10564,
+        "eff_high_conf": 0.90688,
+        "auc_raw_pos": 0.77368
+      },
+      "gain0p9": {
+        "score": 1.19901,
+        "D_minus_Dshuf": 0.0539,
+        "fact_cov": 0.04258,
+        "rel_cov": 0.02159,
+        "precision": 0.30234,
+        "raw_high_conf": 0.77628,
+        "raw_mid": 0.05915,
+        "raw_ece": 0.07319,
+        "raw_brier": 0.10631,
+        "eff_high_conf": 0.95256,
+        "auc_raw_pos": 0.76562
+      }
+    },
+    "synth": {
+      "off": {
+        "score": 0.85373,
+        "D_minus_Dshuf": 0.52942,
+        "fact_cov": 0.18301,
+        "rel_cov": 0.11431,
+        "precision": 0.83402,
+        "raw_high_conf": 0.81257,
+        "raw_mid": 0.086,
+        "raw_ece": 0.07986,
+        "raw_brier": 0.09605,
+        "eff_high_conf": 0.91731,
+        "auc_raw_pos": 0.9338
+      },
+      "trig_m1": {
+        "score": 0.85455,
+        "D_minus_Dshuf": 0.53026,
+        "fact_cov": 0.17669,
+        "rel_cov": 0.11935,
+        "precision": 0.83752,
+        "raw_high_conf": 0.80816,
+        "raw_mid": 0.09041,
+        "raw_ece": 0.07967,
+        "raw_brier": 0.09467,
+        "eff_high_conf": 0.91951,
+        "auc_raw_pos": 0.93526
+      },
+      "real_mean": {
+        "score": 0.85212,
+        "D_minus_Dshuf": 0.53033,
+        "fact_cov": 0.18006,
+        "rel_cov": 0.11774,
+        "precision": 0.83954,
+        "raw_high_conf": 0.81147,
+        "raw_mid": 0.0882,
+        "raw_ece": 0.07953,
+        "raw_brier": 0.09492,
+        "eff_high_conf": 0.91951,
+        "auc_raw_pos": 0.93535
+      },
+      "med1p3": {
+        "score": 0.85355,
+        "D_minus_Dshuf": 0.53659,
+        "fact_cov": 0.18504,
+        "rel_cov": 0.11328,
+        "precision": 0.83503,
+        "raw_high_conf": 0.80706,
+        "raw_mid": 0.0871,
+        "raw_ece": 0.07709,
+        "raw_brier": 0.09557,
+        "eff_high_conf": 0.91731,
+        "auc_raw_pos": 0.93349
+      },
+      "attn1p2": {
+        "score": 0.85181,
+        "D_minus_Dshuf": 0.53372,
+        "fact_cov": 0.18387,
+        "rel_cov": 0.1148,
+        "precision": 0.83777,
+        "raw_high_conf": 0.81147,
+        "raw_mid": 0.0882,
+        "raw_ece": 0.07795,
+        "raw_brier": 0.09512,
+        "eff_high_conf": 0.92172,
+        "auc_raw_pos": 0.93489
+      },
+      "gain0p9": {
+        "score": 0.84644,
+        "D_minus_Dshuf": 0.46315,
+        "fact_cov": 0.17844,
+        "rel_cov": 0.1251,
+        "precision": 0.86223,
+        "raw_high_conf": 0.828,
+        "raw_mid": 0.08269,
+        "raw_ece": 0.09483,
+        "raw_brier": 0.10028,
+        "eff_high_conf": 0.92393,
+        "auc_raw_pos": 0.93891
+      }
+    },
+    "fact_long": {
+      "off": {
+        "score": 0.7334,
+        "D_minus_Dshuf": 0.70529,
+        "fact_cov": 0.19251,
+        "rel_cov": 0.19991,
+        "precision": 0.87521,
+        "raw_high_conf": 0.85217,
+        "raw_mid": 0.06772,
+        "raw_ece": 0.02855,
+        "raw_brier": 0.04044,
+        "eff_high_conf": 0.94182,
+        "auc_raw_pos": 0.97914
+      },
+      "trig_m1": {
+        "score": 0.73577,
+        "D_minus_Dshuf": 0.69633,
+        "fact_cov": 0.18244,
+        "rel_cov": 0.20815,
+        "precision": 0.87468,
+        "raw_high_conf": 0.84883,
+        "raw_mid": 0.06724,
+        "raw_ece": 0.03175,
+        "raw_brier": 0.04027,
+        "eff_high_conf": 0.94278,
+        "auc_raw_pos": 0.97968
+      },
+      "real_mean": {
+        "score": 0.73461,
+        "D_minus_Dshuf": 0.69922,
+        "fact_cov": 0.18666,
+        "rel_cov": 0.20456,
+        "precision": 0.87457,
+        "raw_high_conf": 0.85026,
+        "raw_mid": 0.06629,
+        "raw_ece": 0.03109,
+        "raw_brier": 0.04044,
+        "eff_high_conf": 0.9423,
+        "auc_raw_pos": 0.9794
+      },
+      "med1p3": {
+        "score": 0.73584,
+        "D_minus_Dshuf": 0.70771,
+        "fact_cov": 0.1949,
+        "rel_cov": 0.19582,
+        "precision": 0.87016,
+        "raw_high_conf": 0.84788,
+        "raw_mid": 0.06676,
+        "raw_ece": 0.02837,
+        "raw_brier": 0.04124,
+        "eff_high_conf": 0.94325,
+        "auc_raw_pos": 0.97765
+      },
+      "attn1p2": {
+        "score": 0.73441,
+        "D_minus_Dshuf": 0.70618,
+        "fact_cov": 0.19194,
+        "rel_cov": 0.19919,
+        "precision": 0.87228,
+        "raw_high_conf": 0.85122,
+        "raw_mid": 0.06629,
+        "raw_ece": 0.0284,
+        "raw_brier": 0.04058,
+        "eff_high_conf": 0.94134,
+        "auc_raw_pos": 0.97875
+      },
+      "gain0p9": {
+        "score": 0.73307,
+        "D_minus_Dshuf": 0.60909,
+        "fact_cov": 0.18014,
+        "rel_cov": 0.21779,
+        "precision": 0.89336,
+        "raw_high_conf": 0.86695,
+        "raw_mid": 0.06104,
+        "raw_ece": 0.0453,
+        "raw_brier": 0.04528,
+        "eff_high_conf": 0.94468,
+        "auc_raw_pos": 0.98112
+      }
+    },
+    "natural": {
+      "off": {
+        "score": 1.2056,
+        "D_minus_Dshuf": 0.19088,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01091,
+        "precision": 0.22215,
+        "raw_high_conf": 0.55533,
+        "raw_mid": 0.13092,
+        "raw_ece": 0.04979,
+        "raw_brier": 0.09342,
+        "eff_high_conf": 0.89216,
+        "auc_raw_pos": 0.77601
+      },
+      "trig_m1": {
+        "score": 1.20443,
+        "D_minus_Dshuf": 0.15073,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01099,
+        "precision": 0.22378,
+        "raw_high_conf": 0.60723,
+        "raw_mid": 0.09393,
+        "raw_ece": 0.03687,
+        "raw_brier": 0.09023,
+        "eff_high_conf": 0.9206,
+        "auc_raw_pos": 0.77794
+      },
+      "real_mean": {
+        "score": 1.20498,
+        "D_minus_Dshuf": 0.16811,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01096,
+        "precision": 0.22299,
+        "raw_high_conf": 0.5841,
+        "raw_mid": 0.10922,
+        "raw_ece": 0.04241,
+        "raw_brier": 0.0916,
+        "eff_high_conf": 0.90867,
+        "auc_raw_pos": 0.77677
+      },
+      "med1p3": {
+        "score": 1.2101,
+        "D_minus_Dshuf": 0.20929,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01086,
+        "precision": 0.22114,
+        "raw_high_conf": 0.53832,
+        "raw_mid": 0.14793,
+        "raw_ece": 0.05728,
+        "raw_brier": 0.09539,
+        "eff_high_conf": 0.87615,
+        "auc_raw_pos": 0.77583
+      },
+      "attn1p2": {
+        "score": 1.20615,
+        "D_minus_Dshuf": 0.19563,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01088,
+        "precision": 0.22154,
+        "raw_high_conf": 0.54859,
+        "raw_mid": 0.13501,
+        "raw_ece": 0.05198,
+        "raw_brier": 0.09403,
+        "eff_high_conf": 0.88829,
+        "auc_raw_pos": 0.7756
+      },
+      "gain0p9": {
+        "score": 1.19443,
+        "D_minus_Dshuf": 0.09504,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01156,
+        "precision": 0.23537,
+        "raw_high_conf": 0.75781,
+        "raw_mid": 0.04981,
+        "raw_ece": 0.04577,
+        "raw_brier": 0.08939,
+        "eff_high_conf": 0.95831,
+        "auc_raw_pos": 0.7805
+      }
+    }
+  },
+  "vs_off": {
+    "probes": {
+      "trig_m1": {
+        "score_diff": -0.0001,
+        "D_diff": {
+          "diff": -0.0012,
+          "ci95": [
+            -0.0047,
+            0.0022
+          ],
+          "n": 35
+        },
+        "D_minus_Dshuf_diff": -0.0012,
+        "fact_cov_diff": -0.0005,
+        "precision_diff": -0.0014,
+        "raw_high_conf_diff": -0.0026,
+        "raw_mid_diff": -0.0047,
+        "raw_ece_diff": -0.0014,
+        "raw_brier_diff": -0.0007
+      },
+      "real_mean": {
+        "score_diff": -0.0006,
+        "D_diff": {
+          "diff": -0.003,
+          "ci95": [
+            -0.0075,
+            0.0014
+          ],
+          "n": 35
+        },
+        "D_minus_Dshuf_diff": -0.003,
+        "fact_cov_diff": 0.0,
+        "precision_diff": -0.0004,
+        "raw_high_conf_diff": 0.0044,
+        "raw_mid_diff": -0.0056,
+        "raw_ece_diff": 0.0005,
+        "raw_brier_diff": -0.0004
+      },
+      "med1p3": {
+        "score_diff": 0.00235,
+        "D_diff": {
+          "diff": 0.0045,
+          "ci95": [
+            0.0006,
+            0.0084
+          ],
+          "n": 35
+        },
+        "D_minus_Dshuf_diff": 0.0045,
+        "fact_cov_diff": 0.0001,
+        "precision_diff": -0.0004,
+        "raw_high_conf_diff": -0.0147,
+        "raw_mid_diff": 0.0059,
+        "raw_ece_diff": -0.0018,
+        "raw_brier_diff": 0.0006
+      },
+      "attn1p2": {
+        "score_diff": 0.00014,
+        "D_diff": {
+          "diff": 0.0001,
+          "ci95": [
+            -0.0029,
+            0.0031
+          ],
+          "n": 35
+        },
+        "D_minus_Dshuf_diff": 0.0001,
+        "fact_cov_diff": 0.0003,
+        "precision_diff": 0.0004,
+        "raw_high_conf_diff": -0.0038,
+        "raw_mid_diff": -0.0003,
+        "raw_ece_diff": -0.0011,
+        "raw_brier_diff": -0.0001
+      },
+      "gain0p9": {
+        "score_diff": -0.01503,
+        "D_diff": {
+          "diff": -0.0354,
+          "ci95": [
+            -0.0539,
+            -0.0161
+          ],
+          "n": 35
+        },
+        "D_minus_Dshuf_diff": -0.0354,
+        "fact_cov_diff": 0.0015,
+        "precision_diff": 0.0046,
+        "raw_high_conf_diff": 0.1487,
+        "raw_mid_diff": -0.0486,
+        "raw_ece_diff": 0.0209,
+        "raw_brier_diff": 0.0006
+      }
+    },
+    "synth": {
+      "trig_m1": {
+        "score_diff": 0.00082,
+        "D_diff": {
+          "diff": 0.0008,
+          "ci95": [
+            -0.008,
+            0.0111
+          ],
+          "n": 32
+        },
+        "D_minus_Dshuf_diff": 0.0008,
+        "fact_cov_diff": -0.0063,
+        "precision_diff": 0.0035,
+        "raw_high_conf_diff": -0.0044,
+        "raw_mid_diff": 0.0044,
+        "raw_ece_diff": -0.0002,
+        "raw_brier_diff": -0.0014
+      },
+      "real_mean": {
+        "score_diff": -0.00161,
+        "D_diff": {
+          "diff": 0.0009,
+          "ci95": [
+            -0.006,
+            0.0094
+          ],
+          "n": 32
+        },
+        "D_minus_Dshuf_diff": 0.0009,
+        "fact_cov_diff": -0.003,
+        "precision_diff": 0.0055,
+        "raw_high_conf_diff": -0.0011,
+        "raw_mid_diff": 0.0022,
+        "raw_ece_diff": -0.0003,
+        "raw_brier_diff": -0.0011
+      },
+      "med1p3": {
+        "score_diff": -0.00018,
+        "D_diff": {
+          "diff": 0.0072,
+          "ci95": [
+            -0.0008,
+            0.0161
+          ],
+          "n": 32
+        },
+        "D_minus_Dshuf_diff": 0.0072,
+        "fact_cov_diff": 0.002,
+        "precision_diff": 0.001,
+        "raw_high_conf_diff": -0.0055,
+        "raw_mid_diff": 0.0011,
+        "raw_ece_diff": -0.0028,
+        "raw_brier_diff": -0.0005
+      },
+      "attn1p2": {
+        "score_diff": -0.00192,
+        "D_diff": {
+          "diff": 0.0043,
+          "ci95": [
+            -0.0011,
+            0.0109
+          ],
+          "n": 32
+        },
+        "D_minus_Dshuf_diff": 0.0043,
+        "fact_cov_diff": 0.0009,
+        "precision_diff": 0.0038,
+        "raw_high_conf_diff": -0.0011,
+        "raw_mid_diff": 0.0022,
+        "raw_ece_diff": -0.0019,
+        "raw_brier_diff": -0.0009
+      },
+      "gain0p9": {
+        "score_diff": -0.00729,
+        "D_diff": {
+          "diff": -0.0663,
+          "ci95": [
+            -0.0842,
+            -0.0498
+          ],
+          "n": 32
+        },
+        "D_minus_Dshuf_diff": -0.0663,
+        "fact_cov_diff": -0.0046,
+        "precision_diff": 0.0282,
+        "raw_high_conf_diff": 0.0154,
+        "raw_mid_diff": -0.0033,
+        "raw_ece_diff": 0.015,
+        "raw_brier_diff": 0.0042
+      }
+    },
+    "fact_long": {
+      "trig_m1": {
+        "score_diff": 0.00237,
+        "D_diff": {
+          "diff": -0.009,
+          "ci95": [
+            -0.0207,
+            0.0022
+          ],
+          "n": 64
+        },
+        "D_minus_Dshuf_diff": -0.009,
+        "fact_cov_diff": -0.0101,
+        "precision_diff": -0.0005,
+        "raw_high_conf_diff": -0.0033,
+        "raw_mid_diff": -0.0005,
+        "raw_ece_diff": 0.0032,
+        "raw_brier_diff": -0.0002
+      },
+      "real_mean": {
+        "score_diff": 0.00121,
+        "D_diff": {
+          "diff": -0.0061,
+          "ci95": [
+            -0.0157,
+            0.0031
+          ],
+          "n": 64
+        },
+        "D_minus_Dshuf_diff": -0.0061,
+        "fact_cov_diff": -0.0058,
+        "precision_diff": -0.0006,
+        "raw_high_conf_diff": -0.0019,
+        "raw_mid_diff": -0.0014,
+        "raw_ece_diff": 0.0025,
+        "raw_brier_diff": 0.0
+      },
+      "med1p3": {
+        "score_diff": 0.00244,
+        "D_diff": {
+          "diff": 0.0024,
+          "ci95": [
+            -0.0033,
+            0.0081
+          ],
+          "n": 64
+        },
+        "D_minus_Dshuf_diff": 0.0024,
+        "fact_cov_diff": 0.0024,
+        "precision_diff": -0.005,
+        "raw_high_conf_diff": -0.0043,
+        "raw_mid_diff": -0.001,
+        "raw_ece_diff": -0.0002,
+        "raw_brier_diff": 0.0008
+      },
+      "attn1p2": {
+        "score_diff": 0.00101,
+        "D_diff": {
+          "diff": 0.0009,
+          "ci95": [
+            -0.0045,
+            0.0061
+          ],
+          "n": 64
+        },
+        "D_minus_Dshuf_diff": 0.0009,
+        "fact_cov_diff": -0.0006,
+        "precision_diff": -0.0029,
+        "raw_high_conf_diff": -0.001,
+        "raw_mid_diff": -0.0014,
+        "raw_ece_diff": -0.0001,
+        "raw_brier_diff": 0.0001
+      },
+      "gain0p9": {
+        "score_diff": -0.00033,
+        "D_diff": {
+          "diff": -0.0962,
+          "ci95": [
+            -0.1189,
+            -0.0753
+          ],
+          "n": 64
+        },
+        "D_minus_Dshuf_diff": -0.0962,
+        "fact_cov_diff": -0.0124,
+        "precision_diff": 0.0181,
+        "raw_high_conf_diff": 0.0148,
+        "raw_mid_diff": -0.0067,
+        "raw_ece_diff": 0.0168,
+        "raw_brier_diff": 0.0048
+      }
+    },
+    "natural": {
+      "trig_m1": {
+        "score_diff": -0.00117,
+        "D_diff": {
+          "diff": -0.0402,
+          "ci95": [
+            -0.0452,
+            -0.0352
+          ],
+          "n": 90
+        },
+        "D_minus_Dshuf_diff": -0.0401,
+        "fact_cov_diff": 0.0,
+        "precision_diff": 0.0016,
+        "raw_high_conf_diff": 0.0519,
+        "raw_mid_diff": -0.037,
+        "raw_ece_diff": -0.0129,
+        "raw_brier_diff": -0.0032
+      },
+      "real_mean": {
+        "score_diff": -0.00062,
+        "D_diff": {
+          "diff": -0.0228,
+          "ci95": [
+            -0.0264,
+            -0.0192
+          ],
+          "n": 90
+        },
+        "D_minus_Dshuf_diff": -0.0228,
+        "fact_cov_diff": 0.0,
+        "precision_diff": 0.0008,
+        "raw_high_conf_diff": 0.0288,
+        "raw_mid_diff": -0.0217,
+        "raw_ece_diff": -0.0074,
+        "raw_brier_diff": -0.0018
+      },
+      "med1p3": {
+        "score_diff": 0.0045,
+        "D_diff": {
+          "diff": 0.0184,
+          "ci95": [
+            0.0152,
+            0.0214
+          ],
+          "n": 90
+        },
+        "D_minus_Dshuf_diff": 0.0184,
+        "fact_cov_diff": 0.0,
+        "precision_diff": -0.001,
+        "raw_high_conf_diff": -0.017,
+        "raw_mid_diff": 0.017,
+        "raw_ece_diff": 0.0075,
+        "raw_brier_diff": 0.002
+      },
+      "attn1p2": {
+        "score_diff": 0.00055,
+        "D_diff": {
+          "diff": 0.0048,
+          "ci95": [
+            0.0027,
+            0.0067
+          ],
+          "n": 90
+        },
+        "D_minus_Dshuf_diff": 0.0048,
+        "fact_cov_diff": 0.0,
+        "precision_diff": -0.0006,
+        "raw_high_conf_diff": -0.0067,
+        "raw_mid_diff": 0.0041,
+        "raw_ece_diff": 0.0022,
+        "raw_brier_diff": 0.0006
+      },
+      "gain0p9": {
+        "score_diff": -0.01117,
+        "D_diff": {
+          "diff": -0.0958,
+          "ci95": [
+            -0.1071,
+            -0.0851
+          ],
+          "n": 90
+        },
+        "D_minus_Dshuf_diff": -0.0958,
+        "fact_cov_diff": 0.0,
+        "precision_diff": 0.0132,
+        "raw_high_conf_diff": 0.2025,
+        "raw_mid_diff": -0.0811,
+        "raw_ece_diff": -0.004,
+        "raw_brier_diff": -0.004
+      }
+    }
+  },
+  "predictability": {
+    "n_dev": 192,
+    "feature_dim": 19,
+    "feature_note": "slow6 + hsum13 (run6 real slow; same 19-d conditioning vector the F1d-slow head sees; no direct h 768-d in saved arrays)",
+    "benefit_trig_m1_D": -0.00179,
+    "benefit_real_mean_D": 0.00012,
+    "frac_items_trig_improves_D": 0.4844,
+    "frac_items_real_improves_D": 0.5521,
+    "predict_D_gain_trig_from_slow19": {
+      "cv_r2": 0.5357,
+      "cv_pearson_r": 0.7358,
+      "n": 186
+    },
+    "predict_D_gain_realmean_from_slow19": {
+      "cv_r2": 0.5839,
+      "cv_pearson_r": 0.7653,
+      "n": 186
+    },
+    "predict_D_off_from_slow19": {
+      "cv_r2": 0.3266,
+      "cv_pearson_r": 0.5825,
+      "n": 186
+    },
+    "oracle_mod_choice_distribution_dev": {
+      "note": "from p4f_headroom oracle_mod_fact (fact-objective per-item mod choice; 192 dev)",
+      "gain0.9": 94,
+      "gain1.1": 45,
+      "med1.3": 21,
+      "trig-1": 10,
+      "trig+1": 8,
+      "med0.7": 6,
+      "off": 5,
+      "real_mean": 2,
+      "attn1.2": 1
+    }
+  }
+}

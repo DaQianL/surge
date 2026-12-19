@@ -1,0 +1,1049 @@
+{
+  "source": "eval_raw.json",
+  "generated_at": "2026-12-18T18:55:43+08:00",
+  "variants": [
+    "v0_128_dense",
+    "dense_512_old",
+    "sparse_only",
+    "sparse_hub",
+    "sparse_recall",
+    "prototype",
+    "prototype_m20"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "idle": [
+    {
+      "variant": "v0_128_dense",
+      "mean_p": 0.1315,
+      "p90_p": 0.3501,
+      "max_p": 0.6856,
+      "frac_gt_0.9": 0.0037,
+      "frac_gt_0.5": 0.1004,
+      "max_a": 1.0886,
+      "mean_max_a": 0.9072,
+      "final_mean_a": 0.5811,
+      "swaps": 1.5,
+      "mean_p_std": 0.1112,
+      "max_p_max": 0.9486,
+      "top1_list": [
+        "在",
+        "帮助",
+        "或",
+        "该怎么办"
+      ]
+    },
+    {
+      "variant": "dense_512_old",
+      "mean_p": 0.5702,
+      "p90_p": 0.925,
+      "max_p": 0.9853,
+      "frac_gt_0.9": 0.3233,
+      "frac_gt_0.5": 0.6071,
+      "max_a": 1.2172,
+      "mean_max_a": 1.0892,
+      "final_mean_a": 0.609,
+      "swaps": 47.75,
+      "mean_p_std": 0.2371,
+      "max_p_max": 0.9895,
+      "top1_list": [
+        "远",
+        "计划",
+        "产后",
+        "搬家"
+      ]
+    },
+    {
+      "variant": "sparse_only",
+      "mean_p": 0.01,
+      "p90_p": 0.01,
+      "max_p": 0.012,
+      "frac_gt_0.9": 0.0,
+      "frac_gt_0.5": 0.0,
+      "max_a": 0.8126,
+      "mean_max_a": 0.6212,
+      "final_mean_a": 0.4031,
+      "swaps": 6.0,
+      "mean_p_std": 0.0,
+      "max_p_max": 0.0181,
+      "top1_list": [
+        "我很",
+        "暗恋",
+        "倾听",
+        "怀疑"
+      ]
+    },
+    {
+      "variant": "sparse_hub",
+      "mean_p": 0.0107,
+      "p90_p": 0.01,
+      "max_p": 0.0672,
+      "frac_gt_0.9": 0.0,
+      "frac_gt_0.5": 0.0,
+      "max_a": 0.8676,
+      "mean_max_a": 0.6533,
+      "final_mean_a": 0.4064,
+      "swaps": 6.25,
+      "mean_p_std": 0.0013,
+      "max_p_max": 0.2389,
+      "top1_list": [
+        "我很",
+        "评价",
+        "和支持",
+        "怀疑"
+      ]
+    },
+    {
+      "variant": "sparse_recall",
+      "mean_p": 0.0146,
+      "p90_p": 0.0175,
+      "max_p": 0.1466,
+      "frac_gt_0.9": 0.0,
+      "frac_gt_0.5": 0.0,
+      "max_a": 0.9938,
+      "mean_max_a": 0.7367,
+      "final_mean_a": 0.5224,
+      "swaps": 4.25,
+      "mean_p_std": 0.0074,
+      "max_p_max": 0.4545,
+      "top1_list": [
+        "调整",
+        "产后",
+        "寻求",
+        "计划"
+      ]
+    },
+    {
+      "variant": "prototype",
+      "mean_p": 0.0311,
+      "p90_p": 0.1126,
+      "max_p": 0.372,
+      "frac_gt_0.9": 0.0,
+      "frac_gt_0.5": 0.0225,
+      "max_a": 1.036,
+      "mean_max_a": 0.7652,
+      "final_mean_a": 0.5274,
+      "swaps": 3.75,
+      "mean_p_std": 0.0324,
+      "max_p_max": 0.8827,
+      "top1_list": [
+        "调整",
+        "远",
+        "寻求",
+        "远"
+      ]
+    },
+    {
+      "variant": "prototype_m20",
+      "mean_p": 0.3741,
+      "p90_p": 0.8474,
+      "max_p": 0.9798,
+      "frac_gt_0.9": 0.2125,
+      "frac_gt_0.5": 0.3713,
+      "max_a": 1.2149,
+      "mean_max_a": 0.9916,
+      "final_mean_a": 0.6216,
+      "swaps": 4.5,
+      "mean_p_std": 0.1652,
+      "max_p_max": 0.9896,
+      "top1_list": [
+        "的事情",
+        "远",
+        "深呼吸",
+        "通宵"
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "variant": "v0_128_dense",
+      "drive": {
+        "drive_mean_p": 0.8813,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4751
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 6.5,
+          "hit_content8": null,
+          "keyword8": 0.625,
+          "related8": 0.0,
+          "content8": null,
+          "func_hub8": 2.5,
+          "speech_p": 0.99,
+          "max_a": 1.4679,
+          "old_attractor8": 0.375
+        },
+        "2": {
+          "hit8": 1.75,
+          "hit_content8": null,
+          "keyword8": 0.1562,
+          "related8": 0.0,
+          "content8": null,
+          "func_hub8": 0.5312,
+          "speech_p": 0.8863,
+          "max_a": 1.157,
+          "old_attractor8": 0.0312
+        },
+        "5": {
+          "hit8": 1.75,
+          "hit_content8": null,
+          "keyword8": 0.125,
+          "related8": 0.0,
+          "content8": null,
+          "func_hub8": 0.6562,
+          "speech_p": 0.5196,
+          "max_a": 1.0958,
+          "old_attractor8": 0.0
+        },
+        "10": {
+          "hit8": 1.4062,
+          "hit_content8": null,
+          "keyword8": 0.125,
+          "related8": 0.0,
+          "content8": null,
+          "func_hub8": 0.5,
+          "speech_p": 0.1112,
+          "max_a": 1.0392,
+          "old_attractor8": 0.0
+        },
+        "20": {
+          "hit8": 1.0312,
+          "hit_content8": null,
+          "keyword8": 0.1562,
+          "related8": 0.0,
+          "content8": null,
+          "func_hub8": 0.4688,
+          "speech_p": 0.1082,
+          "max_a": 1.0212,
+          "old_attractor8": 0.5938
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.9802,
+        "a_cos_settle20": 0.999,
+        "top8_jaccard_settle0": 0.2269,
+        "top8_jaccard_settle20": 0.6572,
+        "top1_unique_settle20": 1.0,
+        "top1_unique_settle0": 6.75
+      }
+    },
+    {
+      "variant": "dense_512_old",
+      "drive": {
+        "drive_mean_p": 0.8815,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4757
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 7.9688,
+          "hit_content8": 3.625,
+          "keyword8": 4.0938,
+          "related8": 0.0312,
+          "content8": 3.6562,
+          "func_hub8": 1.625,
+          "speech_p": 0.99,
+          "max_a": 1.4703,
+          "old_attractor8": 0.6562
+        },
+        "2": {
+          "hit8": 1.6562,
+          "hit_content8": 1.0625,
+          "keyword8": 1.125,
+          "related8": 2.7812,
+          "content8": 6.4375,
+          "func_hub8": 0.25,
+          "speech_p": 0.9051,
+          "max_a": 1.1592,
+          "old_attractor8": 0.9062
+        },
+        "5": {
+          "hit8": 1.125,
+          "hit_content8": 0.875,
+          "keyword8": 0.8438,
+          "related8": 1.9375,
+          "content8": 6.8125,
+          "func_hub8": 0.125,
+          "speech_p": 0.5662,
+          "max_a": 1.1062,
+          "old_attractor8": 0.9688
+        },
+        "10": {
+          "hit8": 0.7812,
+          "hit_content8": 0.5625,
+          "keyword8": 0.5625,
+          "related8": 1.6562,
+          "content8": 7.0312,
+          "func_hub8": 0.1562,
+          "speech_p": 0.2843,
+          "max_a": 1.0702,
+          "old_attractor8": 1.125
+        },
+        "20": {
+          "hit8": 0.375,
+          "hit_content8": 0.3438,
+          "keyword8": 0.3438,
+          "related8": 1.125,
+          "content8": 7.4375,
+          "func_hub8": 0.0,
+          "speech_p": 0.5821,
+          "max_a": 1.0927,
+          "old_attractor8": 1.625
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.958,
+        "a_cos_settle20": 0.9923,
+        "top8_jaccard_settle0": 0.0599,
+        "top8_jaccard_settle20": 0.4523,
+        "top1_unique_settle20": 3.5,
+        "top1_unique_settle0": 8.0
+      }
+    },
+    {
+      "variant": "sparse_only",
+      "drive": {
+        "drive_mean_p": 0.874,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4714
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 8.0,
+          "hit_content8": 3.625,
+          "keyword8": 4.125,
+          "related8": 0.0,
+          "content8": 3.625,
+          "func_hub8": 1.625,
+          "speech_p": 0.99,
+          "max_a": 1.4648,
+          "old_attractor8": 0.625
+        },
+        "2": {
+          "hit8": 2.7812,
+          "hit_content8": 1.625,
+          "keyword8": 1.8125,
+          "related8": 2.3438,
+          "content8": 5.4062,
+          "func_hub8": 0.6875,
+          "speech_p": 0.8023,
+          "max_a": 1.1344,
+          "old_attractor8": 0.8438
+        },
+        "5": {
+          "hit8": 2.125,
+          "hit_content8": 1.2188,
+          "keyword8": 1.4062,
+          "related8": 2.3125,
+          "content8": 5.875,
+          "func_hub8": 0.5938,
+          "speech_p": 0.1145,
+          "max_a": 1.042,
+          "old_attractor8": 0.6562
+        },
+        "10": {
+          "hit8": 1.7188,
+          "hit_content8": 0.9688,
+          "keyword8": 1.0625,
+          "related8": 2.375,
+          "content8": 6.125,
+          "func_hub8": 0.5938,
+          "speech_p": 0.0153,
+          "max_a": 0.9566,
+          "old_attractor8": 0.625
+        },
+        "20": {
+          "hit8": 1.125,
+          "hit_content8": 0.75,
+          "keyword8": 0.875,
+          "related8": 1.75,
+          "content8": 6.0938,
+          "func_hub8": 0.0312,
+          "speech_p": 0.01,
+          "max_a": 0.8077,
+          "old_attractor8": 0.625
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.9385,
+        "a_cos_settle20": 0.995,
+        "top8_jaccard_settle0": 0.0599,
+        "top8_jaccard_settle20": 0.2605,
+        "top1_unique_settle20": 5.25,
+        "top1_unique_settle0": 8.0
+      }
+    },
+    {
+      "variant": "sparse_hub",
+      "drive": {
+        "drive_mean_p": 0.8716,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4632
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 7.9375,
+          "hit_content8": 3.625,
+          "keyword8": 4.125,
+          "related8": 0.0625,
+          "content8": 3.6875,
+          "func_hub8": 1.5938,
+          "speech_p": 0.99,
+          "max_a": 1.4577,
+          "old_attractor8": 0.625
+        },
+        "2": {
+          "hit8": 3.2812,
+          "hit_content8": 2.0625,
+          "keyword8": 2.2812,
+          "related8": 2.9688,
+          "content8": 5.6875,
+          "func_hub8": 0.3125,
+          "speech_p": 0.6879,
+          "max_a": 1.1241,
+          "old_attractor8": 0.9062
+        },
+        "5": {
+          "hit8": 2.9375,
+          "hit_content8": 1.75,
+          "keyword8": 2.0,
+          "related8": 2.9062,
+          "content8": 5.5312,
+          "func_hub8": 0.4062,
+          "speech_p": 0.0955,
+          "max_a": 1.0298,
+          "old_attractor8": 1.0
+        },
+        "10": {
+          "hit8": 2.5,
+          "hit_content8": 1.4062,
+          "keyword8": 1.625,
+          "related8": 2.9375,
+          "content8": 5.6562,
+          "func_hub8": 0.4688,
+          "speech_p": 0.0151,
+          "max_a": 0.9383,
+          "old_attractor8": 1.125
+        },
+        "20": {
+          "hit8": 1.5,
+          "hit_content8": 0.875,
+          "keyword8": 1.0625,
+          "related8": 2.0,
+          "content8": 5.6562,
+          "func_hub8": 0.1875,
+          "speech_p": 0.0107,
+          "max_a": 0.7975,
+          "old_attractor8": 1.0938
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.9181,
+        "a_cos_settle20": 0.9928,
+        "top8_jaccard_settle0": 0.0599,
+        "top8_jaccard_settle20": 0.1326,
+        "top1_unique_settle20": 6.25,
+        "top1_unique_settle0": 8.0
+      }
+    },
+    {
+      "variant": "sparse_recall",
+      "drive": {
+        "drive_mean_p": 0.8741,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4922
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 8.0,
+          "hit_content8": 3.625,
+          "keyword8": 4.125,
+          "related8": 0.0,
+          "content8": 3.625,
+          "func_hub8": 1.625,
+          "speech_p": 0.99,
+          "max_a": 1.4882,
+          "old_attractor8": 0.625
+        },
+        "2": {
+          "hit8": 3.875,
+          "hit_content8": 2.0312,
+          "keyword8": 2.1562,
+          "related8": 2.0,
+          "content8": 5.0625,
+          "func_hub8": 0.9062,
+          "speech_p": 0.9353,
+          "max_a": 1.168,
+          "old_attractor8": 0.8438
+        },
+        "5": {
+          "hit8": 3.625,
+          "hit_content8": 1.8438,
+          "keyword8": 2.0312,
+          "related8": 1.9688,
+          "content8": 5.1875,
+          "func_hub8": 0.9375,
+          "speech_p": 0.5788,
+          "max_a": 1.108,
+          "old_attractor8": 0.8125
+        },
+        "10": {
+          "hit8": 3.4375,
+          "hit_content8": 1.7188,
+          "keyword8": 1.9062,
+          "related8": 1.9062,
+          "content8": 5.3125,
+          "func_hub8": 0.9688,
+          "speech_p": 0.2154,
+          "max_a": 1.0489,
+          "old_attractor8": 0.8438
+        },
+        "20": {
+          "hit8": 3.125,
+          "hit_content8": 1.5938,
+          "keyword8": 1.75,
+          "related8": 1.9375,
+          "content8": 5.4688,
+          "func_hub8": 0.8438,
+          "speech_p": 0.0901,
+          "max_a": 0.9966,
+          "old_attractor8": 0.8438
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.9373,
+        "a_cos_settle20": 0.9873,
+        "top8_jaccard_settle0": 0.0599,
+        "top8_jaccard_settle20": 0.1247,
+        "top1_unique_settle20": 7.25,
+        "top1_unique_settle0": 8.0
+      }
+    },
+    {
+      "variant": "prototype",
+      "drive": {
+        "drive_mean_p": 0.8716,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4842
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 7.9062,
+          "hit_content8": 3.625,
+          "keyword8": 4.0938,
+          "related8": 0.0938,
+          "content8": 3.7188,
+          "func_hub8": 1.5938,
+          "speech_p": 0.99,
+          "max_a": 1.4814,
+          "old_attractor8": 0.625
+        },
+        "2": {
+          "hit8": 4.0,
+          "hit_content8": 2.3438,
+          "keyword8": 2.5625,
+          "related8": 2.7188,
+          "content8": 5.4688,
+          "func_hub8": 0.5312,
+          "speech_p": 0.8773,
+          "max_a": 1.1593,
+          "old_attractor8": 0.875
+        },
+        "5": {
+          "hit8": 4.0,
+          "hit_content8": 2.2812,
+          "keyword8": 2.5312,
+          "related8": 2.7188,
+          "content8": 5.375,
+          "func_hub8": 0.6562,
+          "speech_p": 0.4355,
+          "max_a": 1.0921,
+          "old_attractor8": 0.9688
+        },
+        "10": {
+          "hit8": 3.7812,
+          "hit_content8": 2.1562,
+          "keyword8": 2.375,
+          "related8": 2.7188,
+          "content8": 5.4688,
+          "func_hub8": 0.7188,
+          "speech_p": 0.1892,
+          "max_a": 1.0309,
+          "old_attractor8": 1.125
+        },
+        "20": {
+          "hit8": 3.375,
+          "hit_content8": 2.0,
+          "keyword8": 2.2188,
+          "related8": 2.5,
+          "content8": 5.4375,
+          "func_hub8": 0.5625,
+          "speech_p": 0.1332,
+          "max_a": 0.9715,
+          "old_attractor8": 1.0
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.9164,
+        "a_cos_settle20": 0.9827,
+        "top8_jaccard_settle0": 0.0599,
+        "top8_jaccard_settle20": 0.0573,
+        "top1_unique_settle20": 7.0,
+        "top1_unique_settle0": 8.0
+      }
+    },
+    {
+      "variant": "prototype_m20",
+      "drive": {
+        "drive_mean_p": 0.8733,
+        "drive_mean_p_last10": 0.99,
+        "drive_max_p": 0.99,
+        "drive_max_a": 1.4874
+      },
+      "checkpoints": {
+        "0": {
+          "hit8": 7.9062,
+          "hit_content8": 3.625,
+          "keyword8": 4.0938,
+          "related8": 0.0938,
+          "content8": 3.7188,
+          "func_hub8": 1.5938,
+          "speech_p": 0.99,
+          "max_a": 1.4845,
+          "old_attractor8": 0.625
+        },
+        "2": {
+          "hit8": 4.0312,
+          "hit_content8": 2.3438,
+          "keyword8": 2.5625,
+          "related8": 2.7188,
+          "content8": 5.4688,
+          "func_hub8": 0.5312,
+          "speech_p": 0.898,
+          "max_a": 1.1645,
+          "old_attractor8": 0.9375
+        },
+        "5": {
+          "hit8": 3.9375,
+          "hit_content8": 2.2188,
+          "keyword8": 2.4688,
+          "related8": 2.375,
+          "content8": 5.375,
+          "func_hub8": 0.625,
+          "speech_p": 0.4872,
+          "max_a": 1.1012,
+          "old_attractor8": 0.9375
+        },
+        "10": {
+          "hit8": 3.8125,
+          "hit_content8": 2.1562,
+          "keyword8": 2.375,
+          "related8": 2.5312,
+          "content8": 5.4688,
+          "func_hub8": 0.75,
+          "speech_p": 0.222,
+          "max_a": 1.046,
+          "old_attractor8": 1.0938
+        },
+        "20": {
+          "hit8": 3.1875,
+          "hit_content8": 1.9688,
+          "keyword8": 2.1875,
+          "related8": 2.4688,
+          "content8": 5.7812,
+          "func_hub8": 0.4062,
+          "speech_p": 0.1755,
+          "max_a": 0.999,
+          "old_attractor8": 1.3125
+        }
+      },
+      "cross": {
+        "a_cos_settle0": 0.9246,
+        "a_cos_settle20": 0.9852,
+        "top8_jaccard_settle0": 0.0599,
+        "top8_jaccard_settle20": 0.0764,
+        "top1_unique_settle20": 7.0,
+        "top1_unique_settle0": 7.75
+      }
+    }
+  ],
+  "controls": [
+    {
+      "variant": "v0_128_dense",
+      "real_hit_s0": 6.5,
+      "real_rel_s0": 0.0,
+      "shuf_hit_s0": 6.5,
+      "shuf_rel_s0": 0.0,
+      "real_hit_s5": 1.75,
+      "real_rel_s5": 0.0,
+      "shuf_hit_s5": 1.9688,
+      "shuf_rel_s5": 0.0,
+      "real_hit_s20": 1.0312,
+      "real_rel_s20": 0.0,
+      "shuf_hit_s20": 0.8438,
+      "shuf_rel_s20": 0.0,
+      "real_drive_p": 0.8813,
+      "shuf_drive_p": 0.863,
+      "nodrive_hit8": 0.5,
+      "nodrive_rel8": 0.0,
+      "nodrive_kw8": 0.0625,
+      "nodrive_mean_p": 0.01,
+      "nodrive_top8_t40": [
+        "我们可以",
+        "寻求",
+        "这是",
+        "该怎么办"
+      ]
+    },
+    {
+      "variant": "dense_512_old",
+      "real_hit_s0": 7.9688,
+      "real_rel_s0": 0.0312,
+      "shuf_hit_s0": 7.875,
+      "shuf_rel_s0": 0.0625,
+      "real_hit_s5": 1.125,
+      "real_rel_s5": 1.9375,
+      "shuf_hit_s5": 1.5312,
+      "shuf_rel_s5": 0.5312,
+      "real_hit_s20": 0.375,
+      "real_rel_s20": 1.125,
+      "shuf_hit_s20": 0.5312,
+      "shuf_rel_s20": 0.4375,
+      "real_drive_p": 0.8815,
+      "shuf_drive_p": 0.8621,
+      "nodrive_hit8": 0.1562,
+      "nodrive_rel8": 0.5625,
+      "nodrive_kw8": 0.1562,
+      "nodrive_mean_p": 0.1649,
+      "nodrive_top8_t40": [
+        "疏",
+        "住院",
+        "呼吸",
+        "通宵"
+      ]
+    },
+    {
+      "variant": "sparse_only",
+      "real_hit_s0": 8.0,
+      "real_rel_s0": 0.0,
+      "shuf_hit_s0": 7.7188,
+      "shuf_rel_s0": 0.0938,
+      "real_hit_s5": 2.125,
+      "real_rel_s5": 2.3125,
+      "shuf_hit_s5": 2.4062,
+      "shuf_rel_s5": 0.5625,
+      "real_hit_s20": 1.125,
+      "real_rel_s20": 1.75,
+      "shuf_hit_s20": 0.8125,
+      "shuf_rel_s20": 0.5312,
+      "real_drive_p": 0.874,
+      "shuf_drive_p": 0.8494,
+      "nodrive_hit8": 0.125,
+      "nodrive_rel8": 0.4062,
+      "nodrive_kw8": 0.0938,
+      "nodrive_mean_p": 0.01,
+      "nodrive_top8_t40": [
+        "和支持",
+        "药物",
+        "搬家",
+        "通宵"
+      ]
+    },
+    {
+      "variant": "sparse_hub",
+      "real_hit_s0": 7.9375,
+      "real_rel_s0": 0.0625,
+      "shuf_hit_s0": 7.625,
+      "shuf_rel_s0": 0.1875,
+      "real_hit_s5": 2.9375,
+      "real_rel_s5": 2.9062,
+      "shuf_hit_s5": 2.5938,
+      "shuf_rel_s5": 0.5312,
+      "real_hit_s20": 1.5,
+      "real_rel_s20": 2.0,
+      "shuf_hit_s20": 1.1875,
+      "shuf_rel_s20": 0.6875,
+      "real_drive_p": 0.8716,
+      "shuf_drive_p": 0.8481,
+      "nodrive_hit8": 0.0938,
+      "nodrive_rel8": 0.4375,
+      "nodrive_kw8": 0.0938,
+      "nodrive_mean_p": 0.01,
+      "nodrive_top8_t40": [
+        "说话",
+        "药物",
+        "努力",
+        "通宵"
+      ]
+    },
+    {
+      "variant": "sparse_recall",
+      "real_hit_s0": 8.0,
+      "real_rel_s0": 0.0,
+      "shuf_hit_s0": 7.6562,
+      "shuf_rel_s0": 0.125,
+      "real_hit_s5": 3.625,
+      "real_rel_s5": 1.9688,
+      "shuf_hit_s5": 3.3125,
+      "shuf_rel_s5": 0.5,
+      "real_hit_s20": 3.125,
+      "real_rel_s20": 1.9375,
+      "shuf_hit_s20": 2.4688,
+      "shuf_rel_s20": 0.5312,
+      "real_drive_p": 0.8741,
+      "shuf_drive_p": 0.8494,
+      "nodrive_hit8": 0.1562,
+      "nodrive_rel8": 0.4375,
+      "nodrive_kw8": 0.125,
+      "nodrive_mean_p": 0.01,
+      "nodrive_top8_t40": [
+        "和支持",
+        "药物",
+        "搬家",
+        "通宵"
+      ]
+    },
+    {
+      "variant": "prototype",
+      "real_hit_s0": 7.9062,
+      "real_rel_s0": 0.0938,
+      "shuf_hit_s0": 7.625,
+      "shuf_rel_s0": 0.1875,
+      "real_hit_s5": 4.0,
+      "real_rel_s5": 2.7188,
+      "shuf_hit_s5": 3.4062,
+      "shuf_rel_s5": 0.5,
+      "real_hit_s20": 3.375,
+      "real_rel_s20": 2.5,
+      "shuf_hit_s20": 2.625,
+      "shuf_rel_s20": 0.625,
+      "real_drive_p": 0.8716,
+      "shuf_drive_p": 0.8482,
+      "nodrive_hit8": 0.125,
+      "nodrive_rel8": 0.4688,
+      "nodrive_kw8": 0.125,
+      "nodrive_mean_p": 0.01,
+      "nodrive_top8_t40": [
+        "说话",
+        "药物",
+        "努力",
+        "通宵"
+      ]
+    },
+    {
+      "variant": "prototype_m20",
+      "real_hit_s0": 7.9062,
+      "real_rel_s0": 0.0938,
+      "shuf_hit_s0": 7.625,
+      "shuf_rel_s0": 0.1875,
+      "real_hit_s5": 3.9375,
+      "real_rel_s5": 2.375,
+      "shuf_hit_s5": 3.4375,
+      "shuf_rel_s5": 0.4688,
+      "real_hit_s20": 3.1875,
+      "real_rel_s20": 2.4688,
+      "shuf_hit_s20": 2.4375,
+      "shuf_rel_s20": 0.7188,
+      "real_drive_p": 0.8733,
+      "shuf_drive_p": 0.8506,
+      "nodrive_hit8": 0.1875,
+      "nodrive_rel8": 0.5,
+      "nodrive_kw8": 0.1875,
+      "nodrive_mean_p": 0.01,
+      "nodrive_top8_t40": [
+        "远",
+        "住院",
+        "努力",
+        "通宵"
+      ]
+    }
+  ],
+  "priority": [
+    {
+      "variant": "v0_128_dense",
+      "idle_mean_p": 0.1315,
+      "idle_max_p": 0.6856,
+      "seeded_mean_p": 0.1267,
+      "seeded_max_p": 0.4661,
+      "seeded_ignite_frac": 0.25,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "一起",
+        "谢谢",
+        "时",
+        "如果你"
+      ],
+      "message_drive_mean_p": 0.8813,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4751
+    },
+    {
+      "variant": "dense_512_old",
+      "idle_mean_p": 0.5702,
+      "idle_max_p": 0.9853,
+      "seeded_mean_p": 0.5928,
+      "seeded_max_p": 0.9794,
+      "seeded_ignite_frac": 1.0,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "远",
+        "搬家",
+        "度过",
+        "早起"
+      ],
+      "message_drive_mean_p": 0.8815,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4757
+    },
+    {
+      "variant": "sparse_only",
+      "idle_mean_p": 0.01,
+      "idle_max_p": 0.012,
+      "seeded_mean_p": 0.01,
+      "seeded_max_p": 0.0102,
+      "seeded_ignite_frac": 0.0,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "打工",
+        "信用卡",
+        "呼吸",
+        "疏"
+      ],
+      "message_drive_mean_p": 0.874,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4714
+    },
+    {
+      "variant": "sparse_hub",
+      "idle_mean_p": 0.0107,
+      "idle_max_p": 0.0672,
+      "seeded_mean_p": 0.0101,
+      "seeded_max_p": 0.0279,
+      "seeded_ignite_frac": 0.0,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "感兴趣",
+        "信用卡",
+        "呼吸",
+        "疏"
+      ],
+      "message_drive_mean_p": 0.8716,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4632
+    },
+    {
+      "variant": "sparse_recall",
+      "idle_mean_p": 0.0146,
+      "idle_max_p": 0.1466,
+      "seeded_mean_p": 0.01,
+      "seeded_max_p": 0.018,
+      "seeded_ignite_frac": 0.0,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "我们可以",
+        "疏",
+        "呼吸",
+        "疏"
+      ],
+      "message_drive_mean_p": 0.8741,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4922
+    },
+    {
+      "variant": "prototype",
+      "idle_mean_p": 0.0311,
+      "idle_max_p": 0.372,
+      "seeded_mean_p": 0.0115,
+      "seeded_max_p": 0.1557,
+      "seeded_ignite_frac": 0.0,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "我们可以",
+        "疏",
+        "呼吸",
+        "疏"
+      ],
+      "message_drive_mean_p": 0.8716,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4842
+    },
+    {
+      "variant": "prototype_m20",
+      "idle_mean_p": 0.3741,
+      "idle_max_p": 0.9798,
+      "seeded_mean_p": 0.0819,
+      "seeded_max_p": 0.4839,
+      "seeded_ignite_frac": 0.25,
+      "seeded_in_cluster_frac": 0.0,
+      "seeded_top_at_peak": [
+        "感兴趣",
+        "疏",
+        "练习",
+        "疏"
+      ],
+      "message_drive_mean_p": 0.8733,
+      "message_drive_max_p": 0.99,
+      "message_drive_max_a": 1.4874
+    }
+  ],
+  "old_dense_idle_attractor_set": [
+    "远",
+    "搬家",
+    "通宵",
+    "疏",
+    "走",
+    "胸闷",
+    "度过",
+    "难关",
+    "计划",
+    "制定",
+    "一起",
+    "我们可以",
+    "高兴",
+    "我很",
+    "一个",
+    "发烧",
+    "产后",
+    "抑郁症",
+    "实现",
+    "抑郁",
+    "目标",
+    "调整",
+    "吃药",
+    "睡着",
+    "医生",
+    "心理",
+    "疼",
+    "追求"
+  ],
+  "protocol": {
+    "note": "exp11 field-scale pilot; see README/REPORT. Dense old = exp4 field_real math on v1_512; sparse variants in field_sparse.py.",
+    "idle_ticks": 600,
+    "seeded_ticks": 300,
+    "drive_ticks": 20,
+    "drive_strength": 3.0,
+    "settle_checkpoints": [
+      0,
+      2,
+      5,
+      10,
+      20
+    ],
+    "matched": "product _match_field_tokens mirror: exact Qwen pieces first, then longest substring fallback, cap 8 (v1); v0 on v0 vocab",
+    "shuffled": "same number of tokens as matched, tier-matched random replacements from vocab excluding prompt matched/keyword/related",
+    "seed_cue": "失眠 (v1) / 焦虑 (v0); phase reset of cue + top-5 C-neighbours at t=0; 300 ticks idle",
+    "no_drive": "40 ticks no ext from identical initial state; snapshots t=20/40",
+    "final_sparse_variants": "topk=16 (8 C + 8 S), med_I=0.10, hub_gamma=1.0 for hub/prototype, slow_to_fast=0.35 for recall/prototype; dense_old = exp4 PRIMARY (med_I=.5); prototype_m20 = prototype with med_I=.20 (sensitivity)"
+  }
+}

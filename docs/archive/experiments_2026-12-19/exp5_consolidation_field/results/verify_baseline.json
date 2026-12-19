@@ -1,0 +1,422 @@
+{
+  "elapsed_s": 25.8,
+  "B0_vs_exp4": {
+    "n_compared": 28,
+    "n_mismatch": 0,
+    "mismatches": [],
+    "exp4_means": {
+      "75": {
+        "mean": 0.426,
+        "std": 0.228,
+        "n": 4
+      },
+      "150": {
+        "mean": 0.611,
+        "std": 0.185,
+        "n": 4
+      },
+      "300": {
+        "mean": 0.286,
+        "std": 0.258,
+        "n": 4
+      },
+      "600": {
+        "mean": 0.363,
+        "std": 0.284,
+        "n": 4
+      },
+      "1200": {
+        "mean": 0.393,
+        "std": 0.099,
+        "n": 4
+      },
+      "2400": {
+        "mean": 0.382,
+        "std": 0.249,
+        "n": 4
+      },
+      "4800": {
+        "mean": 0.636,
+        "std": 0.118,
+        "n": 4
+      }
+    }
+  },
+  "A_swap_uniform_vs_B0": [
+    {
+      "seed": 0,
+      "identical": true,
+      "swaps_b0": 36,
+      "swaps_a4": 36,
+      "recall_b0": [
+        0.52036499,
+        0.55711892,
+        0.63933072,
+        0.43769715,
+        0.32354761,
+        0.50937538,
+        0.02110342
+      ],
+      "recall_a4": [
+        0.52036499,
+        0.55711892,
+        0.63933072,
+        0.43769715,
+        0.32354761,
+        0.50937538,
+        0.02110342
+      ]
+    },
+    {
+      "seed": 1,
+      "identical": true,
+      "swaps_b0": 23,
+      "swaps_a4": 23,
+      "recall_b0": [
+        0.61978147,
+        0.66914122,
+        0.65137652,
+        0.28657645,
+        0.45437579,
+        0.29811219,
+        0.04092026
+      ],
+      "recall_a4": [
+        0.61978147,
+        0.66914122,
+        0.65137652,
+        0.28657645,
+        0.45437579,
+        0.29811219,
+        0.04092026
+      ]
+    },
+    {
+      "seed": 2,
+      "identical": true,
+      "swaps_b0": 36,
+      "swaps_a4": 36,
+      "recall_b0": [
+        0.56949727,
+        0.89341655,
+        0.65841129,
+        0.37859121,
+        0.03728266,
+        0.55226814,
+        0.01609363
+      ],
+      "recall_a4": [
+        0.56949727,
+        0.89341655,
+        0.65841129,
+        0.37859121,
+        0.03728266,
+        0.55226814,
+        0.01609363
+      ]
+    },
+    {
+      "seed": 3,
+      "identical": true,
+      "swaps_b0": 36,
+      "swaps_a4": 36,
+      "recall_b0": [
+        0.56519765,
+        0.81459859,
+        0.65883702,
+        0.3398506,
+        0.125751,
+        0.6523478,
+        0.10155433
+      ],
+      "recall_a4": [
+        0.56519765,
+        0.81459859,
+        0.65883702,
+        0.3398506,
+        0.125751,
+        0.6523478,
+        0.10155433
+      ]
+    }
+  ],
+  "timings": {
+    "B0_ms_per_tick": [
+      2.939,
+      3.667,
+      2.911,
+      2.948
+    ],
+    "F_ms_per_tick": [
+      3.079,
+      2.999,
+      2.274,
+      2.263
+    ],
+    "A_swap_uniform_ms_per_tick": [
+      3.066,
+      3.073,
+      3.056,
+      3.018
+    ]
+  },
+  "swap_counts": [
+    {
+      "cond": "B0_node_static",
+      "seed": 0,
+      "swaps": 36,
+      "pair_draws": 36,
+      "swap_skipped": 0,
+      "orig_broken_ever": 54,
+      "promotion_count": 0
+    },
+    {
+      "cond": "B0_node_static",
+      "seed": 1,
+      "swaps": 23,
+      "pair_draws": 23,
+      "swap_skipped": 0,
+      "orig_broken_ever": 41,
+      "promotion_count": 0
+    },
+    {
+      "cond": "B0_node_static",
+      "seed": 2,
+      "swaps": 36,
+      "pair_draws": 36,
+      "swap_skipped": 0,
+      "orig_broken_ever": 61,
+      "promotion_count": 0
+    },
+    {
+      "cond": "B0_node_static",
+      "seed": 3,
+      "swaps": 36,
+      "pair_draws": 36,
+      "swap_skipped": 0,
+      "orig_broken_ever": 58,
+      "promotion_count": 0
+    },
+    {
+      "cond": "A_swap_uniform",
+      "seed": 0,
+      "swaps": 36,
+      "pair_draws": 36,
+      "swap_skipped": 0,
+      "orig_broken_ever": 54,
+      "promotion_count": 0
+    },
+    {
+      "cond": "A_swap_uniform",
+      "seed": 1,
+      "swaps": 23,
+      "pair_draws": 23,
+      "swap_skipped": 0,
+      "orig_broken_ever": 41,
+      "promotion_count": 0
+    },
+    {
+      "cond": "A_swap_uniform",
+      "seed": 2,
+      "swaps": 36,
+      "pair_draws": 36,
+      "swap_skipped": 0,
+      "orig_broken_ever": 61,
+      "promotion_count": 0
+    },
+    {
+      "cond": "A_swap_uniform",
+      "seed": 3,
+      "swaps": 36,
+      "pair_draws": 36,
+      "swap_skipped": 0,
+      "orig_broken_ever": 58,
+      "promotion_count": 0
+    },
+    {
+      "cond": "F_edge_multiscale",
+      "seed": 0,
+      "swaps": 35,
+      "pair_draws": 35,
+      "swap_skipped": 0,
+      "orig_broken_ever": 48,
+      "promotion_count": 0
+    },
+    {
+      "cond": "F_edge_multiscale",
+      "seed": 1,
+      "swaps": 23,
+      "pair_draws": 23,
+      "swap_skipped": 0,
+      "orig_broken_ever": 40,
+      "promotion_count": 0
+    },
+    {
+      "cond": "F_edge_multiscale",
+      "seed": 2,
+      "swaps": 26,
+      "pair_draws": 26,
+      "swap_skipped": 0,
+      "orig_broken_ever": 44,
+      "promotion_count": 0
+    },
+    {
+      "cond": "F_edge_multiscale",
+      "seed": 3,
+      "swaps": 30,
+      "pair_draws": 30,
+      "swap_skipped": 0,
+      "orig_broken_ever": 46,
+      "promotion_count": 0
+    },
+    {
+      "cond": "A_no_consol",
+      "seed": 0,
+      "swaps": 35,
+      "pair_draws": 35,
+      "swap_skipped": 0,
+      "orig_broken_ever": 48,
+      "promotion_count": 0
+    },
+    {
+      "cond": "A_no_consol",
+      "seed": 1,
+      "swaps": 23,
+      "pair_draws": 23,
+      "swap_skipped": 0,
+      "orig_broken_ever": 40,
+      "promotion_count": 0
+    }
+  ],
+  "F_example": {
+    "seed": 0,
+    "swaps": 35,
+    "orig_broken_ever": 48,
+    "promotion_count": 0,
+    "event_onsets": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "rows": [
+      {
+        "cue": "自己",
+        "lag": 300,
+        "soft_recall": 0.37260642,
+        "partner_level": [
+          3,
+          2,
+          2
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cue": "尝试",
+        "lag": 1200,
+        "soft_recall": 0.62146777,
+        "partner_level": [
+          3,
+          3,
+          3
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cue": "情绪",
+        "lag": 600,
+        "soft_recall": 0.63855535,
+        "partner_level": [
+          2,
+          3,
+          2
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cue": "感受",
+        "lag": 150,
+        "soft_recall": 0.3303873,
+        "partner_level": [
+          3,
+          2,
+          3
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cue": "理解",
+        "lag": 75,
+        "soft_recall": 0.32365769,
+        "partner_level": [
+          3,
+          3,
+          2
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cue": "谢谢",
+        "lag": 4800,
+        "soft_recall": 0.65831249,
+        "partner_level": [
+          3,
+          2,
+          3
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cue": "焦虑",
+        "lag": 2400,
+        "soft_recall": 0.02104167,
+        "partner_level": [
+          3,
+          2,
+          1
+        ],
+        "partner_present": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

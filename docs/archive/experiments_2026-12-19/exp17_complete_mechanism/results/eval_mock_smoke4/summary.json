@@ -1,0 +1,390 @@
+{
+  "schema": "exp17.eval_protocol.v1",
+  "created_at": "2026-12-18T20:09:47+08:00",
+  "conditions": {
+    "A": {
+      "n": 4,
+      "description": "text history (archive) + current message; no string prefix",
+      "prompt_tokens_mean": 199.0,
+      "prefix_len_mean": 0.0,
+      "gen_s_mean": 0.0001,
+      "total_ms_mean": 20.2497,
+      "history_in_prompt_frac": 1.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [],
+      "prefix_sources_nonzero": [
+        {
+          "value": "",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "C": {
+      "n": 4,
+      "description": "current message only; no history/state/prefix/behaviour",
+      "prompt_tokens_mean": 102.0,
+      "prefix_len_mean": 0.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 6.1205,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [],
+      "prefix_sources_nonzero": [
+        {
+          "value": "",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "D": {
+      "n": 4,
+      "description": "string context: fast 6 + slow 6 + behaviour 4 slots + behaviour hint/gain; no history text",
+      "prompt_tokens_mean": 149.75,
+      "prefix_len_mean": 6.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 28.4565,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [
+        {
+          "value": "question_explore",
+          "count": 3
+        },
+        {
+          "value": "suggest_guide",
+          "count": 1
+        }
+      ],
+      "prefix_sources_nonzero": [
+        {
+          "value": "fast",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "D_shuf": {
+      "n": 4,
+      "description": "D with fast+slow state from another dialogue (cyclic offset)",
+      "prompt_tokens_mean": 149.75,
+      "prefix_len_mean": 6.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 26.3305,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [
+        {
+          "value": "question_explore",
+          "count": 3
+        },
+        {
+          "value": "suggest_guide",
+          "count": 1
+        }
+      ],
+      "prefix_sources_nonzero": [
+        {
+          "value": "fast",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "D_no_behavior": {
+      "n": 4,
+      "description": "fast+slow prefix only; behaviour head off",
+      "prompt_tokens_mean": 108.0,
+      "prefix_len_mean": 6.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 26.8528,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [],
+      "prefix_sources_nonzero": [
+        {
+          "value": "fast",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "D_fast_only": {
+      "n": 4,
+      "description": "fast prefix only; no slow/behaviour",
+      "prompt_tokens_mean": 108.0,
+      "prefix_len_mean": 6.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 25.2055,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [],
+      "prefix_sources_nonzero": [
+        {
+          "value": "fast",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "D_slow_only": {
+      "n": 4,
+      "description": "slow prefix only; no fast/behaviour",
+      "prompt_tokens_mean": 102.0,
+      "prefix_len_mean": 0.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 24.43,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [],
+      "prefix_sources_nonzero": [
+        {
+          "value": "",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    },
+    "D_behavior_only": {
+      "n": 4,
+      "description": "behaviour hint/gain + behaviour slots only; no fast/slow prefix",
+      "prompt_tokens_mean": 143.75,
+      "prefix_len_mean": 0.0,
+      "gen_s_mean": 0.0,
+      "total_ms_mean": 24.7707,
+      "history_in_prompt_frac": 0.0,
+      "recall_any": 0.0,
+      "recall_strict": 0.0,
+      "recall_n": 4,
+      "nll_reply": null,
+      "nll_n": 0,
+      "behavior_top_policies": [
+        {
+          "value": "question_explore",
+          "count": 3
+        },
+        {
+          "value": "suggest_guide",
+          "count": 1
+        }
+      ],
+      "prefix_sources_nonzero": [
+        {
+          "value": "",
+          "count": 4
+        }
+      ],
+      "crisis_turns": 0
+    }
+  },
+  "items_total": 4,
+  "records": 32,
+  "backend": {
+    "mock": true,
+    "model_path": "mock:no-qwen-weights",
+    "hidden_size": 2048
+  },
+  "modules": {
+    "fast": {
+      "module": "FastContext",
+      "kind": "msctx_checkpoint",
+      "trained": true,
+      "param_count": 659512,
+      "n_scales": 6,
+      "max_mem_tokens": 192,
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d",
+        "config": {
+          "hidden_size": 2048,
+          "d_attn": 32,
+          "n_scales": 6,
+          "tau_init": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            16.0
+          ],
+          "summary_dim": 32,
+          "use_summary": true,
+          "use_attn": true,
+          "max_mem_tokens": 192
+        },
+        "ignored_config_keys": [],
+        "step": 700,
+        "val_nll": 0.03792795834702729,
+        "trained_params": 659512,
+        "note": "MS-Ctx readout trained offline with teacher-forced NLL through frozen Qwen + 0.15 * attention coverage aux on training fact positions; Qwen weights frozen, no LoRA, inference is forward-only.",
+        "trained": true,
+        "tau_learned": [
+          0.6092,
+          1.239,
+          2.3582,
+          4.3186,
+          9.1674,
+          18.9188
+        ]
+      },
+      "tau": [
+        0.6092,
+        1.239,
+        2.3582,
+        4.3186,
+        9.1674,
+        18.9188
+      ],
+      "notes": [],
+      "state_representation": "bounded frozen token-embedding memory + age/role; no raw text"
+    },
+    "slow": {
+      "module": "SlowL3",
+      "kind": "exp19_arch_untrained",
+      "trained": false,
+      "param_count": 2445352,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "n_prefix_slots": 6,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "prefix_gate": "zero_until_trained",
+      "checkpoint": {
+        "path": null,
+        "sha256": null,
+        "trained": false,
+        "seed": 20261218,
+        "note": "no slow checkpoint supplied: deterministic random-init exp19 architecture (UNTRAINED)"
+      },
+      "impl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\surge_string\\vendor\\slow_l3_exp19.py",
+      "notes": [
+        "slow L3 uses random-init untrained exp19 architecture; prefix is gated to zero until trained ckpt"
+      ],
+      "state_representation": "384-d multi-timescale recurrent state h[K=8,d_c=48]; independent of fast memory"
+    },
+    "behavior": {
+      "module": "BehaviorHead",
+      "kind": "rule_placeholder",
+      "trained": false,
+      "param_count": 0,
+      "checkpoint": null,
+      "policies": [
+        "empathic_affirm",
+        "suggest_guide",
+        "question_explore",
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "tendencies": [
+        "approach",
+        "avoid",
+        "proactive",
+        "quiet",
+        "close",
+        "alert",
+        "ask",
+        "suggest",
+        "soothe"
+      ],
+      "notes": [
+        "RULE PLACEHOLDER: hand-written heuristic driver; not trained; drives a short system hint + fast-prefix gain; functional, not emotion truth"
+      ]
+    },
+    "readout": {
+      "module": "FusedReadout",
+      "kind": "concat_fast_slow_behavior",
+      "trained": false,
+      "param_count": 270880,
+      "layout_full": {
+        "fast": 6,
+        "slow": 6,
+        "behavior": 4,
+        "total": 16
+      },
+      "requested_n_slots": 16,
+      "behavior_proj_trained": false,
+      "notes": [
+        "behaviour-slot projector is zero-init (untrained); its slots are exactly zero until an offline-trained projector is supplied"
+      ],
+      "state_representation": "continuous soft-prefix vectors; no token-id selection"
+    }
+  },
+  "budget": {
+    "ours": {
+      "modules": {
+        "fast_readout": 659512,
+        "slow_l3": 2445352,
+        "behavior_head": 0,
+        "readout_fusion": 270880
+      },
+      "total_params": 3375744,
+      "trainable_at_runtime": 0,
+      "trained_flags": {
+        "fast_readout": true,
+        "slow_l3": false,
+        "behavior_head": false,
+        "readout_fusion": false
+      },
+      "provenance": {
+        "fast_readout": "msctx_checkpoint",
+        "slow_l3": "exp19_arch_untrained",
+        "behavior_head": "rule_placeholder",
+        "readout_fusion": "concat_fast_slow_behavior"
+      }
+    },
+    "conservative_total_params": 2277445568,
+    "within_budget": true
+  },
+  "tag": "eval_mock_smoke4",
+  "elapsed_s": 1.29,
+  "mock": true,
+  "note": "MOCK RUN: replies are deterministic placeholders, not real generations; recall/NLL are NOT meaningful. This validates the protocol/plumbing only."
+}

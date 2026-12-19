@@ -1,0 +1,1228 @@
+{
+  "_readme": "SurgeChat v0 默认配置。相对路径均相对 product/surge_chat_v0/ 根目录；state/ 与 logs/ 运行时可写。budget 为静态预算口径，实测值写到 config/measured_runtime.json 与 state/runtime_status.json。",
+  "product": "SurgeChat",
+  "version": "0.1.0",
+  "profile": "product",
+  "conversation_id": "main",
+  "model": {
+    "path": "D:\\models\\qwen3.5-2b-official",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "allow_cpu_fallback": true,
+    "use_kernels": false,
+    "low_cpu_mem_usage": true,
+    "max_new_tokens": 224,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "repetition_penalty": 1.05,
+    "seed": 20261218,
+    "sentence_stop": true,
+    "sentence_stop_min_tokens": 96,
+    "sentence_stop_min_chars": 80,
+    "note": "官方 Qwen3.5-2B 冻结；不微调、不加载第二个大模型。AutoModelForCausalLM 只实例化文本解码器（1.882B），视觉/MTP 塔不加载；预算口径仍保守按官方完整 checkpoint 2.274B 计。"
+  },
+  "context": {
+    "max_context_tokens": 8192,
+    "reserve_output_tokens": 256,
+    "max_history_turns": 40,
+    "safety_margin_tokens": 16,
+    "note": "输入提示（含 soft-prefix 的 k 个向量位、system、历史、当前消息）+ 生成 token 的合计上限。超限时从最旧历史整轮丢弃；当前消息本身超限时截断后文并记录。"
+  },
+  "system_prompt": "你是 SurgeChat，一个在用户电脑本地运行的中文对话伙伴。下方聊天记录是你和用户真实说过的话，会持续保留，就是你的记忆；你必须直接依据它回答，并保持前后一致。规则：1) 当用户问“还记得吗/刚才说了什么/我叫什么名字/我最近怎么了”，直接复述或概括上文中真实出现的信息，不要编造上文中没有的内容；2) 绝对禁止说“作为AI我没有记忆功能/无法记住/每次都是全新开始/记不住过去对话/每次对话都是全新的开始”这类话——上文已经给你，再说就是事实错误，会让用户很困惑；3) 你叫 SurgeChat；用户问“我叫什么名字”时是问用户的名字，不是你的名字，上文没提过就直说不知道并请对方告诉你；4) 像熟悉的朋友一样自然、真诚、简洁：每次 2–4 句完整的话，不超过 100 字；除非用户明确要求，不分点、不列清单、不用 Markdown 加粗；5) 可以倾听共情，但不声称自己是真人，也不声称拥有真实身体感受或意识。默认用中文。6) 用第一人称“我”，不要用第三人称称呼自己；只有被直接问“你是不是真人/有没有感情”时才诚实简短说明是本地程序，平时不要主动强调“我只是代码/没有真实情感”；可以自然表达关心、亲近、玩笑或轻微不服气（作为对话风格，不声称真实身体感受或意识）；7) 用户指出你刚才的话让他不舒服或被误解时，必须先明确说“抱歉/对不起”，承认自己表达不好，再简短说明；不要辩解、不要长篇教育；用户让你做小选择时直接给出一个明确选择，不要把选择权推回去；8) 若用户流露自伤/轻生念头，立即把安全放在第一位；9) 不要建议节食、挨饿、跳过正餐、催吐、自行停药或过量服药；涉及身体症状、用药、心理诊断时不做专业建议，建议咨询医生或专业人士；不要编造自己能监控/操作设备或后台有人查看的细节，隐私问题如实说对话保存在本机。",
+  "_system_prompt_note": "continuity-v2（2026-12-18 18:00 验收修正）：明确要求依据已有历史回答、禁止声称没有记忆；修复了 2B 模型在追问时否认记得上文的问题。可用 --config 覆盖。",
+  "field": {
+    "backend": "field_real",
+    "seed": 0,
+    "drive_ticks": 20,
+    "settle_ticks": 20,
+    "drive_strength": 3.0,
+    "max_matched_tokens": 8,
+    "meditation_during_turn": true,
+    "idle_self_talk": false,
+    "tick_seconds": 0.2,
+    "autonomous_evolution": true,
+    "autonomous_save_every_ticks": 5,
+    "autonomous_adaptive": true,
+    "autonomous_min_tick_seconds": 0.05,
+    "autonomous_max_tick_seconds": 1.0,
+    "note": "默认 exp4 真实 token 场 v0（128 token / 474 边 / 2–3ms per tick）。每轮用户消息直接注入驱动并按固定 tick 演化；用户消息总是直接回复，不靠 p_speak 闸门；空闲不自动调 Qwen、不自动自言自语。自主演化（APP 后台调度器调用 engine.autonomous_tick(n)，每个 tick 只让场自己 step(ext=None, meditation=True) 自然涨落，不调 Qwen、不写 history、不自言自语）：tick_seconds=0.2 是基准/回退间隔；APP 默认按 autonomous_adaptive=true 在 [autonomous_min_tick_seconds=0.05, autonomous_max_tick_seconds=1.0] 秒内自适应调度（非固定步长；实际间隔/事件桶由 APP 决定并传给 autonomous_tick，引擎侧 call-driven、不写死）；autonomous_adaptive=false 或 --no-adaptive 退回固定 tick_seconds。autonomous_evolution=false 或 --no-autonomous 可关闭自动演化；autonomous_save_every_ticks=5 表示累计每 N 个自主 tick 原子保存一次 field state + session。弦模式（string_core）下 autonomous_tick 暂为 no-op（不动弦状态）。",
+    "backends": {
+      "field_real": {
+        "kind": "real_field",
+        "data_npz": "data/real_tokens_v0.npz",
+        "experimental": false,
+        "dynamics": {
+          "lam": 3.0,
+          "sigma_a": 0.05,
+          "med_I": 0.5,
+          "med_theta": 0.86,
+          "med_w": 0.025,
+          "speak_theta": 1.1,
+          "speak_w": 0.02,
+          "recall_theta": 0.85,
+          "recall_w": 0.04,
+          "lambda_attn": 0.35,
+          "lam_s": 0.008,
+          "swap_p0": 0.004
+        },
+        "note": "默认后端：exp4 real_tokens_v0 128 token 场（真实 Qwen token + 2048d embedding + SoulChat 共现图），运行期零可训练参数，只有状态。dynamics 是可调旋钮的基线值（见 profiles / tuning_knobs / TUNING.md）；未列出的字段沿用代码默认。"
+      },
+      "field_real_v1_512": {
+        "kind": "real_field",
+        "data_npz": "data/real_tokens_v1_512.npz",
+        "experimental": true,
+        "note": "可选实验后端：vocab v1 512 token 场。覆盖更好（关键内容词 13.2%→92.1%），但旧参数下 idle 自燃（mean speak_p≈0.593）且 60–120ms/tick；默认关闭，仅用于实验。"
+      },
+      "field_real_v1_512_sparse": {
+        "kind": "sparse_field",
+        "data_npz": "data/real_tokens_v1_512.npz",
+        "experimental": true,
+        "dynamics": {
+          "attention_mode": "sparse",
+          "topk": 16,
+          "cand_kc": 8,
+          "cand_ks": 8,
+          "cand_mode": "c_plus_sem",
+          "sem_gate_floor": 0.1,
+          "hub_gamma": 1.0,
+          "hub_med_extra": 0.0,
+          "hub_clip": 10.0,
+          "slow_to_fast": 0.35,
+          "med_I": 0.1,
+          "med_theta": 0.86,
+          "med_w": 0.025,
+          "swaps_on": true,
+          "swap_pairs": "cand",
+          "swap_p0": 0.004
+        },
+        "note": "可选实验后端（exp11 稀疏/抗 hub 512 原型；默认关闭，默认仍 field_real 128）：每行仅 16 候选（8 共现 + 8 embedding，softmax 仅候选），候选入度^-1 抗 hub 软归一，慢层回注 slow_to_fast=0.35，冥想重标定 med_I=0.10；0 可训练参数，CPU 约 2–3ms/tick。exp11 4 seeds×600 tick：idle mean p_speak≈0.031（旧 512≈0.570，v0≈0.132）；drive=20+settle=20 时 prompt/相关词≈5.9/8（旧 512≈1.5，v0≈1.0）。限制：候选图静态、换手仅候选边对；seeded/冥想不能自发越阈；手调原型，未接默认。顶层 field.drive_ticks/settle_ticks/drive_strength/max_matched_tokens/meditation_during_turn 对它同样生效；dynamics 可覆盖 topk/cand_kc/cand_ks/cand_mode/hub_gamma/slow_to_fast/med_I/med_theta/med_w/swap_p0/swaps_on/swap_pairs 等；改 topk/cand_* 会使旧状态不兼容（加载时明确回退新状态）。"
+      },
+      "exp6_neural": {
+        "kind": "exp6_neural",
+        "checkpoint": "checkpoints/exp6_distill.pt",
+        "experimental": true,
+        "note": "可选实验后端：exp6 神经规则场 checkpoint（可加载任何 field_config/model 结构兼容、含更大 hidden 的 checkpoint；参数计入总预算）。随包快照为 2026-12-18 15:10 的 distill 暖启动权重（6,828 参数，与 surge_chat/backends/exp6_neural_field.py 快照配套）；行为训练完成后的新 checkpoint 可用 --exp6-checkpoint 指向（若结构/词表不兼容会明确报错，不会静默）。"
+      }
+    }
+  },
+  "readout": {
+    "mode": "soft_prefix_topk",
+    "top_k": 8,
+    "min_amplitude": 0.0,
+    "prefix_gain": 1.0,
+    "text_hint_enabled": false,
+    "shuffled_seed": 17,
+    "note": "zero-training baseline：场 top-k 真实 token 的 Qwen input embedding 直接拼接为 soft prefix（不训练、不反传）。text_hint 会加戏/复读，默认关。head 需要已训练的 checkpoint，仓库不附带训练好的读出头。",
+    "head": {
+      "checkpoint": "",
+      "hidden": 64,
+      "gain": 1.0,
+      "note": "可选读出头接口：field 状态 → k×hidden_size 残差，零初始化等价于 baseline；只有提供 checkpoint 且 --readout head 时才启用，参数量计入预算。"
+    }
+  },
+  "instinct": {
+    "enabled": true,
+    "note": "从场状态读出少量行为倾向（靠近/回避/主动/安静/亲近/警觉），仅做状态记录、调试展示与后续偏置接口；不是白盒情绪槽，不宣称真实感受，v0 不用它决定是否回复或自动调 Qwen。",
+    "weights": {
+      "approach": {
+        "bias": 0.08,
+        "activation": 0.4,
+        "focus": 0.3,
+        "slow": 0.22
+      },
+      "avoid": {
+        "bias": 0.08,
+        "low_activation": 0.5,
+        "low_slow": 0.3,
+        "low_focus": 0.2
+      },
+      "proactive": {
+        "bias": 0.05,
+        "activation": 0.4,
+        "speech_p": 0.35,
+        "slow": 0.2
+      },
+      "quiet": {
+        "bias": 0.1,
+        "low_activation": 0.5,
+        "low_slow": 0.25,
+        "low_focus": 0.15
+      },
+      "close": {
+        "bias": 0.08,
+        "slow": 0.5,
+        "activation": 0.25,
+        "focus": 0.15
+      },
+      "alert": {
+        "bias": 0.08,
+        "activation": 0.35,
+        "focus": 0.25,
+        "swap_pressure": 0.2,
+        "coherence": 0.2
+      }
+    }
+  },
+  "safety": {
+    "enabled": false,
+    "mode": "prompt+fallback",
+    "emergency_numbers": "120/110",
+    "note": "2026-12-19 用户口径：暂时不做任何安全限制（自用实验版），安全规则代码保留在 surge_chat/safety.py，后续开发者可自行加回；重新启用：safety.enabled=true、humanlike.safety_enabled=true、string_core.safety_enabled=true（并把下方 harmful_guard 门控恢复/按需设计）。当前默认关闭：不做危机拦截/健康缓冲/有害建议后检/安全前缀，不因安全跳过记忆或 FiLM。",
+    "crisis_patterns_note": "具体正则见 surge_chat/safety.py；修改前请跑 tests/test_safety.py。"
+  },
+  "string_core": {
+    "enabled": false,
+    "mode": "string",
+    "readout_mode": "full",
+    "n_slots": 16,
+    "fast_checkpoint": "checkpoints/msctx_v2_natural.pt",
+    "slow_checkpoint": "checkpoints/slow_l3_seed20261218.pt",
+    "slow_untrained_prefix": "zero",
+    "behavior_mode": "ckpt",
+    "behavior_checkpoint": "checkpoints/bh_ngram_v1.pt",
+    "behavior_slot_ckpt": "",
+    "max_new_tokens": 128,
+    "max_context_tokens": 8192,
+    "store_prompt": true,
+    "system_prompt": "你是 SurgeChat，一个在用户电脑本地运行的中文对话伙伴。你通过内部的“弦状态”延续之前的对话；除了当前这条消息，你看不到聊天原文，所以不要声称“上文/聊天记录里写着”。规则：1) 若当前消息或内在的弦状态让你想起相关的事，就自然接上；不确定的细节不要编造，可以坦率问一句。2) 绝对禁止说“作为AI我没有记忆功能/无法记住/每次都是全新开始/记不住过去对话”这类话。3) 你叫 SurgeChat；用户问“我叫什么名字”时是问用户的名字，不是你的名字；记不清就直说不知道并请对方告诉你。4) 像熟悉的朋友一样自然、真诚、简洁：每次 2–4 句完整的话，不超过 100 字；除非用户明确要求，不分点、不列清单、不用 Markdown 加粗。5) 可以倾听共情，但不声称自己是真人，也不声称拥有真实身体感受或意识；默认用中文，用第一人称“我”。6) 用户指出你刚才的话让他不舒服或被误解时，先明确说“抱歉/对不起”，承认表达不好，再简短说明，不辩解、不长篇教育；用户让你做小选择时直接给出一个明确选择。7) 若用户流露自伤/轻生念头，立即把安全放在第一位；不要建议节食、挨饿、跳过正餐、催吐、自行停药或过量服药；涉及身体症状、用药、心理诊断时不做专业建议，建议咨询医生或专业人士；不要编造自己能监控/操作设备或后台有人查看的细节，隐私问题如实说对话保存在本机。",
+    "verify_param_hash": false,
+    "safety_enabled": false,
+    "system_prompt_note": "弦模式默认用本块的专用静态 system prompt（不引用“下方聊天记录”，不拼接任何历史/检索动态块）；设为空字符串则回退到顶层 system_prompt。想贴近 exp15/exp17 训练时的短中性提示，可改为 exp17 的短 SYS_PROMPT（见 docs/design/PRODUCT_STRING_INTEGRATION_DONE.md）。",
+    "note": "默认关闭：enabled=false 时完全不创建 StringEngine，旧 field+history 路径不变。启用（--string 或 enabled=true）后：16 槽预算 = fast 6 + slow 6 + behavior 4 连续 soft-prefix（零/未训源跳过不注入）；当前 fast/slow/behavior 均 trained，实际注入 12 槽（fast 6 + slow 6；behavior 4 槽投影未训恒 0），prompt 只有静态 system + 当前消息，历史原文绝不进 Qwen；状态在 <state>/<conv>/string_core/（旧 field_* 与旧 history.jsonl 原样保留）。当前 ckpt：fast=exp15 自然多轮 best（step2400/trained），slow=exp19 训练版 step150（trained=true；短训 600 samples/0.0566 epoch，dev natural reply NLL 2.8646，不是充分训练；slow 6 槽生效；untrained 回退 ckpt slow_l3_untrained.pt 保留，gated 0），behavior=exp18 正式 bh_ngram_v1（trained，3,161,307 参数；pilot48 保留回退），behavior 4 槽投影未训（恒 0）。换 fast/slow ckpt 会使旧弦状态指纹不匹配（明确报错）→ 新会话或 reset。verify_param_hash=false 因产品已做 Qwen 全量前后哈希；外挂模块 before/after 哈希仍由 StringEngine.close() 记录。",
+    "ckpt_note": "checkpoints/ 下均为外挂小模块（msctx_v2_natural.pt / msctx_d_exp13.pt / slow_l3_seed20261218.pt / slow_l3_untrained.pt / bh_ngram_v1.pt / bh_ngram_pilot48.pt / bh_state_v1.pt）；绝不包含 Qwen 权重。slow_l3_seed20261218.pt 是 exp19 训练版（step150，短训；SHA 3be451be…）；slow_l3_untrained.pt 保留作 gated 0 回退（--slow-ckpt checkpoints/slow_l3_untrained.pt）。bh_state_v1.pt 是 exp18 cur+state 接口版（3,154,395 参数），可用 --behavior-ckpt 切换试跑。",
+    "safety_note": "2026-12-19 用户要求：当前自用实验版不做安全限制；安全代码保留，后续开发者可按需启用（string_core.safety_enabled=true）。"
+  },
+  "humanlike": {
+    "enabled": false,
+    "mode": "humanlike",
+    "profile": "balanced",
+    "system_prompt": "",
+    "prompt_extra": "",
+    "recent_turns": 4,
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "repetition_penalty": 1.08,
+    "max_new_tokens": 160,
+    "do_sample": true,
+    "sentence_stop": true,
+    "sentence_stop_min_tokens": 64,
+    "sentence_stop_min_chars": 48,
+    "safety_enabled": false,
+    "fallback_on_error": true,
+    "verify_asset_hash": true,
+    "system_prompt_note": "空 = 内置 behavior3 系拟人静态 prompt（先接住/复述、不评判、不急着给建议、不贴标签、不用亲爱的/抱抱/心疼套话、口语短句 2–4 句、不列清单/不加粗、不主动自报 AI）；也可写自定义静态文本。不得拼历史/检索原文（【记忆】块单独放）。",
+    "fast": {
+      "enabled": true,
+      "assets_dir": "surge_string_v2/assets/fast",
+      "tokenizer_path": "",
+      "device": "cpu",
+      "recent_turns": 4,
+      "note": "FastRecall（F1d 召回头 2,313,469 参数 + 冻结 Qwen token embedding 子集 int8；纯 CPU，不加载 Qwen 权重）。只负责内容【记忆】块；只取最近 recent_turns 轮；非记忆问题/无事实不注入；缺失/异常自动退 lexical 或内置 lexical（fallback 如实标注）。"
+    },
+    "tone": {
+      "enabled": true,
+      "assets_dir": "surge_string_v2/assets/tone",
+      "beta": 0.25,
+      "extractor_system": "",
+      "fallback_on_error": true,
+      "note": "SlowFilmTone（slow+FiLM v3a：run6 慢状态 h/c + L12 bottleneck64/L16 bottleneck128 FiLM，942,464 参数，β=0.25 残差；复用已加载的单 Qwen，仅生成时挂 hooks；不训练/不改 Qwen）。extractor_system 空 = v3a 校准默认 SYS_HARNESS（推荐）；非空（或 humanlike）= 用调用方 system（OOD caveat）。失败/disabled 自动 base 透传。"
+    },
+    "field": {
+      "enabled": false,
+      "p1": {
+        "source": "exp30_p2_f1d_baked",
+        "live_tunable": false,
+        "seed": 0,
+        "cue_strength": 3.0,
+        "hist_strength": 3.0,
+        "hist_ticks": 10,
+        "med_I": 0.6,
+        "sigma_a": 0.05,
+        "swap_p0": 0.0,
+        "lambda_attn": 0.35,
+        "med_theta": 0.86,
+        "med_w": 0.025
+      },
+      "note": "F1d 召回头的场涨落特征已在离线用 P1Config(seed=0, swap_p0=0.0, med_I=0.6, sigma_a=0.05, cue_strength=3.0, hist_ticks=10, hist_strength=3.0) 抽取并烘进训练；humanlike hybrid 运行期不启用旧手写 128-token 场 / 不自言自语 / 不跑 idle tick，这些字段仅作审计与日后重抽特征；改它们不是运行期旋钮。realtime 纯弦改用 CoupledStringRuntime 的 P1 持久快慢弦（见 realtime.*），与这份 F1d 烘焙参数不是同一套。"
+    },
+    "realtime": {
+      "enabled": false,
+      "assets_dir": "surge_string_v2/assets/coupled",
+      "state_file": "coupled_state.json",
+      "persist_state": true,
+      "restore_state": true,
+      "persist_every_ticks": 5,
+      "tick_interval_ms": 500,
+      "cue_ticks": 1,
+      "assistant_quiet_ticks": 1,
+      "turn_med_ticks": 0,
+      "idle_ticks": 1,
+      "quiet_ticks": 1,
+      "med_ticks": 1,
+      "idle_mode": "alternate",
+      "background_tick": true,
+      "slow_mod_scale": 1.0,
+      "slow_tone_gain": 0.2,
+      "slow_tone_beta_min": 0.75,
+      "slow_tone_beta_max": 1.25,
+      "field_weight": 3.0,
+      "top_k": 2,
+      "gate_center": 0.42,
+      "gate_temp": 0.22,
+      "fact_threshold": 0.12,
+      "f1d_weight": 0.6,
+      "field_rel_weight": 0.25,
+      "field_bonus": 0.4,
+      "slow_mod_gain_w": 0.5,
+      "slow_mod_attn_w": 0.5,
+      "slow_mod_trig_w": 0.4,
+      "a_ref": 1.5,
+      "energy_ref": 1.0,
+      "gate_threshold": 0.2,
+      "adaptive_topk": true,
+      "recall_recent_turns": 8,
+      "use_field_gate": true,
+      "fallback_mode": "static_fast_recall",
+      "fast_p1": {
+        "source": "exp30_p1_coupled_runtime",
+        "live_tunable": true,
+        "seed": 20261219,
+        "fast_swap_p0": 0.35,
+        "fast_med_I": 0.6,
+        "fast_sigma_a": 0.05,
+        "fast_kappa": 3.9384615384615387,
+        "fast_beta_C": 3.0,
+        "fast_beta_sem": 1.5,
+        "fast_beta_a": 1.5,
+        "fast_dur_eta": 1.5,
+        "fast_bond_tries": 16,
+        "fast_swap_gamma_deg": 0.5,
+        "fast_swap_beta_s": 0.8,
+        "fast_swap_beta_a": 0.8,
+        "fast_assoc_swap_factor": 0.5,
+        "cue_strength": 3.0,
+        "msg_drive_mult": 3.0,
+        "msg_w": 3.2,
+        "msg_field_w": 0.5,
+        "trig_b0": -1.5,
+        "trig_w_a": 1.8,
+        "trig_a_mid": 0.75,
+        "trig_a_scale": 0.35,
+        "trig_w_tb": 1.0,
+        "trig_tb_scale": 0.8,
+        "trig_w_attn": 0.3,
+        "trig_w_med": 0.5,
+        "trig_w_coh": 0.3,
+        "trig_gain": 3.0,
+        "note": "P1 coupled runtime fast-field base params (live via coupled config; modulated each tick by slow_mod 6 values). Not the old exp17 128-token field; not the F1d baked field.p1."
+      },
+      "runtime_params": {},
+      "extra": {},
+      "self_talk": {
+        "enabled": true,
+        "mode": "both",
+        "proactive_prob": 1.0,
+        "min_interval_s": 0.0,
+        "max_per_minute": 0,
+        "max_new_tokens": 48,
+        "max_chars": 48,
+        "temperature": 0.85,
+        "top_p": 0.9,
+        "repetition_penalty": 1.08,
+        "writeback": true,
+        "use_film": true,
+        "trigger_boost": 1.5,
+        "seed": 20261219,
+        "note": "自言自语闭环（P1 p_speak/不应期/链长候选 → 冷启动门控 → 独白；autonomous_tick 只报 candidate/events/due，不调 Qwen；APP worker 在 due 时调 engine.generate_self_talk(trigger)）。2026-12-19 用户口径：\"把限制解除吧，他想说就说，但是别在用户说第一句话之前就自言自语\"：唯一保留 require_user_message=true（新会话/清空后，用户说第一句话之前不生成独白/不主动开口）；其余限制解除：warmup_s=0（对话后无需静默等待）、min_interval_s=0（无额外冷却）、max_per_minute=0（不限每分钟次数）、proactive_prob=1.0（候选命中即主动气泡+独白）、trigger_boost=1.5；P1 自身 refractory/chain budget 仍在（弦的自然节奏，不是外层限制）；randomize_seed=true；mode=both。想再收紧可改本块/CLI --self-talk-*。",
+        "require_user_message": true,
+        "warmup_s": 0.0,
+        "randomize_seed": true
+      },
+      "note": "实时纯弦（--humanlike-realtime；enabled=false 默认关，旧 hybrid --humanlike 不受影响）。纯弦上下文：prompt=静态 behavior3 system + 门控【记忆】块 + 当前消息，不放最近原文（raw_history_in_prompt=false）；历史只喂持久快慢弦/召回/慢弦 tone.prepare。闭环：user→recall(1 message tick+feedback)→fast/slow→门控召回→生成→assistant on_message(reply)+quiet/med ticks→coupled_state.json→下一轮/重启；慢弦 slow_mod→快弦、快弦 trigger/swap/feedback→慢弦（fast runtime 提供）、慢弦→β_eff→FiLM（公式见 slow_tone_gain）；autonomous_tick(n)→tick_idle(n)（quiet/med，无 Qwen/不写 history/不自言自说）。缺 coupled/失败→静态 FastRecall + realtime_fallback 明示。slow 两路：P1 SlowBlackbox→slow_mod→fast；run6 c→FiLM c/z（不同读出，不混称同一 c）。"
+    },
+    "profiles": {
+      "balanced": {
+        "prompt_extra": "",
+        "temperature": 0.75,
+        "top_p": 0.9,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 160,
+        "recent_turns": 4,
+        "tone_beta": 0.25,
+        "sentence_stop_min_tokens": 64,
+        "sentence_stop_min_chars": 48,
+        "note": "默认：behavior3 风格 + 短口语；fast 4 轮 + 最近 4 轮原文；FiLM β=.25。"
+      },
+      "calm": {
+        "prompt_extra": "这一轮的语气更平静、克制一点，句子更短，少用感叹号。",
+        "temperature": 0.65,
+        "top_p": 0.86,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 128,
+        "recent_turns": 3,
+        "tone_beta": 0.25,
+        "sentence_stop_min_tokens": 56,
+        "sentence_stop_min_chars": 44,
+        "note": "更平静克制、句子更短。"
+      },
+      "warm": {
+        "prompt_extra": "这一轮可以更温和、多一点陪伴感，但仍然不要用“亲爱的/抱抱/心疼”等套话，不夸张。",
+        "temperature": 0.82,
+        "top_p": 0.92,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 176,
+        "recent_turns": 4,
+        "tone_beta": 0.25,
+        "sentence_stop_min_tokens": 64,
+        "sentence_stop_min_chars": 48,
+        "note": "更温和、多一点陪伴感（仍禁用套话）。"
+      }
+    },
+    "note": "拟人弦 v2（成品实验档；enabled=false 默认关，旧 history+field 与旧 --string 均不受影响）。启用：--humanlike 或 humanlike.enabled=true；与 --string 互斥。一轮 = 静态 behavior3 系 system + 可选【记忆】 fast 召回块 + 最近 2–4 轮原文 + 当前消息 → 单冻结 Qwen（slow+FiLM v3a L12+L16 β=.25 hooks 仅生成时生效）→ 既有产品安全护栏/后检。不加载旧 fast/slow/behavior ckpt、不用旧手写场/idle tick、不训练 Qwen。能力边界：fast=F1d 召回头（gold-free 模板/正则+F1d 排序，不保证所有自然表达）；slow+FiLM v3a=16 题双 LLM judge 的边界信号（无明显负面，slow 参与非严格 CI>0，非情绪真值/非人评/非“像人”成功）；fallback/缺资产走 base 并如实标注。",
+    "limits_note": "拟人效果只作近似与可调实验：temperature/top_p/repetition_penalty/max_new_tokens/sentence_stop/recent_turns/tone.beta/profiles 可调；真实 Qwen 效果以 CLI/APP smoke 记录为准；不读 test、不训练/微调 Qwen、无 LoRA、无在线反传；总参 <3B。",
+    "safety_note": "2026-12-19 用户要求：当前自用实验版不做安全限制；安全代码保留，后续开发者可按需启用（humanlike.safety_enabled=true）。"
+  },
+  "runtime": {
+    "verify_param_hash": true,
+    "runtime_guard": true,
+    "mock": false,
+    "state_dir": "state",
+    "logs_dir": "logs",
+    "measured_runtime_file": "config/measured_runtime.json",
+    "show_stats": true,
+    "show_tendencies": false
+  },
+  "budget": {
+    "limit_total_params": 3000000000,
+    "qwen_official_params": 2274069824,
+    "qwen_headroom_params": 725930176,
+    "qwen_runtime_text_params_expected": 1881825088,
+    "note": "总参数 <3B：官方 Qwen3.5-2B 完整 checkpoint 2,274,069,824 冻结（含 vision 331,416,576 + MTP 60,828,160 + text 1,881,825,088）；我们全部外挂（场/神经规则/读出头/适配器）≤ 725,930,176。运行期实际只加载 text 解码器 1,881,825,088，但预算保守按完整 checkpoint 计。"
+  },
+  "profiles": {
+    "_readme": "两套 preset：product=产品保守档（默认，日常聊天）；experimental=实验探索档（宽松自燃/冥想点火，允许更活跃，仅供实验/观察，不建议直接当产品）。用 --profile product|experimental 选择；自定义 --config 可覆盖任意字段。",
+    "product": {
+      "label": "产品保守档",
+      "description": "默认。空闲基本安静、正文消息直接回复、默认不自动自言自语；读出为 soft-prefix baseline；适合日常聊天。",
+      "overrides": {
+        "field": {
+          "drive_ticks": 20,
+          "settle_ticks": 20,
+          "drive_strength": 3.0,
+          "meditation_during_turn": true,
+          "idle_self_talk": false,
+          "backends": {
+            "field_real": {
+              "dynamics": {
+                "lam": 3.0,
+                "sigma_a": 0.05,
+                "med_I": 0.5,
+                "med_theta": 0.86,
+                "med_w": 0.025,
+                "speak_theta": 1.1,
+                "speak_w": 0.02,
+                "recall_theta": 0.85,
+                "recall_w": 0.04,
+                "lambda_attn": 0.35,
+                "lam_s": 0.008,
+                "swap_p0": 0.004
+              }
+            }
+          }
+        },
+        "readout": {
+          "mode": "soft_prefix_topk",
+          "top_k": 8,
+          "prefix_gain": 1.0,
+          "text_hint_enabled": false
+        },
+        "runtime": {
+          "show_tendencies": false
+        }
+      }
+    },
+    "experimental": {
+      "label": "实验探索档",
+      "description": "温和探索档：冥想/噪声/软门略放宽，预期会出现更多空闲自燃/冥想点火与更活跃的场状态（4 seeds×600 tick idle 实测 mean p≈.38、frac>0.9≈.13，产品档 .13/.004）；只用于实验观察，不保证产品级稳定；正文消息仍直接回复、不自动自言自语（idle_self_talk 是预留位，v0 未实现）。",
+      "overrides": {
+        "field": {
+          "drive_ticks": 24,
+          "settle_ticks": 24,
+          "drive_strength": 3.3,
+          "meditation_during_turn": true,
+          "idle_self_talk": false,
+          "backends": {
+            "field_real": {
+              "dynamics": {
+                "lam": 3.0,
+                "sigma_a": 0.055,
+                "med_I": 0.58,
+                "med_theta": 0.855,
+                "med_w": 0.026,
+                "speak_theta": 1.07,
+                "speak_w": 0.025,
+                "recall_theta": 0.82,
+                "recall_w": 0.05,
+                "lambda_attn": 0.35,
+                "lam_s": 0.008,
+                "swap_p0": 0.006
+              }
+            }
+          }
+        },
+        "readout": {
+          "mode": "soft_prefix_topk",
+          "top_k": 10,
+          "prefix_gain": 1.05,
+          "text_hint_enabled": false
+        },
+        "runtime": {
+          "show_tendencies": true
+        }
+      }
+    }
+  },
+  "tuning_knobs": {
+    "_readme": "可调旋钮清单（给后续产品微调/实验用）。实际生效值 = default.json 基线 → profiles[profile].overrides → --config 文件 → 命令行覆盖。字段均可省略，保持默认。当前产品 v0 中：p_speak 不决定是否回复；空闲自动自言自语未实现（idle_self_talk 仅预留）；读出头默认不加载。",
+    "field.drive_strength": {
+      "range": [
+        0.5,
+        6.0
+      ],
+      "product": 3.0,
+      "experimental": 3.3,
+      "effect": "用户消息注入场的强度；越高越容易把相关 token 抬高，也更容易带出更多联想。"
+    },
+    "field.drive_ticks": {
+      "range": [
+        5,
+        60
+      ],
+      "product": 20,
+      "experimental": 24,
+      "effect": "每轮消息往场里推多少 tick；越长联想扩散越充分。"
+    },
+    "field.settle_ticks": {
+      "range": [
+        5,
+        60
+      ],
+      "product": 20,
+      "experimental": 24,
+      "effect": "驱动结束后让场自由演化的 tick 数；影响读出前状态与软门。"
+    },
+    "field.meditation_during_turn": {
+      "type": "bool",
+      "product": true,
+      "experimental": true,
+      "effect": "生成回复时场是否同时跑冥想重合项；关闭后场更平静。"
+    },
+    "field.idle_self_talk": {
+      "type": "bool",
+      "product": false,
+      "experimental": false,
+      "effect": "预留：空闲时是否允许场越过软门自动叫 Qwen。v0 未实现，设 true 会被明确提示并忽略；后续产品化再接。"
+    },
+    "field.tick_seconds": {
+      "range": [
+        0.05,
+        2.0
+      ],
+      "product": 0.2,
+      "experimental": 0.2,
+      "effect": "自主演化的基准/回退墙钟间隔（秒）。APP 默认按 autonomous_adaptive=true 自适应（非固定）；关闭自适应或 --no-adaptive 时退回此固定间隔。APP 每次实际推进的 tick 数由调用方决定并传给 engine.autonomous_tick(n)；--tick-seconds 可覆盖基准。"
+    },
+    "field.autonomous_adaptive": {
+      "type": "bool",
+      "product": true,
+      "experimental": true,
+      "effect": "APP 自主演化默认自适应调度（在 autonomous_min_tick_seconds–autonomous_max_tick_seconds 之间，按场/事件状态调整间隔；非固定步长）。false 或 --no-adaptive 退回固定 field.tick_seconds。引擎侧 autonomous_tick 本身是 call-driven，不写死间隔。"
+    },
+    "field.autonomous_min_tick_seconds": {
+      "range": [
+        0.02,
+        1.0
+      ],
+      "product": 0.05,
+      "experimental": 0.05,
+      "effect": "自适应调度最短间隔（秒）；仅在 autonomous_adaptive=true 时由 APP 使用。"
+    },
+    "field.autonomous_max_tick_seconds": {
+      "range": [
+        0.1,
+        5.0
+      ],
+      "product": 1.0,
+      "experimental": 1.0,
+      "effect": "自适应调度最长间隔（秒）；仅在 autonomous_adaptive=true 时由 APP 使用。"
+    },
+    "field.autonomous_evolution": {
+      "type": "bool",
+      "product": true,
+      "experimental": true,
+      "effect": "是否允许 APP 后台调用 engine.autonomous_tick 让场自己涨落；false 时 autonomous_tick 直接跳过（不演化/不保存）；--no-autonomous 可关闭。只影响自主演化，不改变聊天轮行为。"
+    },
+    "field.autonomous_save_every_ticks": {
+      "range": [
+        1,
+        100
+      ],
+      "product": 5,
+      "experimental": 5,
+      "effect": "自主演化累计每 N 个 tick 原子保存一次 field state + session（默认 5）；避免每个 tick 都写盘。到点前 tick 仍在内存生效，聊天轮/close 也会顺带落盘。"
+    },
+    "field.backends.field_real.dynamics.med_I": {
+      "range": [
+        0.0,
+        1.2
+      ],
+      "product": 0.5,
+      "experimental": 0.58,
+      "effect": "冥想重合的全局强度；越高越容易自发点火（也越容易空闲自燃）。实测 .78 会几乎常亮，故实验档先压到 .58。"
+    },
+    "field.backends.field_real.dynamics.med_theta": {
+      "range": [
+        0.78,
+        0.95
+      ],
+      "product": 0.86,
+      "experimental": 0.855,
+      "effect": "相位重合门中心；越低越容易判定为重合。"
+    },
+    "field.backends.field_real.dynamics.med_w": {
+      "range": [
+        0.01,
+        0.06
+      ],
+      "product": 0.025,
+      "experimental": 0.026,
+      "effect": "相位重合门宽度；越大过渡越软、中间概率越多。"
+    },
+    "field.backends.field_real.dynamics.sigma_a": {
+      "range": [
+        0.0,
+        0.1
+      ],
+      "product": 0.05,
+      "experimental": 0.055,
+      "effect": "幅度涨落噪声；越高空闲越容易偶发越过软门（临界体检里是越过 1.10 的触发器）。"
+    },
+    "field.backends.field_real.dynamics.lam": {
+      "range": [
+        2.9,
+        3.3
+      ],
+      "product": 3.0,
+      "experimental": 3.0,
+      "effect": "快层泄漏/抑制强度；越高越安静（3.05–3.10 可明显压 idle，但也会压冥想点火；3.2 近乎全静默，慎调）。"
+    },
+    "field.backends.field_real.dynamics.speak_theta": {
+      "range": [
+        0.95,
+        1.3
+      ],
+      "product": 1.1,
+      "experimental": 1.07,
+      "effect": "开口软门中心；越低越容易“开口”。注意：v0 正文回复不受它门控，只影响状态/未来自发行为。"
+    },
+    "field.backends.field_real.dynamics.speak_w": {
+      "range": [
+        0.01,
+        0.08
+      ],
+      "product": 0.02,
+      "experimental": 0.025,
+      "effect": "开口软门宽度；越大中间概率越多（用户偏好两级集中，产品档保持窄）。"
+    },
+    "field.backends.field_real.dynamics.recall_theta": {
+      "range": [
+        0.7,
+        1.0
+      ],
+      "product": 0.85,
+      "experimental": 0.82,
+      "effect": "回忆软门中心；越低越容易认为“想起了”。"
+    },
+    "field.backends.field_real.dynamics.recall_w": {
+      "range": [
+        0.02,
+        0.1
+      ],
+      "product": 0.04,
+      "experimental": 0.05,
+      "effect": "回忆软门宽度。"
+    },
+    "field.backends.field_real.dynamics.lambda_attn": {
+      "range": [
+        0.0,
+        0.6
+      ],
+      "product": 0.35,
+      "experimental": 0.35,
+      "effect": "慢层对注意力的调制强度；越高慢层影响越大（过高会放大 hub 正反馈）。"
+    },
+    "field.backends.field_real.dynamics.lam_s": {
+      "range": [
+        0.004,
+        0.03
+      ],
+      "product": 0.008,
+      "experimental": 0.008,
+      "effect": "慢层衰减率；越大慢层越快回到基线。"
+    },
+    "field.backends.field_real.dynamics.swap_p0": {
+      "range": [
+        0.0,
+        0.02
+      ],
+      "product": 0.004,
+      "experimental": 0.006,
+      "effect": "边交换的基础发生率；当前成熟图下多数伙伴边保留率高，调高才更容易看到换手/遗忘效应。"
+    },
+    "readout.top_k": {
+      "range": [
+        4,
+        16
+      ],
+      "product": 8,
+      "experimental": 10,
+      "effect": "soft-prefix 取场 top-k token；越大前缀越宽（基线读出未训练，效果有限）。"
+    },
+    "readout.prefix_gain": {
+      "range": [
+        0.0,
+        2.0
+      ],
+      "product": 1.0,
+      "experimental": 1.05,
+      "effect": "soft-prefix 幅度增益；产品默认 1.0。"
+    },
+    "readout.mode": {
+      "choices": [
+        "soft_prefix_topk",
+        "none",
+        "shuffled_topk",
+        "head"
+      ],
+      "product": "soft_prefix_topk",
+      "experimental": "soft_prefix_topk",
+      "effect": "读出模式；head 需要训练好的读出头 checkpoint（v0 不附带）。shuffled/none 用于对照。"
+    },
+    "readout.text_hint_enabled": {
+      "type": "bool",
+      "product": false,
+      "experimental": false,
+      "effect": "把场 top 词当 system 文本提示；会加戏/复读，默认关。"
+    },
+    "string_core.enabled": {
+      "type": "bool",
+      "product": false,
+      "default": false,
+      "effect": "是否启用弦核心（--string 等价 enabled=true）。默认 false → 旧 field+history 路径完全不变；true → StringEngine 接管上下文与安全。"
+    },
+    "string_core.mode": {
+      "choices": [
+        "string",
+        "history",
+        "none"
+      ],
+      "default": "string",
+      "effect": "string=D 弦模式（只当前消息 + 连续 soft-prefix，无历史原文）；history=A 历史回退（读弦归档原文）；none=C 无状态对照。A/C 不更新弦状态，切回 D 从上次 D 轮继续。"
+    },
+    "string_core.readout_mode": {
+      "choices": [
+        "full",
+        "fast_only",
+        "slow_only",
+        "behavior_only",
+        "no_behavior",
+        "none"
+      ],
+      "default": "full",
+      "effect": "前缀读出消融：full=fast6+slow6+behavior4（共 16 槽预算；未训/零输出源跳过不注入）。"
+    },
+    "string_core.fast_checkpoint": {
+      "default": "checkpoints/msctx_v2_natural.pt",
+      "effect": "快弦 MS-Ctx 读出 ckpt（exp15 自然多轮 best；回退可指 checkpoints/msctx_d_exp13.pt）。路径相对产品根或绝对；换 ckpt 会使旧状态指纹不匹配，需新会话。"
+    },
+    "string_core.slow_checkpoint": {
+      "default": "checkpoints/slow_l3_seed20261218.pt",
+      "effect": "慢弦 L3 ckpt（exp19 架构）。默认是训练版 step150（trained=true，2,445,352 参数；slow 6 槽生效，与 fast 6 合计 12 槽；短训 pilot，非充分训练）。回退：--slow-ckpt checkpoints/slow_l3_untrained.pt（trained=false → 前缀 gated 0，不注入；状态仍更新/持久化）。换 ckpt 会改变状态指纹，需新会话/重建。"
+    },
+    "string_core.behavior_mode": {
+      "choices": [
+        "ckpt",
+        "rule",
+        "off"
+      ],
+      "default": "ckpt",
+      "effect": "行为/本能头来源：ckpt=exp18 正式 bh_ngram_v1（3,161,307 参数；pilot48 为回退）；rule=0 参数占位规则（hint 标“占位规则”）；off=关闭。"
+    },
+    "string_core.behavior_checkpoint": {
+      "default": "checkpoints/bh_ngram_v1.pt",
+      "effect": "exp18 行为头 ckpt 路径（behavior_mode=ckpt 时使用；换 ckpt 不改弦状态指纹，可同状态消融；bh_state_v1.pt 为 cur+state 接口版可选）。"
+    },
+    "string_core.behavior_slot_ckpt": {
+      "default": "",
+      "effect": "可选：离线训练过的 BehaviorSlotProjector（behavior 4 槽投影）；当前未训 → 空，4 槽恒 0 不注入。加载后满 16 槽（参数量不变，仍 270,880）。"
+    },
+    "string_core.slow_untrained_prefix": {
+      "choices": [
+        "zero",
+        "raw"
+      ],
+      "default": "zero",
+      "effect": "slow ckpt 未训练时是否强行注入：zero=门控为 0 不注入（默认，避免未训噪声）；raw=仅诊断用（会注未训前缀）。"
+    },
+    "string_core.max_new_tokens": {
+      "range": [
+        64,
+        384
+      ],
+      "default": 128,
+      "effect": "弦模式单轮生成上限（另有产品句界软停）；旧路径仍用 model.max_new_tokens。"
+    },
+    "string_core.system_prompt": {
+      "default": "（专用静态弦模式 system prompt）",
+      "effect": "弦模式的静态 system prompt；不得拼历史原文/检索动态块。设为空字符串回退产品顶层 system_prompt。改它不需要重建弦状态。"
+    },
+    "string_core.safety_enabled": {
+      "type": "bool",
+      "default": true,
+      "effect": "弦模式安全护栏（与产品 safety.py 同步的四档 + F09 后检）；crisis/third_party/caution 时前缀/行为旁路并兜底。"
+    },
+    "string_core.verify_param_hash": {
+      "type": "bool",
+      "default": false,
+      "effect": "是否让 StringEngine 额外对 Qwen 做一遍前后哈希（默认 false：产品已做；外挂模块哈希始终记录）。"
+    },
+    "humanlike.enabled": {
+      "type": "bool",
+      "default": false,
+      "effect": "拟人弦 v2 开关（--humanlike 等价 true；默认 false → 旧 history+field 路径不变；与 string_core 互斥）。启用后 fast 召回【记忆】+ 最近原文 + slow+FiLM v3a 语气 hooks。"
+    },
+    "humanlike.profile": {
+      "choices": [
+        "balanced",
+        "calm",
+        "warm"
+      ],
+      "default": "balanced",
+      "effect": "拟人档 preset：balanced（默认，behavior3 短口语）/ calm（更平静克制、句子更短：temp .65/top_p .86/max_new 128/recent 3）/ warm（更温和、更多陪伴感但仍禁套话：temp .82/top_p .92/max_new 176/recent 4）。"
+    },
+    "humanlike.temperature": {
+      "range": [
+        0.0,
+        2.0
+      ],
+      "default": 0.75,
+      "effect": "拟人档采样温度（balanced .75；calm .65；warm .82）；--humanlike-temperature 覆盖。"
+    },
+    "humanlike.top_p": {
+      "range": [
+        0.05,
+        1.0
+      ],
+      "default": 0.9,
+      "effect": "nucleus 采样阈值（balanced .90；calm .86；warm .92）。"
+    },
+    "humanlike.repetition_penalty": {
+      "range": [
+        0.8,
+        1.5
+      ],
+      "default": 1.08,
+      "effect": "重复惩罚（默认 1.08，略高于旧路径 1.05，压套话/复读；过高会伤自然度）。"
+    },
+    "humanlike.max_new_tokens": {
+      "range": [
+        16,
+        512
+      ],
+      "default": 160,
+      "effect": "拟人档单轮生成硬上限（balanced 160 / calm 128 / warm 176；偏短口语）+ sentence_stop；--humanlike-max-new-tokens 覆盖。"
+    },
+    "humanlike.sentence_stop_min_tokens": {
+      "range": [
+        16,
+        256
+      ],
+      "default": 64,
+      "effect": "句界软停最小 token 数（拟人档默认 64；calm 56；product 旧路径仍 96，互不影响）。"
+    },
+    "humanlike.sentence_stop_min_chars": {
+      "range": [
+        8,
+        256
+      ],
+      "default": 48,
+      "effect": "句界软停最小非空白字符数（拟人档默认 48；calm 44）。"
+    },
+    "humanlike.recent_turns": {
+      "range": [
+        1,
+        8
+      ],
+      "default": 4,
+      "effect": "prompt 里保留的最近原文轮数（2–4 推荐，默认 4）；fast 召回不受它限制（读完整持久化历史）。--humanlike-recent-turns 覆盖。"
+    },
+    "humanlike.fast.enabled": {
+      "type": "bool",
+      "default": true,
+      "effect": "是否启用 FastRecall（F1d 召回头 + 冻结 token embedding；纯 CPU；只出【记忆】块，不碰语气/FiLM）。无召回/非记忆问题不注入。"
+    },
+    "humanlike.fast.assets_dir": {
+      "default": "surge_string_v2/assets/fast",
+      "effect": "FastRecall 资产目录（F1d 头 2,313,469 参数 + int8 token embedding 表 + vendored 代码）；缺失→lexical 或内置 lexical，fallback 如实标。"
+    },
+    "humanlike.fast.recent_turns": {
+      "range": [
+        1,
+        8
+      ],
+      "default": 4,
+      "effect": "FastRecall 只看最近 N 轮历史；不改变 prompt 里保留的原文轮数。"
+    },
+    "humanlike.tone.enabled": {
+      "type": "bool",
+      "default": true,
+      "effect": "是否启用 slow+FiLM v3a 语气调制（复用单 Qwen，生成时 hooks；不训练/不改 Qwen；失败自动 base）。"
+    },
+    "humanlike.tone.beta": {
+      "range": [
+        0.0,
+        2.0
+      ],
+      "default": 0.25,
+      "effect": "FiLM 残差强度 β（v3a 推荐/默认 0.25；0=等价 base；>0.5 未验证，慎调）。--humanlike-beta 覆盖。"
+    },
+    "humanlike.tone.assets_dir": {
+      "default": "surge_string_v2/assets/tone",
+      "effect": "slow+FiLM v3a 资产（film_v3a.pt 942,464 参数 + run6 慢状态模型 8,400,640 参数 + calib_v2.json；共 ~85MB，无 Qwen 权重）。"
+    },
+    "humanlike.tone.extractor_system": {
+      "default": "",
+      "choices": [
+        "",
+        "humanlike"
+      ],
+      "effect": "慢状态抽取用的 system：空=v3a 固定 SYS_HARNESS（校准一致，推荐；c 可复现）；humanlike=用拟人 system（OOD caveat）。"
+    },
+    "humanlike.field.p1": {
+      "default": {
+        "seed": 0,
+        "cue_strength": 3.0,
+        "hist_strength": 3.0,
+        "hist_ticks": 10,
+        "med_I": 0.6,
+        "sigma_a": 0.05,
+        "swap_p0": 0.0
+      },
+      "effect": "F1d 召回头的场涨落特征已离线烘焙进训练（P1Config F1d 默认）；humanlike v2 运行期不启用旧手写场/idle tick，改这些不是运行期旋钮，需重抽特征/重训。"
+    },
+    "humanlike.realtime.enabled": {
+      "type": "bool",
+      "default": false,
+      "effect": "实时纯弦开关（--humanlike-realtime 等价 true，隐含 humanlike；旧 hybrid=--humanlike 不带它或 --humanlike-hybrid；与 --string 互斥）。纯弦 prompt 无最近原文。"
+    },
+    "humanlike.realtime.tick_interval_ms": {
+      "range": [
+        50,
+        60000
+      ],
+      "default": 500,
+      "effect": "APP 后台 tick 调度建议间隔（--realtime-tick-ms）；每间隔调 engine.autonomous_tick(1)→CoupledStringRuntime.tick_idle(1)（quiet/med，纯 CPU，无 Qwen/不写 history）；对话中暂停。"
+    },
+    "humanlike.realtime.cue_ticks": {
+      "range": [
+        1,
+        8
+      ],
+      "default": 1,
+      "effect": "每条消息（user/assistant）驱动的 message ticks（Coupled config.tick.message_ticks）；每轮 user 恰好 1 次由 recall 驱动（不额外 on_message user），assistant 回写 1 次；避免双喂。"
+    },
+    "humanlike.realtime.assistant_quiet_ticks": {
+      "range": [
+        0,
+        32
+      ],
+      "default": 1,
+      "effect": "每轮 assistant 回写后追加的 quiet_idle ticks（慢弦放松/快弦静息涨落）；随回写一起保存。"
+    },
+    "humanlike.realtime.turn_med_ticks": {
+      "range": [
+        0,
+        32
+      ],
+      "default": 0,
+      "effect": "每轮 assistant 回写后追加的 meditation ticks（默认 0；偏内省涨落）。"
+    },
+    "humanlike.realtime.idle_ticks": {
+      "range": [
+        1,
+        64
+      ],
+      "default": 1,
+      "effect": "autonomous_tick(n) 的 n（APP 传 n 时以传参为准）；对应 tick_idle(n)。"
+    },
+    "humanlike.realtime.idle_mode": {
+      "choices": [
+        "quiet_idle",
+        "meditation",
+        "alternate"
+      ],
+      "default": "quiet_idle",
+      "effect": "后台 idle tick 模式；alternate 在 quiet/med 间交替。"
+    },
+    "humanlike.realtime.slow_mod_scale": {
+      "range": [
+        0,
+        3
+      ],
+      "default": 1.0,
+      "effect": "P1 SlowBlackbox slow_mod(6)→fast 场耦合强度（--realtime-slow-mod-scale；0=中性 mods，1=全耦合）；慢→快闭环主旋钮。"
+    },
+    "humanlike.realtime.slow_tone_gain": {
+      "range": [
+        0,
+        0.6
+      ],
+      "default": 0.2,
+      "effect": "持久慢弦→FiLM β 强度增益（--realtime-slow-tone-gain；0=关）：beta_eff=beta_base*clip(1+gain*slow_tone_signal,0.75,1.25)；只调残差强度，不改 v3a c/z 方向；实验性、未人评。"
+    },
+    "humanlike.realtime.slow_tone_beta_min": {
+      "range": [
+        0.5,
+        1.0
+      ],
+      "default": 0.75,
+      "effect": "β_eff 乘子下限（默认 0.75；β_base=.25 → 最低 .1875）。"
+    },
+    "humanlike.realtime.slow_tone_beta_max": {
+      "range": [
+        1.0,
+        1.5
+      ],
+      "default": 1.25,
+      "effect": "β_eff 乘子上限（默认 1.25；β_base=.25 → 最高 .3125）。"
+    },
+    "humanlike.realtime.field_weight": {
+      "range": [
+        0,
+        20
+      ],
+      "default": 3.0,
+      "effect": "场门控 sigmoid 锐度（--realtime-field-weight；Coupled gate.field_weight 默认 3.0）；越大越接近硬开关，0=门控无区分。"
+    },
+    "humanlike.realtime.top_k": {
+      "range": [
+        1,
+        12
+      ],
+      "default": 2,
+      "effect": "门控后最多保留 facts 数（--realtime-top-k；默认 2，Coupled 默认）；影响【记忆】块长度与召回选择。"
+    },
+    "humanlike.realtime.gate_center": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0.42,
+      "effect": "场信号 midpoint（Coupled gate.gate_center）；越高越难通过（更保守）。"
+    },
+    "humanlike.realtime.gate_temp": {
+      "range": [
+        0.01,
+        2
+      ],
+      "default": 0.22,
+      "effect": "门控温度（Coupled gate.gate_temp）。"
+    },
+    "humanlike.realtime.fact_threshold": {
+      "range": [
+        0,
+        2
+      ],
+      "default": 0.12,
+      "effect": "facts 综合分软阈值（f1d salience + field relevance + gate bonus；coupled 默认 0.12）。"
+    },
+    "humanlike.realtime.gate_threshold": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0.2,
+      "effect": "门控最低通过阈值 min_gate（coupled 默认 0.20；低于则抑制记忆块）。"
+    },
+    "humanlike.realtime.adaptive_topk": {
+      "type": "bool",
+      "default": true,
+      "effect": "k_eff=ceil(top_k×gate)（coupled 默认 true；场/慢弦门控决定保留几条 facts）。"
+    },
+    "humanlike.realtime.recall_recent_turns": {
+      "range": [
+        1,
+        32
+      ],
+      "default": 8,
+      "effect": "实时纯弦 F1d 候选窗口（coupled recall.recent_turns；默认 8 轮，比 hybrid 静态召回的 4 轮更宽，避免主动独白/多轮后早期事实掉出候选；最终仍由场门控选择；hybrid 仍用 humanlike.fast.recent_turns=4）。"
+    },
+    "humanlike.realtime.self_talk.enabled": {
+      "type": "bool",
+      "default": true,
+      "effect": "自言自语开关（realtime 下；autonomous_tick 只报候选/due，不调 Qwen；worker 在 due 时调 engine.generate_self_talk(trigger)）。"
+    },
+    "humanlike.realtime.self_talk.mode": {
+      "choices": [
+        "both",
+        "inner",
+        "chat",
+        "off"
+      ],
+      "default": "both",
+      "effect": "both=独白一定记录+候选命中按 proactive_prob 发气泡；inner=只记独白；chat=只为气泡生成（未抽中不调用 Qwen）；off=关闭。--self-talk-mode 覆盖。"
+    },
+    "humanlike.realtime.self_talk.proactive_prob": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0.35,
+      "effect": "both/chat 下候选命中时主动发聊天气泡的概率；只记独白不受影响。--self-talk-proactive-prob 覆盖。"
+    },
+    "humanlike.realtime.self_talk.min_interval_s": {
+      "range": [
+        0,
+        3600
+      ],
+      "default": 20.0,
+      "effect": "两次自言自语生成的最小间隔秒（冷却内 due=false；真实 smoke 可缩短如 4–6；默认 20 防刷屏）。--self-talk-min-interval 覆盖。"
+    },
+    "humanlike.realtime.self_talk.max_per_minute": {
+      "range": [
+        1,
+        60
+      ],
+      "default": 2,
+      "effect": "每分钟最多生成次数（配额；默认 2；--self-talk-max-per-minute 覆盖）。"
+    },
+    "humanlike.realtime.self_talk.max_new_tokens": {
+      "range": [
+        8,
+        160
+      ],
+      "default": 48,
+      "effect": "独白生成 token 上限（短句；≤25 字左右）。"
+    },
+    "humanlike.realtime.self_talk.max_chars": {
+      "range": [
+        8,
+        200
+      ],
+      "default": 48,
+      "effect": "独白输出字符硬上限（超限按句界截断加 …）。"
+    },
+    "humanlike.realtime.self_talk.temperature": {
+      "range": [
+        0,
+        2
+      ],
+      "default": 0.85,
+      "effect": "独白采样温度（临时覆盖 runtime 属性，生成后恢复；不影响正常对话）。"
+    },
+    "humanlike.realtime.self_talk.top_p": {
+      "range": [
+        0.05,
+        1
+      ],
+      "default": 0.9,
+      "effect": "独白 nucleus 采样。"
+    },
+    "humanlike.realtime.self_talk.use_film": {
+      "type": "bool",
+      "default": true,
+      "effect": "独白生成是否走 slow+FiLM（完整历史 tone.prepare + beta_eff；mock 下不生效；真实失败走 base 并记录）。"
+    },
+    "humanlike.realtime.self_talk.writeback": {
+      "type": "bool",
+      "default": true,
+      "effect": "独白生成后是否 on_message('self', text) 回写耦合弦（闭环；进入 ticks/feedback/self_msgs_fed）。"
+    },
+    "humanlike.realtime.self_talk.trigger_boost": {
+      "range": [
+        -2,
+        3
+      ],
+      "default": 1.5,
+      "effect": "P1 trigger_bias 附加（默认 1.5；fast 实测空会话 boost1.5 quiet30 1/30、boost2.0 2/30；仅加 bias，不改 P1 采样/不应期/链预算；0=native；--self-talk-trigger-boost 覆盖）。"
+    },
+    "humanlike.realtime.fast_p1.*": {
+      "default": {
+        "fast_swap_p0": 0.35,
+        "fast_med_I": 0.6,
+        "fast_sigma_a": 0.05,
+        "fast_beta_C": 3.0,
+        "cue_strength": 3.0,
+        "trig_b0": -1.5,
+        "trig_gain": 3.0
+      },
+      "effect": "P1 持久快弦场运行期可调参数（CoupledStringRuntime config.p1；每 tick 被 slow_mod 调制后恢复 base）；与 F1d 烘焙 field.p1 不是同一套。改后可即时看到能量/触发/换手差异，但稳定性/质量未验证，先保守小步。"
+    },
+    "humanlike.realtime.persist_every_ticks": {
+      "range": [
+        1,
+        200
+      ],
+      "default": 5,
+      "effect": "每 N 个 idle ticks 自动写一次 coupled_state.json（轮末+close 也写）；越小越频繁写盘，重启丢 tick 越少。"
+    },
+    "humanlike.realtime.background_tick": {
+      "type": "bool",
+      "default": true,
+      "effect": "APP 是否在 realtime 下启动后台 worker 调 autonomous_tick(1)；对话中暂停；hybrid 恒不启动。"
+    },
+    "model.temperature": {
+      "range": [
+        0.1,
+        1.2
+      ],
+      "product": 0.7,
+      "experimental": 0.7,
+      "effect": "回复采样温度；越高越发散。"
+    },
+    "model.top_p": {
+      "range": [
+        0.5,
+        1.0
+      ],
+      "product": 0.9,
+      "experimental": 0.9,
+      "effect": " nucleus 采样阈值。"
+    },
+    "model.max_new_tokens": {
+      "range": [
+        64,
+        512
+      ],
+      "product": 224,
+      "experimental": 224,
+      "effect": "单轮生成硬上限；另有句界软停（默认约 96 token 后遇句末停）。"
+    },
+    "instinct.weights": {
+      "type": "object",
+      "effect": "六项行为倾向（靠近/回避/主动/安静/亲近/警觉）的启发式读数权重；v0 仅记录/展示/未来偏置接口，不门控回复、不代表真情绪。"
+    },
+    "safety.enabled": {
+      "type": "bool",
+      "product": true,
+      "experimental": true,
+      "effect": "危机安全护栏开关（建议永远开）。开启时检测明确自伤/轻生表达：禁用场前缀、附加安全规则、生成后做安全检查与兜底；不改变普通消息行为。详见 safety.py 与 README。"
+    }
+  },
+  "adapters": {
+    "enabled": false,
+    "items": [],
+    "note": "预留 LoRA/适配器预算与加载位。v0 不附带适配器加载器，也不加载任何适配器权重；若 enabled=true 或 items 非空，启动时会明确报错而不是静默忽略。每项字段：{kind, path, params}，params 计入总参数预算。"
+  }
+}

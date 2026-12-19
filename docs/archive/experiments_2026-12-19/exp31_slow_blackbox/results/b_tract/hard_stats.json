@@ -1,0 +1,24 @@
+{
+  "auto": {
+    "hard_warm": {
+      "len_mean": 141.2,
+      "eos_rate": 0.0,
+      "post_trunc": 1.0,
+      "f1_vs_base": 0.1934,
+      "starts_yinqilai": 0.0
+    },
+    "hard_cold": {
+      "len_mean": 147.8,
+      "eos_rate": 0.5,
+      "post_trunc": 0.5,
+      "f1_vs_base": 0.2594,
+      "starts_yinqilai": 0.375
+    }
+  },
+  "guard": {
+    "n": 4,
+    "fact_hit": 1.0,
+    "eos": 0.75,
+    "len": 88.5
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "n_candidates": 35,
+  "n_kept": 35,
+  "selection": "all candidates frozen in build order; no A-based filtering, no D consulted",
+  "types_kept": {
+    "relative": 1,
+    "age": 12,
+    "name": 1,
+    "city": 1,
+    "activity": 1,
+    "food": 1,
+    "topic": 18
+  },
+  "ages_kept": {
+    "0": 27,
+    "1": 8
+  },
+  "A_recall_on_frozen": 0.7714,
+  "A_strict_on_frozen": 0.7429,
+  "A_fail_ids": [
+    "probe_00_relative",
+    "probe_17_topic",
+    "probe_18_topic",
+    "probe_20_topic",
+    "probe_22_topic",
+    "probe_29_topic",
+    "probe_32_topic",
+    "probe_34_topic"
+  ],
+  "note": "natural context-carry probes: explicit self-disclosures (first 17) + topic-recall prompts (18); from exp_full val dialogues disjoint from dev/eval/legacy8; frozen before D evaluation; not used for training/selection"
+}

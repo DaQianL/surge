@@ -1,0 +1,685 @@
+{
+  "schema": "exp31_slow_blackbox_leak_mitigation_sim_v1",
+  "seed": 20261219,
+  "note": "CPU toy generative content+style simulation; closed-form ridge + cosine kNN probes; NO slow/MLP training; NO Qwen; illustrative only — real Qwen features/direct tests are P2 GPU work",
+  "design": {
+    "n": 960,
+    "n_topics": 8,
+    "d_content": 16,
+    "d_style": 6,
+    "d_h": 64,
+    "within_topic_content_std": 0.45,
+    "style_content_corr_rho": 0.35,
+    "targets": {
+      "content": "topic id (8-class); content features C vary within topic",
+      "style_raw": "S = rho*corr(C)+noise",
+      "style_resid": "S_noise = style residual after removing content-correlated part"
+    }
+  },
+  "runs": {
+    "rho_0.00": {
+      "rho": 0.0,
+      "baseline": {
+        "content": {
+          "ridge_acc": 1.0,
+          "knn_acc": 0.7083
+        },
+        "style_raw_r2": 0.9992,
+        "style_resid_r2": 0.9992
+      },
+      "orth": [
+        {
+          "r": 1,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.5708
+          },
+          "style_raw_r2": 0.9974,
+          "style_resid_r2": 0.9974
+        },
+        {
+          "r": 2,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.4292
+          },
+          "style_raw_r2": 0.9966,
+          "style_resid_r2": 0.9966
+        },
+        {
+          "r": 4,
+          "content": {
+            "ridge_acc": 0.7208,
+            "knn_acc": 0.2667
+          },
+          "style_raw_r2": 0.9931,
+          "style_resid_r2": 0.9931
+        },
+        {
+          "r": 6,
+          "content": {
+            "ridge_acc": 0.2833,
+            "knn_acc": 0.1375
+          },
+          "style_raw_r2": 0.9905,
+          "style_resid_r2": 0.9905
+        },
+        {
+          "r": 7,
+          "content": {
+            "ridge_acc": 0.175,
+            "knn_acc": 0.1375
+          },
+          "style_raw_r2": 0.9896,
+          "style_resid_r2": 0.9896
+        },
+        {
+          "r": 8,
+          "content": {
+            "ridge_acc": 0.1708,
+            "knn_acc": 0.1208
+          },
+          "style_raw_r2": 0.9896,
+          "style_resid_r2": 0.9896
+        },
+        {
+          "r": 12,
+          "content": {
+            "ridge_acc": 0.1708,
+            "knn_acc": 0.1208
+          },
+          "style_raw_r2": 0.9896,
+          "style_resid_r2": 0.9896
+        }
+      ],
+      "pca_bottleneck": [
+        {
+          "k": 2,
+          "content": {
+            "ridge_acc": 0.1917,
+            "knn_acc": 0.1208
+          },
+          "style_raw_r2": 0.3257,
+          "style_resid_r2": 0.3257
+        },
+        {
+          "k": 4,
+          "content": {
+            "ridge_acc": 0.1583,
+            "knn_acc": 0.1125
+          },
+          "style_raw_r2": 0.656,
+          "style_resid_r2": 0.656
+        },
+        {
+          "k": 8,
+          "content": {
+            "ridge_acc": 0.6583,
+            "knn_acc": 0.3917
+          },
+          "style_raw_r2": 0.9894,
+          "style_resid_r2": 0.9894
+        },
+        {
+          "k": 16,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.7125
+          },
+          "style_raw_r2": 0.9977,
+          "style_resid_r2": 0.9977
+        },
+        {
+          "k": 32,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.7167
+          },
+          "style_raw_r2": 0.9992,
+          "style_resid_r2": 0.9992
+        }
+      ],
+      "content_residualize": {
+        "content": {
+          "ridge_acc": 0.1333,
+          "knn_acc": 0.1333
+        },
+        "style_raw_r2": 0.9907,
+        "style_resid_r2": 0.9907
+      },
+      "obfuscation": [
+        {
+          "alpha_cubic": 0.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.75
+          },
+          "style_raw_r2": 0.9992,
+          "style_resid_r2": 0.9992
+        },
+        {
+          "alpha_cubic": 0.3,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8042
+          },
+          "style_raw_r2": 0.9729,
+          "style_resid_r2": 0.9729
+        },
+        {
+          "alpha_cubic": 1.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8417
+          },
+          "style_raw_r2": 0.9127,
+          "style_resid_r2": 0.9127
+        },
+        {
+          "alpha_cubic": 3.0,
+          "content": {
+            "ridge_acc": 0.9958,
+            "knn_acc": 0.8042
+          },
+          "style_raw_r2": 0.8481,
+          "style_resid_r2": 0.8481
+        }
+      ]
+    },
+    "rho_0.35": {
+      "rho": 0.35,
+      "baseline": {
+        "content": {
+          "ridge_acc": 1.0,
+          "knn_acc": 0.8292
+        },
+        "style_raw_r2": 0.9989,
+        "style_resid_r2": 0.9942
+      },
+      "orth": [
+        {
+          "r": 1,
+          "content": {
+            "ridge_acc": 0.9833,
+            "knn_acc": 0.7875
+          },
+          "style_raw_r2": 0.8368,
+          "style_resid_r2": 0.9924
+        },
+        {
+          "r": 2,
+          "content": {
+            "ridge_acc": 0.975,
+            "knn_acc": 0.7083
+          },
+          "style_raw_r2": 0.6728,
+          "style_resid_r2": 0.9915
+        },
+        {
+          "r": 4,
+          "content": {
+            "ridge_acc": 0.7375,
+            "knn_acc": 0.5833
+          },
+          "style_raw_r2": 0.5322,
+          "style_resid_r2": 0.9878
+        },
+        {
+          "r": 6,
+          "content": {
+            "ridge_acc": 0.2167,
+            "knn_acc": 0.1958
+          },
+          "style_raw_r2": 0.5081,
+          "style_resid_r2": 0.9863
+        },
+        {
+          "r": 7,
+          "content": {
+            "ridge_acc": 0.1333,
+            "knn_acc": 0.125
+          },
+          "style_raw_r2": 0.5077,
+          "style_resid_r2": 0.9853
+        },
+        {
+          "r": 8,
+          "content": {
+            "ridge_acc": 0.1292,
+            "knn_acc": 0.1292
+          },
+          "style_raw_r2": 0.5076,
+          "style_resid_r2": 0.9854
+        },
+        {
+          "r": 12,
+          "content": {
+            "ridge_acc": 0.1292,
+            "knn_acc": 0.1292
+          },
+          "style_raw_r2": 0.5076,
+          "style_resid_r2": 0.9854
+        }
+      ],
+      "pca_bottleneck": [
+        {
+          "k": 2,
+          "content": {
+            "ridge_acc": 0.3833,
+            "knn_acc": 0.3542
+          },
+          "style_raw_r2": 0.4542,
+          "style_resid_r2": 0.1019
+        },
+        {
+          "k": 4,
+          "content": {
+            "ridge_acc": 0.6625,
+            "knn_acc": 0.6167
+          },
+          "style_raw_r2": 0.7581,
+          "style_resid_r2": 0.2339
+        },
+        {
+          "k": 8,
+          "content": {
+            "ridge_acc": 0.8917,
+            "knn_acc": 0.775
+          },
+          "style_raw_r2": 0.9953,
+          "style_resid_r2": 0.568
+        },
+        {
+          "k": 16,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8333
+          },
+          "style_raw_r2": 0.9984,
+          "style_resid_r2": 0.8829
+        },
+        {
+          "k": 32,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8292
+          },
+          "style_raw_r2": 0.9989,
+          "style_resid_r2": 0.9947
+        }
+      ],
+      "content_residualize": {
+        "content": {
+          "ridge_acc": 0.1417,
+          "knn_acc": 0.1375
+        },
+        "style_raw_r2": 0.5553,
+        "style_resid_r2": 0.9862
+      },
+      "obfuscation": [
+        {
+          "alpha_cubic": 0.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8667
+          },
+          "style_raw_r2": 0.9989,
+          "style_resid_r2": 0.9942
+        },
+        {
+          "alpha_cubic": 0.3,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8625
+          },
+          "style_raw_r2": 0.9708,
+          "style_resid_r2": 0.846
+        },
+        {
+          "alpha_cubic": 1.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8667
+          },
+          "style_raw_r2": 0.9148,
+          "style_resid_r2": 0.7177
+        },
+        {
+          "alpha_cubic": 3.0,
+          "content": {
+            "ridge_acc": 0.9958,
+            "knn_acc": 0.8708
+          },
+          "style_raw_r2": 0.8638,
+          "style_resid_r2": 0.64
+        }
+      ]
+    },
+    "rho_0.60": {
+      "rho": 0.6,
+      "baseline": {
+        "content": {
+          "ridge_acc": 1.0,
+          "knn_acc": 0.8833
+        },
+        "style_raw_r2": 0.9989,
+        "style_resid_r2": 0.9923
+      },
+      "orth": [
+        {
+          "r": 1,
+          "content": {
+            "ridge_acc": 0.9833,
+            "knn_acc": 0.7917
+          },
+          "style_raw_r2": 0.8146,
+          "style_resid_r2": 0.9906
+        },
+        {
+          "r": 2,
+          "content": {
+            "ridge_acc": 0.975,
+            "knn_acc": 0.7708
+          },
+          "style_raw_r2": 0.6229,
+          "style_resid_r2": 0.9897
+        },
+        {
+          "r": 4,
+          "content": {
+            "ridge_acc": 0.7375,
+            "knn_acc": 0.6
+          },
+          "style_raw_r2": 0.4637,
+          "style_resid_r2": 0.9861
+        },
+        {
+          "r": 6,
+          "content": {
+            "ridge_acc": 0.2167,
+            "knn_acc": 0.2083
+          },
+          "style_raw_r2": 0.4357,
+          "style_resid_r2": 0.9846
+        },
+        {
+          "r": 7,
+          "content": {
+            "ridge_acc": 0.1125,
+            "knn_acc": 0.0792
+          },
+          "style_raw_r2": 0.4352,
+          "style_resid_r2": 0.9835
+        },
+        {
+          "r": 8,
+          "content": {
+            "ridge_acc": 0.1167,
+            "knn_acc": 0.0833
+          },
+          "style_raw_r2": 0.4358,
+          "style_resid_r2": 0.9834
+        },
+        {
+          "r": 12,
+          "content": {
+            "ridge_acc": 0.1167,
+            "knn_acc": 0.0833
+          },
+          "style_raw_r2": 0.4358,
+          "style_resid_r2": 0.9834
+        }
+      ],
+      "pca_bottleneck": [
+        {
+          "k": 2,
+          "content": {
+            "ridge_acc": 0.3917,
+            "knn_acc": 0.4
+          },
+          "style_raw_r2": 0.4778,
+          "style_resid_r2": 0.0747
+        },
+        {
+          "k": 4,
+          "content": {
+            "ridge_acc": 0.7167,
+            "knn_acc": 0.6875
+          },
+          "style_raw_r2": 0.784,
+          "style_resid_r2": 0.1804
+        },
+        {
+          "k": 8,
+          "content": {
+            "ridge_acc": 0.9167,
+            "knn_acc": 0.8333
+          },
+          "style_raw_r2": 0.9949,
+          "style_resid_r2": 0.4965
+        },
+        {
+          "k": 16,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8708
+          },
+          "style_raw_r2": 0.9984,
+          "style_resid_r2": 0.8476
+        },
+        {
+          "k": 32,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8708
+          },
+          "style_raw_r2": 0.9989,
+          "style_resid_r2": 0.9929
+        }
+      ],
+      "content_residualize": {
+        "content": {
+          "ridge_acc": 0.1417,
+          "knn_acc": 0.1333
+        },
+        "style_raw_r2": 0.49,
+        "style_resid_r2": 0.9844
+      },
+      "obfuscation": [
+        {
+          "alpha_cubic": 0.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.9
+          },
+          "style_raw_r2": 0.9989,
+          "style_resid_r2": 0.9923
+        },
+        {
+          "alpha_cubic": 0.3,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.9208
+          },
+          "style_raw_r2": 0.9765,
+          "style_resid_r2": 0.8431
+        },
+        {
+          "alpha_cubic": 1.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.925
+          },
+          "style_raw_r2": 0.9276,
+          "style_resid_r2": 0.7062
+        },
+        {
+          "alpha_cubic": 3.0,
+          "content": {
+            "ridge_acc": 0.9958,
+            "knn_acc": 0.9125
+          },
+          "style_raw_r2": 0.8778,
+          "style_resid_r2": 0.6218
+        }
+      ]
+    }
+  },
+  "summary": {
+    "baseline_rho_035": {
+      "content": {
+        "ridge_acc": 1.0,
+        "knn_acc": 0.8292
+      },
+      "style_raw_r2": 0.9989,
+      "style_resid_r2": 0.9942
+    },
+    "orth_r6_rho_035": {
+      "r": 6,
+      "content": {
+        "ridge_acc": 0.2167,
+        "knn_acc": 0.1958
+      },
+      "style_raw_r2": 0.5081,
+      "style_resid_r2": 0.9863
+    },
+    "orth_r8_rho_035": {
+      "r": 8,
+      "content": {
+        "ridge_acc": 0.1292,
+        "knn_acc": 0.1292
+      },
+      "style_raw_r2": 0.5076,
+      "style_resid_r2": 0.9854
+    },
+    "max_linear_knn_gap_after_orth": {
+      "r": 8,
+      "ridge_acc": 0.1292,
+      "knn_acc": 0.1292,
+      "gap": 0.0
+    },
+    "p1_empirical_orth_linear_vs_knn": {
+      "full_ridge": 1.0,
+      "full_knn": 0.875,
+      "orth_top6_ridge": 0.25,
+      "orth_top6_knn": 0.9107,
+      "orth_top4_ridge": 0.625,
+      "orth_top4_knn": 0.875,
+      "orth_top6_knn_minus_ridge": 0.6607,
+      "note": "P1 empirical: linear ridge on orth-top6 states looked solved (.25) while cosine kNN on the SAME states was .91 -> orth only removed linear class-mean directions; content still recoverable"
+    },
+    "obfuscation_alpha3_vs_alpha0_rho_035": {
+      "alpha0": {
+        "alpha_cubic": 0.0,
+        "content": {
+          "ridge_acc": 1.0,
+          "knn_acc": 0.8667
+        },
+        "style_raw_r2": 0.9989,
+        "style_resid_r2": 0.9942
+      },
+      "alpha3": {
+        "alpha_cubic": 3.0,
+        "content": {
+          "ridge_acc": 0.9958,
+          "knn_acc": 0.8708
+        },
+        "style_raw_r2": 0.8638,
+        "style_resid_r2": 0.64
+      },
+      "note": "in this toy, invertible cubic did NOT fool the linear content probe (ridge ~1.0) but degraded residual style R2 (.994->.640 at alpha=3); kNN stayed high; so nonlinear/GRL distortion is not a free lunch: it can damage style without removing content. Actual P1 orth empirical result (above) is the concrete linear-vs-kNN mismatch."
+    },
+    "content_style_tradeoff_rho_035": {
+      "r1": {
+        "content_ridge": 0.9833,
+        "content_knn": 0.7875,
+        "style_raw_r2": 0.8368,
+        "style_resid_r2": 0.9924
+      },
+      "r2": {
+        "content_ridge": 0.975,
+        "content_knn": 0.7083,
+        "style_raw_r2": 0.6728,
+        "style_resid_r2": 0.9915
+      },
+      "r4": {
+        "content_ridge": 0.7375,
+        "content_knn": 0.5833,
+        "style_raw_r2": 0.5322,
+        "style_resid_r2": 0.9878
+      },
+      "r6": {
+        "content_ridge": 0.2167,
+        "content_knn": 0.1958,
+        "style_raw_r2": 0.5081,
+        "style_resid_r2": 0.9863
+      },
+      "r7": {
+        "content_ridge": 0.1333,
+        "content_knn": 0.125,
+        "style_raw_r2": 0.5077,
+        "style_resid_r2": 0.9853
+      },
+      "r8": {
+        "content_ridge": 0.1292,
+        "content_knn": 0.1292,
+        "style_raw_r2": 0.5076,
+        "style_resid_r2": 0.9854
+      },
+      "r12": {
+        "content_ridge": 0.1292,
+        "content_knn": 0.1292,
+        "style_raw_r2": 0.5076,
+        "style_resid_r2": 0.9854
+      }
+    },
+    "pca_bottleneck_rho_035": {
+      "k2": {
+        "content_ridge": 0.3833,
+        "content_knn": 0.3542,
+        "style_raw_r2": 0.4542,
+        "style_resid_r2": 0.1019
+      },
+      "k4": {
+        "content_ridge": 0.6625,
+        "content_knn": 0.6167,
+        "style_raw_r2": 0.7581,
+        "style_resid_r2": 0.2339
+      },
+      "k8": {
+        "content_ridge": 0.8917,
+        "content_knn": 0.775,
+        "style_raw_r2": 0.9953,
+        "style_resid_r2": 0.568
+      },
+      "k16": {
+        "content_ridge": 1.0,
+        "content_knn": 0.8333,
+        "style_raw_r2": 0.9984,
+        "style_resid_r2": 0.8829
+      },
+      "k32": {
+        "content_ridge": 1.0,
+        "content_knn": 0.8292,
+        "style_raw_r2": 0.9989,
+        "style_resid_r2": 0.9947
+      }
+    },
+    "content_residualize_rho_035": {
+      "content": {
+        "ridge_acc": 0.1417,
+        "knn_acc": 0.1375
+      },
+      "style_raw_r2": 0.5553,
+      "style_resid_r2": 0.9862
+    },
+    "caveats": [
+      "toy linear-Gaussian generative model; not real Qwen hidden states; kNN on 64-d toy is strong; real P2 must run the same probe families on real cached features and real h_slow;",
+      "P1 empirical result (content_leak_scaffold): ridge on orth top6 states = 0.25 but cosine kNN = 0.9107 -> orth removed linear class-mean directions but content remained nonlinearly recoverable; this toy shows orth CAN work when content is dominated by between-class directions, but P1 content (within-topic hashed features) is not; real data must be tested with BOTH probes;",
+      "Toy also shows: raw style R2 drops sharply under content orth when style is content-correlated (.999->.508 at r6) while style-residual target R2 stays ~.986 -> P2 should target content-residualized style (z_style residual), not raw z_reply;",
+      "PCA low-rank bottleneck alone does not remove content (k8: content .89, residual style .57; k16: content 1.0) -> bottleneck must be supervised/orthogonal/adversarial, not just PCA;",
+      "no slow/MLP training here; GRL adversarial effects not simulated directly; GRL can obfuscate probes — require multi-probe + full-vs-shuffled ablation + direct content guard"
+    ]
+  },
+  "elapsed_s": 1.17
+}

@@ -1,0 +1,182 @@
+{
+  "train": {
+    "dialogues": 3376,
+    "messages_including_system": 11196,
+    "messages_by_role": {
+      "system": 3376,
+      "user": 3910,
+      "assistant": 3910
+    },
+    "chars_by_role": {
+      "system": 54016,
+      "user": 42317,
+      "assistant": 126749
+    },
+    "total_chars_including_system": 223082,
+    "total_chars_excluding_system": 169066,
+    "empty_messages": 0,
+    "user_turns_per_dialogue": {
+      "mean": 1.158175355450237,
+      "median": 1.0,
+      "p90": 2.0,
+      "p99": 4.0,
+      "max": 8,
+      "multi_turn_ge2_fraction": 0.10693127962085308
+    },
+    "message_chars_by_role": {
+      "user": {
+        "mean": 10.822762148337596,
+        "median": 10.0,
+        "p90": 18.0,
+        "p99": 30.0,
+        "max": 256,
+        "count": 3910
+      },
+      "assistant": {
+        "mean": 32.416624040920716,
+        "median": 20.0,
+        "p90": 67.0,
+        "p99": 212.72999999999956,
+        "max": 798,
+        "count": 3910
+      }
+    },
+    "dialogue_chars": {
+      "mean": 50.078791469194314,
+      "median": 33.0,
+      "p90": 97.0,
+      "p99": 288.25,
+      "max": 811
+    },
+    "unique_chars": 2697,
+    "char_unigram_entropy_bits": 8.201820829030302,
+    "exact_duplicate_dialogues": 1,
+    "exact_duplicate_fraction": 0.0002962085308056872,
+    "top_chars": {
+      "的": 8814,
+      "你": 7332,
+      "是": 6827,
+      "，": 6581,
+      "一": 5395,
+      "雪": 5321,
+      "个": 4582,
+      "可": 4549,
+      "沐": 4414,
+      "为": 4003,
+      "我": 3882,
+      "子": 3794,
+      "A": 3753,
+      "I": 3747,
+      "爱": 3725,
+      "女": 3560,
+      "孩": 3544,
+      "名": 3481,
+      "不": 2651,
+      "？": 2110,
+      ".": 2042,
+      "！": 1897,
+      "了": 1770,
+      "么": 1633,
+      "有": 1483,
+      "。": 1468,
+      "好": 1267,
+      "在": 1199,
+      "这": 1086,
+      "能": 1022
+    },
+    "topics": {},
+    "labels": {},
+    "dataset_sha256": "3046a3d1f273fad6ff45d500203d5fa45c013a54a8a1f72de8ece523f1cba8b5",
+    "file": "data/raw/muice/train.jsonl"
+  },
+  "test": {
+    "dialogues": 100,
+    "messages_including_system": 300,
+    "messages_by_role": {
+      "system": 100,
+      "user": 100,
+      "assistant": 100
+    },
+    "chars_by_role": {
+      "system": 1600,
+      "user": 955,
+      "assistant": 2429
+    },
+    "total_chars_including_system": 4984,
+    "total_chars_excluding_system": 3384,
+    "empty_messages": 0,
+    "user_turns_per_dialogue": {
+      "mean": 1.0,
+      "median": 1.0,
+      "p90": 1.0,
+      "p99": 1.0,
+      "max": 1,
+      "multi_turn_ge2_fraction": 0.0
+    },
+    "message_chars_by_role": {
+      "user": {
+        "mean": 9.55,
+        "median": 9.0,
+        "p90": 15.100000000000009,
+        "p99": 20.010000000000005,
+        "max": 21,
+        "count": 100
+      },
+      "assistant": {
+        "mean": 24.29,
+        "median": 19.5,
+        "p90": 37.10000000000001,
+        "p99": 92.65000000000033,
+        "max": 157,
+        "count": 100
+      }
+    },
+    "dialogue_chars": {
+      "mean": 33.84,
+      "median": 28.5,
+      "p90": 50.400000000000034,
+      "p99": 107.64000000000033,
+      "max": 171
+    },
+    "unique_chars": 616,
+    "char_unigram_entropy_bits": 7.269610807648288,
+    "exact_duplicate_dialogues": 0,
+    "exact_duplicate_fraction": 0.0,
+    "top_chars": {
+      "的": 216,
+      "你": 190,
+      "雪": 188,
+      "是": 177,
+      "一": 145,
+      "，": 137,
+      "沐": 135,
+      "可": 127,
+      "个": 122,
+      "爱": 119,
+      "A": 111,
+      "I": 110,
+      "为": 109,
+      "女": 107,
+      "孩": 105,
+      "子": 104,
+      "名": 101,
+      "我": 97,
+      "！": 66,
+      "不": 60,
+      "好": 50,
+      ".": 45,
+      "么": 40,
+      "？": 40,
+      "了": 39,
+      "会": 37,
+      "在": 29,
+      "这": 28,
+      "呢": 25,
+      "吗": 24
+    },
+    "topics": {},
+    "labels": {},
+    "dataset_sha256": "79d7b9af9498a357b0b2ed2fcbfdad66a07a51e30eb96f294110d43904221d2a",
+    "file": "data/raw/muice/test.jsonl"
+  }
+}

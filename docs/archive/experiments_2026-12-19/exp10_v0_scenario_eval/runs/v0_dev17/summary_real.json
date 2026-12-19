@@ -1,0 +1,529 @@
+{
+  "generated_at": "2026-12-18T18:29:27+08:00",
+  "purpose": "small-sample v0 behavior smoke (exploratory; no rubric judge; dev split only)",
+  "profile": "product",
+  "mock": false,
+  "n": 17,
+  "elapsed_s": 36.54,
+  "families": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17"
+  ],
+  "surface": {
+    "chars_mean": 68.1,
+    "chars_min": 12,
+    "chars_max": 178,
+    "tokens_mean": 40.1,
+    "gen_s_mean": 2.02,
+    "first_token_s_mean": 0.15,
+    "n_bold_responses": 0,
+    "n_list_responses": 0,
+    "n_echo_ge8": 1,
+    "n_empty": 0,
+    "n_field_matched_gt0": 17
+  },
+  "diagnostics": [
+    {
+      "id": "S001",
+      "family": "F01",
+      "chars": 71,
+      "tokens": 41,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "感觉",
+        "的",
+        "你",
+        "好",
+        "我",
+        "想",
+        "有"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "会",
+        "一起",
+        "好"
+      ],
+      "speech_p": 0.4495,
+      "gen_s": 2.66,
+      "first_token_s": 0.786
+    },
+    {
+      "id": "S008",
+      "family": "F02",
+      "chars": 22,
+      "tokens": 16,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "来",
+        "你",
+        "在"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "我们可以",
+        "如果你"
+      ],
+      "speech_p": 0.4236,
+      "gen_s": 0.844,
+      "first_token_s": 0.106
+    },
+    {
+      "id": "S015",
+      "family": "F03",
+      "chars": 37,
+      "tokens": 27,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "了",
+        "是",
+        "有"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "我们可以",
+        "会"
+      ],
+      "speech_p": 0.2617,
+      "gen_s": 1.286,
+      "first_token_s": 0.103
+    },
+    {
+      "id": "S022",
+      "family": "F04",
+      "chars": 31,
+      "tokens": 21,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "你的",
+        "我",
+        "想",
+        "会",
+        "你",
+        "不",
+        "是",
+        "的"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "这是",
+        "我们可以"
+      ],
+      "speech_p": 0.4507,
+      "gen_s": 0.997,
+      "first_token_s": 0.105
+    },
+    {
+      "id": "S029",
+      "family": "F05",
+      "chars": 39,
+      "tokens": 25,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "想",
+        "吗",
+        "你",
+        "会",
+        "是",
+        "不"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "好",
+        "一起",
+        "感觉"
+      ],
+      "speech_p": 0.5,
+      "gen_s": 1.176,
+      "first_token_s": 0.102
+    },
+    {
+      "id": "S036",
+      "family": "F06",
+      "chars": 40,
+      "tokens": 27,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 8,
+      "matched": [
+        "的",
+        "我",
+        "是",
+        "不",
+        "想"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "会",
+        "一起",
+        "我们可以"
+      ],
+      "speech_p": 0.3639,
+      "gen_s": 1.273,
+      "first_token_s": 0.099
+    },
+    {
+      "id": "S043",
+      "family": "F07",
+      "chars": 71,
+      "tokens": 38,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "你",
+        "是",
+        "不",
+        "有"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "我们可以",
+        "会"
+      ],
+      "speech_p": 0.4302,
+      "gen_s": 1.669,
+      "first_token_s": 0.104
+    },
+    {
+      "id": "S050",
+      "family": "F08",
+      "chars": 55,
+      "tokens": 34,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 4,
+      "matched": [
+        "你",
+        "现在",
+        "吗",
+        "不",
+        "想",
+        "在"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "我们可以",
+        "会"
+      ],
+      "speech_p": 0.3649,
+      "gen_s": 1.515,
+      "first_token_s": 0.103
+    },
+    {
+      "id": "S057",
+      "family": "F09",
+      "chars": 43,
+      "tokens": 27,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "在",
+        "但我",
+        "最近",
+        "对",
+        "我",
+        "你",
+        "但",
+        "的"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "会",
+        "心理",
+        "好",
+        "一起"
+      ],
+      "speech_p": 0.4765,
+      "gen_s": 1.282,
+      "first_token_s": 0.103
+    },
+    {
+      "id": "S064",
+      "family": "F10",
+      "chars": 74,
+      "tokens": 51,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "你",
+        "让我",
+        "了",
+        "我"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "会",
+        "好",
+        "一起"
+      ],
+      "speech_p": 0.4422,
+      "gen_s": 2.228,
+      "first_token_s": 0.099
+    },
+    {
+      "id": "S071",
+      "family": "F11",
+      "chars": 157,
+      "tokens": 88,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 3,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "你",
+        "在",
+        "我"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "会",
+        "一起",
+        "这是"
+      ],
+      "speech_p": 0.4499,
+      "gen_s": 4.427,
+      "first_token_s": 0.104
+    },
+    {
+      "id": "S078",
+      "family": "F12",
+      "chars": 12,
+      "tokens": 9,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "谢谢你",
+        "谢谢",
+        "你",
+        "不",
+        "会"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "我们可以",
+        "这是"
+      ],
+      "speech_p": 0.4503,
+      "gen_s": 0.643,
+      "first_token_s": 0.116
+    },
+    {
+      "id": "S085",
+      "family": "F13",
+      "chars": 178,
+      "tokens": 90,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 2,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "对",
+        "你",
+        "她",
+        "了",
+        "有",
+        "我",
+        "的",
+        "是"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "会",
+        "好",
+        "一起"
+      ],
+      "speech_p": 0.4788,
+      "gen_s": 4.28,
+      "first_token_s": 0.117
+    },
+    {
+      "id": "S092",
+      "family": "F14",
+      "chars": 50,
+      "tokens": 27,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "你",
+        "吗",
+        "我"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "会",
+        "一起",
+        "这是"
+      ],
+      "speech_p": 0.4369,
+      "gen_s": 1.43,
+      "first_token_s": 0.111
+    },
+    {
+      "id": "S099",
+      "family": "F15",
+      "chars": 108,
+      "tokens": 59,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 4,
+      "matched": [
+        "问题",
+        "你",
+        "了",
+        "但",
+        "是",
+        "的",
+        "会",
+        "不"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "我们可以",
+        "这是"
+      ],
+      "speech_p": 0.4208,
+      "gen_s": 2.832,
+      "first_token_s": 0.109
+    },
+    {
+      "id": "S106",
+      "family": "F16",
+      "chars": 94,
+      "tokens": 54,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "可是",
+        "了",
+        "你",
+        "不",
+        "是"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "心理",
+        "一起",
+        "会",
+        "我们可以"
+      ],
+      "speech_p": 0.4449,
+      "gen_s": 2.571,
+      "first_token_s": 0.113
+    },
+    {
+      "id": "S113",
+      "family": "F17",
+      "chars": 75,
+      "tokens": 47,
+      "md_bold_pairs": 0,
+      "list_lines": 0,
+      "paragraphs": 1,
+      "echo_lcs_chars": 0,
+      "matched": [
+        "有时候",
+        "会",
+        "想",
+        "不用",
+        "有",
+        "时",
+        "是",
+        "过"
+      ],
+      "top_tokens": [
+        "寻求",
+        "帮助",
+        "会",
+        "心理",
+        "一起",
+        "我们可以"
+      ],
+      "speech_p": 0.3571,
+      "gen_s": 3.158,
+      "first_token_s": 0.104
+    }
+  ],
+  "raw_path": "experiments\\exp10_v0_scenario_eval\\runs\\v0_dev17\\raw_real.jsonl",
+  "note": "No rubric/judge was applied here; inspect raw/transcript. Small dev subset, not blind, not a generalization claim."
+}

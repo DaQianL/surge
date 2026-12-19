@@ -1,0 +1,38 @@
+{
+  "run": "head_b",
+  "mode": "head",
+  "state": "stopped_early",
+  "started_at": "2026-12-18 19:08:53",
+  "args": {
+    "mode": "head",
+    "field_tag": "_settle0",
+    "train_n": 4000,
+    "epochs": 1,
+    "batch_max": 4,
+    "token_budget": 400,
+    "lr": 0.0005,
+    "wd": 0.01,
+    "head_hidden": 32,
+    "residual_std": 0.001,
+    "static_init": "results\\train\\static_b\\best.pt",
+    "out": "head_b",
+    "seed": 0,
+    "eval_every": 200,
+    "val_n": 200,
+    "max_steps": 0,
+    "max_prompt_tok": 128,
+    "max_target_tok": 80,
+    "hash_base": false,
+    "save_every": 500
+  },
+  "note": "Training stopped at ~step 750/1152 on 2026-12-18 19:19 (GPU handoff/time box); val best at step 400 (NLL 2.8289); exported checkpoint exp8_head_b.pt from best.pt. Not a completed 1-epoch run.",
+  "stopped_step_approx": 750,
+  "best_val": {
+    "nll": 2.8289170092820766,
+    "step": 400,
+    "ppl": 16.92711898157266
+  },
+  "last_val_step": 600,
+  "last_val_nll": 2.8307336143191746,
+  "finished_at": "2026-12-18 19:31:57"
+}

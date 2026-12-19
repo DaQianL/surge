@@ -1,0 +1,77 @@
+{
+  "schema": "exp31_slow_blackbox_p3_slot_whiten_v2",
+  "run_dir": "results\\p2\\run2_slotorth",
+  "method": "per-sample Gram whitening across 6 slots + L2 renorm; optional layer in P2SlowNet.soft_tokens(slot_whiten=True); training-free",
+  "n_val": 1200,
+  "pre_whiten_val": {
+    "slot_norm_mean": 1.0,
+    "slot_norm_min": 1.0,
+    "slot_norm_max": 1.0,
+    "pair_cos_mean": 0.1302,
+    "pair_cos_min": -0.0511,
+    "pair_cos_max": 0.3492,
+    "frac_pairs_gt_0.5": 0.0
+  },
+  "post_whiten_val": {
+    "slot_norm_mean": 1.0,
+    "slot_norm_min": 1.0,
+    "slot_norm_max": 1.0,
+    "pair_cos_mean": 0.0001,
+    "pair_cos_min": -0.0001,
+    "pair_cos_max": 0.0002,
+    "frac_pairs_gt_0.5": 0.0
+  },
+  "pre_whiten_train": {
+    "slot_norm_mean": 1.0,
+    "slot_norm_min": 1.0,
+    "slot_norm_max": 1.0,
+    "pair_cos_mean": 0.1255,
+    "pair_cos_min": -0.059,
+    "pair_cos_max": 0.3743,
+    "frac_pairs_gt_0.5": 0.0
+  },
+  "post_whiten_train": {
+    "slot_norm_mean": 1.0,
+    "slot_norm_min": 1.0,
+    "slot_norm_max": 1.0,
+    "pair_cos_mean": 0.0001,
+    "pair_cos_min": -0.0001,
+    "pair_cos_max": 0.0002,
+    "frac_pairs_gt_0.5": 0.0
+  },
+  "style_head_G2": "unchanged (h only): run2 full R2 .3856/.2897/.3546; cos .6359/.5571/.6190",
+  "note": "slot_whiten is a deterministic post-hoc layer; soft-token readout refit below; direct not run; no Qwen/GPU",
+  "readout_refit": {
+    "existing_readout_pre_whiten": {
+      "train": {
+        "r2": 0.2754,
+        "cos": 0.5551
+      },
+      "val": {
+        "r2": 0.2578,
+        "cos": 0.5385
+      }
+    },
+    "refit_ridge_pre_whiten": {
+      "train": {
+        "r2": 0.5197,
+        "cos": 0.7158
+      },
+      "val": {
+        "r2": 0.3953,
+        "cos": 0.639
+      }
+    },
+    "refit_ridge_post_whiten": {
+      "train": {
+        "r2": 0.5171,
+        "cos": 0.7155
+      },
+      "val": {
+        "r2": 0.3914,
+        "cos": 0.6374
+      }
+    }
+  },
+  "elapsed_s": 10.6
+}

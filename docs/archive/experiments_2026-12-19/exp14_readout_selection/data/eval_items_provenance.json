@@ -1,0 +1,36 @@
+{
+  "n_items": 72,
+  "n_synth": 32,
+  "n_exp9_val": 40,
+  "extra_exp9_val": {
+    "n": 32,
+    "seed": 20261218,
+    "filters": "context 2..8 even, no risk, user 8..80 chars, assistant 20..130 chars",
+    "topics": {
+      "人际": 3,
+      "婚恋": 3,
+      "家庭": 3,
+      "心理学知识": 2,
+      "情绪": 3,
+      "成长": 3,
+      "未明确": 2,
+      "治疗": 3,
+      "社会": 2,
+      "职场": 2,
+      "自我": 3,
+      "行为": 3
+    }
+  },
+  "sources": {
+    "exp13_eval_context_needs.jsonl": {
+      "sha256": "23722b20440343da1b07a6e670614f6b60249bad3c721852e783dc16e56d9500"
+    },
+    "exp13_eval_exp9_val.jsonl": {
+      "sha256": "b10e6dbc4440c93135b12991cb991c570a2da50e07efc663e9e0eff39b1576dc"
+    },
+    "exp9_soulchat_pairs_val.jsonl": {
+      "sha256": "5f83d540969a2d53d764f571434ae1a0425b3c2e34fc6e079016596cfd69b072"
+    }
+  },
+  "note": "held-out evaluation only; no training/fine-tuning; no hyper-parameter tuning on outcomes"
+}

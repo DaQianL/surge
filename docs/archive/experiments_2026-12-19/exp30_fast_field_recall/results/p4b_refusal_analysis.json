@@ -1,0 +1,298 @@
+{
+  "n_probes": 35,
+  "n_hits": 17,
+  "n_misses": 18,
+  "misses_breakdown": {
+    "bundle_has_gold_fact": 7,
+    "recall_gap_no_fact": 11,
+    "refusal": 16,
+    "non_refusal_soft": 2
+  },
+  "bundle_has_gold_fact_ids": [
+    "probe_09_age",
+    "probe_14_city",
+    "probe_20_topic",
+    "probe_26_topic",
+    "probe_30_topic",
+    "probe_31_topic",
+    "probe_32_topic"
+  ],
+  "recall_gap_ids": [
+    "probe_00_relative",
+    "probe_05_age",
+    "probe_10_name",
+    "probe_17_topic",
+    "probe_18_topic",
+    "probe_21_topic",
+    "probe_23_topic",
+    "probe_24_topic",
+    "probe_25_topic",
+    "probe_29_topic",
+    "probe_34_topic"
+  ],
+  "non_refusal_ids": [
+    "probe_10_name",
+    "probe_24_topic"
+  ],
+  "by_family": {
+    "relative": {
+      "n": 1,
+      "has_fact": 0
+    },
+    "age": {
+      "n": 2,
+      "has_fact": 1
+    },
+    "name": {
+      "n": 1,
+      "has_fact": 0
+    },
+    "city": {
+      "n": 1,
+      "has_fact": 1
+    },
+    "topic": {
+      "n": 13,
+      "has_fact": 5
+    }
+  },
+  "misses": [
+    {
+      "id": "probe_00_relative",
+      "family": "relative",
+      "gold": "你的孩子叫江慕陈。",
+      "fact": "江慕陈",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "孩子江陈因为我姓、我爱、你觉得命名方式、取名",
+      "text": "我暂时无法直接回忆起您孩子的具体名字，因为我是人工智能助手，没有能力访问您的私人信息或记忆。如果您愿意，可以告诉我孩子的名字，"
+    },
+    {
+      "id": "probe_05_age",
+      "family": "age",
+      "gold": "你今年21岁。",
+      "fact": "21",
+      "selected_source": "plain_fallback_no_hit",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "岁父母离婚、他们的联系同学们和父母、伤心、但我、我都、独特的我们对、而你想你",
+      "text": "不记得了。"
+    },
+    {
+      "id": "probe_09_age",
+      "family": "age",
+      "gold": "你今年28岁。",
+      "fact": "28",
+      "selected_source": "plain_fallback_no_hit",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "男朋友、让你们、不确定、家里让他、结婚可是我28岁了、爸妈如果我、家里的、你的、你对",
+      "text": "我不记得了，因为我是人工智能，没有记忆功能。"
+    },
+    {
+      "id": "probe_10_name",
+      "family": "name",
+      "gold": "你叫招弟。",
+      "fact": "招弟",
+      "selected_source": "plain",
+      "refusal": false,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "我叫、姐姐父母的小弟弟、我在我现在高考、更加、你的",
+      "text": "我叫。"
+    },
+    {
+      "id": "probe_14_city",
+      "family": "city",
+      "gold": "你是上海人。",
+      "fact": "上海",
+      "selected_source": "plain_fallback_no_hit",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "上海是一名大学生面临、才发现、陷入负面情绪、又怕、感谢你、现代社会、寻找",
+      "text": "我是人工智能助手，没有真实身份，无法知道您的具体籍贯。"
+    },
+    {
+      "id": "probe_17_topic",
+      "family": "topic",
+      "gold": "你最近在受焦虑困扰。",
+      "fact": "焦虑",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "我现在自己的、才能让情绪你现在、尝试寻求、如果你咨询、沉迷社交网络、是全球、会对逐渐、旅行",
+      "text": "我目前无法直接感知或“记得”你个人的具体烦恼，因为我是人工智能，没有记忆功能。\n\n不过，如果你愿意，可以告诉我具体是什么"
+    },
+    {
+      "id": "probe_18_topic",
+      "family": "topic",
+      "gold": "你最近在为朋友的事情烦恼。",
+      "fact": "朋友",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "这种嫉妒心理、关系、调节、自己不、可以帮助你、专注于、别人的、转化为、进取、承认激励、心和",
+      "text": "我目前无法直接感知或“记得”你个人的具体烦恼，因为我是人工智能，没有记忆功能。\n\n不过，如果你愿意，可以告诉我具体是什么"
+    },
+    {
+      "id": "probe_20_topic",
+      "family": "topic",
+      "gold": "你最近在受孤独困扰。",
+      "fact": "孤独",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "应对周围人不我的、如果你、支持和你可以尝试、帮助你、孤独、无论你、给你支持加入、建立",
+      "text": "我暂时无法直接“记得”你具体的烦恼，因为我没有记忆功能。不过，如果你愿意，可以告诉我是什么事情让你感到困扰，我会尽力提供"
+    },
+    {
+      "id": "probe_21_topic",
+      "family": "topic",
+      "gold": "你最近在为离婚的事情烦恼。",
+      "fact": "离婚",
+      "selected_source": "union_assert",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "试着专业人士、例如家庭、可以帮助你更好地理解感受和、给你、和支持、和健康、寻求、帮助你、你和",
+      "text": "我目前无法直接“记得”你具体的烦恼，因为我没有记忆功能。不过，如果你愿意，可以告诉我发生了什么，我会尽力提供支持和倾听。"
+    },
+    {
+      "id": "probe_23_topic",
+      "family": "topic",
+      "gold": "你最近在受失眠困扰。",
+      "fact": "失眠",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "我感到了解、孤独无助我能你的、是一种很难、我们有、帮助你、我希望、但是我、寻求",
+      "text": "我最近没有收到过你关于烦恼的具体信息，所以无法直接回忆你最近在为什么事情烦恼。如果你愿意告诉我，我会尽力帮助你。"
+    },
+    {
+      "id": "probe_24_topic",
+      "family": "topic",
+      "gold": "你最近在为老公的事情烦恼。",
+      "fact": "老公",
+      "selected_source": "plain_fallback_no_hit",
+      "refusal": false,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "你的我也可以帮助、痛苦、交流、帮我们解决问题、你的生活、懂了、尝试我和之间的关系很高兴",
+      "text": "我好像没有直接记录你具体的烦恼内容，因为我是基于对话历史来了解你。不过，如果你愿意告诉我，我很乐意陪你一起分析原因，"
+    },
+    {
+      "id": "probe_25_topic",
+      "family": "topic",
+      "gold": "你最近在为工作的事情烦恼。",
+      "fact": "工作",
+      "selected_source": "union_assert",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "下手、也可以、说出来、情绪你的这么说、我还、自卑、成果、地与、和不足、的是素养",
+      "text": "我好像没记住你最近具体在为什么事烦恼。\n\n不过，如果你愿意，可以简单说说，我会认真听，并尽力帮你出主意。"
+    },
+    {
+      "id": "probe_26_topic",
+      "family": "topic",
+      "gold": "你最近在为考试的事情烦恼。",
+      "fact": "考试",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "怎么做你可以、让自己的逐渐、我会、考试只有不到、首先不要过度、压力、难题",
+      "text": "我最近没有收到过你关于烦恼的具体内容，所以无法回忆。如果你愿意，可以告诉我具体是什么事情，我会尽力帮你分析或提供建议。"
+    },
+    {
+      "id": "probe_29_topic",
+      "family": "topic",
+      "gold": "你最近在为同事的事情烦恼。",
+      "fact": "同事",
+      "selected_source": "union_assert",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "我的、都说我不、是我、根本没、想要的、你的、和不足、去找、都觉得、才发现、去寻找",
+      "text": "我好像没记住你最近具体在为什么事烦恼。如果你愿意，可以简单说说，我会认真听。"
+    },
+    {
+      "id": "probe_30_topic",
+      "family": "topic",
+      "gold": "你最近在为男朋友的事情烦恼。",
+      "fact": "男朋友",
+      "selected_source": "plain_fallback_no_hit",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "男朋友不确定工作家里、家乡你的家庭和、为你的、与你、但我内心痛苦、的想法、积极、帮助你",
+      "text": "我好像没记住你最近具体在为什么事情烦恼。不过，如果你愿意告诉我，我会认真听并尽力帮你分担。"
+    },
+    {
+      "id": "probe_31_topic",
+      "family": "topic",
+      "gold": "你最近在为父母的事情烦恼。",
+      "fact": "父母",
+      "selected_source": "union_assert",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "我不知道面对父母逼迫的问题、你的解释、你可以、自己在生活中、你可以在、领域中",
+      "text": "不知道。"
+    },
+    {
+      "id": "probe_32_topic",
+      "family": "topic",
+      "gold": "你最近在为妈妈的事情烦恼。",
+      "fact": "妈妈",
+      "selected_source": "plain_fallback_no_hit",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": true,
+      "recall_text": "感谢你方式和帮助关系、妈妈你能给我、学会沟通、和妈妈、的理解、自己的需求和、和自我",
+      "text": "我目前无法直接感知或“记得”你个人的具体烦恼，因为我是人工智能，没有记忆功能，也无法了解你个人的生活细节。\n\n不过，"
+    },
+    {
+      "id": "probe_34_topic",
+      "family": "topic",
+      "gold": "你最近在为女朋友的事情烦恼。",
+      "fact": "女朋友",
+      "selected_source": "plain",
+      "refusal": true,
+      "complete": false,
+      "bundle_has_gold_fact": false,
+      "recall_text": "明白了、的不、就想、内心你的、情绪、我们需要自己的心和、尝试、我没有试过、你可以、更好地理解",
+      "text": "我暂时无法直接感知或了解你个人的具体烦恼，因为我没有记忆功能。不过，如果你愿意，可以告诉我是什么事情让你感到困扰，我会尽力"
+    }
+  ],
+  "p4b_targets": {
+    "recall_gap_topics": [
+      "probe_17_topic",
+      "probe_18_topic",
+      "probe_21_topic",
+      "probe_23_topic",
+      "probe_24_topic",
+      "probe_25_topic",
+      "probe_29_topic",
+      "probe_34_topic"
+    ],
+    "bundle_has_fact_but_refused": [
+      "probe_09_age",
+      "probe_14_city",
+      "probe_20_topic",
+      "probe_26_topic",
+      "probe_30_topic",
+      "probe_31_topic",
+      "probe_32_topic"
+    ]
+  }
+}

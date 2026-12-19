@@ -1,0 +1,1562 @@
+[
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 0,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.889,
+  "partner_before_s": 0.876,
+  "cue_before_a": 1.49,
+  "partner_peak_a": 1.257,
+  "partner_mean_a": 1.192,
+  "cue_peak_a": 1.505,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.99,
+  "top6_end": [
+   [
+    "自己",
+    1.49
+   ],
+   [
+    "我觉得",
+    1.23
+   ],
+   [
+    "无法",
+    1.15
+   ],
+   [
+    "可是",
+    1.11
+   ],
+   [
+    "会",
+    1.11
+   ],
+   [
+    "别人",
+    1.1
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 137.1
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 0,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.977,
+  "partner_before_s": 0.867,
+  "cue_before_a": 1.478,
+  "partner_peak_a": 1.123,
+  "partner_mean_a": 1.087,
+  "cue_peak_a": 1.486,
+  "best_rank": 5,
+  "end_rank": 13,
+  "top3_any": false,
+  "top5_any": true,
+  "soft_recall": 0.9889,
+  "top6_end": [
+   [
+    "尝试",
+    1.48
+   ],
+   [
+    "去",
+    1.23
+   ],
+   [
+    "并",
+    1.14
+   ],
+   [
+    "改变",
+    1.13
+   ],
+   [
+    "的",
+    1.13
+   ],
+   [
+    "事情",
+    1.13
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 147.2
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 0,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.492,
+  "partner_before_s": 0.816,
+  "cue_before_a": 1.466,
+  "partner_peak_a": 1.175,
+  "partner_mean_a": 1.001,
+  "cue_peak_a": 1.481,
+  "best_rank": 2,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9897,
+  "top6_end": [
+   [
+    "情绪",
+    1.47
+   ],
+   [
+    "这些",
+    1.18
+   ],
+   [
+    "这种",
+    1.17
+   ],
+   [
+    "寻求",
+    1.07
+   ],
+   [
+    "帮助",
+    1.06
+   ],
+   [
+    "我们可以",
+    1.05
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 138.4
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 60,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.784,
+  "partner_before_s": 0.706,
+  "cue_before_a": 1.479,
+  "partner_peak_a": 1.217,
+  "partner_mean_a": 1.118,
+  "cue_peak_a": 1.483,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9899,
+  "top6_end": [
+   [
+    "自己",
+    1.48
+   ],
+   [
+    "我觉得",
+    1.21
+   ],
+   [
+    "无法",
+    1.14
+   ],
+   [
+    "很难",
+    1.11
+   ],
+   [
+    "过",
+    1.1
+   ],
+   [
+    "不要",
+    1.07
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 301.2
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 60,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.752,
+  "partner_before_s": 0.738,
+  "cue_before_a": 1.47,
+  "partner_peak_a": 1.144,
+  "partner_mean_a": 1.052,
+  "cue_peak_a": 1.482,
+  "best_rank": 4,
+  "end_rank": 7,
+  "top3_any": false,
+  "top5_any": true,
+  "soft_recall": 0.9894,
+  "top6_end": [
+   [
+    "尝试",
+    1.47
+   ],
+   [
+    "去",
+    1.14
+   ],
+   [
+    "的",
+    1.14
+   ],
+   [
+    "并",
+    1.14
+   ],
+   [
+    "一下",
+    1.13
+   ],
+   [
+    "过",
+    1.13
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 291.0
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 60,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.594,
+  "partner_before_s": 0.568,
+  "cue_before_a": 1.448,
+  "partner_peak_a": 1.148,
+  "partner_mean_a": 0.994,
+  "cue_peak_a": 1.465,
+  "best_rank": 3,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9894,
+  "top6_end": [
+   [
+    "情绪",
+    1.45
+   ],
+   [
+    "这些",
+    1.16
+   ],
+   [
+    "这种",
+    1.15
+   ],
+   [
+    "无法",
+    1.08
+   ],
+   [
+    "寻求",
+    1.06
+   ],
+   [
+    "感觉",
+    1.04
+   ]
+  ],
+  "swaps": 1,
+  "partner_edge_kept": true,
+  "ms": 269.4
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 180,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.792,
+  "partner_before_s": 0.61,
+  "cue_before_a": 1.48,
+  "partner_peak_a": 1.233,
+  "partner_mean_a": 1.121,
+  "cue_peak_a": 1.486,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9899,
+  "top6_end": [
+   [
+    "自己",
+    1.48
+   ],
+   [
+    "我觉得",
+    1.22
+   ],
+   [
+    "别人",
+    1.13
+   ],
+   [
+    "无法",
+    1.12
+   ],
+   [
+    "会",
+    1.12
+   ],
+   [
+    "不要",
+    1.1
+   ]
+  ],
+  "swaps": 1,
+  "partner_edge_kept": true,
+  "ms": 659.4
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 180,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.665,
+  "partner_before_s": 0.59,
+  "cue_before_a": 1.473,
+  "partner_peak_a": 1.063,
+  "partner_mean_a": 0.909,
+  "cue_peak_a": 1.477,
+  "best_rank": 10,
+  "end_rank": 10,
+  "top3_any": false,
+  "top5_any": false,
+  "soft_recall": 0.9853,
+  "top6_end": [
+   [
+    "尝试",
+    1.47
+   ],
+   [
+    "去",
+    1.19
+   ],
+   [
+    "一下",
+    1.15
+   ],
+   [
+    "的",
+    1.1
+   ],
+   [
+    "这些",
+    1.1
+   ],
+   [
+    "改变",
+    1.1
+   ]
+  ],
+  "swaps": 1,
+  "partner_edge_kept": true,
+  "ms": 548.1
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 180,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.648,
+  "partner_before_s": 0.405,
+  "cue_before_a": 1.477,
+  "partner_peak_a": 1.182,
+  "partner_mean_a": 1.073,
+  "cue_peak_a": 1.477,
+  "best_rank": 3,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9898,
+  "top6_end": [
+   [
+    "情绪",
+    1.48
+   ],
+   [
+    "这些",
+    1.2
+   ],
+   [
+    "这种",
+    1.18
+   ],
+   [
+    "无法",
+    1.05
+   ],
+   [
+    "我的",
+    1.0
+   ],
+   [
+    "好",
+    1.0
+   ]
+  ],
+  "swaps": 1,
+  "partner_edge_kept": true,
+  "ms": 478.5
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 480,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.772,
+  "partner_before_s": 0.741,
+  "cue_before_a": 1.453,
+  "partner_peak_a": 1.175,
+  "partner_mean_a": 1.09,
+  "cue_peak_a": 1.468,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9897,
+  "top6_end": [
+   [
+    "自己",
+    1.45
+   ],
+   [
+    "我觉得",
+    1.16
+   ],
+   [
+    "无法",
+    1.11
+   ],
+   [
+    "会",
+    1.08
+   ],
+   [
+    "地",
+    1.07
+   ],
+   [
+    "不要",
+    1.05
+   ]
+  ],
+  "swaps": 2,
+  "partner_edge_kept": true,
+  "ms": 1400.4
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 480,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.477,
+  "partner_before_s": 0.424,
+  "cue_before_a": 1.465,
+  "partner_peak_a": 1.012,
+  "partner_mean_a": 0.842,
+  "cue_peak_a": 1.465,
+  "best_rank": 9,
+  "end_rank": 10,
+  "top3_any": false,
+  "top5_any": false,
+  "soft_recall": 0.9733,
+  "top6_end": [
+   [
+    "尝试",
+    1.46
+   ],
+   [
+    "去",
+    1.2
+   ],
+   [
+    "并",
+    1.07
+   ],
+   [
+    "我会",
+    1.07
+   ],
+   [
+    "事情",
+    1.06
+   ],
+   [
+    "一下",
+    1.05
+   ]
+  ],
+  "swaps": 2,
+  "partner_edge_kept": true,
+  "ms": 1422.2
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 480,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.573,
+  "partner_before_s": 0.118,
+  "cue_before_a": 1.46,
+  "partner_peak_a": 1.13,
+  "partner_mean_a": 1.003,
+  "cue_peak_a": 1.463,
+  "best_rank": 3,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9891,
+  "top6_end": [
+   [
+    "情绪",
+    1.46
+   ],
+   [
+    "这些",
+    1.17
+   ],
+   [
+    "这种",
+    1.13
+   ],
+   [
+    "无法",
+    1.0
+   ],
+   [
+    "时",
+    0.9
+   ],
+   [
+    "我的",
+    0.85
+   ]
+  ],
+  "swaps": 2,
+  "partner_edge_kept": true,
+  "ms": 1618.8
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 960,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.591,
+  "partner_before_s": 0.554,
+  "cue_before_a": 1.453,
+  "partner_peak_a": 1.15,
+  "partner_mean_a": 0.997,
+  "cue_peak_a": 1.453,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9895,
+  "top6_end": [
+   [
+    "自己",
+    1.45
+   ],
+   [
+    "我觉得",
+    1.14
+   ],
+   [
+    "无法",
+    1.13
+   ],
+   [
+    "在",
+    1.1
+   ],
+   [
+    "会",
+    1.07
+   ],
+   [
+    "不要",
+    1.07
+   ]
+  ],
+  "swaps": 4,
+  "partner_edge_kept": true,
+  "ms": 2704.1
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 960,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.758,
+  "partner_before_s": 0.729,
+  "cue_before_a": 1.467,
+  "partner_peak_a": 1.139,
+  "partner_mean_a": 1.025,
+  "cue_peak_a": 1.477,
+  "best_rank": 3,
+  "end_rank": 6,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9893,
+  "top6_end": [
+   [
+    "尝试",
+    1.47
+   ],
+   [
+    "去",
+    1.16
+   ],
+   [
+    "并",
+    1.14
+   ],
+   [
+    "寻找",
+    1.13
+   ],
+   [
+    "试着",
+    1.13
+   ],
+   [
+    "你可以",
+    1.12
+   ]
+  ],
+  "swaps": 6,
+  "partner_edge_kept": true,
+  "ms": 2966.8
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 960,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": true,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.401,
+  "partner_before_s": 0.661,
+  "cue_before_a": 1.441,
+  "partner_peak_a": 1.102,
+  "partner_mean_a": 0.895,
+  "cue_peak_a": 1.441,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9882,
+  "top6_end": [
+   [
+    "情绪",
+    1.44
+   ],
+   [
+    "这种",
+    1.1
+   ],
+   [
+    "这些",
+    1.07
+   ],
+   [
+    "无法",
+    1.01
+   ],
+   [
+    "我的",
+    0.99
+   ],
+   [
+    "时",
+    0.95
+   ]
+  ],
+  "swaps": 3,
+  "partner_edge_kept": true,
+  "ms": 1993.5
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 0,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.889,
+  "partner_before_s": 0.876,
+  "cue_before_a": 1.49,
+  "partner_peak_a": 1.257,
+  "partner_mean_a": 1.192,
+  "cue_peak_a": 1.505,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.99,
+  "top6_end": [
+   [
+    "自己",
+    1.49
+   ],
+   [
+    "我觉得",
+    1.23
+   ],
+   [
+    "无法",
+    1.15
+   ],
+   [
+    "可是",
+    1.11
+   ],
+   [
+    "会",
+    1.11
+   ],
+   [
+    "别人",
+    1.1
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 125.3
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 0,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.977,
+  "partner_before_s": 0.867,
+  "cue_before_a": 1.478,
+  "partner_peak_a": 1.123,
+  "partner_mean_a": 1.087,
+  "cue_peak_a": 1.486,
+  "best_rank": 5,
+  "end_rank": 13,
+  "top3_any": false,
+  "top5_any": true,
+  "soft_recall": 0.9889,
+  "top6_end": [
+   [
+    "尝试",
+    1.48
+   ],
+   [
+    "去",
+    1.23
+   ],
+   [
+    "并",
+    1.14
+   ],
+   [
+    "改变",
+    1.13
+   ],
+   [
+    "的",
+    1.13
+   ],
+   [
+    "事情",
+    1.13
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 110.4
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 0,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.492,
+  "partner_before_s": 0.816,
+  "cue_before_a": 1.466,
+  "partner_peak_a": 1.175,
+  "partner_mean_a": 1.001,
+  "cue_peak_a": 1.481,
+  "best_rank": 2,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9897,
+  "top6_end": [
+   [
+    "情绪",
+    1.47
+   ],
+   [
+    "这些",
+    1.18
+   ],
+   [
+    "这种",
+    1.17
+   ],
+   [
+    "寻求",
+    1.07
+   ],
+   [
+    "帮助",
+    1.06
+   ],
+   [
+    "我们可以",
+    1.05
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 112.0
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 60,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.378,
+  "partner_before_s": 0.703,
+  "cue_before_a": 1.491,
+  "partner_peak_a": 1.241,
+  "partner_mean_a": 1.028,
+  "cue_peak_a": 1.491,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9899,
+  "top6_end": [
+   [
+    "自己",
+    1.49
+   ],
+   [
+    "我觉得",
+    1.24
+   ],
+   [
+    "无法",
+    1.14
+   ],
+   [
+    "不要",
+    1.13
+   ],
+   [
+    "可是",
+    1.11
+   ],
+   [
+    "别人",
+    1.11
+   ]
+  ],
+  "swaps": 3,
+  "partner_edge_kept": true,
+  "ms": 219.6
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 60,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.401,
+  "partner_before_s": 0.735,
+  "cue_before_a": 1.465,
+  "partner_peak_a": 1.103,
+  "partner_mean_a": 0.931,
+  "cue_peak_a": 1.473,
+  "best_rank": 2,
+  "end_rank": 7,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9882,
+  "top6_end": [
+   [
+    "尝试",
+    1.47
+   ],
+   [
+    "去",
+    1.14
+   ],
+   [
+    "的",
+    1.13
+   ],
+   [
+    "并",
+    1.12
+   ],
+   [
+    "过",
+    1.11
+   ],
+   [
+    "一下",
+    1.11
+   ]
+  ],
+  "swaps": 0,
+  "partner_edge_kept": true,
+  "ms": 207.8
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 60,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.41,
+  "partner_before_s": 0.544,
+  "cue_before_a": 1.471,
+  "partner_peak_a": 1.172,
+  "partner_mean_a": 1.013,
+  "cue_peak_a": 1.483,
+  "best_rank": 3,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9897,
+  "top6_end": [
+   [
+    "情绪",
+    1.47
+   ],
+   [
+    "这些",
+    1.21
+   ],
+   [
+    "这种",
+    1.15
+   ],
+   [
+    "无法",
+    1.01
+   ],
+   [
+    "我的",
+    0.95
+   ],
+   [
+    "时",
+    0.94
+   ]
+  ],
+  "swaps": 3,
+  "partner_edge_kept": true,
+  "ms": 216.3
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 180,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.396,
+  "partner_before_s": 0.546,
+  "cue_before_a": 1.485,
+  "partner_peak_a": 1.214,
+  "partner_mean_a": 1.01,
+  "cue_peak_a": 1.485,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9899,
+  "top6_end": [
+   [
+    "自己",
+    1.49
+   ],
+   [
+    "我觉得",
+    1.21
+   ],
+   [
+    "无法",
+    1.13
+   ],
+   [
+    "会",
+    1.11
+   ],
+   [
+    "别人",
+    1.08
+   ],
+   [
+    "地",
+    1.06
+   ]
+  ],
+  "swaps": 4,
+  "partner_edge_kept": true,
+  "ms": 405.1
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 180,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.331,
+  "partner_before_s": 0.761,
+  "cue_before_a": 1.48,
+  "partner_peak_a": 1.131,
+  "partner_mean_a": 0.91,
+  "cue_peak_a": 1.508,
+  "best_rank": 5,
+  "end_rank": 5,
+  "top3_any": false,
+  "top5_any": true,
+  "soft_recall": 0.9891,
+  "top6_end": [
+   [
+    "尝试",
+    1.48
+   ],
+   [
+    "去",
+    1.19
+   ],
+   [
+    "改变",
+    1.17
+   ],
+   [
+    "的",
+    1.17
+   ],
+   [
+    "你可以",
+    1.12
+   ],
+   [
+    "寻找",
+    1.11
+   ]
+  ],
+  "swaps": 4,
+  "partner_edge_kept": true,
+  "ms": 409.7
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 180,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.34,
+  "partner_before_s": 0.46,
+  "cue_before_a": 1.466,
+  "partner_peak_a": 1.146,
+  "partner_mean_a": 0.946,
+  "cue_peak_a": 1.466,
+  "best_rank": 3,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9894,
+  "top6_end": [
+   [
+    "情绪",
+    1.47
+   ],
+   [
+    "这些",
+    1.15
+   ],
+   [
+    "这种",
+    1.14
+   ],
+   [
+    "时",
+    1.02
+   ],
+   [
+    "无法",
+    0.98
+   ],
+   [
+    "和",
+    0.89
+   ]
+  ],
+  "swaps": 4,
+  "partner_edge_kept": true,
+  "ms": 413.3
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 480,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.361,
+  "partner_before_s": 0.59,
+  "cue_before_a": 1.491,
+  "partner_peak_a": 1.179,
+  "partner_mean_a": 0.916,
+  "cue_peak_a": 1.491,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9897,
+  "top6_end": [
+   [
+    "自己",
+    1.49
+   ],
+   [
+    "我觉得",
+    1.17
+   ],
+   [
+    "接受",
+    1.06
+   ],
+   [
+    "别人",
+    1.06
+   ],
+   [
+    "无法",
+    1.05
+   ],
+   [
+    "好像",
+    1.04
+   ]
+  ],
+  "swaps": 6,
+  "partner_edge_kept": true,
+  "ms": 976.5
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 480,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.289,
+  "partner_before_s": 0.589,
+  "cue_before_a": 1.457,
+  "partner_peak_a": 1.011,
+  "partner_mean_a": 0.776,
+  "cue_peak_a": 1.457,
+  "best_rank": 9,
+  "end_rank": 10,
+  "top3_any": false,
+  "top5_any": false,
+  "soft_recall": 0.973,
+  "top6_end": [
+   [
+    "尝试",
+    1.46
+   ],
+   [
+    "去",
+    1.2
+   ],
+   [
+    "改变",
+    1.09
+   ],
+   [
+    "一下",
+    1.07
+   ],
+   [
+    "并",
+    1.07
+   ],
+   [
+    "事情",
+    1.04
+   ]
+  ],
+  "swaps": 7,
+  "partner_edge_kept": true,
+  "ms": 1112.8
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 480,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.332,
+  "partner_before_s": 0.42,
+  "cue_before_a": 1.441,
+  "partner_peak_a": 1.106,
+  "partner_mean_a": 0.909,
+  "cue_peak_a": 1.457,
+  "best_rank": 3,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9884,
+  "top6_end": [
+   [
+    "情绪",
+    1.44
+   ],
+   [
+    "这些",
+    1.15
+   ],
+   [
+    "这种",
+    1.08
+   ],
+   [
+    "时",
+    0.92
+   ],
+   [
+    "无法",
+    0.86
+   ],
+   [
+    "我的",
+    0.82
+   ]
+  ],
+  "swaps": 6,
+  "partner_edge_kept": true,
+  "ms": 1053.4
+ },
+ {
+  "seed": 0,
+  "cue": "自己",
+  "partner": "我觉得",
+  "lag": 960,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.341,
+  "partner_before_s": 0.659,
+  "cue_before_a": 1.44,
+  "partner_peak_a": 1.113,
+  "partner_mean_a": 0.884,
+  "cue_peak_a": 1.44,
+  "best_rank": 2,
+  "end_rank": 2,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9886,
+  "top6_end": [
+   [
+    "自己",
+    1.44
+   ],
+   [
+    "我觉得",
+    1.11
+   ],
+   [
+    "无法",
+    1.1
+   ],
+   [
+    "会",
+    1.07
+   ],
+   [
+    "别人",
+    1.02
+   ],
+   [
+    "不要",
+    1.01
+   ]
+  ],
+  "swaps": 8,
+  "partner_edge_kept": true,
+  "ms": 2039.6
+ },
+ {
+  "seed": 0,
+  "cue": "尝试",
+  "partner": "你可以",
+  "lag": 960,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.411,
+  "partner_before_s": 0.739,
+  "cue_before_a": 1.471,
+  "partner_peak_a": 1.128,
+  "partner_mean_a": 0.912,
+  "cue_peak_a": 1.477,
+  "best_rank": 3,
+  "end_rank": 6,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9891,
+  "top6_end": [
+   [
+    "尝试",
+    1.47
+   ],
+   [
+    "去",
+    1.16
+   ],
+   [
+    "并",
+    1.14
+   ],
+   [
+    "试着",
+    1.12
+   ],
+   [
+    "改变",
+    1.12
+   ],
+   [
+    "你可以",
+    1.12
+   ]
+  ],
+  "swaps": 9,
+  "partner_edge_kept": true,
+  "ms": 1990.2
+ },
+ {
+  "seed": 0,
+  "cue": "情绪",
+  "partner": "这种",
+  "lag": 960,
+  "enc_both": true,
+  "enc_strength": 3.0,
+  "probe_strength": 4.0,
+  "idle_med": false,
+  "edge_before": 1.0,
+  "edge_after": 1.0,
+  "partner_before_a": 0.323,
+  "partner_before_s": 0.415,
+  "cue_before_a": 1.432,
+  "partner_peak_a": 1.092,
+  "partner_mean_a": 0.891,
+  "cue_peak_a": 1.44,
+  "best_rank": 2,
+  "end_rank": 3,
+  "top3_any": true,
+  "top5_any": true,
+  "soft_recall": 0.9877,
+  "top6_end": [
+   [
+    "情绪",
+    1.43
+   ],
+   [
+    "这些",
+    1.1
+   ],
+   [
+    "这种",
+    1.07
+   ],
+   [
+    "无法",
+    0.9
+   ],
+   [
+    "我的",
+    0.86
+   ],
+   [
+    "时",
+    0.84
+   ]
+  ],
+  "swaps": 8,
+  "partner_edge_kept": true,
+  "ms": 1980.7
+ }
+]

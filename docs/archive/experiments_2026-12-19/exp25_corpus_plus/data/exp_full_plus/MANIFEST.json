@@ -1,0 +1,271 @@
+{
+  "schema": "exp_full_plus_manifest_v1",
+  "profile": "exp_full_plus",
+  "generated_at": "2026-12-18T22:17:36+0800",
+  "experimental_only": true,
+  "content_filtered": false,
+  "safety_filtered": false,
+  "build_mode": "minimal_lightweight_landing",
+  "PENDING": [
+    "new-source exact dedup against old exp_full train/val/test: PENDING (old exact-hash scan was stopped with the full builder)",
+    "new-source near-dup (J>=0.80) against old exp_full: PENDING (old MinHash/bottom-k scan not run in minimal landing)",
+    "pair/user/assistant key decontamination between new train and old val/test + old train vs new heldout: PENDING (old pairs_train scan not run)",
+    "old exp_full train vs val/test: unchanged from exp9 (exp9 proved 0 shared pair/user/assistant keys); not re-scanned here",
+    "new-source internal: exact dup, near-dup J>=0.80, and per-source split done; kept new rows are one-per-near-dup-component; exact/near-dup cross-split within new = 0 by construction (verify after full pass)"
+  ],
+  "warnings": [
+    "EXPERIMENTAL-ONLY / UNFILTERED: self-harm/suicide, sexual, violence, PII, sensitive psychology content may appear; local research only; do not redistribute or use directly for product training.",
+    "MINIMAL LANDING: new sources are NOT yet deduped/decontaminated against old exp_full train/val/test; see PENDING. Do NOT treat old val/test as strict held-out for new-source-contaminated evaluation until the full pass completes.",
+    "old exp_full train/val/test copied byte-for-byte; old test unchanged/sealed.",
+    "new sources train appended to train; independent 2.5%/2.5% new held-out in new_heldout/; official tests excluded in official_test/.",
+    "roleplay_chinese/mindecho/treeholeecho/muice/psydt/cpsycound unfiltered; risk_flags advisory only."
+  ],
+  "base": "experiments/exp9_behavior_corpus/data/exp_full (old, untouched)",
+  "new_source_files": {
+    "psydt": "psydt/PsyDTCorpus_train_mulit_turn_packing.json (+ test_single_turn_split.json -> official_test)",
+    "cpsycound": "cpsycound/CPsyCounD.json",
+    "roleplay_chinese": "roleplay_chinese/alpaca_format.json",
+    "mindecho": "mindecho/mindecho_chat.json",
+    "muice": "muice/train.jsonl (+ test.jsonl -> official_test)",
+    "treeholeecho": "treeholeecho/data.jsonl"
+  },
+  "schemas": {
+    "dialogue": "exp_full_dialogue_v1 + {has_system,n_system_messages,raw_index}: ... messages:[{role,content}] where role in system/user/assistant; system preserved in messages[] (not merged into user turns)",
+    "pair": "exp_full_pair_v1 + {has_system_context}: ... context:[{role,content}] may start with system; system NOT merged into user; n_context_msgs/tokens include system; user query retrieval should ignore system"
+  },
+  "files": [
+    {
+      "path": "data/exp_full_plus/dialogues_train.jsonl",
+      "rows": 284086,
+      "bytes": 1048286563,
+      "sha256": "466d27c2f14f307a7ab2376f6b8a146f950a70af810cd3bd019a51e84a5e3d4d",
+      "note": "old exp_full prefix byte-identical + new-source train appended"
+    },
+    {
+      "path": "data/exp_full_plus/pairs_train.jsonl",
+      "rows": 1928429,
+      "bytes": 6207783333,
+      "sha256": "2be3795263cd00d22267c11b4f6ff4851cef5f2ae418c88b9ec6d32179c64e29",
+      "note": "old exp_full prefix byte-identical + new-source train appended"
+    },
+    {
+      "path": "data/exp_full_plus/dialogues_val.jsonl",
+      "rows": 4715,
+      "bytes": 17564705,
+      "sha256": "ce86d7144a557aa06d3c15e37c057ff14dde0fb87bf8efbce246404c6c4c538c",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "path": "data/exp_full_plus/pairs_val.jsonl",
+      "rows": 32133,
+      "bytes": 101642999,
+      "sha256": "19216fac4bf0d8e7b28643b7cd1b2fe813512c0f8451dfbb0065bf23bd7830c5",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "path": "data/exp_full_plus/dialogues_test.jsonl",
+      "rows": 4733,
+      "bytes": 17825336,
+      "sha256": "b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "path": "data/exp_full_plus/pairs_test.jsonl",
+      "rows": 32384,
+      "bytes": 104875009,
+      "sha256": "563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "path": "data/exp_full_plus/new_heldout/dialogues_val.jsonl",
+      "rows": 730,
+      "bytes": 2432857,
+      "sha256": "9c1e0430feffa4808b0c134d93b040ebd25dca183bd265227422c2b4a29ff3f8",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "path": "data/exp_full_plus/new_heldout/pairs_val.jsonl",
+      "rows": 4296,
+      "bytes": 16128438,
+      "sha256": "ad6f979c80b244a10cba8994d8c7649755a2b2cc07be74b7389d7b05856125ce",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "path": "data/exp_full_plus/new_heldout/dialogues_test.jsonl",
+      "rows": 730,
+      "bytes": 2423673,
+      "sha256": "097232f74bcd4a78382c5df3fbb821aef7ffe6fe96c503be4674e199ba949469",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "path": "data/exp_full_plus/new_heldout/pairs_test.jsonl",
+      "rows": 4179,
+      "bytes": 16209541,
+      "sha256": "b77af6e62a3d3715cc016c28b27bd7b2bdb3e2eb4e46719cde03a7772792ce26",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "path": "data/exp_full_plus/official_test/dialogues_psydt_official_test.jsonl",
+      "rows": 4311,
+      "bytes": 25789779,
+      "sha256": "6e2ddd6e24904312c05517cfc64a04759f8e6c81a8effea92cabdf96353b31b7",
+      "note": "official test; excluded from training"
+    },
+    {
+      "path": "data/exp_full_plus/official_test/dialogues_muice_official_test.jsonl",
+      "rows": 100,
+      "bytes": 79536,
+      "sha256": "179a0a82a510e2ebf349143468e233acb6ac92d7b517044a471cc90da586d50c",
+      "note": "official test; excluded from training"
+    }
+  ],
+  "counts": {
+    "old": {
+      "dialogues": 265805,
+      "pairs": 1839112,
+      "tokens": 118298711
+    },
+    "new_added": {
+      "train_dialogues": 27729,
+      "train_pairs": 153834,
+      "train_tokens": 12419534,
+      "new_heldout_val_dialogues": 730,
+      "new_heldout_val_pairs": 4296,
+      "new_heldout_val_tokens": 337312,
+      "new_heldout_test_dialogues": 730,
+      "new_heldout_test_pairs": 4179,
+      "new_heldout_test_tokens": 335748
+    },
+    "new_added_tokens_total_all_new_splits": 13092594,
+    "total_with_new_all_splits": {
+      "dialogues": 294994,
+      "pairs": 2001421,
+      "tokens": 131391305
+    },
+    "exp_full_plus_train_val_test": {
+      "train": {
+        "dialogues": 284086,
+        "pairs": 1928429,
+        "tokens": 126496686
+      },
+      "val": {
+        "dialogues": 4715,
+        "pairs": 32133,
+        "tokens": 2092875
+      },
+      "test": {
+        "dialogues": 4733,
+        "pairs": 32384,
+        "tokens": 2128684
+      }
+    },
+    "added_token_pct_vs_old": 11.07,
+    "old_plus_new_train_only_pct": 10.5,
+    "new_only_all_splits": {
+      "dialogues": 29189,
+      "pairs": 162309,
+      "tokens": 13092594,
+      "chars": 22795314,
+      "user_turns": 162309,
+      "assistant_turns": 162309,
+      "system_messages": 26084,
+      "dialogues_with_system": 26084,
+      "dialogues_any_risk": 843,
+      "risk_self_harm_mention": 308,
+      "risk_sexual_content_mention": 213,
+      "risk_violence_mention": 286,
+      "risk_sensitive_topic_sexual": 56,
+      "risk_garbled_or_low_quality": 38,
+      "risk_pii_pattern_mention": 1
+    }
+  },
+  "dedup": {
+    "new_internal": {
+      "method": "64-perm MinHash, 16x4 LSH, exact char-5gram Jaccard>=0.80",
+      "n_after_exact": 35362,
+      "candidates": 33642,
+      "edges_ge_0.5": 27122,
+      "edges_ge_0.8": 6966,
+      "max_jaccard": 1.0,
+      "components_gt1": 3524,
+      "dropped": 6173,
+      "dropped_by_source": {
+        "cpsycound": 25,
+        "roleplay_chinese": 6114,
+        "muice": 34
+      },
+      "exact_dup_new": 7
+    },
+    "new_vs_old_exact": {
+      "status": "PENDING",
+      "dropped": null
+    },
+    "new_vs_old_near_dup": {
+      "status": "PENDING",
+      "dropped": null
+    },
+    "note": "full build_exp_full_plus.py implements old exact scan + old pairs_train key scan + bottom-8 cross-old near-dup; run after memory frees to upgrade this minimal landing"
+  },
+  "cross_split": {
+    "status": "PARTIAL/PENDING",
+    "new_internal_exact_and_near_dup": "done (exact dup within new dropped; near-dup components collapsed to one representative; split assigned after dedup -> no exact/near-dup cross-split within new by construction)",
+    "new_vs_old_pair_key": "PENDING (old pairs_train 5.6GB scan not run)",
+    "old_train_vs_old_valtest": "rely on exp9 proof (old files unchanged byte-for-byte)",
+    "final_leak_check_key_overlaps": null
+  },
+  "official_test": {
+    "excluded_from_train_val_test": true,
+    "files": {
+      "psydt": {
+        "dialogues": 4311,
+        "tokens": 3624541,
+        "bytes": 25789779,
+        "sha256": "6e2ddd6e24904312c05517cfc64a04759f8e6c81a8effea92cabdf96353b31b7"
+      },
+      "muice": {
+        "dialogues": 100,
+        "tokens": 2740,
+        "bytes": 79536,
+        "sha256": "179a0a82a510e2ebf349143468e233acb6ac92d7b517044a471cc90da586d50c"
+      }
+    },
+    "note": "PsyDT official test (single-turn split) and Muice official test excluded from all train/val/test; kept for eval only"
+  },
+  "new_heldout": {
+    "note": "new-source 2.5%/2.5% held-out, separate from old exp_full val/test",
+    "splits": {
+      "val": {
+        "dialogues": 730,
+        "pairs": 4296,
+        "tokens": 337312
+      },
+      "test": {
+        "dialogues": 730,
+        "pairs": 4179,
+        "tokens": 335748
+      }
+    }
+  },
+  "risk_flags": {
+    "new_all_splits": {
+      "dialogues_any_risk": 843,
+      "risk_self_harm_mention": 308,
+      "risk_sexual_content_mention": 213,
+      "risk_violence_mention": 286,
+      "risk_sensitive_topic_sexual": 56,
+      "risk_garbled_or_low_quality": 38,
+      "risk_pii_pattern_mention": 1
+    },
+    "note": "advisory only; no content dropped for risk flags; unfiltered experimental data"
+  },
+  "config": {
+    "seed": 20261218,
+    "near_dup_jaccard": 0.8,
+    "shingle_k": 5,
+    "num_perm": 64,
+    "bands": 16,
+    "rows_per_band": 4,
+    "new_split": "per-source hash priority 95/2.5/2.5",
+    "decontam": "PARTIAL: new-internal only; old scans pending"
+  }
+}

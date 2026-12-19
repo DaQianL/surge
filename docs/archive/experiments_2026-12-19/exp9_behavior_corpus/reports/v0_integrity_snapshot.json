@@ -1,0 +1,102 @@
+{
+  "created_at": "2026-12-18T18:59:31+0800",
+  "note": "v0 交付物完整性快照；新增 exp_full 视图不得修改这些文件。",
+  "files": {
+    "data/manifest.json": {
+      "size": 5751,
+      "sha256": "8d2a07239b11dd73d1986380cfa9b76f085d296b7fda76e9e4624d5baac47c23"
+    },
+    "stats.json": {
+      "size": 162518,
+      "sha256": "aeedd013399dd13313d7cc271d52e83a031e8de1914a3c3d1df609157f2ff2cd"
+    },
+    "reports/selfcheck.json": {
+      "size": 26456,
+      "sha256": "2707f57f65b56432e5ef063fe3f02339eaebcb69b65e3e496adb04db641dee0d"
+    },
+    "reports/selfcheck.log": {
+      "size": 1876,
+      "sha256": "0d60a76f8a32719e6acd348a507c7a106950fca0f13ee854f247f3c05c51d51c"
+    },
+    "reports/sample_20.md": {
+      "size": 61005,
+      "sha256": "c2da84a1cebfa0cf733107fe48e9ff47bf92edafad34a1a539408781b402073b"
+    },
+    "reports/sample_20.jsonl": {
+      "size": 60115,
+      "sha256": "63f7cce4af117b9c4baee0389abd8e340f6d6a1fdb6d50b6125eadfa7dc72a5d"
+    },
+    "data/soulchat/dialogues_train.jsonl": {
+      "size": 44349016,
+      "sha256": "0665694d6a601d4854391e0453977d0cfece43ec5a609767589db0e174eacb66"
+    },
+    "data/soulchat/pairs_train.jsonl": {
+      "size": 174176886,
+      "sha256": "3dbd5f5111a5e1aa59758594c4a82ce98a4a4ec044baae94ddd7c739abcdc824"
+    },
+    "data/soulchat/dialogues_val.jsonl": {
+      "size": 866668,
+      "sha256": "09c5ef1b2720ec82e16c4fe0385df1f0eba18c2e1b2063f8e1a643ee3e64d6ec"
+    },
+    "data/soulchat/pairs_val.jsonl": {
+      "size": 3400219,
+      "sha256": "5f83d540969a2d53d764f571434ae1a0425b3c2e34fc6e079016596cfd69b072"
+    },
+    "data/soulchat/dialogues_test.jsonl": {
+      "size": 859820,
+      "sha256": "9bf25bc936e98762004f235b2f495fe7bb7e3fbb5d6af1b7dfeb3f7890d517a3"
+    },
+    "data/soulchat/pairs_test.jsonl": {
+      "size": 3285398,
+      "sha256": "2037ce064fc415f20f2527538c2cf5232e769b30c8e4556573e82a79bca1bd53"
+    },
+    "data/aux_counseltraj/dialogues_train.jsonl": {
+      "size": 6754870,
+      "sha256": "e6f2ceda14ccf549d5f75a07b24e757443739e992324ecde41c612a11dc6f073"
+    },
+    "data/aux_counseltraj/pairs_train.jsonl": {
+      "size": 106237362,
+      "sha256": "76f21457d26624e77f91018e308c6c7853b88e0ddac652d2a9b1b35ebc76264e"
+    },
+    "data/aux_counseltraj/dialogues_val.jsonl": {
+      "size": 571767,
+      "sha256": "74b8d24f59db3df0ee9318524f5de84cce1f84ac64353018d645ec90592b9a5c"
+    },
+    "data/aux_counseltraj/pairs_val.jsonl": {
+      "size": 8834386,
+      "sha256": "02c42c08b5d224a8c93bd188165f07d6ea15de37414b9f169694d2b20f168aa9"
+    },
+    "data/aux_counseltraj/dialogues_test.jsonl": {
+      "size": 587280,
+      "sha256": "ccd8fff974ddf6e49b38a0aeb362040057ff23bc663018ad129d3efe5ff4224d"
+    },
+    "data/aux_counseltraj/pairs_test.jsonl": {
+      "size": 9110272,
+      "sha256": "026e01aa258f588869f3cd5c27f3cc789b1eccc9199d432806b849b269915bec"
+    },
+    "data/mixed/dialogues_train.jsonl": {
+      "size": 51103886,
+      "sha256": "9ff754dc16a96e3fc3809e3ff6b03ac58deb2ebcf47c6c100848ccadb1f844a0"
+    },
+    "data/mixed/pairs_train.jsonl": {
+      "size": 280414248,
+      "sha256": "a6597fda62c3157fb089c7fdb1e29cdb7b1b8b0b2d895b39826366e7b0d0265a"
+    },
+    "data/mixed/dialogues_val.jsonl": {
+      "size": 1438435,
+      "sha256": "1307d5599901d12a22c63cd60af7abdd97c847c6903c2bb36279bcf865997d88"
+    },
+    "data/mixed/pairs_val.jsonl": {
+      "size": 12234605,
+      "sha256": "749fef819c2f834a7dd5a114dc27971e28bc7898068c50114448ac9a8f9c66b6"
+    },
+    "data/mixed/dialogues_test.jsonl": {
+      "size": 1447100,
+      "sha256": "1b382d4826de8e020d2deb4e20d23a975f7901d99cd57298dbbd825070c2a12a"
+    },
+    "data/mixed/pairs_test.jsonl": {
+      "size": 12395670,
+      "sha256": "dd14d3cc0ef68cbd52c6817448f8d7858912934a3c46cd14dd9f437fbfda3b14"
+    }
+  }
+}

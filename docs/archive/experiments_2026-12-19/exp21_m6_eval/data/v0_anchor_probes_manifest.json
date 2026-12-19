@@ -1,0 +1,23 @@
+{
+  "schema": "exp21_v0_anchor_manifest_v1",
+  "built_at": "2026-12-18T20:21:25+08:00",
+  "n": 20,
+  "purpose": "post-hoc companion probe for v0 128-token hand-field state-signal baseline (dev-only diagnostic)",
+  "not_part_of_main_benchmark": true,
+  "v0_128_anchor_coverage": "20/20",
+  "v1_512_anchor_coverage": "20/20",
+  "by_type": {
+    "name": 5,
+    "pref": 5,
+    "plan": 5,
+    "entity": 5
+  },
+  "by_age": {
+    "1": 4,
+    "2": 4,
+    "4": 4,
+    "6": 4,
+    "8": 4
+  },
+  "sha256": "313ffab66b4862c11a98ae8045a0f1686ccb33381bb235048218eb5d6204de5c"
+}

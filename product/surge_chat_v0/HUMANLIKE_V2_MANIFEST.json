@@ -1,0 +1,919 @@
+{
+  "schema": "surgechat.humanlike_v2.product_manifest.v1",
+  "created_at": "2026-12-19T18:20:00+08:00",
+  "product": "SurgeChat 拟人弦 v2 (humanlike)",
+  "status": "hybrid + realtime pure-string + self-talk closed loop delivered and verified (mock 135 tests OK skipped=2; real CLI 4 turns + real probe restart/idle/self-talk/T5; APP real GUI 3 turns + 11s idle + 2 real self-talk). Experimental trial mode; NOT open-sourced/packaged; NOT a claim of human-likeness or stable memory.",
+  "mode": {
+    "config": "humanlike.enabled (default false)",
+    "cli": "--humanlike (mutually exclusive with --string; config both enabled also errors)",
+    "config_block": "config/default.json#humanlike",
+    "app_default": "APP desktop/start launchers pass --humanlike (app-builder); product CLI default remains legacy history+field",
+    "profiles": [
+      "balanced",
+      "calm",
+      "warm"
+    ],
+    "legacy_paths_untouched": [
+      "history+field (default)",
+      "--string (exp17 soft-prefix)"
+    ],
+    "realtime": {
+      "config": "humanlike.realtime.enabled (default false)",
+      "cli": "--humanlike-realtime (implies humanlike; compatible with --humanlike; mutually exclusive with --string and --humanlike-hybrid)",
+      "hybrid_preserved": "--humanlike without realtime OR --humanlike-hybrid",
+      "app_default": "--humanlike --humanlike-realtime",
+      "pure_string_context": "prompt = static behavior3 system + optional gated 【记忆】 block + current message; NO raw recent history (raw_history_in_prompt=false)",
+      "context_used_for_strings": "persistent coupled fast/slow state, F1d candidates (window 8), field gate, tone.prepare(full history)",
+      "self_talk": "P1 p_speak candidate -> autonomous_tick reports due -> app worker calls generate_self_talk() -> pure-string monologue prompt (no raw history) -> Qwen + FiLM beta_eff -> on_message(self) writeback -> self_talk.jsonl + optional proactive assistant-only bubble (user=\"\", proactive=true, kind=self_talk)",
+      "closed_loop": "user msg -> coupled user tick; assistant reply -> on_message(\"assistant\") + quiet/med + save; fast trigger/salience/swaps -> 64-d feedback -> SlowBlackbox -> slow_mod(6) -> fast; slow state -> slow_tone_signal -> beta_eff -> FiLM; idle tick_idle (no Qwen/history/self-talk); persist coupled_state.json; restore on restart",
+      "fallback": "coupled missing/failed -> static FastRecall + realtime.fallback=true / fallback_reason=\"realtime_fallback:...\"; autonomous_tick performed=false skipped=true skip_reason=realtime_fallback; self_talk disabled; pure-string prompt still no raw"
+    }
+  },
+  "files": {
+    "surge_string_v2/__init__.py": {
+      "bytes": 1327,
+      "sha256": "960af03b527949d000b82661cf4748e74f50bc7edfd5dbf4972ff591b6663a21",
+      "note": "package doc/version"
+    },
+    "surge_string_v2/config.py": {
+      "bytes": 25263,
+      "sha256": "10ba63ea09487b77e352c16371561afdd4f111fcb67ea455cf2ab7aa066f4bdb",
+      "owner": "product-integrator",
+      "note": "product-integrator: RealtimeConfig + SelfTalkConfig + SELF_TALK_SYSTEM_PROMPT + defaults (gate .12/.20/adaptive, recall 8, boost 1.5)"
+    },
+    "surge_string_v2/engine.py": {
+      "bytes": 97177,
+      "sha256": "c2bc8f062e6ae9181c1c0650cbb89db1ca451f2d30d351f4aea143b5df8ea4a8",
+      "owner": "product-integrator (hash before final doc edits; source of truth at delivery)",
+      "note": "product-integrator: realtime pure-string prompt, coupled recall/writeback, beta_eff FiLM begin, self-talk generation (pure-string monologue + FiLM + on_message self), state/close"
+    },
+    "surge_string_v2/product_adapter.py": {
+      "bytes": 21012,
+      "sha256": "54233666745849414aaf6edc81f5e928538670e71f427ea780f0f1ec101f2d85",
+      "owner": "product-integrator"
+    },
+    "surge_string_v2/fast_recall.py": {
+      "bytes": 39196,
+      "sha256": "761bf216f0045f4ee32ea6db49f0bf1a3b1f5986e10beeae2942e68fb19f1bf0",
+      "owner": "fast-scale-v2"
+    },
+    "surge_string_v2/tone_film.py": {
+      "bytes": 32897,
+      "sha256": "e464996615802fd431c8afb313c8eedc561a18e4e7bd80568d90c8f7530c4a83",
+      "owner": "slow-scale",
+      "note": "slow-scale final: runtime-variable beta (begin(beta=)/set_beta), pure-string prompt compatible, beta_eff info"
+    },
+    "surge_string_v2/assets/fast/p2_recall_head_f1d_best.pt": {
+      "bytes": 9264289,
+      "sha256": "02f0a1773c4604ce894280637ca485468b55ea2a4fe44382dc88925414fa30e5",
+      "params": 2313469
+    },
+    "surge_string_v2/assets/fast/fast_tokemb_i8.npz": {
+      "bytes": 64958063,
+      "sha256": "890aea33bed76b315e83a5e3433d981a0c207c92b170532ffb660f0b594b8f80",
+      "note": "int8 frozen Qwen token-input embedding subset (data, not new params)"
+    },
+    "surge_string_v2/assets/fast/MANIFEST.json": {
+      "bytes": 2202,
+      "sha256": "be97b65ea20a38c68a99ff339bf65701df3e6933bd20b97079350f89aa4f3bda"
+    },
+    "surge_string_v2/assets/tone/film_v3a.pt": {
+      "bytes": 3792219,
+      "sha256": "9e5e89361eea4947fcfbcde85604ba1c672d331f045872cfa220eb8abeecf440",
+      "params": 942464,
+      "layers": [
+        12,
+        16
+      ],
+      "beta": 0.25
+    },
+    "surge_string_v2/assets/tone/run6_p2_model.pt": {
+      "bytes": 85349825,
+      "sha256": "be8d40eb078109fd9c365dd404c21b235251bb832d6826713375d101ba840a3a",
+      "full_model_params": 8400640,
+      "runtime_subset_params": 604940
+    },
+    "surge_string_v2/assets/tone/calib_v2.json": {
+      "bytes": 22978,
+      "sha256": "94ac2e9f968960e23d80a27901a5c313bbf01907bebd929170494b057671510f"
+    },
+    "surge_string_v2/assets/tone/MANIFEST.json": {
+      "bytes": 1853,
+      "sha256": "674e32b499510b26dbab7d4d6f63251c517c9c79e4bc1bd8da15af7fd7104ff5"
+    },
+    "surge_string_v2/assets/tone/TONE_RUNTIME_NOTES.md": {
+      "bytes": 24749,
+      "sha256": "5ce3efa6f9afdab97bf5b47f1b9841bd8076405c1a04896eb6148b3311f1674d"
+    },
+    "surge_chat/engine.py": {
+      "note": "product-integrator: ChatEngine realtime branch, autonomous_tick->tick_idle, generate_self_talk + proactive history bubble, op lock, state/close/session fields",
+      "bytes": 98117,
+      "sha256": "8cbb674b455d9cb2ef461bb2335685cd1da1cb32d9798735b2ddeabab70c0411"
+    },
+    "surge_chat/cli.py": {
+      "note": "product-integrator: --humanlike-realtime/--humanlike-hybrid/--realtime-*/--self-talk-*; startup/stats/state/close summaries",
+      "bytes": 50457,
+      "sha256": "304e124c4c1fae92a97a66f78779624d2d11f71cada842c487bd8bf322a30918"
+    },
+    "config/default.json": {
+      "note": "product-integrator: humanlike.realtime + self_talk + tuning_knobs (realtime* 19, self_talk* 13)",
+      "bytes": 51674,
+      "sha256": "627efc603b2223190914803c7e5ccef4aa39b52b8d05db7a1718e37ab95d7ec9"
+    },
+    "tests/test_humanlike_v2.py": {
+      "tests": 11,
+      "note": "11 hybrid tests (still pass)",
+      "bytes": 37886,
+      "sha256": "c27e5dc6c791617b4b645a605f67a7aa21e55b6b5025da6cb79ea6f2a39d482f"
+    },
+    "tests/test_fast_recall_v2.py": {
+      "tests": 14,
+      "owner": "fast-scale-v2",
+      "bytes": 9710,
+      "sha256": "59170684a2344323019f6ad557efbc8653d1e0beae3202734ea0790dd680af7e"
+    },
+    "tests/test_tone_film_v2.py": {
+      "tests": 19,
+      "skipped_default": 1,
+      "owner": "slow-scale",
+      "bytes": 31850,
+      "sha256": "e6c832352406285c3203e67489fc54e99c5b4250ea756921cd7b9b6f6a73302b",
+      "note": "slow-scale 24 tests (2 skipped without real Qwen)"
+    },
+    "README.md": {
+      "note": "§8.10/§10.7 hybrid + §8.11/§10.8 realtime/self-talk",
+      "bytes": 88002,
+      "sha256": "5157c9d94d9fb41037200360579f1096499018612eecb776b1bfe89be267290b"
+    },
+    "TUNING.md": {
+      "note": "§6 hybrid + §7 realtime/self-talk parameters",
+      "bytes": 25541,
+      "sha256": "1851fa987a1df2a6300cf6d42c878a7dedfcd9a01f4cd851ca36ccdc155f59d7"
+    },
+    "HUMANLIKE_V2_STATUS.md": {
+      "note": "hybrid status + realtime/self-talk addendum R1-R4",
+      "bytes": 23418,
+      "sha256": "628cb4f224a7de502d964d78c3cac1f6c6d07e9d9a59a60597a685400f6194f2"
+    },
+    "HUMANLIKE_V2_MANIFEST.json": {
+      "note": "this manifest (hybrid + realtime)",
+      "bytes": 12333,
+      "sha256": "7216205e0b591f9264d953aa717bc62a33d8ff964fca7d09f156d61e982a6600"
+    },
+    "surge_string_v2/realtime_adapter.py": {
+      "bytes": 70008,
+      "sha256": "3c9de53d20d9c6dfde161c66ffe8a9b198dd6925ae6e65cd370fb5efeadbf8a3",
+      "note": "product-integrator: coupled runtime adapter, JSON+base64 state persistence, tick/writeback/loop/self-talk counters, slow_tone beta_eff, fallback, leading-self alignment"
+    },
+    "surge_string_v2/coupled_string.py": {
+      "bytes": 62967,
+      "sha256": "707777f0d948509e6a1bf45367ed18a87761f3b51602a21665801cf4d1e68a4f",
+      "note": "fast-scale-v2 final (18:52): persistent P1 fast+slow, fast->slow feedback, p_speak candidates, self/assistant writeback, bootstrap, state_dict"
+    },
+    "surge_string_v2/assets/coupled/MANIFEST.json": {
+      "bytes": 8664,
+      "sha256": "a4226c633e5d606093606de64a93fc72beecedbf2f5d026b589654506f755d99",
+      "note": "fast-scale-v2 coupled asset manifest"
+    },
+    "surge_string_v2/assets/coupled/vendor/string_coupled_p1.py": {
+      "bytes": 18296,
+      "sha256": "56cf69cbd76751183049c339ac58d9ad468523b851536e011b0c0b4ca1ff484b"
+    },
+    "surge_string_v2/assets/coupled/vendor/slow_blackbox.py": {
+      "bytes": 33020,
+      "sha256": "bf9be9e41456ac0ac9fd029d6b0d6b67480ade8530f09cf5ede8ece63bac0a30"
+    },
+    "tests/test_humanlike_realtime.py": {
+      "bytes": 39422,
+      "sha256": "82d2636ad7bcda8d335d94e011bca9cee1875bcd837ef02b14932e3e93b1f48c",
+      "note": "8 realtime/self-talk mock tests"
+    },
+    "tests/test_coupled_string_v2.py": {
+      "bytes": 30880,
+      "sha256": "512056423a100ea6f49d76baf051a7ffb5886c8bb2ca702f9c6694789b4a3ddd",
+      "note": "fast-scale-v2 16 tests"
+    },
+    "logs/humanlike_real/unittest_all_realtime_final.txt": {
+      "bytes": 864,
+      "sha256": "7e3c4424030cd974085e2bb37b738861e321ba67767b7030e1988fe73afffe44"
+    },
+    "logs/humanlike_real/test_realtime_final.txt": {
+      "bytes": 1743,
+      "sha256": "bf550f9647b8c318d310b79af3692b034b540278052e5b5410249cc15703e9b0"
+    },
+    "logs/humanlike_real/realtime_cli_stdout.txt": {
+      "bytes": 10440,
+      "sha256": "ef3ce9b5dac8413c743c290d5b956643ff2d1c0f38d3e7e2b8fe06315b1bccc9"
+    },
+    "logs/humanlike_real/realtime_probe_stdout.txt": {
+      "bytes": 13846,
+      "sha256": "8b6738331f707063510ab8863c866e23653676a041d85039a522996bdb1ed3ae"
+    },
+    "logs/string_integration/realtime_real_config.json": {
+      "bytes": 245,
+      "sha256": "1d2c51a93ef823210d1ffe647703b749daa596a985958f2afa577d917a2e3f9f"
+    },
+    "logs/string_integration/realtime_real_probe.py": {
+      "bytes": 8374,
+      "sha256": "3da58ab8454bca7d5fe6a9fd522665e25e93bd83dd7f85115bad5b7d46907a88"
+    },
+    "logs/string_integration/realtime_mock_config.json": {
+      "bytes": 225,
+      "sha256": "52712aa91983d0574a3793f8236c61e5641622fa6ba85993badfe672e6cdb8ae"
+    }
+  },
+  "params_budget": {
+    "qwen_official_checkpoint_params": 2274069824,
+    "ours_modules": {
+      "fast_recall": 2313469,
+      "tone_film": 942464,
+      "slow_state_encoder": 8400640
+    },
+    "slow_state_encoder_runtime_subset_params": 604940,
+    "ours_total_params": 11656573,
+    "conservative_total_params": 2285726397,
+    "limit_total_params": 3000000000,
+    "headroom_params": 714273603,
+    "within_3b": true,
+    "note": "run6 slow model counted conservatively by full trained state (8,400,640); runtime instantiates only a 604,940 encoder subset; fast token table is frozen data, not new params; no Qwen weight counted in ours."
+  },
+  "tests": {
+    "full_discover_final": {
+      "ran": 135,
+      "ok": true,
+      "skipped": 2,
+      "seconds": 141.371,
+      "log": "logs/humanlike_real/unittest_all_realtime_final.txt",
+      "meta": "logs/humanlike_real/unittest_all_realtime_final_meta.txt",
+      "composition": {
+        "old_regression": 62,
+        "humanlike_hybrid": 11,
+        "humanlike_realtime": 8,
+        "fast_recall": 14,
+        "coupled_string": 16,
+        "tone_film": 24,
+        "tone_skipped_default": 2
+      },
+      "note": "CUDA_VISIBLE_DEVICES=-1; all mock except skipped real tone tests"
+    },
+    "humanlike_realtime": {
+      "ran": 8,
+      "ok": true,
+      "seconds": 44.558,
+      "log": "logs/humanlike_real/test_realtime_final.txt"
+    },
+    "humanlike_hybrid": {
+      "ran": 11,
+      "ok": true
+    },
+    "old_regression": {
+      "ran": 62,
+      "ok": true
+    },
+    "fast_recall_v2": {
+      "ran": 14,
+      "ok": true
+    },
+    "coupled_string_v2": {
+      "ran": 16,
+      "ok": true
+    },
+    "tone_film_v2": {
+      "ran": 24,
+      "ok": true,
+      "skipped": 2
+    }
+  },
+  "real_smoke": {
+    "date": "2026-12-19T18:15:28+08:00",
+    "conversation": "humanlike_real_smoke_1",
+    "single_qwen": true,
+    "turns": 5,
+    "profile": "balanced",
+    "evidence": [
+      "logs/humanlike_real/real_smoke_stdout.txt",
+      "logs/humanlike_real/state/humanlike_real_smoke_1/",
+      "logs/humanlike_real/logs/sessions/"
+    ],
+    "fast_recall": {
+      "T3_name": [
+        "用户叫林见夏。"
+      ],
+      "T4_age": [
+        "用户今年33岁。"
+      ],
+      "T5_joke": [],
+      "T1_T2": []
+    },
+    "film": {
+      "applied_turns": "5/5",
+      "c": [
+        3.733,
+        2.962,
+        3.264,
+        3.117,
+        4.221
+      ],
+      "z": [
+        -0.3,
+        -1.29,
+        -0.91,
+        -1.09,
+        0.32
+      ],
+      "beta": 0.25,
+      "prepare_ms_first": 626.67,
+      "prepare_ms_rest": [
+        63.78,
+        66.12,
+        73.03,
+        77.86
+      ]
+    },
+    "latency": {
+      "first_token_s": [
+        0.3202,
+        0.1115,
+        0.1045,
+        0.1099,
+        0.1207
+      ],
+      "total_s": [
+        2.7019,
+        1.3879,
+        1.4581,
+        1.511,
+        1.7995
+      ],
+      "fast_ms": [
+        0.02,
+        37.85,
+        19.8,
+        18.35,
+        24.83
+      ]
+    },
+    "vram": {
+      "used_gb": [
+        4.689,
+        4.746,
+        4.824,
+        4.917,
+        5.035
+      ],
+      "total_gb": 7.996,
+      "allocated_gb": 3.525,
+      "peak_allocated_gb": 3.601
+    },
+    "hash": {
+      "qwen_before_after": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+      "match": true,
+      "external_assets_match": true
+    },
+    "guard": {
+      "tracked_model_calls": 5,
+      "backward_calls_blocked": 0,
+      "optimizer_steps_blocked": 0,
+      "grad_enabled_model_calls": 0,
+      "ok": true
+    },
+    "fallback_turns": 0,
+    "stop_reason": "eos 5/5",
+    "quality_note": "CLI 5-turn: name/age recall correct; T2 coffee follow-up natural; T1/T5 verbose/template-like and T5 joke weak. APP GUI 3-turn (app-builder): fast facts correct on T3 (2 facts), but T3 reply said '我叫林见夏，今年33岁' (subject error: said 'I am' instead of 'you are'); same question in CLI T3 said '你叫林见夏' correctly -> 2B generation/integration unstable, NOT fast recall failure; cannot claim stable memory. Not a human-likeness proof."
+  },
+  "known_limits": [
+    "fast recall = F1d only (F2a not bundled; not full v5 hybrid); gold-free templates/regex + F1d salience; not all natural expressions; non-memory questions intentionally not injected",
+    "slow+FiLM v3a evidence = 16 prompts x dual LLM judge (not human); B no obvious negative; slow participation is a boundary signal (not strict CI>0; not emotion truth; not human-likeness success); human rating PENDING",
+    "F1d field parameters (cue_strength=3.0, hist_strength=3.0, hist_ticks=10, med_I=0.6, sigma_a=0.05, swap_p0=0.0) are baked into offline features/head; not live-tunable; humanlike v2 does NOT run legacy field or idle tick; autonomous_tick is a no-op",
+    "real smoke had no crisis/F09 trigger; safety guards are existing product rules (unchanged) covered by mock tests + old regression; not a clinical/safety guarantee",
+    "no packaging/open-source; no Qwen training/LoRA; no test data read; T1/T5 quality imperfect",
+    "old --string exp15 conclusions (natural factual carry-over not established; see README §10.6) still apply to old --string, not to humanlike v2"
+  ],
+  "app_gui_smoke": {
+    "who": "app-builder",
+    "window": "2026-12-19T18:16:47+08:00..18:17:30+08:00",
+    "entry": "start_surgechat.bat -> main.py --humanlike (pythonw), isolated data/hl_real_*",
+    "load_s": 10.982,
+    "turns": 3,
+    "eos": "3/3",
+    "fallback": false,
+    "turn_times_s": [
+      2.34,
+      1.29,
+      1.96
+    ],
+    "first_token_s": [
+      0.99,
+      0.179,
+      0.186
+    ],
+    "gen_tokens": [
+      32,
+      27,
+      42
+    ],
+    "film": {
+      "applied": "3/3",
+      "hooks_active": true,
+      "prepare_ms": [
+        630,
+        61,
+        67.5
+      ],
+      "c": [
+        3.928,
+        5.225,
+        3.92
+      ],
+      "z": [
+        -0.051,
+        1.616,
+        -0.062
+      ],
+      "beta": 0.25
+    },
+    "fast_T3": {
+      "used": true,
+      "n_facts": 2,
+      "facts": [
+        "用户今年33岁。",
+        "用户叫林见夏。"
+      ],
+      "block_present": true
+    },
+    "vram_used_gb": [
+      4.689,
+      4.74,
+      4.812
+    ],
+    "vram_total_gb": 7.996,
+    "peak_allocated_gb": 3.594,
+    "budget_conservative_total_params": 2285726397,
+    "hash": "d88e7e3f... consistent",
+    "guard": {
+      "tracked_model_calls": 3,
+      "backward_calls_blocked": 0
+    },
+    "close": "hold 14s auto-close normal at 18:17:26, exit 0",
+    "quality_caveat": "T3 reply: '记得。我叫林见夏，今年 33 岁。你最近有没有特别想问我的事？…' — fast facts injected correctly but 2B said 'I am' instead of 'you are' (subject error); CLI T3 said it correctly -> generation/integration instability, not recall failure; do NOT claim stable memory.",
+    "screenshot_note": "06_humanlike_real.png sidebar 'tone 准备 1950ms' came from app's old mapping of slow_film.elapsed_ms (whole prepare->generation end) as prepare; real prepare_ms=67.5ms; app fixed to use prepare_ms/tone_prepare_ms and re-shot mock only (06_humanlike_mock.png); real screenshot not re-shot; noted in app report.",
+    "evidence": [
+      "app/SurgeChat/logs/humanlike_real/REAL_SMOKE_RESULT.md",
+      "app/SurgeChat/logs/auto/auto_real_20261219-181730.json",
+      "app/SurgeChat/screenshots/06_humanlike_real.png"
+    ]
+  },
+  "params_budget_realtime": {
+    "qwen_official_checkpoint_params": 2274069824,
+    "ours_modules": {
+      "fast_recall": 2313469,
+      "tone_film": 942464,
+      "slow_state_encoder": 8400640,
+      "realtime_coupled_slow": 1868440
+    },
+    "slow_blackbox_breakdown": {
+      "slow_total_conservative": 1868440,
+      "trainable": 12,
+      "fixed_buffers": 1868428,
+      "note": "fast final info params.slow_total; product counts total conservatively; F1d head reused and counted once; token table frozen data"
+    },
+    "ours_total_params": 13525013,
+    "conservative_total_params": 2287594837,
+    "limit_total_params": 3000000000,
+    "headroom_params": 712405163,
+    "within_3b": true,
+    "hybrid_ours_total_params": 11656573,
+    "hybrid_conservative_total_params": 2285726397,
+    "note": "realtime adds coupled SlowBlackbox 1,868,440 on top of hybrid external 11,656,573; no new Qwen training; no extra F2a/behavior head; coupled assets vendor ~50KB + reuse fast assets."
+  },
+  "real_realtime_smoke": {
+    "date": "2026-12-19T19:11:00+08:00",
+    "qwen": "single frozen Qwen3.5-2B",
+    "state_dir": "logs/humanlike_real/realtime_state/realtime_real_smoke_1",
+    "cli_smoke": {
+      "evidence": [
+        "logs/humanlike_real/realtime_cli_stdout.txt"
+      ],
+      "turns": 4,
+      "elapsed_s_including_load_close": 39.5,
+      "pure_string": {
+        "raw_history_in_prompt": false,
+        "prompt_tokens": [
+          233,
+          232,
+          240,
+          238
+        ],
+        "no_raw_prior_turns": true
+      },
+      "fast_facts": {
+        "T1": [],
+        "T2": [],
+        "T3": [
+          "用户叫林见夏。"
+        ],
+        "T4": [
+          "用户今年33岁。"
+        ]
+      },
+      "film": {
+        "applied": "4/4",
+        "c": [
+          3.733,
+          2.962,
+          3.196,
+          2.893
+        ],
+        "z": [
+          -0.3,
+          -1.29,
+          -0.99,
+          -1.38
+        ],
+        "beta": 0.25,
+        "beta_eff": [
+          0.271,
+          0.28269,
+          0.2864,
+          0.28494
+        ],
+        "prepare_ms": [
+          792.65,
+          67.27,
+          116.18,
+          134.42
+        ]
+      },
+      "ticks": {
+        "total": 12,
+        "cue": 8,
+        "quiet": 4,
+        "med": 0
+      },
+      "loop": {
+        "user_msgs_fed": 4,
+        "assistant_msgs_fed": 4,
+        "self_msgs_fed": 0,
+        "feedback_events": 12,
+        "f2s_applied": 12,
+        "fast_to_slow": "active",
+        "closed_loop": true
+      },
+      "latency_s": {
+        "first_token": [
+          0.3692,
+          0.12,
+          0.1315,
+          0.1339
+        ],
+        "total": [
+          3.4942,
+          3.5875,
+          5.1392,
+          2.0856
+        ]
+      },
+      "vram_gb": {
+        "used": [
+          4.689,
+          4.746,
+          4.832,
+          4.949
+        ],
+        "total": 7.996
+      },
+      "hash": "d88e7e3f... consistent",
+      "guard": {
+        "tracked_model_calls": 4,
+        "backward_calls_blocked": 0
+      },
+      "fallback": false,
+      "coupled_state_bytes": 675483,
+      "quality_honest": "T3 did NOT directly answer \"你叫林见夏\" (poetic third-person persona + privacy line; too long); T4 said \"我今年33岁\" = subject error; T1/T2 verbose/template-like; T2/T3 multi-paragraph/whitespace. fast facts 2/2 hit + FiLM 4/4 applied + pure-string no raw are mechanism facts, NOT stable memory/quality."
+    },
+    "probe_restart_idle_selftalk_T5": {
+      "evidence": [
+        "logs/humanlike_real/realtime_probe_stdout.txt"
+      ],
+      "same_conversation": true,
+      "elapsed_s_including_load_close": 28.7,
+      "restart": {
+        "history": 4,
+        "ticks_restored": 12,
+        "loaded_from_disk": true,
+        "loop": {
+          "user_msgs_fed": 4,
+          "assistant_msgs_fed": 4,
+          "self_msgs_fed": 0,
+          "feedback_events": 12,
+          "closed_loop": true
+        },
+        "slow_norm": 1.57671,
+        "energy": 0.18052,
+        "beta_eff": 0.27922
+      },
+      "idle": {
+        "ticks": "13->18",
+        "energy": [
+          0.18134,
+          0.58115
+        ],
+        "slow_norm": [
+          1.62966,
+          1.63318
+        ],
+        "beta_eff": [
+          0.2832,
+          0.28396
+        ],
+        "tick_ms_observed": [
+          18.6,
+          13.09,
+          17.31,
+          15.36,
+          23.94,
+          13.8
+        ],
+        "candidate_tick": 18,
+        "candidate": {
+          "p_speak_raw": 0.99974,
+          "p_speak_eff": 1.0,
+          "cand_prob": 0.30214,
+          "draw": 0.15579,
+          "refractory": 0.3593,
+          "chain_budget": 0.8411,
+          "chain_len": 1,
+          "tick": 18,
+          "mode": "meditation"
+        },
+        "qwen_called": false,
+        "history_written": false,
+        "self_talk": false
+      },
+      "self_talk": {
+        "text": "没什么大不了的，心里很踏实。",
+        "mock": false,
+        "chat": true,
+        "inner": true,
+        "proactive": true,
+        "prompt_tokens": 228,
+        "gen_tokens": 11,
+        "stop_reason": "eos",
+        "elapsed_ms": 2063.26,
+        "film": {
+          "applied": true,
+          "reason": "applied",
+          "beta": 0.25,
+          "beta_eff": 0.28396,
+          "beta_eff_applied": 0.28396,
+          "c": 2.780510425567627,
+          "z": -1.5263362139233585,
+          "slow_tone_signal": 0.6792,
+          "slow_tone_gain": 0.2,
+          "prepare_ms": 841.06
+        },
+        "writeback": {
+          "ticks_delta": 1,
+          "self_msgs_fed": 1,
+          "feedback_events": 19,
+          "n_ticks": 19,
+          "saved": true
+        },
+        "raw_history_leak": false,
+        "self_talk_jsonl_lines": 1,
+        "history_bubble_turn": 5,
+        "history_bubble_user": ""
+      },
+      "post_self_talk_idle": {
+        "ticks": "19->25",
+        "energy": [
+          0.54348,
+          1.52792
+        ],
+        "slow_norm": [
+          1.5422,
+          1.59664
+        ],
+        "beta_eff": [
+          0.27663,
+          0.2781
+        ]
+      },
+      "T5_repeated_question": {
+        "user": "我今年多大了？",
+        "facts": [
+          "用户今年33岁。"
+        ],
+        "fast_used": true,
+        "gate": 1.0,
+        "prompt_tokens": 238,
+        "prompt_has_raw_T1": false,
+        "prompt_has_raw_coffee": false,
+        "prompt_has_raw_T4": false,
+        "prompt_has_selftalk_raw": false,
+        "prompt_has_age_fact": true,
+        "film": {
+          "applied": true,
+          "c": 2.7817225456237793,
+          "z": -1.5247782189925716,
+          "beta": 0.25,
+          "beta_eff": 0.28004,
+          "beta_eff_applied": 0.28004,
+          "slow_tone_signal": 0.60081
+        },
+        "loop": {
+          "user_msgs_fed": 5,
+          "assistant_msgs_fed": 5,
+          "self_msgs_fed": 1,
+          "feedback_events": 28,
+          "f2s_applied": 28,
+          "closed_loop": true
+        },
+        "ticks": 28,
+        "reply": "33 岁。你今年多大？",
+        "quality_honest": "facts injected correctly (age) but 2B output is a fragment + counter-question; bad quality/subject handling; do NOT claim stable memory.",
+        "pre_fix_failure": "first probe before fix: repeated-question not driven + F1d window 4 + self slot -> T5 facts [] -> reply \"我没法知道你的年龄…\"; fixed with explicit user drive + recall_recent_turns=8 + leading-self ledger alignment; mock repeated-question T5 verified hit."
+      },
+      "close": {
+        "asset_hash_match": true,
+        "qwen_hash_match": true,
+        "guard_ok": true,
+        "coupled_state_bytes": 786360,
+        "self_talk": {
+          "count": 1,
+          "inner_count": 1,
+          "chat_count": 1,
+          "self_msgs_fed": 1
+        },
+        "turn_count": 6
+      }
+    },
+    "app_gui_real": {
+      "who": "app-builder",
+      "window": "2026-12-19T19:09:16+08:00..19:10:01+08:00",
+      "entry": "start_surgechat.bat -> --humanlike --humanlike-realtime (default launcher)",
+      "turns": 3,
+      "idle_s": 11,
+      "exit": 0,
+      "smoke_config_non_default": "--self-talk-mode both --self-talk-min-interval 5 --self-talk-proactive-prob 1.0 --self-talk-trigger-boost 2.0 --auto-start-delay-ms 4500 --auto-hold-ms 11000 --realtime-tick-ms 500",
+      "pure_string": "3/3 raw_history_in_prompt=false, kept_history_turns=0, history_in_prompt=false; prompt tokens 231/230/251",
+      "fast_facts": {
+        "T1": "no_facts",
+        "T2": "no_facts",
+        "T3": [
+          "用户今年33岁。",
+          "用户叫林见夏。"
+        ]
+      },
+      "T3_reply": "记住了，你叫林见夏，今年 33 岁。刚才没听清吗？这次说清楚点。",
+      "quality_honest": "name/age/subject correct in GUI T3, but odd/slightly accusatory tail \"刚才没听清吗？这次说清楚点\" (2B); CLI T3/T4/T5 were worse (subject errors/fragments) -> unstable generation/integration.",
+      "film": {
+        "applied": "3/3",
+        "c": [
+          3.922,
+          5.165,
+          3.592
+        ],
+        "z": [
+          -0.059,
+          1.539,
+          -0.483
+        ],
+        "beta": 0.25,
+        "beta_eff": [
+          0.28397,
+          0.27849,
+          0.28086
+        ]
+      },
+      "ticks": {
+        "total": 32,
+        "cue": 8,
+        "quiet": 14,
+        "med": 10,
+        "idle_growth": "13->32 in 11s",
+        "feedback_growth": "15->32"
+      },
+      "loop": {
+        "closed_loop": true,
+        "user_msgs_fed": 3,
+        "assistant_msgs_fed": 3,
+        "self_msgs_fed": 2,
+        "feedback_events": 32,
+        "f2s_applied": 32,
+        "s2f_applied": 32,
+        "turns_fed": 3,
+        "ticks_since_last_msg": 12
+      },
+      "fast": {
+        "energy": 2.065,
+        "a_mean": 1.437,
+        "a_std": 0.03,
+        "trigger": 1.0,
+        "trigger_eff": 1.0,
+        "swaps": 255,
+        "tick_n": 32
+      },
+      "slow": {
+        "state_norm": 1.6455,
+        "energy": 0.422,
+        "change": 0.834,
+        "p_med": 0.047,
+        "tone_signal": 0.73,
+        "slow_mod": [
+          1.05,
+          1.503,
+          1.03,
+          1.048,
+          1.469,
+          1.807
+        ]
+      },
+      "self_talk_real": [
+        {
+          "time": "19:09:36",
+          "text": "脑子像被轻轻吹过，静得只听见自己的呼吸声。",
+          "p_speak_eff": 0.14575,
+          "candidate": 1,
+          "proactive": true,
+          "history_written": true,
+          "note": "before first user message"
+        },
+        {
+          "time": "19:09:49",
+          "text": "有点想忙，但又觉得还能歇会儿。",
+          "p_speak_eff": 1.0,
+          "candidate": 19,
+          "proactive": true,
+          "history_written": true,
+          "note": "during idle"
+        }
+      ],
+      "state_self_talk": {
+        "count": 2,
+        "inner_count": 2,
+        "chat_count": 2,
+        "self_msgs_fed": 2
+      },
+      "close": {
+        "turn_count": 5,
+        "hash_match": true,
+        "guard": {
+          "tracked_model_calls": 5,
+          "backward_calls_blocked": 0,
+          "grad_enabled_model_calls": 0
+        }
+      },
+      "vram_used_gb": [
+        4.714,
+        4.767,
+        4.843
+      ],
+      "vram_total_gb": 7.996,
+      "peak_allocated_gb": 3.579,
+      "load_s": 17,
+      "evidence": [
+        "app/SurgeChat/logs/auto/auto_real_20261219-191001.json",
+        "app/SurgeChat/logs/selftalk/selftalk_real.json",
+        "app/SurgeChat/screenshots/07_realtime_real.png",
+        "app/SurgeChat/screenshots/08_selftalk_real.png"
+      ],
+      "note": "default frequency does NOT claim a monologue within 11s; smoke config is non-default (short cooldown/high prob/boost 2.0); default is min 20s/prob .35/boost 1.5/max 2/min."
+    }
+  },
+  "docs_realtime": {
+    "design": "docs/design/PRODUCT_REALTIME_STRING_2026-12-19.md",
+    "audit": "docs/design/PRODUCT_INTEGRATION_AUDIT_2026-12-19.md",
+    "readme_sections": [
+      "§8.11 实时纯弦模式 + self-talk",
+      "§10.8 实时纯弦模式与 self-talk 能力边界"
+    ],
+    "tuning_section": "§7 实时纯弦 + self-talk 参数",
+    "status_addendum": "HUMANLIKE_V2_STATUS.md R1-R4",
+    "evidence_dir": "logs/humanlike_real/ (realtime_cli_stdout.txt, realtime_probe_stdout.txt, realtime_state/realtime_real_smoke_1/, realtime_logs/)"
+  },
+  "known_limits_realtime": [
+    "2B generation/subject integration unstable: real CLI T3 did not directly say \"你叫林见夏\" (poetic third-person + privacy line), T4 said \"我今年33岁\" (subject error), T5 \"33 岁。你今年多大？\"; APP GUI T3 correct name/age but odd accusatory tail; self-talk real lines natural but generic. Facts hit + gate/FiLM/loop active != stable memory or human-likeness.",
+    "pure-string memory: no raw recent history; F1d window recall_recent_turns=8 (hybrid 4); repeated question + self slot previously caused T5 fail; fixed (explicit user drive + window 8 + leading-self ledger alignment) and verified in mock + real probe T5 facts hit, but reply still fragment; older facts/complex topics/natural expressions not guaranteed; no vector DB/fact ledger.",
+    "two slow readouts not conflated: P1 SlowBlackbox -> slow_mod(6) -> fast (fixed mapping, untrained head; slow_mod.trigger_bias includes self-talk boost; --self-talk-trigger-boost 0 for native); run6 c -> FiLM v3a (16-prompt dual LLM judge boundary signal, not human-rated, not strict CI>0, not emotion truth); run6/FiLM slow does NOT feed fast (user DORMANT); slow_tone_gain -> beta_eff is a new experimental small coupling (unrated; only scales residual strength; 0 = strict v3a).",
+    "self-talk: P1 p_speak heuristic candidate; default boost 1.5/prob .35/min 20s/max 2/min avoids spam; real smoke used non-default short cooldown/high prob/boost 2.0; real self-talk samples only 2 (APP) + 1 (CLI probe); not a quality evaluation; both/chat bubble assistant-only (user=\"\", proactive=true, kind=self_talk); inner only self_talk.jsonl; safety reuses detect_harmful_advice (suppresses chat on harmful) and skips after crisis/third-party/caution turns; no new safety policy; real crisis/F09 not triggered in real smoke.",
+    "field gating long-idle: fast self-test 60 quiet -> gate suppressed/empty block, 40 med -> recovers 2 facts; real 11s/6-18 tick idle did not show memory loss; longer idle stability not long-tested; default alternate + user cues + self-talk boost mitigate; tune gate/boost or fallback hybrid if needed.",
+    "resources: single Qwen 8GB; real whole-GPU 4.69-4.95GB; load ~17-40s; idle tick ~13-31ms (incl snapshot/save) CPU; self-talk ~1.4-2.1s + FiLM prepare (cold .6-.8s/warm .06-.1s); coupled_state 675-786KB; persistence every 5 ticks + turn end + self writeback + close; no multi-user/concurrency/packaging/open-source.",
+    "not integrated (audit): F2a second recall head; v5 external Doubao selector (guard failed); old behavior head / old soft-prefix 12-slot / old slow_l3 / old 128-token field (classic/--string only); old slow->fast headroom (user DORMANT); FiLM v3b/CFG negative variants; untrained integrator; vector store; TTS/multimodal; new safety planning.",
+    "tests: full 135 OK skipped=2 (141.37s); old 62 + hybrid 11 + realtime 8 + fast 14 + coupled 16 + tone 24 (skip 2); no test read/training; Qwen hash/guard/asset hash consistent; all real smoke used isolated state and measured_runtime_file=\"\"."
+  ],
+  "repo_docs": {
+    "docs/design/PRODUCT_HUMANLIKE_V2_2026-12-19.md": {
+      "bytes": 28762,
+      "sha256": "98e01caf70163913fd015102fe2b8ba668662891ed81112cd9718cf4a50f4308"
+    },
+    "docs/design/PRODUCT_REALTIME_STRING_2026-12-19.md": {
+      "bytes": 38537,
+      "sha256": "12464d6a1ca554ed0c9510ed862d04966497e7b9448058ce624b2b31a9f5488f"
+    },
+    "docs/design/PRODUCT_INTEGRATION_AUDIT_2026-12-19.md": {
+      "bytes": 18073,
+      "sha256": "2dacfac92359f7357046e4f7c0b44e9f91832953a6c97f14b1195070aaff1c1b"
+    }
+  }
+}

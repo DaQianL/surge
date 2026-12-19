@@ -1,0 +1,458 @@
+{
+  "seed": 0,
+  "variant": "primary",
+  "overrides": {},
+  "idle": {
+    "max_a": 1.121,
+    "mean_a_all_tokens": [
+      0.3611,
+      0.3647,
+      0.2362,
+      0.4178,
+      0.5784,
+      0.5703,
+      0.5887,
+      0.5412,
+      0.382,
+      0.3673,
+      0.3806,
+      0.2905,
+      0.3656,
+      0.2165,
+      0.362,
+      0.3316,
+      0.3991,
+      0.2211,
+      0.3914,
+      0.3712,
+      0.1548,
+      0.1797,
+      0.2345,
+      0.1877
+    ],
+    "mean_a_nonep_tokens": [
+      0.35,
+      0.3548,
+      0.2156,
+      0.4081,
+      0.5489,
+      0.5435,
+      0.5573,
+      0.5113,
+      0.3842,
+      0.3686,
+      0.3814,
+      0.2895,
+      0.3545,
+      0.1956,
+      0.3504,
+      0.3203,
+      0.3922,
+      0.2007,
+      0.3827,
+      0.3634,
+      0.1587,
+      0.1871,
+      0.2444,
+      0.1949
+    ],
+    "mean_a_nonep_overall": 0.3441,
+    "nonep_token_p10_p50_p90": [
+      0.195,
+      0.355,
+      0.534
+    ],
+    "mean_a_tail": [
+      0.2944,
+      0.2939,
+      0.0427,
+      0.3747,
+      0.3557,
+      0.3541,
+      0.357,
+      0.328,
+      0.4902,
+      0.4464,
+      0.4661,
+      0.4844,
+      0.4396,
+      0.0372,
+      0.4315,
+      0.2847,
+      0.3661,
+      0.0652,
+      0.356,
+      0.4536,
+      0.071,
+      0.2949,
+      0.3799,
+      0.4071
+    ],
+    "mean_a_tail_overall": 0.3281,
+    "freq_tokens": [
+      0.1206,
+      0.1097,
+      0.0973,
+      0.1342,
+      0.1572,
+      0.1527,
+      0.1632,
+      0.1427,
+      0.1241,
+      0.1109,
+      0.113,
+      0.1103,
+      0.1063,
+      0.0874,
+      0.1177,
+      0.0924,
+      0.1108,
+      0.0855,
+      0.127,
+      0.1152,
+      0.0624,
+      0.0792,
+      0.0853,
+      0.0842
+    ],
+    "freq_tail_tokens": [
+      0.0919,
+      0.0739,
+      0.0298,
+      0.1172,
+      0.1173,
+      0.1253,
+      0.124,
+      0.0877,
+      0.1615,
+      0.1281,
+      0.1382,
+      0.1615,
+      0.1016,
+      0.0247,
+      0.1399,
+      0.0814,
+      0.093,
+      0.0725,
+      0.1253,
+      0.1635,
+      0.0461,
+      0.1107,
+      0.1222,
+      0.1127
+    ],
+    "freq_amplitude_r": 0.9624,
+    "freq_amplitude_r_nonep": 0.9579,
+    "freq_amplitude_r_tail": 0.9068,
+    "active_tick_fraction": 0.0642,
+    "episode_count": 4,
+    "episodes": [
+      {
+        "start": 40,
+        "end": 78,
+        "duration": 39,
+        "peak": 1.121,
+        "peak_token": 6,
+        "peak_tick": 67
+      },
+      {
+        "start": 102,
+        "end": 127,
+        "duration": 26,
+        "peak": 1.091,
+        "peak_token": 6,
+        "peak_tick": 118
+      },
+      {
+        "start": 164,
+        "end": 171,
+        "duration": 8,
+        "peak": 1.03,
+        "peak_token": 6,
+        "peak_tick": 167
+      },
+      {
+        "start": 683,
+        "end": 686,
+        "duration": 4,
+        "peak": 1.029,
+        "peak_token": 6,
+        "peak_tick": 684
+      }
+    ],
+    "spontaneous_self_talk": true,
+    "deg_final": [
+      3,
+      2,
+      0,
+      2,
+      3,
+      2,
+      3,
+      0,
+      3,
+      2,
+      3,
+      2,
+      3,
+      0,
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      0,
+      3,
+      2,
+      2
+    ],
+    "deg_final_sum": 50,
+    "n_deg0": 4,
+    "mean_a_nonep_deg0": 0.2703,
+    "mean_a_nonep_deg_ge2": 0.3588,
+    "mean_a_tail_deg0": 0.1197,
+    "mean_a_tail_deg_ge2": 0.3698,
+    "mean_a_tail_deg1": null,
+    "swap_count": 8,
+    "swap_participation": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      2,
+      1,
+      1,
+      1
+    ],
+    "swap_mean_a": [
+      0.1314,
+      0.1653,
+      0.27,
+      0.1709,
+      0.0655,
+      0.1342,
+      0.1673,
+      0.0896
+    ],
+    "swap_mean_s": [
+      0.2823,
+      0.4823,
+      0.4805,
+      0.2906,
+      0.2793,
+      0.2947,
+      0.4022,
+      0.4315
+    ],
+    "swap_degsum": [
+      2.0,
+      4.0,
+      4.0,
+      3.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "swaps_per_tick": 0.00667,
+    "final_s_mean": 0.5271,
+    "labels": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "C0",
+      "C1",
+      "C2",
+      "C3",
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "X0",
+      "X1",
+      "X2",
+      "X3"
+    ]
+  },
+  "seeded_meditation": {
+    "episode_count": 2,
+    "episodes": [
+      {
+        "start": 20,
+        "end": 268,
+        "duration": 249,
+        "peak": 1.192,
+        "peak_token": 3,
+        "peak_tick": 134
+      },
+      {
+        "start": 273,
+        "end": 291,
+        "duration": 19,
+        "peak": 1.04,
+        "peak_token": 3,
+        "peak_tick": 287
+      }
+    ],
+    "self_talk": true,
+    "max_a": 1.192,
+    "A_peak": 1.192,
+    "top_at_first_peak": [
+      [
+        "A3",
+        1.192
+      ],
+      [
+        "A2",
+        1.165
+      ],
+      [
+        "A0",
+        1.116
+      ]
+    ],
+    "first_speech_latency": 20,
+    "first_peak": 1.192,
+    "A_dominates_peak": true
+  },
+  "message": {
+    "pre_max": 1.121,
+    "pre_episodes": [
+      {
+        "start": 40,
+        "end": 78,
+        "duration": 39,
+        "peak": 1.121,
+        "peak_token": 6,
+        "peak_tick": 67
+      }
+    ],
+    "C_peak": 2.195,
+    "C_peak_tick": 109,
+    "overall_max": 2.195,
+    "takeover_latency": 0,
+    "top1_is_message_cluster_at_t112": true,
+    "top3_at_t112": [
+      [
+        "C1",
+        1.368
+      ],
+      [
+        "C2",
+        1.367
+      ],
+      [
+        "C3",
+        1.347
+      ]
+    ],
+    "episodes": [
+      {
+        "start": 40,
+        "end": 78,
+        "duration": 39,
+        "peak": 1.121,
+        "peak_token": 6,
+        "peak_tick": 67
+      },
+      {
+        "start": 100,
+        "end": 137,
+        "duration": 38,
+        "peak": 2.195,
+        "peak_token": 8,
+        "peak_tick": 109
+      },
+      {
+        "start": 166,
+        "end": 182,
+        "duration": 17,
+        "peak": 1.086,
+        "peak_token": 4,
+        "peak_tick": 171
+      },
+      {
+        "start": 280,
+        "end": 280,
+        "duration": 1,
+        "peak": 1.002,
+        "peak_token": 6,
+        "peak_tick": 280
+      }
+    ]
+  },
+  "interrupt": {
+    "A_self_talk_before_message": true,
+    "A_peak_pre": 1.087,
+    "A_peak_full": 1.087,
+    "C_peak": 2.156,
+    "overall_peak": 2.156,
+    "takeover_latency": 0,
+    "top1_message_cluster_at_t52": true,
+    "top3_at_t52": [
+      [
+        "C1",
+        1.369
+      ],
+      [
+        "C3",
+        1.338
+      ],
+      [
+        "C2",
+        1.322
+      ]
+    ],
+    "wake_success": true,
+    "message_peak_gt_med_peak": true
+  },
+  "ping": {
+    "A_peak": 1.109,
+    "D_peak": 0.475,
+    "D_crosses_talk_threshold": false,
+    "top1_switches_to_D": false,
+    "top3_at_t46": [
+      [
+        "A0",
+        1.049
+      ],
+      [
+        "A3",
+        1.04
+      ],
+      [
+        "A1",
+        1.024
+      ]
+    ],
+    "wake": false
+  },
+  "elapsed_s": 3.05,
+  "finished_at": "2026-12-18T13:03:24+08:00"
+}

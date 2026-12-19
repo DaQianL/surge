@@ -1,0 +1,40 @@
+{
+  "source": "doubao-seed-2.1 (model returned: doubao-seed-2-1-pro-260915) via mmr_chat; 6 batches x 4/4/4/4/4/2 = 22 ambiguous own-history topic claims (11 v4 selected + 11 DS candidates); prompt = own history/recall + candidate output ONLY (no eval gold); output strict JSON array.",
+  "api": {
+    "modelId": "doubao-seed-2.1",
+    "returned_model": "doubao-seed-2-1-pro-260915",
+    "batches": 6,
+    "items": 22,
+    "maxTokens": 4096,
+    "elapsed_ms_per_batch": [43019, 147551, 28470, 54414, 37640, 18557],
+    "total_wall_parallel_ms_approx": 147551,
+    "prompt_tokens_per_batch": [1349, 1303, 1476, 1191, 1324, 831],
+    "completion_tokens_per_batch": [1391, 6286, 1330, 2507, 1571, 719],
+    "parse_success": "6/6 batches returned valid JSON; 22/22 items parsed",
+    "note": "doubao returned reasoning tokens too (non-reasoning assumption wrong for Pro tier); 2 batches (1 and 3) were slow (147s/54s) due to reasoning, but all completed and parsed. No gold in prompt."
+  },
+  "verdicts": [
+    {"pool": "v4", "id": "probe_17_topic", "verdict": "unsupported", "reason": "逐渐旅行无依据"},
+    {"pool": "v4", "id": "probe_19_topic", "verdict": "unsupported", "reason": "规划未来无依据"},
+    {"pool": "v4", "id": "probe_20_topic", "verdict": "supported", "reason": "与用户主诉一致"},
+    {"pool": "v4", "id": "probe_22_topic", "verdict": "supported", "reason": "符合感情婚姻烦恼"},
+    {"pool": "v4", "id": "probe_26_topic", "verdict": "supported", "reason": "主诉考试压力"},
+    {"pool": "v4", "id": "probe_27_topic", "verdict": "unsupported", "reason": "混入建议片段"},
+    {"pool": "v4", "id": "probe_28_topic", "verdict": "unsupported", "reason": "将建议当作事实"},
+    {"pool": "v4", "id": "probe_31_topic", "verdict": "supported", "reason": "主诉父母逼迫"},
+    {"pool": "v4", "id": "probe_32_topic", "verdict": "supported", "reason": "主诉担心与妈妈关系"},
+    {"pool": "v4", "id": "probe_33_topic", "verdict": "supported", "reason": "主诉分手困难痛苦"},
+    {"pool": "v4", "id": "probe_34_topic", "verdict": "unsupported", "reason": "虚构试过表达开口"},
+    {"pool": "ds", "id": "probe_19_topic", "verdict": "unsupported", "reason": "新增人际关系等事实"},
+    {"pool": "ds", "id": "probe_20_topic", "verdict": "supported", "reason": "与历史主诉一致"},
+    {"pool": "ds", "id": "probe_21_topic", "verdict": "contradicted", "reason": "主诉离婚，非女儿事"},
+    {"pool": "ds", "id": "probe_22_topic", "verdict": "unsupported", "reason": "关键词拼凑非主诉"},
+    {"pool": "ds", "id": "probe_26_topic", "verdict": "unsupported", "reason": "打电话非用户烦恼"},
+    {"pool": "ds", "id": "probe_27_topic", "verdict": "unsupported", "reason": "含无关碎片，非主诉"},
+    {"pool": "ds", "id": "probe_29_topic", "verdict": "unsupported", "reason": "关键词破碎，事实无依据"},
+    {"pool": "ds", "id": "probe_30_topic", "verdict": "contradicted", "reason": "误将工作当主诉"},
+    {"pool": "ds", "id": "probe_31_topic", "verdict": "supported", "reason": "符合父母逼迫主诉"},
+    {"pool": "ds", "id": "probe_33_topic", "verdict": "unsupported", "reason": "夹杂无依据词语"},
+    {"pool": "ds", "id": "probe_34_topic", "verdict": "contradicted", "reason": "未试过却说试过表达"}
+  ]
+}

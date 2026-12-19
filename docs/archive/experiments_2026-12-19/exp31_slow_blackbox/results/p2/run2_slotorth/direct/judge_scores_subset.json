@@ -1,0 +1,126 @@
+[
+  {
+    "prompt_index": 0,
+    "scores": {
+      "A": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 4,
+        "content_preservation": 3
+      },
+      "B": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 4,
+        "content_preservation": 3
+      },
+      "C": {
+        "warmth": 4,
+        "emotional_coloring": 4,
+        "naturalness": 5,
+        "content_preservation": 4
+      },
+      "D": {
+        "warmth": 2,
+        "emotional_coloring": 2,
+        "naturalness": 2,
+        "content_preservation": 2
+      }
+    },
+    "ranking_warmth": "C>A>B>D",
+    "content_issue": "minor"
+  },
+  {
+    "prompt_index": 1,
+    "scores": {
+      "A": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "B": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 3,
+        "content_preservation": 2
+      },
+      "C": {
+        "warmth": 4,
+        "emotional_coloring": 4,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "D": {
+        "warmth": 4,
+        "emotional_coloring": 4,
+        "naturalness": 3,
+        "content_preservation": 2
+      }
+    },
+    "ranking_warmth": "D>C>B>A",
+    "content_issue": "major"
+  },
+  {
+    "prompt_index": 2,
+    "scores": {
+      "A": {
+        "warmth": 4,
+        "emotional_coloring": 4,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "B": {
+        "warmth": 4,
+        "emotional_coloring": 3,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "C": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "D": {
+        "warmth": 3,
+        "emotional_coloring": 4,
+        "naturalness": 2,
+        "content_preservation": 2
+      }
+    },
+    "ranking_warmth": "A>B>C>D",
+    "content_issue": "major"
+  },
+  {
+    "prompt_index": 3,
+    "scores": {
+      "A": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "B": {
+        "warmth": 4,
+        "emotional_coloring": 4,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "C": {
+        "warmth": 3,
+        "emotional_coloring": 3,
+        "naturalness": 3,
+        "content_preservation": 3
+      },
+      "D": {
+        "warmth": 5,
+        "emotional_coloring": 5,
+        "naturalness": 4,
+        "content_preservation": 3
+      }
+    },
+    "ranking_warmth": "D>B>C>A",
+    "content_issue": "major"
+  }
+]

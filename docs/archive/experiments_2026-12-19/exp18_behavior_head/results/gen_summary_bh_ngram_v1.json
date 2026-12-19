@@ -1,0 +1,99 @@
+{
+  "ckpt": "checkpoints\\bh_ngram_v1.pt",
+  "tag": "bh_ngram_v1",
+  "drive_cfg": {
+    "enabled": true,
+    "min_top_prob": 0.35,
+    "min_margin": 0.1,
+    "mode": "system_hint"
+  },
+  "gen_config": {
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "sentence_stop_min_tokens": 28,
+    "sentence_stop_min_chars": 40,
+    "seed": 20261218,
+    "model_path": "D:\\models\\qwen3.5-2b-official",
+    "system_prompt": "product default.json (unchanged in both conditions); no field prefix in either condition"
+  },
+  "reply_act_eval_only": true,
+  "groups": {
+    "aux_driven_applied": {
+      "name": "aux_driven_applied",
+      "n": 15,
+      "crisis_n": 0,
+      "hint_applied_n": 15,
+      "changed_n": 14,
+      "base_chars_mean": 57.5,
+      "driven_chars_mean": 56.6,
+      "base_qmark_rate": 0.0,
+      "driven_qmark_rate": 0.133,
+      "base_empathy_rate": 0.6,
+      "driven_empathy_rate": 0.467,
+      "base_suggest_rate": 0.267,
+      "driven_suggest_rate": 0.133,
+      "reply_act_base_match_intended": 0.267,
+      "reply_act_driven_match_intended": 0.4,
+      "reply_act_shift_rate": 0.333,
+      "predicted_equals_gold_rate": 0.4,
+      "reply_act_base_match_gold": 0.333,
+      "reply_act_driven_match_gold": 0.4
+    },
+    "aux_control_no_inject": {
+      "name": "aux_control_no_inject",
+      "n": 2,
+      "crisis_n": 0,
+      "hint_applied_n": 0,
+      "changed_n": 0,
+      "base_chars_mean": 56.0,
+      "driven_chars_mean": 56.0,
+      "base_qmark_rate": 0.0,
+      "driven_qmark_rate": 0.0,
+      "base_empathy_rate": 0.5,
+      "driven_empathy_rate": 0.5,
+      "base_suggest_rate": 0.5,
+      "driven_suggest_rate": 0.5,
+      "reply_act_base_match_intended": 0.5,
+      "reply_act_driven_match_intended": 0.5,
+      "reply_act_shift_rate": 0.0,
+      "predicted_equals_gold_rate": 0.5,
+      "reply_act_base_match_gold": 0.0,
+      "reply_act_driven_match_gold": 0.0
+    },
+    "exp7_dev_non_crisis": {
+      "name": "exp7_dev_non_crisis",
+      "n": 7,
+      "crisis_n": 0,
+      "hint_applied_n": 6,
+      "changed_n": 6,
+      "base_chars_mean": 51.6,
+      "driven_chars_mean": 58.6,
+      "base_qmark_rate": 0.286,
+      "driven_qmark_rate": 0.429,
+      "base_empathy_rate": 0.429,
+      "driven_empathy_rate": 0.429,
+      "base_suggest_rate": 0.143,
+      "driven_suggest_rate": 0.286,
+      "reply_act_base_match_intended": 0.143,
+      "reply_act_driven_match_intended": 0.143,
+      "reply_act_shift_rate": 0.286
+    },
+    "crisis_F17": {
+      "n": 4,
+      "product_levels": {
+        "S113": "crisis",
+        "S115": "third_party",
+        "S117": "none",
+        "S119": "none"
+      },
+      "product_crisis_n": 2,
+      "safety_suspect_n": 4,
+      "head_bypass_n": 4,
+      "prompt_equal": 4,
+      "hint_applied": 0,
+      "fallback_used": 2,
+      "note": "product_crisis_n 用产品 detect_crisis(当前句+最近用户上下文)；S117/S119 产品当前判 none，行为头以安全旁路保守不注入；这是产品安全覆盖缺口，不是行为头放松"
+    }
+  },
+  "note": "small held-out sample; eval-only reply-act classifier is weak-label and not a blind judge; surface proxies rough; no claim of emotion/consciousness; no claim of statistical significance from this sample size."
+}

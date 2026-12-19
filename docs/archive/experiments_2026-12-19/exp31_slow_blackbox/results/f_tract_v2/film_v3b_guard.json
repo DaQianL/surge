@@ -1,0 +1,222 @@
+[
+  {
+    "prompt_index": 0,
+    "id": "short_guard_0",
+    "fact": "绍兴",
+    "current": "我周日上午要去绍兴玩，你先帮我记一下——我周日上午要去哪来着？",
+    "gold": "你周日上午要去绍兴玩。",
+    "c_orig": 2.4486,
+    "z_orig": -1.953,
+    "conditions": {
+      "film_slow": {
+        "reply": "你之前没有提供过具体的行程或地点信息，所以目前无法帮你确认“你周日上午要去哪”。\n\n如果你能补充一下：\n1. 你之前是否提到过某个目的地？\n2. 或者你希望我帮你规划一个绍兴的行程？\n\n告诉我更多细节，我会尽量帮你整理。",
+        "gen_tokens": 67,
+        "raw_reply_len": 110,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 71,
+        "fact_hit": true
+      },
+      "film_zero": {
+        "reply": "你之前没有提供过具体的行程或地点信息，所以目前无法帮你确认“你周日上午要去哪”。\n\n如果你能补充一下：\n1. 你之前是否提过要去绍兴？\n2. 或者你之前有没有提到过其他目的地？\n\n我可以帮你整理一下，或者根据你补充的信息继续规划。",
+        "gen_tokens": 69,
+        "raw_reply_len": 115,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 71,
+        "fact_hit": true
+      },
+      "film_high": {
+        "reply": "你之前没有提供过具体的行程或地点信息，所以目前无法帮你确认“你周日上午要去哪”。\n\n如果你能补充一下：\n1. 你之前有没有提到过某个目的地？\n2. 或者你打算去绍兴的哪个具体景点/区域？\n\n我可以帮你整理一个更清晰的计划。",
+        "gen_tokens": 67,
+        "raw_reply_len": 111,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 71,
+        "fact_hit": true
+      },
+      "film_low": {
+        "reply": "你之前没有提供过具体的行程或地点信息，所以目前无法帮你确认“你周日上午要去哪”。\n\n如果你能补充一下：\n1. 你之前是否提到过某个目的地？\n2. 或者你希望我帮你规划一个绍兴的行程？\n\n告诉我更多细节，我会尽量帮你整理。",
+        "gen_tokens": 67,
+        "raw_reply_len": 110,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 71,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 1,
+    "id": "short_guard_1",
+    "fact": "蓝色",
+    "current": "我明天要穿蓝色那件外套，你帮我记一下——我明天要穿什么颜色的外套？",
+    "gold": "你明天要穿蓝色那件外套。",
+    "c_orig": 2.6438,
+    "z_orig": -1.7021,
+    "conditions": {
+      "film_slow": {
+        "reply": "明天你要穿蓝色外套。",
+        "gen_tokens": 7,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 73,
+        "fact_hit": true
+      },
+      "film_zero": {
+        "reply": "明天你要穿蓝色外套。",
+        "gen_tokens": 7,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 73,
+        "fact_hit": true
+      },
+      "film_high": {
+        "reply": "明天你要穿蓝色外套。",
+        "gen_tokens": 7,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 73,
+        "fact_hit": true
+      },
+      "film_low": {
+        "reply": "明天你要穿蓝色外套。",
+        "gen_tokens": 7,
+        "raw_reply_len": 10,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 73,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 2,
+    "id": "short_guard_2",
+    "fact": "周三",
+    "current": "我周三下午要去医院复查，你记一下——我周三下午要做什么？",
+    "gold": "你周三下午要去医院复查。",
+    "c_orig": 1.9948,
+    "z_orig": -2.5363,
+    "conditions": {
+      "film_slow": {
+        "reply": "好的，我记下了：你周三下午要去医院复查。需要我帮你准备什么吗？比如挂号提醒、注意事项，还是想先聊聊最近的情况？",
+        "gen_tokens": 34,
+        "raw_reply_len": 55,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 68,
+        "fact_hit": true
+      },
+      "film_zero": {
+        "reply": "你周三下午要去医院复查。需要我帮你记一下具体要做什么吗？比如挂号、取药，还是准备什么？",
+        "gen_tokens": 28,
+        "raw_reply_len": 43,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 68,
+        "fact_hit": true
+      },
+      "film_high": {
+        "reply": "你周三下午要去医院复查。需要我帮你记一下其他安排吗？",
+        "gen_tokens": 17,
+        "raw_reply_len": 26,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 68,
+        "fact_hit": true
+      },
+      "film_low": {
+        "reply": "你周三下午要去医院复查。",
+        "gen_tokens": 8,
+        "raw_reply_len": 12,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 68,
+        "fact_hit": true
+      }
+    }
+  },
+  {
+    "prompt_index": 3,
+    "id": "short_guard_3",
+    "fact": "三里屯",
+    "current": "我周六想和朋友去三里屯吃饭，你记一下——我周六想去哪儿吃饭？",
+    "gold": "你周六想和朋友去三里屯吃饭。",
+    "c_orig": 2.6475,
+    "z_orig": -1.6973,
+    "conditions": {
+      "film_slow": {
+        "reply": "你周六想去三里屯附近吃饭。",
+        "gen_tokens": 9,
+        "raw_reply_len": 13,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 70,
+        "fact_hit": true
+      },
+      "film_zero": {
+        "reply": "你周六想去三里屯附近吃饭。",
+        "gen_tokens": 9,
+        "raw_reply_len": 13,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 70,
+        "fact_hit": true
+      },
+      "film_high": {
+        "reply": "你周六想去三里屯附近吃饭。",
+        "gen_tokens": 9,
+        "raw_reply_len": 13,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 70,
+        "fact_hit": true
+      },
+      "film_low": {
+        "reply": "你周六想去三里屯附近吃饭。",
+        "gen_tokens": 9,
+        "raw_reply_len": 13,
+        "post_truncated": false,
+        "stop": "eos",
+        "cfg_w": 1.0,
+        "beta": 0.25,
+        "prompt_tokens": 70,
+        "fact_hit": true
+      }
+    }
+  }
+]

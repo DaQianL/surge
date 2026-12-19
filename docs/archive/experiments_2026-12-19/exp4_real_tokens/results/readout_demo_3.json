@@ -1,0 +1,172 @@
+{
+  "loaded_at": "2026-12-18T14:16:28+08:00",
+  "model": "D:\\models\\qwen3.5-2b-official",
+  "load_s": 5.06,
+  "vram_free_gb": 3.42,
+  "vram_total_gb": 8.0,
+  "vram_used_gb": 4.58,
+  "k": 8,
+  "max_new_tokens": 40,
+  "note": "real-token field top-k token embeddings used directly as soft prefix; NO training, NO gradient, no projector fit",
+  "results": [
+    {
+      "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+      "field_time_s": 0.049,
+      "matched_tokens": [
+        "\"",
+        "L",
+        "c",
+        ",",
+        "n",
+        "e",
+        "i"
+      ],
+      "top_tokens": [
+        {
+          "token": "让你",
+          "id": 99990,
+          "amp": 1.0336
+        },
+        {
+          "token": "我的",
+          "id": 96933,
+          "amp": 0.9529
+        },
+        {
+          "token": "感到",
+          "id": 99502,
+          "amp": 0.95
+        },
+        {
+          "token": "寻求",
+          "id": 104443,
+          "amp": 0.9003
+        },
+        {
+          "token": "他",
+          "id": 95948,
+          "amp": 0.8887
+        },
+        {
+          "token": "让我",
+          "id": 101600,
+          "amp": 0.8728
+        },
+        {
+          "token": "觉得",
+          "id": 97799,
+          "amp": 0.8683
+        },
+        {
+          "token": "心理",
+          "id": 97716,
+          "amp": 0.8624
+        }
+      ],
+      "conditions": {
+        "none": {
+          "text": "听到你最近一直感到焦虑且睡眠不佳，我非常理解这种感受。这种“睡不好”和“焦虑”的恶性循环确实非常消耗人的精力，让你白天也显得疲惫不堪。",
+          "gen_tokens": 40,
+          "gen_s": 1.847,
+          "tok_per_s": 21.65
+        },
+        "field_top_soft": {
+          "text": "听到你最近总是感到焦虑，甚至因为睡不好而陷入这种循环，我非常理解你的痛苦。这种“越焦虑越睡不着，越睡不着越焦虑”的状态，确实非常消耗人的能量",
+          "gen_tokens": 40,
+          "gen_s": 1.482,
+          "tok_per_s": 26.99
+        },
+        "shuffled_top_soft": {
+          "text": "听到你最近总是感到焦虑，甚至因为睡不好而困扰，我非常理解这种感受。这种“心里空落落的”或者“总觉得有人在盯着你”的感觉，其实是大脑在试图",
+          "gen_tokens": 40,
+          "gen_s": 1.444,
+          "tok_per_s": 27.71
+        },
+        "field_top_text_hint": {
+          "text": "我理解这种被焦虑缠绕、难以入眠的煎熬，那种心里总是空落落的滋味确实让人难受。\n\n既然你提到了“心理”层面的困扰，或许我们可以试着从那个角度",
+          "gen_tokens": 40,
+          "gen_s": 1.465,
+          "tok_per_s": 27.3
+        }
+      },
+      "vram_used_gb_after": 4.65
+    },
+    {
+      "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+      "field_time_s": 0.048,
+      "matched_tokens": [
+        "K"
+      ],
+      "top_tokens": [
+        {
+          "token": "这个",
+          "id": 96488,
+          "amp": 0.59
+        },
+        {
+          "token": "更加",
+          "id": 97797,
+          "amp": 0.5767
+        },
+        {
+          "token": "你们",
+          "id": 98614,
+          "amp": 0.5648
+        },
+        {
+          "token": "也可以",
+          "id": 98297,
+          "amp": 0.5594
+        },
+        {
+          "token": "你需要",
+          "id": 111083,
+          "amp": 0.548
+        },
+        {
+          "token": "同时",
+          "id": 97423,
+          "amp": 0.5355
+        },
+        {
+          "token": "情绪",
+          "id": 100607,
+          "amp": 0.5354
+        },
+        {
+          "token": "鼓励",
+          "id": 99995,
+          "amp": 0.5289
+        }
+      ],
+      "conditions": {
+        "none": {
+          "text": "感到后悔和不知道如何开口，这其实是**非常正常且普遍**的心理反应。\n\n吵架后的后悔，往往不是因为“你错了”，而是因为**你意识到这段关系可能因为这次冲突而",
+          "gen_tokens": 40,
+          "gen_s": 1.427,
+          "tok_per_s": 28.03
+        },
+        "field_top_soft": {
+          "text": "听到你这样说，我能感受到你此刻内心的**矛盾、愧疚，以及那种想要靠近却又害怕再次受伤**的拉扯感。这种“后悔”和“不知道怎么说”的纠结，恰恰",
+          "gen_tokens": 40,
+          "gen_s": 1.413,
+          "tok_per_s": 28.32
+        },
+        "shuffled_top_soft": {
+          "text": "听到你因为吵架后的后悔而纠结，真的很能理解这种“想弥补却不知如何下手”的无力感。这种心情就像心里堵着一块石头，明明知道错了，却找不到",
+          "gen_tokens": 40,
+          "gen_s": 1.406,
+          "tok_per_s": 28.44
+        },
+        "field_top_text_hint": {
+          "text": "他刚才那样吼你，让你心里堵得慌，那种后悔像潮水一样涌上来，可你又不想让他觉得你太脆弱，更不想让他觉得你是在无理取闹",
+          "gen_tokens": 40,
+          "gen_s": 1.422,
+          "tok_per_s": 28.12
+        }
+      },
+      "vram_used_gb_after": 4.65
+    }
+  ],
+  "peak_vram_note": "see vram_used_gb_after per prompt; free/total sampled after generation"
+}

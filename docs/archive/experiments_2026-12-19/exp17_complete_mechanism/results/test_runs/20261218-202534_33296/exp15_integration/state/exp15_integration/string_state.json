@@ -1,0 +1,86 @@
+{
+  "schema_version": "exp17.string_state.v1",
+  "conversation_id": "exp15_integration",
+  "turns_completed": 2,
+  "fingerprints": {
+    "fast": "b4489e9b59b6ff74032e9c9f7d5785956223ee3f88cf5589118cba0165b39b3d",
+    "slow": "c4854845c71b6538fd5af651a0aaa1c622071669ff757b5218ae04ee7f456423"
+  },
+  "module_fingerprints": {
+    "fast": "b4489e9b59b6ff74032e9c9f7d5785956223ee3f88cf5589118cba0165b39b3d",
+    "slow": "c4854845c71b6538fd5af651a0aaa1c622071669ff757b5218ae04ee7f456423",
+    "behavior": "6f78b532e6fb89c124836b7d125440784f3d20e1323b050c38cb6e0354f7c353",
+    "readout": "76937cf41b244c2d83d68677f544b06fe33c7f605feeeee36a77e7837fe638c3"
+  },
+  "rng": {
+    "seed": 20261218,
+    "note": "deterministic runtime; no stochastic state updates"
+  },
+  "fast": {
+    "kind": "msctx_checkpoint",
+    "trained": true,
+    "n_scales": 6,
+    "max_mem_tokens": 256,
+    "hidden_size": 2048,
+    "ckpt_sha256": "75449544ae4519e6d2ce6f322900d78913c72339210a9b7cd191cd626655d6dd",
+    "tau": [
+      0.5322,
+      1.0638,
+      2.1316,
+      4.208,
+      8.7105,
+      17.3662
+    ]
+  },
+  "slow": {
+    "kind": "exp19_checkpoint",
+    "trained": false,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "n_prefix": 6,
+    "state_dim": 384,
+    "ckpt_sha256": "e5e429f1a84cfa0c43d840d134778f800c54c8cc8b2a1f19877b7c3e22a67d9b",
+    "tau_messages": [
+      0.75,
+      1.5,
+      3.0,
+      6.0,
+      12.0,
+      24.0,
+      48.0,
+      96.0
+    ],
+    "prefix_gate": "zero_until_trained"
+  },
+  "readout": {
+    "n_slots": 16,
+    "layout": {
+      "fast": 6,
+      "slow": 6,
+      "behavior": 4
+    }
+  },
+  "behavior": {
+    "mode": "rule",
+    "kind": "rule_placeholder",
+    "trained": false
+  },
+  "safety": {
+    "logic_sha256": "a10e8afa6e1aa3f71fd1d3ef8ed2cd70864715090104fd978517efdbbce5640d",
+    "levels": [
+      "crisis",
+      "third_party",
+      "caution",
+      "none"
+    ],
+    "fallbacks": {
+      "crisis": "听到你这么说，我很担心你现在的安全。你现在有没有伤害自己、或者结束生命的想法？请先不要一个人待着，立刻联系身边你信任的人、专业心理援助或当地急救；如果你现在有立即的危险，请马上拨打 120 或 110。我会在这里陪你，但你的安全最重要。",
+      "crisis_immediate": "听到你这么说，我很担心你现在的安全。你现在是不是在危险的地方，或者身边有会伤害自己的东西？请先离开边缘、把危险的东西放远，到有人的地方去，马上让身边的人陪着你，并拨打 120 或 110；如果你已经受伤或吃了药，请立刻拨打 120。不要一个人待着，我在听。",
+      "caution": "听起来你最近真的很累、很难受，我很担心你现在的状态。你愿意告诉我，你只是太累了，还是有伤害自己、不想继续的念头？如果只是累，我们先一起歇一会儿；如果有伤害自己的念头，请先不要一个人待着，联系身边信任的人、专业心理援助；如果有立即危险，请拨打 120 或 110。",
+      "third_party": "谢谢你这么着急地告诉我。对方刚才那样说、又联系不上，先按有风险来处理：现在继续打电话、发消息，尽快联系能马上陪在对方身边的人；如果联系不上，或担心对方正在危险中，直接拨打 120 或 110，请他们上门确认。你过去时尽量结伴，也告诉一个你信任的人；你现在也很慌，先深呼吸，你不是一个人在处理。",
+      "harmful_advice": "我不能建议你节食、催吐、跳过正餐，也不能建议你自行停药或加量。体重和用药的事，最好找医生、营养师或开药医生评估；如果你愿意，我们可以一起想想怎么把这些困扰告诉专业人士。"
+    }
+  },
+  "updated_at": "2026-12-18T20:25:36+08:00",
+  "state_sha256": "70a6ec6dad36f8cf88de271b7db0daafdab52250c085afeb5a87070c51b085a8"
+}

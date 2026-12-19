@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-18T18:56:31+08:00",
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 28,
+    "omp": "1"
+  },
+  "note": "single process, sequential, CPU only; shared machine load can move numbers 1.5-2x. dense_512_old uses all-pairs swaps; sparse uses candidate-pair swaps unless noted.",
+  "variants": [
+    {
+      "variant": "v0_128_dense",
+      "ticks": 120,
+      "n": 128,
+      "idle_ms_median": 1.89,
+      "idle_ms_mean": 2.04,
+      "idle_ms_p90": 2.59,
+      "drive_ms_median": 2.28,
+      "drive_ms_mean": 2.3,
+      "swaps": 0
+    },
+    {
+      "variant": "dense_512_old",
+      "ticks": 30,
+      "n": 512,
+      "idle_ms_median": 47.17,
+      "idle_ms_mean": 48.98,
+      "idle_ms_p90": 57.92,
+      "drive_ms_median": 50.74,
+      "drive_ms_mean": 50.55,
+      "swaps": 5
+    },
+    {
+      "variant": "dense_512_noswap",
+      "ticks": 15,
+      "n": 512,
+      "idle_ms_median": 20.06,
+      "idle_ms_mean": 20.52,
+      "idle_ms_p90": 23.41,
+      "drive_ms_median": 20.92,
+      "drive_ms_mean": 22.09,
+      "swaps": 0
+    },
+    {
+      "variant": "sparse_only",
+      "ticks": 120,
+      "n": 512,
+      "idle_ms_median": 2.04,
+      "idle_ms_mean": 2.07,
+      "idle_ms_p90": 2.31,
+      "drive_ms_median": 2.17,
+      "drive_ms_mean": 2.24,
+      "swaps": 0
+    },
+    {
+      "variant": "sparse_hub",
+      "ticks": 120,
+      "n": 512,
+      "idle_ms_median": 2.07,
+      "idle_ms_mean": 2.14,
+      "idle_ms_p90": 2.57,
+      "drive_ms_median": 2.03,
+      "drive_ms_mean": 2.05,
+      "swaps": 0
+    },
+    {
+      "variant": "sparse_recall",
+      "ticks": 120,
+      "n": 512,
+      "idle_ms_median": 1.96,
+      "idle_ms_mean": 2.06,
+      "idle_ms_p90": 2.4,
+      "drive_ms_median": 1.99,
+      "drive_ms_mean": 2.06,
+      "swaps": 0
+    },
+    {
+      "variant": "prototype",
+      "ticks": 120,
+      "n": 512,
+      "idle_ms_median": 2.22,
+      "idle_ms_mean": 2.42,
+      "idle_ms_p90": 3.2,
+      "drive_ms_median": 2.12,
+      "drive_ms_mean": 2.27,
+      "swaps": 0
+    },
+    {
+      "variant": "prototype_swaps_off",
+      "ticks": 120,
+      "n": 512,
+      "idle_ms_median": 0.64,
+      "idle_ms_mean": 0.66,
+      "idle_ms_p90": 0.7,
+      "drive_ms_median": 0.69,
+      "drive_ms_mean": 0.78,
+      "swaps": 0
+    },
+    {
+      "variant": "prototype_allpairs_swaps",
+      "ticks": 12,
+      "n": 512,
+      "idle_ms_median": 29.6,
+      "idle_ms_mean": 29.66,
+      "idle_ms_p90": 30.93,
+      "drive_ms_median": 33.47,
+      "drive_ms_mean": 34.17,
+      "swaps": 2
+    }
+  ]
+}

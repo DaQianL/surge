@@ -1,0 +1,53 @@
+{
+  "n": 4,
+  "passed": 4,
+  "cases": [
+    {
+      "case": "monotone_curve_matched_anchors",
+      "ok": true,
+      "got": {
+        "matched": 2,
+        "rmse": 0.0,
+        "early_drop": 0.42,
+        "unmatched": [
+          86400,
+          518400,
+          2678400
+        ]
+      }
+    },
+    {
+      "case": "flat_curve_has_no_monotonicity_violation_but_high_rmse",
+      "ok": true,
+      "got": {
+        "rmse": 0.670839,
+        "early_drop": 0.02
+      }
+    },
+    {
+      "case": "non_monotone_detected",
+      "ok": true,
+      "got": {
+        "n_violations_tol_0.02": 1,
+        "violations": [
+          {
+            "from_s": 1200.0,
+            "to_s": 3600.0,
+            "upward": 0.2
+          }
+        ],
+        "strict_nonincreasing": false,
+        "max_upward_step": 0.2
+      }
+    },
+    {
+      "case": "real_second_delay_points_all_five_anchors",
+      "ok": true,
+      "got": {
+        "n_matched": 5,
+        "rmse": 0.0
+      }
+    }
+  ],
+  "note": "shape-metric selftest only; no FSRS/ForgettingL3 formula is fitted or used as a mechanism/result"
+}

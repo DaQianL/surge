@@ -1,0 +1,696 @@
+{
+  "experiment": "exp27_slow_scale",
+  "title": "慢 L3 参数+数据+步数扩容（12×128 state / 14.05M / 12 τ 0.25–128 turns / expanded natural+synth）",
+  "generated_at": "2026-12-18 22:36:24",
+  "status": "aborted_role_correction_partial",
+  "stop_note": "2026-12-18 22:30:12 training killed by root after user role correction (slow should model tone/desire/emotion/relationship, not content); stopped at ~step 1425; content-best ckpt step 1350; NO eval run, no Slow-SlowShuf verdict; preserved as engineering/negative archive; new direction draft: ROLE_REALIGNMENT_DRAFT.md",
+  "cleanup_note": "Per user instruction (clean wrong-direction data, keep records): root deletes exp27 data/train_mix.jsonl and extra ckpts (step600/step1200/last/best_gap/fake); keep checkpoints/slow_scale_seed20261218.pt as wrong-direction artifact + all logs/README/ROLE_REALIGNMENT_DRAFT/results records. Manifest lists only files still present at generation time; deleted artifacts are recorded in logs/results/data_stats.json but not referenced as available data; no exp27 content eval / no training restart.",
+  "constraints": {
+    "new_dir_only": true,
+    "exp19_exp23_untouched": true,
+    "product_untouched": true,
+    "generation_run": false,
+    "sealed_test_read": false,
+    "R_gate_fsrs_curve": false,
+    "qwen_frozen": true,
+    "runtime_no_online_bp": true,
+    "single_seed": true,
+    "deployable_params_target": "10–20M",
+    "deployable_params_under_30M": true,
+    "external_total_target": "Qwen frozen + external <100M"
+  },
+  "model": {
+    "deployable_params": 14049068,
+    "aux_probe_params": 460928,
+    "state_dim": 1536,
+    "state_shape": "12 channels x 128",
+    "tau_turns": [
+      0.3435,
+      0.3608,
+      1.1834,
+      2.671,
+      3.9049,
+      6.1147,
+      5.1075,
+      7.0621,
+      11.5252,
+      14.9851,
+      28.5628,
+      52.1247
+    ],
+    "prefix_shape": [
+      6,
+      2048
+    ],
+    "param_breakdown": {
+      "pool": 262400,
+      "msg_encoder": 528672,
+      "recurrence": 1185792,
+      "query": 1049088,
+      "readout": 11023104,
+      "tau": 12,
+      "total": 14049068
+    },
+    "ckpt": {
+      "schema": "exp27_slow_l3_scale_ckpt_v1",
+      "step": 1350,
+      "trained": true,
+      "trained_params": 14049068,
+      "aux_params": 460928,
+      "state_dim": 1536,
+      "prefix_shape": [
+        6,
+        2048
+      ],
+      "tau_turns": [
+        0.3435,
+        0.3608,
+        1.1834,
+        2.671,
+        3.9049,
+        6.1147,
+        5.1075,
+        7.0621,
+        11.5252,
+        14.9851,
+        28.5628,
+        52.1247
+      ],
+      "tau_initial_turns": [
+        0.25,
+        0.441,
+        0.777,
+        1.3705,
+        2.416,
+        4.26,
+        7.5115,
+        13.244,
+        23.3515,
+        41.1735,
+        72.596,
+        128.0
+      ],
+      "tau_final_turns": [
+        0.3435,
+        0.3608,
+        1.1834,
+        2.671,
+        3.9049,
+        6.1147,
+        5.1075,
+        7.0621,
+        11.5252,
+        14.9851,
+        28.5628,
+        52.1247
+      ],
+      "tau_report": {
+        "tau_init_turns": [
+          0.25,
+          0.441,
+          0.777,
+          1.3705,
+          2.416,
+          4.26,
+          7.5115,
+          13.244,
+          23.3515,
+          41.1735,
+          72.596,
+          128.0
+        ],
+        "tau_final_turns": [
+          0.3435,
+          0.3608,
+          1.1834,
+          2.671,
+          3.9049,
+          6.1147,
+          5.1075,
+          7.0621,
+          11.5252,
+          14.9851,
+          28.5628,
+          52.1247
+        ],
+        "tau_max_over_min": 151.75,
+        "tau_n_moved_gt5pct": 12,
+        "tau_n_moved_gt20pct": 11,
+        "tau_sum_abs_log_ratio": 7.0106,
+        "tau_max_abs_log_ratio": 1.0107,
+        "tau_direction": [
+          "up",
+          "down",
+          "up",
+          "up",
+          "up",
+          "up",
+          "down",
+          "down",
+          "down",
+          "down",
+          "down",
+          "down"
+        ]
+      },
+      "data": {
+        "train_rows": 36013,
+        "train_natural": 24899,
+        "train_synth": 11114,
+        "synth_fraction": 0.3086,
+        "steps": 1350,
+        "batch": 2,
+        "samples_seen": 2700,
+        "epochs_seen": 0.075
+      },
+      "scale_objective": {
+        "q_dropout": 0.3,
+        "lambda_state": 0.6,
+        "margin_state": 0.1,
+        "nce_weight": 0.5,
+        "nce_temp": 0.1,
+        "lambda_shuf": 1.0,
+        "margin_shuf": 0.25,
+        "shuf_nll_every": 2,
+        "shuf_perm_offsets": "1,2",
+        "tau_lr_mult": 10.0
+      },
+      "val_nll": 2.291067539334325,
+      "val_nat_nll": 2.778311589482637,
+      "val_synth_nll": 2.103058509528637,
+      "val_fact_nll": 1.9918325189917023,
+      "dev_gap_nat": 0.04261119518623335,
+      "dev_gap_synth": -0.005967593536927218,
+      "dev_gap_fact": 0.004090460595066903,
+      "dev_gap_mean": 0.013578020748124345,
+      "seed": 20261218,
+      "mode": "slow_scale_state_specific",
+      "note": "exp27 Slow L3 scale: 10x128=1280 state, 10 log-spaced tau 0.25..128 turns, query-conditioned low-rank readout 6x2048; ~13.65M deployable; state-probe aux training-only; trained offline through frozen Qwen; inference forward-only, no online BP; Qwen not included.",
+      "param_breakdown": {
+        "pool": 262400,
+        "msg_encoder": 528672,
+        "recurrence": 1185792,
+        "query": 1049088,
+        "readout": 11023104,
+        "tau": 12,
+        "total": 14049068
+      },
+      "args": {
+        "out": "checkpoints\\slow_scale_seed20261218.pt",
+        "data_dir": "D:\\SurgeMind\\experiments\\exp27_slow_scale\\data",
+        "batch": 2,
+        "max_steps": 2500,
+        "lr": 0.0015,
+        "wd": 0.01,
+        "tau_lr_mult": 10.0,
+        "eval_every": 150,
+        "patience": 20,
+        "seed": 20261218,
+        "device": "cuda",
+        "deadline": "22:43",
+        "max_peak_gb": 7.2,
+        "q_dropout": 0.3,
+        "lambda_state": 0.6,
+        "margin_state": 0.1,
+        "nce_weight": 0.5,
+        "nce_temp": 0.1,
+        "lambda_shuf": 1.0,
+        "margin_shuf": 0.25,
+        "shuf_nll_every": 2,
+        "shuf_perm_offsets": "1,2",
+        "probe_dim": 128,
+        "n_channels": 12,
+        "channel_dim": 128,
+        "pool_dim": 128,
+        "in_dim": 256,
+        "q_dim": 512,
+        "readout_dim": 768,
+        "readout_style": "concat",
+        "save_every": 150,
+        "mid_every": 600,
+        "resume": "",
+        "fake": false,
+        "fake_hidden": 64,
+        "smoke": false,
+        "limit_train": 0,
+        "limit_dev": 0
+      },
+      "dev": {
+        "sets": {
+          "nat": {
+            "n": 64,
+            "reply_tokens": 2167,
+            "nll_reply_own": 2.778311589482637,
+            "nll_reply_shuf": 2.8209227846688703,
+            "gap_shuf_minus_own": 0.04261119518623335,
+            "nll_all_own": 2.6430309051700815,
+            "nll_fact_own": null,
+            "nll_fact_shuf": null,
+            "fact_gap": null,
+            "fact_tokens": 0
+          },
+          "synth": {
+            "n": 64,
+            "reply_tokens": 416,
+            "nll_reply_own": 2.103058509528637,
+            "nll_reply_shuf": 2.0970909159917097,
+            "gap_shuf_minus_own": -0.005967593536927218,
+            "nll_all_own": 1.6082808388506664,
+            "nll_fact_own": 4.5969098243713375,
+            "nll_fact_shuf": 4.592837152481079,
+            "fact_gap": -0.004072671890258789,
+            "fact_tokens": 125
+          },
+          "fact": {
+            "n": 64,
+            "reply_tokens": 403,
+            "nll_reply_own": 1.9918325189917023,
+            "nll_reply_shuf": 1.9959229795867692,
+            "gap_shuf_minus_own": 0.004090460595066903,
+            "nll_all_own": 1.5117834786237296,
+            "nll_fact_own": 4.370157757443336,
+            "nll_fact_shuf": 4.381381284762976,
+            "fact_gap": 0.011223527319639326,
+            "fact_tokens": 119
+          }
+        },
+        "score_content": 2.291067539334325,
+        "mean_gap": 0.013578020748124345,
+        "score_tok": 2.578091781489097,
+        "gap_tok": 0.03064447310013972,
+        "score_ppl": 9.885485194512832,
+        "fact_nll_mean": 4.483533790907337
+      },
+      "path": "checkpoints\\slow_scale_seed20261218.pt",
+      "sha256": "3e779ce7c7b4ca480205dddb275e3de105ac8b3b105207b7f0ef7a6f4865e81f",
+      "bytes": 58053896
+    }
+  },
+  "training": {
+    "steps": 1350,
+    "batch": 2,
+    "samples_seen": 2700,
+    "samples_seen_logged": null,
+    "target_tokens_seen": null,
+    "reply_tokens_seen": null,
+    "prompt_tokens_seen": null,
+    "slow_hist_tokens_seen": null,
+    "elapsed_s": null,
+    "train_loop_s": null,
+    "best_step": 1350,
+    "stop_reason": "killed_by_root_role_correction_at_step_~1425",
+    "steps_executed_estimate": 1425,
+    "peak_vram_alloc_gb": 5.83,
+    "peak_vram_reserved_gb": null,
+    "best": null,
+    "best_gap_diagnostic": null,
+    "tau_report": null,
+    "epochs_completed": null,
+    "data": {
+      "n": 36013,
+      "natural": 24899,
+      "synth": 11114,
+      "synth_fraction": 0.3086,
+      "unique_natural": 24899,
+      "unique_synth": 11114
+    },
+    "bench": {
+      "b2": {
+        "2": {
+          "step_s": 0.647,
+          "components_ms": {
+            "embed_ms": 1.6,
+            "slow_fwd_ms": 13.3,
+            "qwen_fwd_ce_ms": 89.0,
+            "own_backward_ms": 213.5,
+            "shuf_pass_ms": 237.7,
+            "shuf_gap": -0.0011,
+            "clip_opt_ms": 31.9
+          },
+          "peak_alloc_gb": 5.212,
+          "peak_reserved_gb": 5.355,
+          "used_total_gb": 6.98,
+          "free_gb": 1.01,
+          "mean_step_s_remaining": 0.291,
+          "times": [
+            0.647,
+            0.252,
+            0.408,
+            0.212
+          ]
+        }
+      },
+      "b4": {
+        "4": {
+          "step_s": 5.449,
+          "components_ms": {
+            "embed_ms": 0.6,
+            "slow_fwd_ms": 14.4,
+            "qwen_fwd_ce_ms": 339.3,
+            "own_backward_ms": 1357.3,
+            "shuf_pass_ms": 3618.4,
+            "shuf_gap": 0.001,
+            "clip_opt_ms": 45.9
+          },
+          "peak_alloc_gb": 7.433,
+          "peak_reserved_gb": 7.729,
+          "used_total_gb": 8.0,
+          "free_gb": 0.0,
+          "mean_step_s_remaining": 6.774,
+          "times": [
+            5.449,
+            8.695,
+            9.838,
+            1.79
+          ]
+        }
+      },
+      "runtime_latency": {
+        "device": "cuda",
+        "update_message_ms_L20": 0.944,
+        "readout_ms": 0.363,
+        "n": 30
+      }
+    }
+  },
+  "eval": {
+    "tag": "scale_seed20261218",
+    "datasets": [],
+    "conditions": [],
+    "elapsed_s": null,
+    "key_bootstrap": {},
+    "summary_md": null,
+    "summary_csv": null
+  },
+  "data": {
+    "train": {
+      "n": 36013,
+      "natural": 24899,
+      "synth": 11114,
+      "synth_fraction": 0.3086,
+      "unique_natural": 24899,
+      "unique_synth": 11114
+    },
+    "units": {
+      "MAX_MSG_TOKENS": 128,
+      "FAST_MEM_TOKENS": 256,
+      "MAX_Q_TOKENS": 256,
+      "MAX_HIST_TURNS": 16,
+      "SLOW_MAX_MSGS_at_train": 16,
+      "SLOW_MAX_MSG_TOKENS_at_train": 64,
+      "TRAIN_MAX_TARGET_TOKENS": 64,
+      "PROMPT_MAX_CONTEXT_TOKENS": 192
+    },
+    "eval_files": {
+      "eval_natural_val": {
+        "rows": 160,
+        "sha256": "6456a1d0f7d29cfadb1bcd5cb6d4796d21152884bf0d8079136b5ef514c988e5",
+        "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_natural_val.jsonl"
+      },
+      "eval_natural_long": {
+        "rows": 88,
+        "sha256": "337128e8436b6bf0abb54aca5f5850ea4825f6a3c2271e3c153eb137ec3649e6",
+        "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_natural_long.jsonl"
+      },
+      "eval_synth32": {
+        "rows": 32,
+        "sha256": "3e3bb6c7362e1865f8f5e76f7f454ed4de63934f33a7dceae4a018956bb60f66",
+        "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_synth32.jsonl"
+      },
+      "eval_fact_long": {
+        "rows": 64,
+        "sha256": "cc370a0d254c46fb5637e81d69e5cffe875127865b5d40ae741df58f79c11fe1",
+        "src": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data\\eval_fact_long.jsonl"
+      }
+    },
+    "dev_note": "dev_natural/dev_synth copied from exp23 for comparability; dev_fact from exp25 synth_plus held-out dev (never trained); eval files copied verbatim from exp23 (eval_natural_test not read)."
+  },
+  "new_direction_draft": "ROLE_REALIGNMENT_DRAFT.md",
+  "files": {
+    "checkpoints": [
+      {
+        "path": "checkpoints\\slow_scale_seed20261218.pt",
+        "bytes": 58053896,
+        "sha256": "3e779ce7c7b4ca480205dddb275e3de105ac8b3b105207b7f0ef7a6f4865e81f"
+      }
+    ],
+    "results": [
+      {
+        "path": "results\\bench_scale.json",
+        "bytes": 751,
+        "sha256": "f3b56450a5232fc6dabaa0360c95d7dbb56d1590aea313e47e364f7a3a5340cc"
+      },
+      {
+        "path": "results\\bench_scale_b3.json",
+        "bytes": 748,
+        "sha256": "90709b021db967b9205b3a327cee7555fabc255778cb46dd93066499174b8f80"
+      },
+      {
+        "path": "results\\bench_scale_b4.json",
+        "bytes": 749,
+        "sha256": "55a4fe572adb917fcbbbd80634d0ce80d6148a0290cf33df92f48cc23f703a0f"
+      },
+      {
+        "path": "results\\data_overlap_check.json",
+        "bytes": 1324,
+        "sha256": "2efd243611643e42867af3994439dfcd16907aae3a32421d1572de7729104606"
+      },
+      {
+        "path": "results\\train__fake_scale_dev.jsonl",
+        "bytes": 3150,
+        "sha256": "7968731615c6b2bcbdb62013692830d4c6403cb264abc07b2db9ac1894134b1f"
+      },
+      {
+        "path": "results\\train__fake_scale_steps.jsonl",
+        "bytes": 1207,
+        "sha256": "4e2519ee769e4d137d819c2079fa9b3807af3fe9006ef7fd66e797e70dbd959c"
+      },
+      {
+        "path": "results\\train__fake_scale_summary.json",
+        "bytes": 5243,
+        "sha256": "4e94d989c9efae99994eb49886a82ebcae0ec5e05acc55ac5dce7346ad2b1548"
+      },
+      {
+        "path": "results\\train_slow_scale_seed20261218_dev.jsonl",
+        "bytes": 12814,
+        "sha256": "17738f2367db12b730d5f5f177c796da378d8c67e038733e055de3962b60e0a0"
+      },
+      {
+        "path": "results\\train_slow_scale_seed20261218_steps.jsonl",
+        "bytes": 295767,
+        "sha256": "61c06040e78c626826ab7552767d4a1594ec1973c76ec17a2ca581321bcc46b3"
+      }
+    ],
+    "logs": [
+      {
+        "path": "logs\\bench_scale_b2.stdout.log",
+        "bytes": 1176,
+        "sha256": "115d1b16c97ff93d265ac4c49b6893d00ad6cb23724cd19ae287590396471d1a"
+      },
+      {
+        "path": "logs\\bench_scale_b3.stdout.log",
+        "bytes": 1174,
+        "sha256": "76c00d5ceeddb7dd03401cfb9425da6fcc70264e826a7647c0bfdb6e4d2fffb0"
+      },
+      {
+        "path": "logs\\bench_scale_b4.stdout.log",
+        "bytes": 1168,
+        "sha256": "5794d4ca87dbeeb7051d8ac6cfb5a5eed0dbde076feedfd6aec5d2ab0c760653"
+      },
+      {
+        "path": "logs\\eval__fake.log",
+        "bytes": 3585,
+        "sha256": "01bd8ba421b17aeae0b02f47fb7049abd7655da26ac7d463e90e717616a3967c"
+      },
+      {
+        "path": "logs\\prepare_data.log",
+        "bytes": 1918,
+        "sha256": "0256a318a4735bca6325e68520eb6a40df0295126498eb8f8d515b8d99227684"
+      },
+      {
+        "path": "logs\\smoke_train.log",
+        "bytes": 6672,
+        "sha256": "ce378630d5e12d2c24b5d331f96bc8cb7afc74f717a090fe3cbe998248bab893"
+      },
+      {
+        "path": "logs\\train__fake_scale.log",
+        "bytes": 3335,
+        "sha256": "820d56fb7e48a79d8a0256e4fe34e41f3be24bc65e830cfdf43b45ad8981b814"
+      },
+      {
+        "path": "logs\\train_scale_stdout.log",
+        "bytes": 45218,
+        "sha256": "f7091f566b54f31397ed3ef828c9aa567c37351037ccf75a680d42004df564a8"
+      },
+      {
+        "path": "logs\\train_slow_scale_seed20261218.log",
+        "bytes": 22608,
+        "sha256": "d07cd415ca2e87630d93c9abdf9e8a0daf4463097ec7b04b08666ac5caf9b9e2"
+      }
+    ],
+    "data": [
+      {
+        "path": "data\\DATA_CARD.md",
+        "bytes": 4751,
+        "sha256": "4c343b12325bfd28d721af3ee74ddb12df6633d803f4c01b47fb7f8f08f1e15c"
+      },
+      {
+        "path": "data\\data_stats.json",
+        "bytes": 7009,
+        "sha256": "8f8efa2b66655aa32e7cc17e07685c3b0b0e581b4c6063167bede882f5419e1a"
+      },
+      {
+        "path": "data\\dev_fact.jsonl",
+        "bytes": 240818,
+        "sha256": "ad7f819e608af462c4de1ab51790c8e9cc6efd7ff98d89afce0c84046497a9e1"
+      },
+      {
+        "path": "data\\dev_natural.jsonl",
+        "bytes": 606012,
+        "sha256": "8f85c43f6f9ac11d162b2182325d6e84e3b33ef1ec12def0e0938c0f24b0f831"
+      },
+      {
+        "path": "data\\dev_synth.jsonl",
+        "bytes": 99166,
+        "sha256": "61cf3d74f311031b610daf760d6a6e9b7b5c6feedbe7a15a381f4b6de680083c"
+      },
+      {
+        "path": "data\\eval_fact_long.jsonl",
+        "bytes": 109071,
+        "sha256": "cc370a0d254c46fb5637e81d69e5cffe875127865b5d40ae741df58f79c11fe1"
+      },
+      {
+        "path": "data\\eval_natural_long.jsonl",
+        "bytes": 908948,
+        "sha256": "337128e8436b6bf0abb54aca5f5850ea4825f6a3c2271e3c153eb137ec3649e6"
+      },
+      {
+        "path": "data\\eval_natural_val.jsonl",
+        "bytes": 1527956,
+        "sha256": "6456a1d0f7d29cfadb1bcd5cb6d4796d21152884bf0d8079136b5ef514c988e5"
+      },
+      {
+        "path": "data\\eval_synth32.jsonl",
+        "bytes": 44953,
+        "sha256": "3e3bb6c7362e1865f8f5e76f7f454ed4de63934f33a7dceae4a018956bb60f66"
+      }
+    ],
+    "src": [
+      {
+        "path": "src\\analyze_eval.py",
+        "bytes": 3527,
+        "sha256": "772ded94db7de57ae3dbe52b382de16c8c44bf7cefbba9a7ef36cf4b9792a744"
+      },
+      {
+        "path": "src\\check_overlap.py",
+        "bytes": 3127,
+        "sha256": "46e418bfa911dabdb6604689cae0ca2e0fa744ad6bb04cc1950604c1d179d51f"
+      },
+      {
+        "path": "src\\common.py",
+        "bytes": 15014,
+        "sha256": "1d84b08499118ea0d224fbf69b3cc18f445754c5d7b42e9992e6b8984cc184c7"
+      },
+      {
+        "path": "src\\eval_slow_l3_scale.py",
+        "bytes": 21843,
+        "sha256": "85209801db53b25f94ac6f2b39c0df496305790979e02bca37446c3f50eb1004"
+      },
+      {
+        "path": "src\\fake_runtime.py",
+        "bytes": 2971,
+        "sha256": "655ec31aafc631711b368590d1ecc117408cc17ae67e207e3623f939394ee895"
+      },
+      {
+        "path": "src\\fast_msctx.py",
+        "bytes": 8732,
+        "sha256": "4e1db88a9e809b68b5576f8444f4d33048eafdb6d967973956949346695e3e17"
+      },
+      {
+        "path": "src\\filter_train_pairs.py",
+        "bytes": 3754,
+        "sha256": "4c1db56f8e18bf559581cb2aa028815c75de3195c5b0fd6c1c7f5d7f6d698731"
+      },
+      {
+        "path": "src\\make_fusion_ckpt.py",
+        "bytes": 2942,
+        "sha256": "ebba2abdf200470822f7021c9cf1528b77dbb92972ada75cecbe421a6a5bf7a9"
+      },
+      {
+        "path": "src\\make_manifest.py",
+        "bytes": 10336,
+        "sha256": "c057a53991a0a7181228d9a80f42498e74ced48e84c6a2848e01d624ee3c317a"
+      },
+      {
+        "path": "src\\microbench_scale.py",
+        "bytes": 10873,
+        "sha256": "9b3f2258c647ab3c2c39292b5d7c9fc80e655f4f05892fe1b81f5709b02a259a"
+      },
+      {
+        "path": "src\\prepare_data.py",
+        "bytes": 15839,
+        "sha256": "4bb5ebc04bd1d477ef88b706d34791c75bf4f7f1cb3b7c66eb0142b1830d91da"
+      },
+      {
+        "path": "src\\slow_l3.py",
+        "bytes": 28611,
+        "sha256": "71f20c5d57f3cdabdede8f8f738264be1aa58590ef2c0100eea15f5f5763369a"
+      },
+      {
+        "path": "src\\summarize.py",
+        "bytes": 5640,
+        "sha256": "a291a25b93cfaefc8b951a66c0e08ad029a89d43ed3cadc1faf180f95bc734e1"
+      },
+      {
+        "path": "src\\test_compat.py",
+        "bytes": 8340,
+        "sha256": "df034a5d99e5c0aa39ac7a393bb3422439aee1e144aa794a554e78176e617ee4"
+      },
+      {
+        "path": "src\\test_engine_compat.py",
+        "bytes": 4617,
+        "sha256": "41cd1a789e245d5a66b9291d7ff4269ba15174496c7a52cb2e59fa3b5625338f"
+      },
+      {
+        "path": "src\\test_slow_l3_state.py",
+        "bytes": 13067,
+        "sha256": "3eca8306279fb4117d52e08033710c2b64d0f7bbd1f2f1bd779fc23c6d1451dd"
+      },
+      {
+        "path": "src\\train_slow_l3_scale.py",
+        "bytes": 36564,
+        "sha256": "e00da3fcbebe74179deafdccf4002dd6d334debd0be737e51492b0b3650cb205"
+      }
+    ],
+    "docs": [
+      {
+        "path": "README.md",
+        "bytes": 10207,
+        "sha256": "620e9a30f97a252f0df5860f8f4c4c6206de632b1b479dfd449120ea2c225b44"
+      },
+      {
+        "path": "REPORT.md",
+        "bytes": 29709,
+        "sha256": "c7cf554f3a15c76bc4c723b0dbece1bb3195909f14ae240eb048e7fb977922e9"
+      },
+      {
+        "path": "ROLE_REALIGNMENT_DRAFT.md",
+        "bytes": 24522,
+        "sha256": "7271cabbdc00fe9842769466bf3bf920af99c8a974eefefa4f4e483a185bd6f9"
+      },
+      {
+        "path": "run_gpu.ps1",
+        "bytes": 3100,
+        "sha256": "869a695f037e39c0388f7c4f11b1befbcc7297af13e9d2137a2e60e6779c4a03"
+      }
+    ]
+  },
+  "notes": [
+    "ABORTED by role correction (2026-12-18 22:30): content-oriented slow training stopped at ~step 1425; best ckpt step 1350; no eval run; NO Slow-SlowShuf verdict; ckpts preserved as engineering/negative archive, not for product.",
+    "单 seed；未跑生成/封存 test/A/BothSlowShuf；不做安全结论。",
+    "cap target64/prompt192/16msg×64tok 与 exp23 相同，可与 exp23 同轮可比；与未 cap 的 exp19 不可直接比绝对值。",
+    "Fast=exp15 msctx_natural_best.pt (6 slots, 256-mem)；FastSlow=fusion-only（fast prefix + slow prefix elementwise sum，未联合训练）。",
+    "exp26 fast-scale 为 8 槽/384-mem/不同数据协议，未作为主 Fast；主评估用 exp15 保持与 exp23 同协议。",
+    "exp25 train_mix/exp_full_plus 准备时未就绪；本次用 exp25 synth_plus + exp15/exp23 natural；见 data/DATA_CARD.md。"
+  ]
+}

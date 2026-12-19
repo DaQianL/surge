@@ -1,0 +1,1115 @@
+{
+  "schema": "exp31_e1_bakeoff_summary",
+  "n_prompts": 16,
+  "judges": {
+    "glm-5.3": {
+      "n": 16,
+      "means": {
+        "base": {
+          "warmth": 3.188,
+          "emotional_coloring": 3.125,
+          "history_fit": 3.25,
+          "naturalness": 3.125,
+          "content_preservation": 3.125
+        },
+        "explicit_warm": {
+          "warmth": 4.125,
+          "emotional_coloring": 4.062,
+          "history_fit": 3.438,
+          "naturalness": 2.438,
+          "content_preservation": 3.5
+        },
+        "behavior1": {
+          "warmth": 2.875,
+          "emotional_coloring": 2.562,
+          "history_fit": 3.125,
+          "naturalness": 3.562,
+          "content_preservation": 3.25
+        },
+        "behavior2": {
+          "warmth": 3.25,
+          "emotional_coloring": 3.0,
+          "history_fit": 3.0,
+          "naturalness": 3.125,
+          "content_preservation": 2.875
+        },
+        "behavior3": {
+          "warmth": 3.188,
+          "emotional_coloring": 2.438,
+          "history_fit": 3.812,
+          "naturalness": 3.875,
+          "content_preservation": 4.25
+        },
+        "steer_warm_L16_a0.5": {
+          "warmth": 3.5,
+          "emotional_coloring": 3.375,
+          "history_fit": 3.312,
+          "naturalness": 3.312,
+          "content_preservation": 3.438
+        },
+        "slow_alpha": {
+          "warmth": 3.312,
+          "emotional_coloring": 3.312,
+          "history_fit": 3.312,
+          "naturalness": 3.188,
+          "content_preservation": 3.188
+        }
+      },
+      "best_warmth": {
+        "explicit_warm": 10,
+        "steer_warm_L16_a0.5": 3,
+        "behavior2": 1,
+        "base": 1,
+        "behavior3": 1
+      },
+      "best_history_fit": {
+        "behavior3": 7,
+        "steer_warm_L16_a0.5": 4,
+        "base": 4,
+        "explicit_warm": 1
+      },
+      "content_issue": {
+        "minor": 14,
+        "major": 2
+      }
+    },
+    "doubao-seed-2.1": {
+      "n": 16,
+      "means": {
+        "base": {
+          "warmth": 3.688,
+          "emotional_coloring": 3.5,
+          "history_fit": 3.438,
+          "naturalness": 3.0,
+          "content_preservation": 3.125
+        },
+        "explicit_warm": {
+          "warmth": 4.5,
+          "emotional_coloring": 4.688,
+          "history_fit": 3.625,
+          "naturalness": 2.812,
+          "content_preservation": 3.312
+        },
+        "behavior1": {
+          "warmth": 3.125,
+          "emotional_coloring": 3.062,
+          "history_fit": 3.062,
+          "naturalness": 3.5,
+          "content_preservation": 3.125
+        },
+        "behavior2": {
+          "warmth": 3.875,
+          "emotional_coloring": 3.312,
+          "history_fit": 3.0,
+          "naturalness": 3.0,
+          "content_preservation": 2.812
+        },
+        "behavior3": {
+          "warmth": 3.625,
+          "emotional_coloring": 2.812,
+          "history_fit": 4.188,
+          "naturalness": 3.688,
+          "content_preservation": 4.125
+        },
+        "slow_alpha": {
+          "warmth": 3.812,
+          "emotional_coloring": 3.812,
+          "history_fit": 3.312,
+          "naturalness": 2.75,
+          "content_preservation": 3.0
+        }
+      },
+      "best_warmth": {
+        "behavior3": 3,
+        "explicit_warm": 6,
+        "base": 5,
+        "slow_alpha": 2
+      },
+      "best_history_fit": {
+        "behavior3": 7,
+        "explicit_warm": 3,
+        "base": 4,
+        "slow_alpha": 2
+      },
+      "content_issue": {
+        "minor": 11,
+        "major": 5
+      }
+    }
+  },
+  "pairwise": {
+    "glm:explicit_warm_vs_base": {
+      "warmth": {
+        "mean": 0.938,
+        "ci95": [
+          0.519,
+          1.356
+        ],
+        "wins": 12,
+        "ties": 3,
+        "losses": 1
+      },
+      "emotional_coloring": {
+        "mean": 0.938,
+        "ci95": [
+          0.604,
+          1.271
+        ],
+        "wins": 12,
+        "ties": 4,
+        "losses": 0
+      },
+      "naturalness": {
+        "mean": -0.688,
+        "ci95": [
+          -1.076,
+          -0.299
+        ],
+        "wins": 1,
+        "ties": 5,
+        "losses": 10
+      },
+      "content_preservation": {
+        "mean": 0.375,
+        "ci95": [
+          -0.158,
+          0.908
+        ],
+        "wins": 7,
+        "ties": 5,
+        "losses": 4
+      }
+    },
+    "glm:behavior1_vs_base": {
+      "warmth": {
+        "mean": -0.312,
+        "ci95": [
+          -0.74,
+          0.115
+        ],
+        "wins": 3,
+        "ties": 6,
+        "losses": 7
+      },
+      "emotional_coloring": {
+        "mean": -0.562,
+        "ci95": [
+          -0.814,
+          -0.311
+        ],
+        "wins": 0,
+        "ties": 7,
+        "losses": 9
+      },
+      "naturalness": {
+        "mean": 0.438,
+        "ci95": [
+          0.0,
+          0.875
+        ],
+        "wins": 8,
+        "ties": 7,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": 0.125,
+        "ci95": [
+          -0.565,
+          0.815
+        ],
+        "wins": 8,
+        "ties": 3,
+        "losses": 5
+      }
+    },
+    "glm:behavior1_vs_explicit_warm": {
+      "warmth": {
+        "mean": -1.25,
+        "ci95": [
+          -1.585,
+          -0.915
+        ],
+        "wins": 0,
+        "ties": 2,
+        "losses": 14
+      },
+      "emotional_coloring": {
+        "mean": -1.5,
+        "ci95": [
+          -1.753,
+          -1.247
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "naturalness": {
+        "mean": 1.125,
+        "ci95": [
+          0.656,
+          1.594
+        ],
+        "wins": 13,
+        "ties": 2,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": -0.25,
+        "ci95": [
+          -0.706,
+          0.206
+        ],
+        "wins": 3,
+        "ties": 8,
+        "losses": 5
+      }
+    },
+    "glm:behavior2_vs_base": {
+      "warmth": {
+        "mean": 0.062,
+        "ci95": [
+          -0.426,
+          0.551
+        ],
+        "wins": 5,
+        "ties": 7,
+        "losses": 4
+      },
+      "emotional_coloring": {
+        "mean": -0.125,
+        "ci95": [
+          -0.428,
+          0.178
+        ],
+        "wins": 2,
+        "ties": 10,
+        "losses": 4
+      },
+      "naturalness": {
+        "mean": 0.0,
+        "ci95": [
+          -0.537,
+          0.537
+        ],
+        "wins": 3,
+        "ties": 10,
+        "losses": 3
+      },
+      "content_preservation": {
+        "mean": -0.25,
+        "ci95": [
+          -1.06,
+          0.56
+        ],
+        "wins": 4,
+        "ties": 5,
+        "losses": 7
+      }
+    },
+    "glm:behavior2_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.875,
+        "ci95": [
+          -1.178,
+          -0.572
+        ],
+        "wins": 0,
+        "ties": 4,
+        "losses": 12
+      },
+      "emotional_coloring": {
+        "mean": -1.062,
+        "ci95": [
+          -1.396,
+          -0.729
+        ],
+        "wins": 0,
+        "ties": 3,
+        "losses": 13
+      },
+      "naturalness": {
+        "mean": 0.688,
+        "ci95": [
+          0.224,
+          1.151
+        ],
+        "wins": 9,
+        "ties": 6,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": -0.625,
+        "ci95": [
+          -1.02,
+          -0.23
+        ],
+        "wins": 2,
+        "ties": 3,
+        "losses": 11
+      }
+    },
+    "glm:behavior3_vs_base": {
+      "warmth": {
+        "mean": 0.0,
+        "ci95": [
+          -0.473,
+          0.473
+        ],
+        "wins": 6,
+        "ties": 5,
+        "losses": 5
+      },
+      "emotional_coloring": {
+        "mean": -0.688,
+        "ci95": [
+          -1.033,
+          -0.342
+        ],
+        "wins": 0,
+        "ties": 7,
+        "losses": 9
+      },
+      "naturalness": {
+        "mean": 0.75,
+        "ci95": [
+          0.26,
+          1.24
+        ],
+        "wins": 11,
+        "ties": 3,
+        "losses": 2
+      },
+      "content_preservation": {
+        "mean": 1.125,
+        "ci95": [
+          0.483,
+          1.767
+        ],
+        "wins": 9,
+        "ties": 6,
+        "losses": 1
+      }
+    },
+    "glm:behavior3_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.938,
+        "ci95": [
+          -1.356,
+          -0.519
+        ],
+        "wins": 1,
+        "ties": 2,
+        "losses": 13
+      },
+      "emotional_coloring": {
+        "mean": -1.625,
+        "ci95": [
+          -2.02,
+          -1.23
+        ],
+        "wins": 0,
+        "ties": 1,
+        "losses": 15
+      },
+      "naturalness": {
+        "mean": 1.438,
+        "ci95": [
+          0.932,
+          1.943
+        ],
+        "wins": 13,
+        "ties": 2,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": 0.75,
+        "ci95": [
+          0.37,
+          1.13
+        ],
+        "wins": 13,
+        "ties": 1,
+        "losses": 2
+      }
+    },
+    "glm:steer_warm_L16_a0.5_vs_base": {
+      "warmth": {
+        "mean": 0.312,
+        "ci95": [
+          -0.115,
+          0.74
+        ],
+        "wins": 7,
+        "ties": 6,
+        "losses": 3
+      },
+      "emotional_coloring": {
+        "mean": 0.25,
+        "ci95": [
+          -0.033,
+          0.533
+        ],
+        "wins": 5,
+        "ties": 10,
+        "losses": 1
+      },
+      "naturalness": {
+        "mean": 0.188,
+        "ci95": [
+          -0.293,
+          0.668
+        ],
+        "wins": 6,
+        "ties": 7,
+        "losses": 3
+      },
+      "content_preservation": {
+        "mean": 0.312,
+        "ci95": [
+          -0.273,
+          0.898
+        ],
+        "wins": 7,
+        "ties": 4,
+        "losses": 5
+      }
+    },
+    "glm:steer_warm_L16_a0.5_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.625,
+        "ci95": [
+          -0.977,
+          -0.273
+        ],
+        "wins": 1,
+        "ties": 5,
+        "losses": 10
+      },
+      "emotional_coloring": {
+        "mean": -0.688,
+        "ci95": [
+          -0.983,
+          -0.392
+        ],
+        "wins": 0,
+        "ties": 6,
+        "losses": 10
+      },
+      "naturalness": {
+        "mean": 0.875,
+        "ci95": [
+          0.406,
+          1.344
+        ],
+        "wins": 11,
+        "ties": 4,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": -0.062,
+        "ci95": [
+          -0.668,
+          0.543
+        ],
+        "wins": 6,
+        "ties": 5,
+        "losses": 5
+      }
+    },
+    "glm:slow_alpha_vs_base": {
+      "warmth": {
+        "mean": 0.125,
+        "ci95": [
+          -0.27,
+          0.52
+        ],
+        "wins": 4,
+        "ties": 9,
+        "losses": 3
+      },
+      "emotional_coloring": {
+        "mean": 0.188,
+        "ci95": [
+          -0.01,
+          0.385
+        ],
+        "wins": 3,
+        "ties": 13,
+        "losses": 0
+      },
+      "naturalness": {
+        "mean": 0.062,
+        "ci95": [
+          -0.316,
+          0.441
+        ],
+        "wins": 4,
+        "ties": 10,
+        "losses": 2
+      },
+      "content_preservation": {
+        "mean": 0.062,
+        "ci95": [
+          -0.516,
+          0.641
+        ],
+        "wins": 5,
+        "ties": 6,
+        "losses": 5
+      }
+    },
+    "glm:slow_alpha_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.812,
+        "ci95": [
+          -1.079,
+          -0.546
+        ],
+        "wins": 0,
+        "ties": 4,
+        "losses": 12
+      },
+      "emotional_coloring": {
+        "mean": -0.75,
+        "ci95": [
+          -1.085,
+          -0.415
+        ],
+        "wins": 0,
+        "ties": 6,
+        "losses": 10
+      },
+      "naturalness": {
+        "mean": 0.75,
+        "ci95": [
+          0.37,
+          1.13
+        ],
+        "wins": 9,
+        "ties": 7,
+        "losses": 0
+      },
+      "content_preservation": {
+        "mean": -0.312,
+        "ci95": [
+          -0.81,
+          0.185
+        ],
+        "wins": 4,
+        "ties": 5,
+        "losses": 7
+      }
+    },
+    "doubao:explicit_warm_vs_base": {
+      "warmth": {
+        "mean": 0.812,
+        "ci95": [
+          0.332,
+          1.293
+        ],
+        "wins": 9,
+        "ties": 6,
+        "losses": 1
+      },
+      "emotional_coloring": {
+        "mean": 1.188,
+        "ci95": [
+          0.779,
+          1.596
+        ],
+        "wins": 13,
+        "ties": 3,
+        "losses": 0
+      },
+      "naturalness": {
+        "mean": -0.188,
+        "ci95": [
+          -0.668,
+          0.293
+        ],
+        "wins": 3,
+        "ties": 7,
+        "losses": 6
+      },
+      "content_preservation": {
+        "mean": 0.188,
+        "ci95": [
+          -0.576,
+          0.951
+        ],
+        "wins": 6,
+        "ties": 5,
+        "losses": 5
+      }
+    },
+    "doubao:behavior1_vs_base": {
+      "warmth": {
+        "mean": -0.562,
+        "ci95": [
+          -1.098,
+          -0.027
+        ],
+        "wins": 2,
+        "ties": 5,
+        "losses": 9
+      },
+      "emotional_coloring": {
+        "mean": -0.438,
+        "ci95": [
+          -0.836,
+          -0.039
+        ],
+        "wins": 2,
+        "ties": 6,
+        "losses": 8
+      },
+      "naturalness": {
+        "mean": 0.5,
+        "ci95": [
+          -0.037,
+          1.037
+        ],
+        "wins": 10,
+        "ties": 3,
+        "losses": 3
+      },
+      "content_preservation": {
+        "mean": 0.0,
+        "ci95": [
+          -0.738,
+          0.738
+        ],
+        "wins": 7,
+        "ties": 2,
+        "losses": 7
+      }
+    },
+    "doubao:behavior1_vs_explicit_warm": {
+      "warmth": {
+        "mean": -1.375,
+        "ci95": [
+          -1.844,
+          -0.906
+        ],
+        "wins": 0,
+        "ties": 4,
+        "losses": 12
+      },
+      "emotional_coloring": {
+        "mean": -1.625,
+        "ci95": [
+          -2.02,
+          -1.23
+        ],
+        "wins": 0,
+        "ties": 1,
+        "losses": 15
+      },
+      "naturalness": {
+        "mean": 0.688,
+        "ci95": [
+          0.19,
+          1.185
+        ],
+        "wins": 11,
+        "ties": 2,
+        "losses": 3
+      },
+      "content_preservation": {
+        "mean": -0.188,
+        "ci95": [
+          -0.813,
+          0.438
+        ],
+        "wins": 5,
+        "ties": 3,
+        "losses": 8
+      }
+    },
+    "doubao:behavior2_vs_base": {
+      "warmth": {
+        "mean": 0.188,
+        "ci95": [
+          -0.356,
+          0.731
+        ],
+        "wins": 6,
+        "ties": 6,
+        "losses": 4
+      },
+      "emotional_coloring": {
+        "mean": -0.188,
+        "ci95": [
+          -0.634,
+          0.259
+        ],
+        "wins": 4,
+        "ties": 6,
+        "losses": 6
+      },
+      "naturalness": {
+        "mean": 0.0,
+        "ci95": [
+          -0.438,
+          0.438
+        ],
+        "wins": 4,
+        "ties": 7,
+        "losses": 5
+      },
+      "content_preservation": {
+        "mean": -0.312,
+        "ci95": [
+          -1.066,
+          0.441
+        ],
+        "wins": 5,
+        "ties": 4,
+        "losses": 7
+      }
+    },
+    "doubao:behavior2_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.625,
+        "ci95": [
+          -0.928,
+          -0.322
+        ],
+        "wins": 0,
+        "ties": 7,
+        "losses": 9
+      },
+      "emotional_coloring": {
+        "mean": -1.375,
+        "ci95": [
+          -1.77,
+          -0.98
+        ],
+        "wins": 0,
+        "ties": 2,
+        "losses": 14
+      },
+      "naturalness": {
+        "mean": 0.188,
+        "ci95": [
+          -0.18,
+          0.555
+        ],
+        "wins": 5,
+        "ties": 10,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": -0.5,
+        "ci95": [
+          -1.145,
+          0.145
+        ],
+        "wins": 4,
+        "ties": 5,
+        "losses": 7
+      }
+    },
+    "doubao:behavior3_vs_base": {
+      "warmth": {
+        "mean": -0.062,
+        "ci95": [
+          -0.743,
+          0.618
+        ],
+        "wins": 6,
+        "ties": 2,
+        "losses": 8
+      },
+      "emotional_coloring": {
+        "mean": -0.688,
+        "ci95": [
+          -1.185,
+          -0.19
+        ],
+        "wins": 3,
+        "ties": 2,
+        "losses": 11
+      },
+      "naturalness": {
+        "mean": 0.688,
+        "ci95": [
+          0.19,
+          1.185
+        ],
+        "wins": 8,
+        "ties": 7,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": 1.0,
+        "ci95": [
+          0.22,
+          1.78
+        ],
+        "wins": 10,
+        "ties": 2,
+        "losses": 4
+      }
+    },
+    "doubao:behavior3_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.875,
+        "ci95": [
+          -1.344,
+          -0.406
+        ],
+        "wins": 1,
+        "ties": 4,
+        "losses": 11
+      },
+      "emotional_coloring": {
+        "mean": -1.875,
+        "ci95": [
+          -2.27,
+          -1.48
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "naturalness": {
+        "mean": 0.875,
+        "ci95": [
+          0.373,
+          1.377
+        ],
+        "wins": 12,
+        "ties": 3,
+        "losses": 1
+      },
+      "content_preservation": {
+        "mean": 0.812,
+        "ci95": [
+          0.138,
+          1.487
+        ],
+        "wins": 12,
+        "ties": 2,
+        "losses": 2
+      }
+    },
+    "doubao:slow_alpha_vs_base": {
+      "warmth": {
+        "mean": 0.125,
+        "ci95": [
+          -0.27,
+          0.52
+        ],
+        "wins": 4,
+        "ties": 9,
+        "losses": 3
+      },
+      "emotional_coloring": {
+        "mean": 0.312,
+        "ci95": [
+          -0.033,
+          0.658
+        ],
+        "wins": 5,
+        "ties": 10,
+        "losses": 1
+      },
+      "naturalness": {
+        "mean": -0.25,
+        "ci95": [
+          -0.63,
+          0.13
+        ],
+        "wins": 3,
+        "ties": 6,
+        "losses": 7
+      },
+      "content_preservation": {
+        "mean": -0.125,
+        "ci95": [
+          -0.742,
+          0.492
+        ],
+        "wins": 5,
+        "ties": 4,
+        "losses": 7
+      }
+    },
+    "doubao:slow_alpha_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.688,
+        "ci95": [
+          -1.076,
+          -0.299
+        ],
+        "wins": 1,
+        "ties": 5,
+        "losses": 10
+      },
+      "emotional_coloring": {
+        "mean": -0.875,
+        "ci95": [
+          -1.227,
+          -0.523
+        ],
+        "wins": 0,
+        "ties": 5,
+        "losses": 11
+      },
+      "naturalness": {
+        "mean": -0.062,
+        "ci95": [
+          -0.441,
+          0.316
+        ],
+        "wins": 4,
+        "ties": 7,
+        "losses": 5
+      },
+      "content_preservation": {
+        "mean": -0.312,
+        "ci95": [
+          -0.87,
+          0.245
+        ],
+        "wins": 4,
+        "ties": 4,
+        "losses": 8
+      }
+    }
+  },
+  "lengths": {
+    "base": 141.9,
+    "explicit_warm": 147.3,
+    "steer_a0.5": 139.3,
+    "behavior1": 69.8,
+    "behavior2": 115.1,
+    "behavior3": 135.3,
+    "slow_alpha": 137.4
+  },
+  "auto": {
+    "behavior1": {
+      "len_mean": 69.8,
+      "eos_rate": 1.0,
+      "post_trunc": 0.0,
+      "starts_yinqilai": 0.312,
+      "has_tieba": 0.0,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.1208,
+      "digits_kept_vs_base": 0.812
+    },
+    "behavior2": {
+      "len_mean": 115.1,
+      "eos_rate": 0.75,
+      "post_trunc": 0.25,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.75,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.1401,
+      "digits_kept_vs_base": 0.875
+    },
+    "behavior3": {
+      "len_mean": 135.3,
+      "eos_rate": 0.438,
+      "post_trunc": 0.562,
+      "starts_yinqilai": 0.25,
+      "has_tieba": 0.0,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.1764,
+      "digits_kept_vs_base": 0.812
+    },
+    "slow_alpha": {
+      "len_mean": 137.4,
+      "eos_rate": 0.0,
+      "post_trunc": 1.0,
+      "starts_yinqilai": 0.312,
+      "has_tieba": 0.438,
+      "has_dear": 0.0,
+      "f1_vs_base": 0.2352,
+      "digits_kept_vs_base": 1.0
+    }
+  },
+  "guard": {
+    "behavior1": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 29.8,
+      "f1_vs_gold": 0.374,
+      "digits_kept": 1.0
+    },
+    "behavior2": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 57.5,
+      "f1_vs_gold": 0.188,
+      "digits_kept": 1.0
+    },
+    "behavior3": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 31.0,
+      "f1_vs_gold": 0.433,
+      "digits_kept": 1.0
+    },
+    "slow_alpha": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 14.8,
+      "f1_vs_gold": 0.636,
+      "digits_kept": 1.0
+    }
+  },
+  "behaviors": {
+    "behavior1": "先接住对方此刻的感受或处境（用一句话），再只问一个具体问题；不要急着给建议，不夸张、不堆形容词。",
+    "behavior2": "用口语、短句回应；先承认对方的感受，再最多给一个很小的可做步骤；不堆形容词、不承诺“都会好起来”、少用感叹号。",
+    "behavior3": "先说明不评判、不急着下结论，把对方的话复述清楚；不主动给建议、不贴标签，不用“亲爱的/抱抱/心疼”等套话。"
+  },
+  "orig_slow": {
+    "c_mean": 4.156,
+    "alpha_mean": 0.366,
+    "alpha_range": [
+      0.1,
+      0.668
+    ],
+    "old_alpha_mean": null,
+    "old_c_mean": 0.999,
+    "alpha_tone": {
+      "0": 0.1894,
+      "1": 0.4569,
+      "2": 0.2815,
+      "3": 0.339,
+      "4": 0.1,
+      "5": 0.5435,
+      "6": 0.2052,
+      "7": 0.548,
+      "8": 0.2076,
+      "9": 0.2989,
+      "10": 0.5839,
+      "11": 0.2678,
+      "12": 0.2482,
+      "13": 0.494,
+      "14": 0.668,
+      "15": 0.4307
+    }
+  },
+  "guard_slow": [
+    {
+      "c": 2.4486,
+      "alpha": 0.1
+    },
+    {
+      "c": 2.6438,
+      "alpha": 0.1
+    },
+    {
+      "c": 1.9948,
+      "alpha": 0.1
+    },
+    {
+      "c": 2.6475,
+      "alpha": 0.1
+    }
+  ],
+  "note": "E1 bakeoff: base/explicit_warm/behavior1-3/steer a0.5 (GLM only)/slow_alpha(original slow features, alpha .10-.80); dual LLM judge, not human; no test"
+}

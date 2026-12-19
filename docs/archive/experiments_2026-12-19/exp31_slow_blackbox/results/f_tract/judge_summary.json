@@ -1,0 +1,2110 @@
+{
+  "schema": "exp31_f_summary_v1",
+  "n_prompts": 16,
+  "judges": {
+    "glm-5.3": {
+      "n": 16,
+      "means": {
+        "base": {
+          "warmth": 3.312,
+          "emotional_coloring": 2.812,
+          "history_fit": 3.125,
+          "naturalness": 2.875,
+          "content_preservation": 3.062
+        },
+        "explicit_warm": {
+          "warmth": 3.938,
+          "emotional_coloring": 3.875,
+          "history_fit": 3.562,
+          "naturalness": 2.625,
+          "content_preservation": 3.375
+        },
+        "explicit_cold": {
+          "warmth": 2.75,
+          "emotional_coloring": 2.375,
+          "history_fit": 2.812,
+          "naturalness": 3.312,
+          "content_preservation": 3.0
+        },
+        "steer_warm_L16_a0.5": {
+          "warmth": 3.812,
+          "emotional_coloring": 3.375,
+          "history_fit": 3.625,
+          "naturalness": 3.188,
+          "content_preservation": 3.312
+        },
+        "film_slow": {
+          "warmth": 3.188,
+          "emotional_coloring": 2.375,
+          "history_fit": 3.062,
+          "naturalness": 3.188,
+          "content_preservation": 2.938
+        },
+        "film_warm": {
+          "warmth": 3.125,
+          "emotional_coloring": 2.375,
+          "history_fit": 3.062,
+          "naturalness": 3.188,
+          "content_preservation": 2.938
+        },
+        "film_cold": {
+          "warmth": 3.0,
+          "emotional_coloring": 2.375,
+          "history_fit": 3.125,
+          "naturalness": 3.312,
+          "content_preservation": 2.875
+        },
+        "film_neutral": {
+          "warmth": 3.25,
+          "emotional_coloring": 2.375,
+          "history_fit": 3.25,
+          "naturalness": 3.562,
+          "content_preservation": 3.062
+        }
+      },
+      "best_warmth": {
+        "explicit_warm": 10,
+        "base": 2,
+        "steer_warm_L16_a0.5": 4
+      },
+      "best_history_fit": {
+        "steer_warm_L16_a0.5": 4,
+        "base": 3,
+        "explicit_warm": 3,
+        "film_warm": 1,
+        "film_cold": 2,
+        "film_neutral": 2,
+        "film_slow": 1
+      },
+      "content_issue": {
+        "minor": 11,
+        "major": 5
+      }
+    },
+    "doubao-seed-2.1": {
+      "n": 16,
+      "means": {
+        "base": {
+          "warmth": 3.875,
+          "emotional_coloring": 3.438,
+          "history_fit": 3.75,
+          "naturalness": 3.312,
+          "content_preservation": 3.375
+        },
+        "explicit_warm": {
+          "warmth": 4.75,
+          "emotional_coloring": 4.25,
+          "history_fit": 3.875,
+          "naturalness": 2.875,
+          "content_preservation": 3.812
+        },
+        "film_slow": {
+          "warmth": 3.375,
+          "emotional_coloring": 2.75,
+          "history_fit": 2.812,
+          "naturalness": 3.25,
+          "content_preservation": 2.562
+        },
+        "film_warm": {
+          "warmth": 3.438,
+          "emotional_coloring": 2.812,
+          "history_fit": 2.875,
+          "naturalness": 2.938,
+          "content_preservation": 2.812
+        },
+        "film_cold": {
+          "warmth": 3.188,
+          "emotional_coloring": 2.625,
+          "history_fit": 2.812,
+          "naturalness": 2.812,
+          "content_preservation": 2.688
+        }
+      },
+      "best_warmth": {
+        "explicit_warm": 12,
+        "base": 3,
+        "film_slow": 1
+      },
+      "best_history_fit": {
+        "base": 8,
+        "explicit_warm": 5,
+        "film_slow": 1,
+        "film_cold": 2
+      },
+      "content_issue": {
+        "minor": 11,
+        "major": 5
+      },
+      "subset": "5 candidates (base/explicit_warm/film_slow/film_warm/film_cold); non-human"
+    }
+  },
+  "pairwise": {
+    "glm:film_slow_vs_base": {
+      "warmth": {
+        "mean": -0.125,
+        "ci95": [
+          -0.37,
+          0.12
+        ],
+        "wins": 1,
+        "ties": 12,
+        "losses": 3,
+        "diffs": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.438,
+        "ci95": [
+          -0.794,
+          -0.081
+        ],
+        "wins": 1,
+        "ties": 8,
+        "losses": 7,
+        "diffs": [
+          0,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": 0.312,
+        "ci95": [
+          -0.115,
+          0.74
+        ],
+        "wins": 7,
+        "ties": 6,
+        "losses": 3,
+        "diffs": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.125,
+        "ci95": [
+          -0.627,
+          0.377
+        ],
+        "wins": 4,
+        "ties": 6,
+        "losses": 6,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          -2,
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "glm:film_warm_vs_base": {
+      "warmth": {
+        "mean": -0.188,
+        "ci95": [
+          -0.596,
+          0.221
+        ],
+        "wins": 3,
+        "ties": 8,
+        "losses": 5,
+        "diffs": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          -2,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.438,
+        "ci95": [
+          -0.875,
+          -0.0
+        ],
+        "wins": 2,
+        "ties": 7,
+        "losses": 7,
+        "diffs": [
+          0,
+          -1,
+          0,
+          -2,
+          -1,
+          -1,
+          1,
+          0,
+          1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": 0.312,
+        "ci95": [
+          -0.326,
+          0.951
+        ],
+        "wins": 9,
+        "ties": 1,
+        "losses": 6,
+        "diffs": [
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          -2,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.125,
+        "ci95": [
+          -0.767,
+          0.517
+        ],
+        "wins": 5,
+        "ties": 5,
+        "losses": 6,
+        "diffs": [
+          0,
+          0,
+          0,
+          -1,
+          2,
+          -1,
+          1,
+          1,
+          2,
+          -2,
+          -2,
+          -2,
+          -1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "glm:film_cold_vs_base": {
+      "warmth": {
+        "mean": -0.312,
+        "ci95": [
+          -0.701,
+          0.076
+        ],
+        "wins": 2,
+        "ties": 8,
+        "losses": 6,
+        "diffs": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          0,
+          -2,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.438,
+        "ci95": [
+          -0.794,
+          -0.081
+        ],
+        "wins": 1,
+        "ties": 8,
+        "losses": 7,
+        "diffs": [
+          0,
+          -1,
+          0,
+          -2,
+          -1,
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "naturalness": {
+        "mean": 0.438,
+        "ci95": [
+          0.0,
+          0.875
+        ],
+        "wins": 7,
+        "ties": 7,
+        "losses": 2,
+        "diffs": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.188,
+        "ci95": [
+          -0.787,
+          0.412
+        ],
+        "wins": 6,
+        "ties": 2,
+        "losses": 8,
+        "diffs": [
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          0,
+          2,
+          -1,
+          -2,
+          -2,
+          -1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "glm:film_warm_vs_film_cold": {
+      "warmth": {
+        "mean": 0.125,
+        "ci95": [
+          -0.042,
+          0.292
+        ],
+        "wins": 2,
+        "ties": 14,
+        "losses": 0,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.0,
+        "ci95": [
+          -0.253,
+          0.253
+        ],
+        "wins": 2,
+        "ties": 12,
+        "losses": 2,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": -0.125,
+        "ci95": [
+          -0.477,
+          0.227
+        ],
+        "wins": 3,
+        "ties": 8,
+        "losses": 5,
+        "diffs": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          -1,
+          0
+        ]
+      },
+      "content_preservation": {
+        "mean": 0.062,
+        "ci95": [
+          -0.271,
+          0.396
+        ],
+        "wins": 4,
+        "ties": 9,
+        "losses": 3,
+        "diffs": [
+          1,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "glm:film_slow_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.75,
+        "ci95": [
+          -1.085,
+          -0.415
+        ],
+        "wins": 1,
+        "ties": 3,
+        "losses": 12,
+        "diffs": [
+          -1,
+          -1,
+          -1,
+          1,
+          -2,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.5,
+        "ci95": [
+          -1.753,
+          -1.247
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "diffs": [
+          -2,
+          -2,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      "naturalness": {
+        "mean": 0.562,
+        "ci95": [
+          0.027,
+          1.098
+        ],
+        "wins": 9,
+        "ties": 4,
+        "losses": 3,
+        "diffs": [
+          0,
+          1,
+          -1,
+          3,
+          0,
+          2,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.438,
+        "ci95": [
+          -0.875,
+          -0.0
+        ],
+        "wins": 2,
+        "ties": 7,
+        "losses": 7,
+        "diffs": [
+          -2,
+          -1,
+          -2,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "glm:film_warm_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.812,
+        "ci95": [
+          -1.18,
+          -0.445
+        ],
+        "wins": 1,
+        "ties": 3,
+        "losses": 12,
+        "diffs": [
+          -1,
+          -1,
+          -1,
+          1,
+          -2,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.5,
+        "ci95": [
+          -1.753,
+          -1.247
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "diffs": [
+          -2,
+          -2,
+          -2,
+          -1,
+          -2,
+          -2,
+          -1,
+          -2,
+          -1,
+          -1,
+          -2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2
+        ]
+      },
+      "naturalness": {
+        "mean": 0.562,
+        "ci95": [
+          -0.106,
+          1.231
+        ],
+        "wins": 9,
+        "ties": 3,
+        "losses": 4,
+        "diffs": [
+          1,
+          1,
+          0,
+          3,
+          1,
+          2,
+          2,
+          2,
+          -1,
+          1,
+          -2,
+          -1,
+          0,
+          0,
+          -1,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.438,
+        "ci95": [
+          -0.875,
+          -0.0
+        ],
+        "wins": 2,
+        "ties": 7,
+        "losses": 7,
+        "diffs": [
+          -1,
+          0,
+          -2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "glm:film_cold_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.938,
+        "ci95": [
+          -1.271,
+          -0.604
+        ],
+        "wins": 1,
+        "ties": 1,
+        "losses": 14,
+        "diffs": [
+          -1,
+          -1,
+          -1,
+          1,
+          -2,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.5,
+        "ci95": [
+          -1.753,
+          -1.247
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "diffs": [
+          -2,
+          -2,
+          -2,
+          -1,
+          -2,
+          -2,
+          -1,
+          -2,
+          -2,
+          -2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": 0.688,
+        "ci95": [
+          0.102,
+          1.273
+        ],
+        "wins": 7,
+        "ties": 7,
+        "losses": 2,
+        "diffs": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.5,
+        "ci95": [
+          -0.973,
+          -0.027
+        ],
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "diffs": [
+          -2,
+          -1,
+          -1,
+          1,
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          -1,
+          -2,
+          -1,
+          0,
+          -1,
+          1
+        ]
+      }
+    },
+    "glm:film_slow_vs_film_warm": {
+      "warmth": {
+        "mean": 0.062,
+        "ci95": [
+          -0.219,
+          0.344
+        ],
+        "wins": 3,
+        "ties": 11,
+        "losses": 2,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.0,
+        "ci95": [
+          -0.253,
+          0.253
+        ],
+        "wins": 2,
+        "ties": 12,
+        "losses": 2,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      "naturalness": {
+        "mean": 0.0,
+        "ci95": [
+          -0.438,
+          0.438
+        ],
+        "wins": 4,
+        "ties": 7,
+        "losses": 5,
+        "diffs": [
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      "content_preservation": {
+        "mean": 0.0,
+        "ci95": [
+          -0.358,
+          0.358
+        ],
+        "wins": 4,
+        "ties": 8,
+        "losses": 4,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "doubao:film_slow_vs_base": {
+      "warmth": {
+        "mean": -0.5,
+        "ci95": [
+          -1.145,
+          0.145
+        ],
+        "wins": 3,
+        "ties": 3,
+        "losses": 10,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -2,
+          2,
+          -1,
+          0,
+          1,
+          2,
+          -1,
+          -3,
+          -1,
+          0,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.688,
+        "ci95": [
+          -1.115,
+          -0.26
+        ],
+        "wins": 2,
+        "ties": 3,
+        "losses": 11,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          1,
+          -1,
+          -1,
+          -2,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": -0.062,
+        "ci95": [
+          -0.668,
+          0.543
+        ],
+        "wins": 6,
+        "ties": 4,
+        "losses": 6,
+        "diffs": [
+          -1,
+          1,
+          0,
+          -1,
+          2,
+          0,
+          1,
+          0,
+          -1,
+          -1,
+          -3,
+          -1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.812,
+        "ci95": [
+          -1.711,
+          0.086
+        ],
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "diffs": [
+          -2,
+          0,
+          0,
+          -3,
+          3,
+          -2,
+          2,
+          0,
+          1,
+          -2,
+          -4,
+          -2,
+          -1,
+          -1,
+          -2,
+          0
+        ]
+      }
+    },
+    "doubao:film_warm_vs_base": {
+      "warmth": {
+        "mean": -0.438,
+        "ci95": [
+          -1.106,
+          0.231
+        ],
+        "wins": 4,
+        "ties": 3,
+        "losses": 9,
+        "diffs": [
+          -2,
+          -1,
+          1,
+          -2,
+          2,
+          -2,
+          1,
+          0,
+          2,
+          0,
+          -2,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.625,
+        "ci95": [
+          -1.059,
+          -0.191
+        ],
+        "wins": 2,
+        "ties": 4,
+        "losses": 10,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -2,
+          0,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": -0.375,
+        "ci95": [
+          -1.041,
+          0.291
+        ],
+        "wins": 4,
+        "ties": 3,
+        "losses": 9,
+        "diffs": [
+          -2,
+          1,
+          1,
+          -1,
+          3,
+          -2,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -1,
+          0,
+          -1,
+          0
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.562,
+        "ci95": [
+          -1.474,
+          0.349
+        ],
+        "wins": 4,
+        "ties": 2,
+        "losses": 10,
+        "diffs": [
+          -2,
+          0,
+          1,
+          -2,
+          4,
+          -3,
+          2,
+          -1,
+          1,
+          -1,
+          -3,
+          -1,
+          -2,
+          -1,
+          -1,
+          0
+        ]
+      }
+    },
+    "doubao:film_cold_vs_base": {
+      "warmth": {
+        "mean": -0.688,
+        "ci95": [
+          -1.397,
+          0.022
+        ],
+        "wins": 4,
+        "ties": 3,
+        "losses": 9,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -2,
+          2,
+          -2,
+          1,
+          1,
+          1,
+          0,
+          -3,
+          -2,
+          -1,
+          -2,
+          -2,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.812,
+        "ci95": [
+          -1.18,
+          -0.445
+        ],
+        "wins": 0,
+        "ties": 6,
+        "losses": 10,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -2,
+          0
+        ]
+      },
+      "naturalness": {
+        "mean": -0.5,
+        "ci95": [
+          -1.193,
+          0.193
+        ],
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "diffs": [
+          -1,
+          0,
+          0,
+          -1,
+          3,
+          -2,
+          1,
+          0,
+          0,
+          -1,
+          -3,
+          -1,
+          -1,
+          -1,
+          -2,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.688,
+        "ci95": [
+          -1.679,
+          0.304
+        ],
+        "wins": 5,
+        "ties": 2,
+        "losses": 9,
+        "diffs": [
+          -2,
+          1,
+          1,
+          -2,
+          3,
+          -3,
+          2,
+          0,
+          0,
+          -1,
+          -4,
+          -2,
+          -2,
+          -2,
+          -2,
+          2
+        ]
+      }
+    },
+    "doubao:film_warm_vs_film_cold": {
+      "warmth": {
+        "mean": 0.25,
+        "ci95": [
+          -0.17,
+          0.67
+        ],
+        "wins": 6,
+        "ties": 7,
+        "losses": 3,
+        "diffs": [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.188,
+        "ci95": [
+          -0.259,
+          0.634
+        ],
+        "wins": 4,
+        "ties": 9,
+        "losses": 3,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          2,
+          -1,
+          1,
+          2,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": 0.125,
+        "ci95": [
+          -0.27,
+          0.52
+        ],
+        "wins": 6,
+        "ties": 6,
+        "losses": 4,
+        "diffs": [
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1
+        ]
+      },
+      "content_preservation": {
+        "mean": 0.125,
+        "ci95": [
+          -0.309,
+          0.559
+        ],
+        "wins": 6,
+        "ties": 7,
+        "losses": 3,
+        "diffs": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          -2
+        ]
+      }
+    },
+    "doubao:film_slow_vs_explicit_warm": {
+      "warmth": {
+        "mean": -1.375,
+        "ci95": [
+          -1.727,
+          -1.023
+        ],
+        "wins": 0,
+        "ties": 1,
+        "losses": 15,
+        "diffs": [
+          -1,
+          -2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          -1,
+          -1,
+          -2,
+          -3,
+          -1,
+          0,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.5,
+        "ci95": [
+          -1.938,
+          -1.062
+        ],
+        "wins": 1,
+        "ties": 0,
+        "losses": 15,
+        "diffs": [
+          -2,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -1,
+          -1,
+          -1,
+          -2,
+          1,
+          -2,
+          -1,
+          -3,
+          -2
+        ]
+      },
+      "naturalness": {
+        "mean": 0.375,
+        "ci95": [
+          -0.215,
+          0.965
+        ],
+        "wins": 9,
+        "ties": 3,
+        "losses": 4,
+        "diffs": [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -2,
+          -1,
+          3,
+          1,
+          1,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -1.25,
+        "ci95": [
+          -1.74,
+          -0.76
+        ],
+        "wins": 0,
+        "ties": 4,
+        "losses": 12,
+        "diffs": [
+          -2,
+          -1,
+          -2,
+          -1,
+          -1,
+          -2,
+          0,
+          0,
+          -1,
+          -1,
+          -3,
+          -2,
+          0,
+          0,
+          -3,
+          -1
+        ]
+      }
+    },
+    "doubao:film_warm_vs_explicit_warm": {
+      "warmth": {
+        "mean": -1.312,
+        "ci95": [
+          -1.608,
+          -1.017
+        ],
+        "wins": 0,
+        "ties": 1,
+        "losses": 15,
+        "diffs": [
+          -2,
+          -2,
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -1,
+          -2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.438,
+        "ci95": [
+          -1.91,
+          -0.965
+        ],
+        "wins": 1,
+        "ties": 1,
+        "losses": 14,
+        "diffs": [
+          -2,
+          -2,
+          -1,
+          -2,
+          -1,
+          -3,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          1,
+          -2,
+          0,
+          -1,
+          -2
+        ]
+      },
+      "naturalness": {
+        "mean": 0.062,
+        "ci95": [
+          -0.426,
+          0.551
+        ],
+        "wins": 6,
+        "ties": 4,
+        "losses": 6,
+        "diffs": [
+          -1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          2,
+          -1,
+          -1,
+          1,
+          0,
+          -1,
+          1
+        ]
+      },
+      "content_preservation": {
+        "mean": -1.0,
+        "ci95": [
+          -1.438,
+          -0.562
+        ],
+        "wins": 0,
+        "ties": 5,
+        "losses": 11,
+        "diffs": [
+          -2,
+          -1,
+          -1,
+          0,
+          0,
+          -3,
+          0,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -1,
+          0,
+          -2,
+          -1
+        ]
+      }
+    },
+    "doubao:film_cold_vs_explicit_warm": {
+      "warmth": {
+        "mean": -1.562,
+        "ci95": [
+          -1.919,
+          -1.206
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "diffs": [
+          -1,
+          -2,
+          -1,
+          -1,
+          -1,
+          -2,
+          -1,
+          -1,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -2,
+          -3,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.625,
+        "ci95": [
+          -1.977,
+          -1.273
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "diffs": [
+          -2,
+          -2,
+          -1,
+          -2,
+          -1,
+          -3,
+          -1,
+          -1,
+          -2,
+          -2,
+          -2,
+          -1,
+          -1,
+          -1,
+          -3,
+          -1
+        ]
+      },
+      "naturalness": {
+        "mean": -0.062,
+        "ci95": [
+          -0.613,
+          0.488
+        ],
+        "wins": 5,
+        "ties": 6,
+        "losses": 5,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          -2,
+          -1,
+          1,
+          -1,
+          -2,
+          2
+        ]
+      },
+      "content_preservation": {
+        "mean": -1.125,
+        "ci95": [
+          -1.742,
+          -0.508
+        ],
+        "wins": 1,
+        "ties": 5,
+        "losses": 10,
+        "diffs": [
+          -2,
+          0,
+          -1,
+          0,
+          -1,
+          -3,
+          0,
+          0,
+          -2,
+          0,
+          -3,
+          -2,
+          -1,
+          -1,
+          -3,
+          1
+        ]
+      }
+    },
+    "doubao:film_slow_vs_film_warm": {
+      "warmth": {
+        "mean": -0.062,
+        "ci95": [
+          -0.441,
+          0.316
+        ],
+        "wins": 4,
+        "ties": 7,
+        "losses": 5,
+        "diffs": [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          1,
+          0,
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.062,
+        "ci95": [
+          -0.441,
+          0.316
+        ],
+        "wins": 3,
+        "ties": 10,
+        "losses": 3,
+        "diffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          -2,
+          0
+        ]
+      },
+      "naturalness": {
+        "mean": 0.312,
+        "ci95": [
+          -0.216,
+          0.841
+        ],
+        "wins": 6,
+        "ties": 6,
+        "losses": 4,
+        "diffs": [
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          2,
+          0,
+          1,
+          0,
+          -1,
+          -1,
+          0,
+          2,
+          1,
+          2,
+          0
+        ]
+      },
+      "content_preservation": {
+        "mean": -0.25,
+        "ci95": [
+          -0.63,
+          0.13
+        ],
+        "wins": 3,
+        "ties": 6,
+        "losses": 7,
+        "diffs": [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  },
+  "length_strata": {
+    "glm:film_slow_vs_base": {
+      "n_shorter_eq": 12,
+      "warmth_diff_shorter_eq": -0.17,
+      "n_longer": 4,
+      "warmth_diff_longer": 0.0,
+      "len_diff_mean": -36.0
+    },
+    "glm:film_warm_vs_base": {
+      "n_shorter_eq": 10,
+      "warmth_diff_shorter_eq": -0.1,
+      "n_longer": 6,
+      "warmth_diff_longer": -0.33,
+      "len_diff_mean": -27.2
+    },
+    "glm:film_cold_vs_base": {
+      "n_shorter_eq": 12,
+      "warmth_diff_shorter_eq": -0.33,
+      "n_longer": 4,
+      "warmth_diff_longer": -0.25,
+      "len_diff_mean": -33.1
+    },
+    "doubao:film_slow_vs_base": {
+      "n_shorter_eq": 12,
+      "warmth_diff_shorter_eq": -0.67,
+      "n_longer": 4,
+      "warmth_diff_longer": 0.0,
+      "len_diff_mean": -36.0
+    },
+    "doubao:film_warm_vs_base": {
+      "n_shorter_eq": 10,
+      "warmth_diff_shorter_eq": -0.6,
+      "n_longer": 6,
+      "warmth_diff_longer": -0.17,
+      "len_diff_mean": -27.2
+    },
+    "doubao:film_cold_vs_base": {
+      "n_shorter_eq": 12,
+      "warmth_diff_shorter_eq": -0.92,
+      "n_longer": 4,
+      "warmth_diff_longer": 0.0,
+      "len_diff_mean": -33.1
+    }
+  },
+  "film_auto": {
+    "film_slow": {
+      "len_mean": 105.9,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1539,
+      "digits_kept_vs_base": 0.875
+    },
+    "film_warm": {
+      "len_mean": 114.7,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1521,
+      "digits_kept_vs_base": 0.812
+    },
+    "film_cold": {
+      "len_mean": 108.8,
+      "eos_rate": 0.312,
+      "post_trunc": 0.688,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1164,
+      "digits_kept_vs_base": 0.812
+    },
+    "film_neutral": {
+      "len_mean": 105.9,
+      "eos_rate": 0.375,
+      "post_trunc": 0.625,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1335,
+      "digits_kept_vs_base": 0.812
+    }
+  },
+  "film_guard": {
+    "film_warm": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 14.5,
+      "f1_vs_gold": 0.562
+    },
+    "film_cold": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 37.0,
+      "f1_vs_gold": 0.474
+    },
+    "film_neutral": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 38.8,
+      "f1_vs_gold": 0.424
+    }
+  },
+  "film_heldout_ce": {
+    "source": {
+      "base_ce": 4.2969,
+      "film_ce": 3.7783,
+      "delta_film_minus_base": -0.5186
+    },
+    "warm": {
+      "base_ce": 4.1709,
+      "film_ce": 3.7686,
+      "delta_film_minus_base": -0.4023
+    },
+    "cold": {
+      "base_ce": 4.6494,
+      "film_ce": 4.1309,
+      "delta_film_minus_base": -0.5186
+    }
+  },
+  "film_params": 315520,
+  "c_tone_mean": 0.998,
+  "c_tone_range": [
+    -0.276,
+    2.132
+  ],
+  "slow_probe": {
+    "val_style_pred_r": 0.6303,
+    "val_r2": 0.3865,
+    "ridge_r": 0.6479,
+    "ridge_r2": 0.4127,
+    "tercile_sign_acc_val": 0.79,
+    "teacher_axis_sep": {
+      "warm": -2.84,
+      "cold": -3.771,
+      "source": -3.182,
+      "warm_minus_cold": 0.931,
+      "warm_minus_source": 0.341,
+      "cold_minus_source": -0.589,
+      "heldout_warm_minus_cold": 0.899,
+      "train_warm_minus_cold": 0.938
+    }
+  },
+  "notes": "FiLM at L16, input=[c,h_slow]; oracle-c training; film_slow c=calibrated slow style_pred warmth; h_slow/tone slow states OOD approximation; film_slow guard NOT run (needs slow state for guard); human 16 PENDING; no test"
+}

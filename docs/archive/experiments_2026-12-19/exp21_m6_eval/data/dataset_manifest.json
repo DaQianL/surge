@@ -1,0 +1,108 @@
+{
+  "schema": "exp21_manifest_v1",
+  "built_at": "2026-12-18T20:36:03+08:00",
+  "seed": 20261218,
+  "files": {
+    "forgetting_recall_synth.jsonl": {
+      "n": 160,
+      "sha256": "b8982f41ddedeed531f794824cc0578eaca492fd7ca5be0f7f72a567b294df3d"
+    },
+    "forgetting_recall_synth_seen_only.jsonl": {
+      "n": 120,
+      "sha256": "af2d9fe421e011aac5aefa1e2928f884b62e1b273cb40eac4afedcab92b5d07f"
+    }
+  },
+  "summary": {
+    "n": 160,
+    "by_split": {
+      "dev": 80,
+      "test": 80
+    },
+    "by_fact_type": {
+      "name": 40,
+      "pref": 40,
+      "plan": 40,
+      "entity": 40
+    },
+    "by_age": {
+      "1": 32,
+      "2": 32,
+      "4": 32,
+      "6": 32,
+      "8": 32
+    },
+    "by_pool": {
+      "seen": 120,
+      "unseen": 40
+    },
+    "by_review": {
+      "once": 40,
+      "none": 120
+    },
+    "by_interference": {
+      "none": 88,
+      "similar_other": 40,
+      "new_conflict": 32
+    },
+    "by_polarity": {
+      "positive": 106,
+      "none": 40,
+      "negative": 14
+    },
+    "by_question_style": {
+      "indirect": 56,
+      "direct": 48,
+      "paraphrase": 56
+    },
+    "by_split_type": {
+      "dev/entity": 20,
+      "dev/name": 20,
+      "dev/plan": 20,
+      "dev/pref": 20,
+      "test/entity": 20,
+      "test/name": 20,
+      "test/plan": 20,
+      "test/pref": 20
+    },
+    "by_split_age": {
+      "dev/age1": 16,
+      "dev/age2": 16,
+      "dev/age4": 16,
+      "dev/age6": 16,
+      "dev/age8": 16,
+      "test/age1": 16,
+      "test/age2": 16,
+      "test/age4": 16,
+      "test/age6": 16,
+      "test/age8": 16
+    },
+    "same_turn_multi": 17,
+    "field_anchored": 78,
+    "field_anchored_by_type": {
+      "pref": 20,
+      "plan": 30,
+      "entity": 28
+    },
+    "field_anchored_seen": 67,
+    "field_anchored_by_kind": {
+      "content": 50,
+      "role": 28
+    },
+    "effective_lag_values": {
+      "0": 8,
+      "1": 32,
+      "2": 24,
+      "4": 24,
+      "3": 16,
+      "6": 8,
+      "8": 8
+    }
+  },
+  "split_policy": {
+    "dev": "development / debugging / prompt design; may be inspected",
+    "test": "SEALED: final evaluation only; never used for training or tuning; no test inspection for parameter choices",
+    "fact_disjoint": "target fact values are disjoint between dev and test"
+  },
+  "data_policy": "synthetic, no real user data, no safety filtering needed; exp_full not used for this file",
+  "exp17_compat": "history/current/fact/aliases/gold/fact_type/pool fields align with exp17 eval_protocol.py; for recall metrics use seen_only or filter pool=='seen'; unseen items are denial/hallucination controls"
+}

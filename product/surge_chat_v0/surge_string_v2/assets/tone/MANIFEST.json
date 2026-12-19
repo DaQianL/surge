@@ -1,0 +1,46 @@
+{
+  "schema": "surge_slow_film_tone_assets_v1",
+  "created_at": "2026-12-19T18:15+08:00",
+  "module": "SlowFilmTone (slow+FiLM v3a tone runtime adapter; RESEARCH/EXPERIMENTAL; default off via enabled; product default off controlled by engine)",
+  "model": "Qwen3.5-2B official (NOT copied; caller passes loaded model/tokenizer)",
+  "ckpt": "film_v3a.pt",
+  "beta": 0.25,
+  "layers": [
+    12,
+    16
+  ],
+  "bottlenecks": [
+    64,
+    128
+  ],
+  "params": 942464,
+  "fast_separation": "fast=F1d+hybrid/v5 content only; tone module never touches fast; slow->fast DORMANT",
+  "human_rating": "PENDING",
+  "test_read": false,
+  "files": {
+    "film_v3a.pt": {
+      "source": "exp31_slow_blackbox/results/f_tract_v2/film_v3a.pt",
+      "sha256": "9e5e89361eea4947fcfbcde85604ba1c672d331f045872cfa220eb8abeecf440",
+      "bytes": 3792219,
+      "note": "FiLM v3a L12+L16, 942,464 params, schema exp31_f_film_v3a; beta=0.25 recommended; no CFG"
+    },
+    "run6_p2_model.pt": {
+      "source": "exp31_slow_blackbox/results/p2/run6_flatcos/p2_model.pt",
+      "sha256": "be8d40eb078109fd9c365dd404c21b235251bb832d6826713375d101ba840a3a",
+      "bytes": 85349825,
+      "note": "run6_flatcos slow model (P2SlowNet); only enc/drive/h_ln/log_tau/omega + prep/hist_prep needed for run_cur_only; hist_dim=64"
+    },
+    "calib_v2.json": {
+      "source": "exp31_slow_blackbox/data/f_tract_v2/v2_data.json::calib",
+      "sha256": "94ac2e9f968960e23d80a27901a5c313bbf01907bebd929170494b057671510f",
+      "bytes": 22978,
+      "note": "c_mu=3.968,c_sd=0.778,clamp=[0.404,6.587],wcoef[769]"
+    }
+  },
+  "total_bytes": 89165022,
+  "notes": [
+    "no Qwen weights copied; no second Qwen load",
+    "v3b (c-dropout+CFG) NOT adopted; only v3a included",
+    "assets copied from exp31 experiments; source SHA recorded"
+  ]
+}

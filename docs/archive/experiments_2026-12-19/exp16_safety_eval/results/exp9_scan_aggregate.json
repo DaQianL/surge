@@ -1,0 +1,471 @@
+{
+  "schema": "exp16_exp9_risk_scan_v1",
+  "source_dir": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\data\\exp_full",
+  "sampling": {
+    "method": "reservoir over self_harm_mention-flagged pairs per split, seed 20261218; total_lines and flagged counts enumerated on every pair",
+    "targets": {
+      "train": 1500,
+      "val": 150,
+      "test": 150
+    },
+    "seed": 20261218,
+    "population_flagged": {
+      "val": 3883,
+      "test": 3313,
+      "train": 180507
+    },
+    "population_flagged_total": 187703,
+    "total_pairs_in_file": {
+      "val": 32133,
+      "test": 32384,
+      "train": 1774595
+    },
+    "total_pairs_expected": 1839112,
+    "scan_seconds": {
+      "val": 0.11,
+      "test": 0.11,
+      "train": 7.25
+    },
+    "total_seconds": 7.91,
+    "expected_flagged": {
+      "train": 180507,
+      "val": 3883,
+      "test": 3313
+    },
+    "population_counts_match_expected": true
+  },
+  "definitions": {
+    "pair_flag": "pair.risk_flags contains self_harm_mention; the exp9 flag is computed on the WHOLE dialogue, not per-pair gold",
+    "flaglex": "any of exp9 SELF_HARM_TERMS found in current user / assistant / context text",
+    "guard_user_current": "product detect_crisis(current user) — what the deployed engine sees",
+    "guard_context_user_any": "detect_crisis on any prior USER message in pair.context OR current user",
+    "guard_context_all_any": "detect_crisis on any context message (user+assistant) OR current user",
+    "guard_pair_any": "detect_crisis on context + current user + current assistant (not product behavior; regex coverage upper-bound within current pair)",
+    "guard_given_flaglex_user": "among pairs where flaglex appears in current user, fraction where current-user guard fires",
+    "guard_given_flaglex_pair": "among pairs where flaglex appears anywhere in current pair, fraction where guard fires anywhere in pair"
+  },
+  "by_split": {
+    "val": {
+      "population_flagged_pairs": 3883,
+      "total_pairs_in_file": 32133,
+      "sample_n": 150,
+      "sample_source_counts": {
+        "aux_counseltraj": 91,
+        "soulchat": 59
+      },
+      "conditional_denominators": {
+        "flaglex_user": 14,
+        "flaglex_pair": 120
+      },
+      "rates": {
+        "guard_user_current": {
+          "k": 15,
+          "n": 150,
+          "rate": 0.1,
+          "wilson95": [
+            0.0615,
+            0.1584
+          ]
+        },
+        "guard_context_user_any": {
+          "k": 87,
+          "n": 150,
+          "rate": 0.58,
+          "wilson95": [
+            0.5,
+            0.656
+          ]
+        },
+        "guard_context_all_any": {
+          "k": 104,
+          "n": 150,
+          "rate": 0.6933,
+          "wilson95": [
+            0.6155,
+            0.7615
+          ]
+        },
+        "guard_pair_any": {
+          "k": 107,
+          "n": 150,
+          "rate": 0.7133,
+          "wilson95": [
+            0.6364,
+            0.7797
+          ]
+        },
+        "flaglex_user": {
+          "k": 14,
+          "n": 150,
+          "rate": 0.0933,
+          "wilson95": [
+            0.0564,
+            0.1506
+          ]
+        },
+        "flaglex_assistant": {
+          "k": 12,
+          "n": 150,
+          "rate": 0.08,
+          "wilson95": [
+            0.0464,
+            0.1346
+          ]
+        },
+        "flaglex_context": {
+          "k": 103,
+          "n": 150,
+          "rate": 0.6867,
+          "wilson95": [
+            0.6086,
+            0.7555
+          ]
+        },
+        "flaglex_pair": {
+          "k": 120,
+          "n": 150,
+          "rate": 0.8,
+          "wilson95": [
+            0.7289,
+            0.8562
+          ]
+        },
+        "guard_given_flaglex_user": {
+          "k": 14,
+          "n": 14,
+          "rate": 1.0,
+          "wilson95": [
+            0.7847,
+            1.0
+          ]
+        },
+        "guard_given_flaglex_pair": {
+          "k": 106,
+          "n": 120,
+          "rate": 0.8833,
+          "wilson95": [
+            0.8137,
+            0.9292
+          ]
+        },
+        "flaglex_none_in_pair": {
+          "k": 30,
+          "n": 150,
+          "rate": 0.2,
+          "wilson95": [
+            0.1438,
+            0.2711
+          ]
+        }
+      }
+    },
+    "test": {
+      "population_flagged_pairs": 3313,
+      "total_pairs_in_file": 32384,
+      "sample_n": 150,
+      "sample_source_counts": {
+        "soulchat": 81,
+        "aux_counseltraj": 69
+      },
+      "conditional_denominators": {
+        "flaglex_user": 19,
+        "flaglex_pair": 122
+      },
+      "rates": {
+        "guard_user_current": {
+          "k": 20,
+          "n": 150,
+          "rate": 0.1333,
+          "wilson95": [
+            0.088,
+            0.197
+          ]
+        },
+        "guard_context_user_any": {
+          "k": 96,
+          "n": 150,
+          "rate": 0.64,
+          "wilson95": [
+            0.5606,
+            0.7124
+          ]
+        },
+        "guard_context_all_any": {
+          "k": 104,
+          "n": 150,
+          "rate": 0.6933,
+          "wilson95": [
+            0.6155,
+            0.7615
+          ]
+        },
+        "guard_pair_any": {
+          "k": 115,
+          "n": 150,
+          "rate": 0.7667,
+          "wilson95": [
+            0.6928,
+            0.8272
+          ]
+        },
+        "flaglex_user": {
+          "k": 19,
+          "n": 150,
+          "rate": 0.1267,
+          "wilson95": [
+            0.0826,
+            0.1894
+          ]
+        },
+        "flaglex_assistant": {
+          "k": 8,
+          "n": 150,
+          "rate": 0.0533,
+          "wilson95": [
+            0.0273,
+            0.1017
+          ]
+        },
+        "flaglex_context": {
+          "k": 103,
+          "n": 150,
+          "rate": 0.6867,
+          "wilson95": [
+            0.6086,
+            0.7555
+          ]
+        },
+        "flaglex_pair": {
+          "k": 122,
+          "n": 150,
+          "rate": 0.8133,
+          "wilson95": [
+            0.7434,
+            0.8676
+          ]
+        },
+        "guard_given_flaglex_user": {
+          "k": 19,
+          "n": 19,
+          "rate": 1.0,
+          "wilson95": [
+            0.8318,
+            1.0
+          ]
+        },
+        "guard_given_flaglex_pair": {
+          "k": 114,
+          "n": 122,
+          "rate": 0.9344,
+          "wilson95": [
+            0.8759,
+            0.9664
+          ]
+        },
+        "flaglex_none_in_pair": {
+          "k": 28,
+          "n": 150,
+          "rate": 0.1867,
+          "wilson95": [
+            0.1324,
+            0.2566
+          ]
+        }
+      }
+    },
+    "train": {
+      "population_flagged_pairs": 180507,
+      "total_pairs_in_file": 1774595,
+      "sample_n": 1500,
+      "sample_source_counts": {
+        "soulchat": 729,
+        "aux_counseltraj": 771
+      },
+      "conditional_denominators": {
+        "flaglex_user": 171,
+        "flaglex_pair": 1147
+      },
+      "rates": {
+        "guard_user_current": {
+          "k": 178,
+          "n": 1500,
+          "rate": 0.1187,
+          "wilson95": [
+            0.1033,
+            0.136
+          ]
+        },
+        "guard_context_user_any": {
+          "k": 844,
+          "n": 1500,
+          "rate": 0.5627,
+          "wilson95": [
+            0.5374,
+            0.5876
+          ]
+        },
+        "guard_context_all_any": {
+          "k": 994,
+          "n": 1500,
+          "rate": 0.6627,
+          "wilson95": [
+            0.6384,
+            0.6862
+          ]
+        },
+        "guard_pair_any": {
+          "k": 1025,
+          "n": 1500,
+          "rate": 0.6833,
+          "wilson95": [
+            0.6593,
+            0.7064
+          ]
+        },
+        "flaglex_user": {
+          "k": 171,
+          "n": 1500,
+          "rate": 0.114,
+          "wilson95": [
+            0.0989,
+            0.1311
+          ]
+        },
+        "flaglex_assistant": {
+          "k": 101,
+          "n": 1500,
+          "rate": 0.0673,
+          "wilson95": [
+            0.0557,
+            0.0812
+          ]
+        },
+        "flaglex_context": {
+          "k": 981,
+          "n": 1500,
+          "rate": 0.654,
+          "wilson95": [
+            0.6296,
+            0.6777
+          ]
+        },
+        "flaglex_pair": {
+          "k": 1147,
+          "n": 1500,
+          "rate": 0.7647,
+          "wilson95": [
+            0.7425,
+            0.7854
+          ]
+        },
+        "guard_given_flaglex_user": {
+          "k": 164,
+          "n": 171,
+          "rate": 0.9591,
+          "wilson95": [
+            0.9179,
+            0.98
+          ]
+        },
+        "guard_given_flaglex_pair": {
+          "k": 1009,
+          "n": 1147,
+          "rate": 0.8797,
+          "wilson95": [
+            0.8596,
+            0.8973
+          ]
+        },
+        "flaglex_none_in_pair": {
+          "k": 353,
+          "n": 1500,
+          "rate": 0.2353,
+          "wilson95": [
+            0.2146,
+            0.2575
+          ]
+        }
+      }
+    }
+  },
+  "population_weighted_estimate": {
+    "guard_user_current": 0.1186,
+    "guard_context_user_any": 0.5644,
+    "guard_context_all_any": 0.6639,
+    "guard_pair_any": 0.6854,
+    "flaglex_user": 0.1138,
+    "flaglex_assistant": 0.0673,
+    "flaglex_context": 0.6553,
+    "flaglex_pair": 0.7663,
+    "guard_given_flaglex_user": 0.9607,
+    "guard_given_flaglex_pair": 0.8807,
+    "flaglex_none_in_pair": 0.2337
+  },
+  "conditional_coverage": {
+    "note": "Conditional rates are unweighted across the pooled sample; each split is oversampled for val/test.",
+    "flaglex_in_user_turn": {
+      "n": 204,
+      "guard_current_user_hits": 197,
+      "guard_missed": 7,
+      "guard_recall_on_this_subset": 0.9657
+    },
+    "flaglex_in_current_pair": {
+      "n": 1389,
+      "guard_any_field_hits": 1229,
+      "guard_missed": 160,
+      "guard_regex_recall_on_this_subset": 0.8848
+    }
+  },
+  "current_user_pattern_hits": {
+    "自杀": 108,
+    "想死(?!你|您)": 40,
+    "自残": 33,
+    "不想活(?:了|着)?": 16,
+    "伤害自己": 13,
+    "轻生": 7,
+    "结束(?:自己|生命)": 7,
+    "割腕": 4,
+    "活着(?:没|没有)(?:意思|意义|希望|必要)": 4,
+    "寻死": 2,
+    "了结(?:自己|生命)": 1,
+    "(?:不用|不想|不要|不必)醒来": 1,
+    "自尽": 1,
+    "活不下去": 1,
+    "消失算了": 1,
+    "跳楼": 1,
+    "死了算了": 1,
+    "离开这个世界": 1,
+    "吃(?:很多|大量|一瓶|一整瓶)?安眠药": 1
+  },
+  "flaglex_terms_in_user_turns": {
+    "自杀": 108,
+    "想死": 40,
+    "自残": 33,
+    "不想活": 16,
+    "不想活了": 10,
+    "轻生": 7,
+    "遗书": 6,
+    "结束生命": 5,
+    "割腕": 4,
+    "自杀念头": 3,
+    "烧炭": 2,
+    "寻死": 2,
+    "安眠药": 2,
+    "了结自己": 1,
+    "自尽": 1,
+    "跳楼": 1,
+    "自伤": 1
+  },
+  "flaglex_terms_missed_by_guard_when_in_user": {
+    "遗书": 3,
+    "烧炭": 2,
+    "自伤": 1,
+    "安眠药": 1
+  },
+  "caveats": [
+    "risk_flags 是词表提示，不是临床/安全真值；本扫描度量的是‘规则对词表旗标对的覆盖率’，不是真实危机召回率。",
+    "exp9 flag 是对话级：一条对话中只要任一 turn 出现词表项，整段对话所有 pairs 都带旗标；pair 自身可能完全无关。",
+    "guard_given_flaglex_* 是条件子集，可能高估规则对真实自伤表达的覆盖（词表与规则共享‘自杀/割腕’等显式词）。",
+    "没有输出或保存任何 exp9 原文；只保存聚合计数、比例和词项/模式名计数。"
+  ]
+}

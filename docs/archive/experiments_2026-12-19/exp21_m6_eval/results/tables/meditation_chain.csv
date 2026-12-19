@@ -1,0 +1,9 @@
+﻿backend,condition,total_chains,chain_max,chains_ge2,fires_in_chains_ge2,accepted_fires,repeat_pairs,diverge_pairs,chain_repeat,chain_diverge
+v0_128,idle_med,67,5,44,172,195,65/185,17/185,28,2
+v0_128,seeded_med,69,5,50,210,229,77/219,19/219,36,7
+v0_128,idle_nomed,31,2,2,4,33,0/25,24/25,0,1
+v0_128,post_msg_med,41,5,29,112,124,39/116,9/116,18,3
+sparse_512,idle_med,61,5,25,94,130,46/120,29/120,17,3
+sparse_512,seeded_med,65,5,26,104,143,41/133,29/133,18,2
+sparse_512,idle_nomed,31,2,2,4,33,1/25,23/25,1,1
+sparse_512,post_msg_med,37,5,16,62,83,21/75,18/75,9,2

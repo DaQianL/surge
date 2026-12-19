@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-19 15:50:49",
+  "feat_names": [
+    "a",
+    "s",
+    "match",
+    "assoc",
+    "attn",
+    "recency",
+    "age",
+    "role",
+    "count_log",
+    "med_gain",
+    "first_pos",
+    "match_logit"
+  ],
+  "slow_mod_names": [
+    "gain_a",
+    "noise_amp",
+    "med_I",
+    "attention_temp",
+    "swap_rate",
+    "trigger_bias"
+  ],
+  "base_cfg": {
+    "seed": 0,
+    "swap_p0": 0.0,
+    "med_I": 0.6,
+    "sigma_a": 0.05
+  },
+  "slow_cfg": {
+    "seed": 20261219
+  },
+  "n_quiet_ticks": 3,
+  "mapping": {
+    "kappa": "kappa*gain_a",
+    "sigma_a": "sigma_a*noise_amp",
+    "med_I": "med_I*med_I",
+    "beta_C/beta_sem/beta_a": "*attention_temp",
+    "swap_p0": "*swap_rate (base 0.0 -> inactive in F1d 12-dim path)",
+    "trigger_bias": "appended as feature only (X18); not used by P2 12-dim field path"
+  },
+  "slow_input": "OWN history node tokens decoded per turn from turn_mask/role/first_pos; no labels/facts/gold; fixed P1 SlowBlackbox mapping (not trained)",
+  "variants": {
+    "real": "slow state from own history + 3 quiet_idle ticks",
+    "zero": "no history; 3 quiet_idle ticks",
+    "shuf": "slow state from another item's history (j=(i-7)%N) + quiet",
+    "med": "own history + 3 meditation ticks",
+    "off": "neutral mods (should equal original p2 X)"
+  },
+  "splits": {
+    "train": {
+      "n": 3600,
+      "off_vs_orig_maxdiff_own": null,
+      "off_vs_orig_maxdiff_shuf": null,
+      "X12_mean": [
+        0.9315,
+        0.2646,
+        0.0125,
+        0.1289,
+        1.0295,
+        1.0587,
+        0.1694,
+        0.4631,
+        0.7651,
+        0.0963,
+        0.5028,
+        0.0125
+      ],
+      "X12_std": [
+        0.106,
+        0.142,
+        0.0415,
+        0.1377,
+        0.107,
+        0.92,
+        0.2076,
+        0.449,
+        0.3896,
+        0.0431,
+        0.318,
+        0.0415
+      ],
+      "slow_mod_mean": {
+        "gain_a": 0.9696,
+        "noise_amp": 1.5129,
+        "med_I": 0.9481,
+        "attention_temp": 1.0153,
+        "swap_rate": 1.4827,
+        "trigger_bias": -0.5809
+      },
+      "slow_mod_std": {
+        "gain_a": 0.0149,
+        "noise_amp": 0.0172,
+        "med_I": 0.0156,
+        "attention_temp": 0.0162,
+        "swap_rate": 0.0178,
+        "trigger_bias": 0.0492
+      }
+    },
+    "probes": {
+      "n": 35,
+      "off_vs_orig_maxdiff_own": 0.0,
+      "off_vs_orig_maxdiff_shuf": 0.0,
+      "X12_mean": [
+        0.9676,
+        0.4077,
+        0.0102,
+        0.1385,
+        1.1083,
+        1.7194,
+        0.0179,
+        0.3591,
+        0.7373,
+        0.0966,
+        0.5037,
+        0.0102
+      ],
+      "X12_std": [
+        0.0648,
+        0.1017,
+        0.0359,
+        0.0941,
+        0.0188,
+        0.6916,
+        0.0282,
+        0.4492,
+        0.3364,
+        0.0283,
+        0.311,
+        0.0359
+      ],
+      "slow_mod_mean": {
+        "gain_a": 0.9632,
+        "noise_amp": 1.5098,
+        "med_I": 0.9469,
+        "attention_temp": 1.0214,
+        "swap_rate": 1.4837,
+        "trigger_bias": -0.6082
+      },
+      "slow_mod_std": {
+        "gain_a": 0.0125,
+        "noise_amp": 0.0189,
+        "med_I": 0.018,
+        "attention_temp": 0.0151,
+        "swap_rate": 0.0198,
+        "trigger_bias": 0.0583
+      }
+    },
+    "synth": {
+      "n": 32,
+      "off_vs_orig_maxdiff_own": 0.0,
+      "off_vs_orig_maxdiff_shuf": 0.0,
+      "X12_mean": [
+        0.9939,
+        0.3991,
+        0.0353,
+        0.1394,
+        1.1171,
+        1.9591,
+        0.0244,
+        0.4897,
+        0.7033,
+        0.0948,
+        0.5439,
+        0.0353
+      ],
+      "X12_std": [
+        0.0747,
+        0.1068,
+        0.0732,
+        0.1705,
+        0.0211,
+        0.8717,
+        0.0305,
+        0.4004,
+        0.3837,
+        0.0539,
+        0.3412,
+        0.0732
+      ],
+      "slow_mod_mean": {
+        "gain_a": 0.9664,
+        "noise_amp": 1.5036,
+        "med_I": 0.9441,
+        "attention_temp": 1.0144,
+        "swap_rate": 1.4878,
+        "trigger_bias": -0.6003
+      },
+      "slow_mod_std": {
+        "gain_a": 0.0115,
+        "noise_amp": 0.0169,
+        "med_I": 0.0143,
+        "attention_temp": 0.0168,
+        "swap_rate": 0.0173,
+        "trigger_bias": 0.0438
+      }
+    },
+    "natural": {
+      "n": 96,
+      "off_vs_orig_maxdiff_own": 0.0,
+      "off_vs_orig_maxdiff_shuf": 0.0,
+      "X12_mean": [
+        0.9497,
+        0.283,
+        0.0053,
+        0.1791,
+        1.0625,
+        1.0806,
+        0.0902,
+        0.3777,
+        0.7669,
+        0.0957,
+        0.4938,
+        0.0053
+      ],
+      "X12_std": [
+        0.0758,
+        0.1274,
+        0.0197,
+        0.1242,
+        0.0601,
+        0.6796,
+        0.0931,
+        0.4511,
+        0.3689,
+        0.0243,
+        0.3105,
+        0.0197
+      ],
+      "slow_mod_mean": {
+        "gain_a": 0.97,
+        "noise_amp": 1.5144,
+        "med_I": 0.9486,
+        "attention_temp": 1.0167,
+        "swap_rate": 1.4716,
+        "trigger_bias": -0.5724
+      },
+      "slow_mod_std": {
+        "gain_a": 0.0149,
+        "noise_amp": 0.016,
+        "med_I": 0.0141,
+        "attention_temp": 0.0175,
+        "swap_rate": 0.0166,
+        "trigger_bias": 0.0484
+      }
+    },
+    "fact_long": {
+      "n": 64,
+      "off_vs_orig_maxdiff_own": 0.0,
+      "off_vs_orig_maxdiff_shuf": 0.0,
+      "X12_mean": [
+        0.9773,
+        0.3295,
+        0.0305,
+        0.143,
+        1.0908,
+        1.6422,
+        0.0631,
+        0.4779,
+        0.747,
+        0.0974,
+        0.5124,
+        0.0305
+      ],
+      "X12_std": [
+        0.0787,
+        0.1256,
+        0.0715,
+        0.1889,
+        0.0297,
+        0.9849,
+        0.062,
+        0.4325,
+        0.3696,
+        0.0582,
+        0.327,
+        0.0715
+      ],
+      "slow_mod_mean": {
+        "gain_a": 0.9627,
+        "noise_amp": 1.5113,
+        "med_I": 0.9472,
+        "attention_temp": 1.0169,
+        "swap_rate": 1.479,
+        "trigger_bias": -0.584
+      },
+      "slow_mod_std": {
+        "gain_a": 0.0147,
+        "noise_amp": 0.0164,
+        "med_I": 0.0189,
+        "attention_temp": 0.0171,
+        "swap_rate": 0.015,
+        "trigger_bias": 0.0425
+      }
+    }
+  }
+}

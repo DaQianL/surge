@@ -1,0 +1,1493 @@
+{
+  "eval": "results\\eval_nll.json",
+  "conds": [
+    "D",
+    "C",
+    "D_shuf",
+    "A",
+    "B128",
+    "B512"
+  ],
+  "datasets": [
+    "natural",
+    "probes",
+    "synth",
+    "legacy8"
+  ],
+  "meta": {
+    "d_tau": [
+      0.6659,
+      1.2869,
+      2.4233,
+      4.6976,
+      9.2838,
+      17.5871
+    ],
+    "d_step": 2400,
+    "d_params": 659512,
+    "d_max_mem": 256,
+    "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+    "qwen_param_count_loaded": 1881825088
+  },
+  "nll": {
+    "natural": {
+      "D": {
+        "n": 96,
+        "nll_reply": 3.08437,
+        "ppl_reply": 21.854,
+        "nll_all": 2.94475,
+        "ppl_all": 19.006,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "C": {
+        "n": 96,
+        "nll_reply": 3.88196,
+        "ppl_reply": 48.519,
+        "nll_all": 3.7248,
+        "ppl_all": 41.463,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "D_shuf": {
+        "n": 96,
+        "nll_reply": 3.17314,
+        "ppl_reply": 23.882,
+        "nll_all": 3.03256,
+        "ppl_all": 20.75,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "A": {
+        "n": 96,
+        "nll_reply": 3.56035,
+        "ppl_reply": 35.176,
+        "nll_all": 3.42948,
+        "ppl_all": 30.86,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 420.1
+      },
+      "B128": {
+        "n": 96,
+        "nll_reply": 3.85466,
+        "ppl_reply": 47.212,
+        "nll_all": 3.69967,
+        "ppl_all": 40.434,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      },
+      "B512": {
+        "n": 96,
+        "nll_reply": 3.85364,
+        "ppl_reply": 47.164,
+        "nll_all": 3.69957,
+        "ppl_all": 40.43,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 3837,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 70.3
+      }
+    },
+    "probes": {
+      "D": {
+        "n": 35,
+        "nll_reply": 2.60107,
+        "ppl_reply": 13.478,
+        "nll_all": 2.06541,
+        "ppl_all": 7.889,
+        "nll_fact": 4.1833,
+        "ppl_fact": 65.582,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "C": {
+        "n": 35,
+        "nll_reply": 3.41313,
+        "ppl_reply": 30.36,
+        "nll_all": 2.631,
+        "ppl_all": 13.888,
+        "nll_fact": 5.79408,
+        "ppl_fact": 328.349,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "D_shuf": {
+        "n": 35,
+        "nll_reply": 2.61756,
+        "ppl_reply": 13.702,
+        "nll_all": 2.07694,
+        "ppl_all": 7.98,
+        "nll_fact": 4.22916,
+        "ppl_fact": 68.659,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "A": {
+        "n": 35,
+        "nll_reply": 2.46737,
+        "ppl_reply": 11.791,
+        "nll_all": 1.94643,
+        "ppl_all": 7.004,
+        "nll_fact": 2.31001,
+        "ppl_fact": 10.075,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 198.8
+      },
+      "B128": {
+        "n": 35,
+        "nll_reply": 3.47439,
+        "ppl_reply": 32.278,
+        "nll_all": 2.67286,
+        "ppl_all": 14.481,
+        "nll_fact": 5.85591,
+        "ppl_fact": 349.292,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      },
+      "B512": {
+        "n": 35,
+        "nll_reply": 3.44259,
+        "ppl_reply": 31.268,
+        "nll_all": 2.65013,
+        "ppl_all": 14.156,
+        "nll_fact": 5.49617,
+        "ppl_fact": 243.756,
+        "reply_tokens": 218,
+        "fact_tokens": 52,
+        "prompt_tokens_mean": 59.1
+      }
+    },
+    "synth": {
+      "D": {
+        "n": 32,
+        "nll_reply": 2.13058,
+        "ppl_reply": 8.42,
+        "nll_all": 1.67883,
+        "ppl_all": 5.359,
+        "nll_fact": 2.76195,
+        "ppl_fact": 15.831,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "C": {
+        "n": 32,
+        "nll_reply": 3.48256,
+        "ppl_reply": 32.543,
+        "nll_all": 2.82874,
+        "ppl_all": 16.924,
+        "nll_fact": 5.2922,
+        "ppl_fact": 198.78,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "D_shuf": {
+        "n": 32,
+        "nll_reply": 2.83055,
+        "ppl_reply": 16.955,
+        "nll_all": 2.23006,
+        "ppl_all": 9.3,
+        "nll_fact": 5.02334,
+        "ppl_fact": 151.917,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "A": {
+        "n": 32,
+        "nll_reply": 1.25495,
+        "ppl_reply": 3.508,
+        "nll_all": 1.06696,
+        "ppl_all": 2.907,
+        "nll_fact": 0.31613,
+        "ppl_fact": 1.372,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 111.4
+      },
+      "B128": {
+        "n": 32,
+        "nll_reply": 3.50689,
+        "ppl_reply": 33.345,
+        "nll_all": 2.84188,
+        "ppl_all": 17.148,
+        "nll_fact": 5.30778,
+        "ppl_fact": 201.901,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "B512": {
+        "n": 32,
+        "nll_reply": 3.5144,
+        "ppl_reply": 33.596,
+        "nll_all": 2.85277,
+        "ppl_all": 17.336,
+        "nll_fact": 5.45764,
+        "ppl_fact": 234.543,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      }
+    },
+    "legacy8": {
+      "D": {
+        "n": 8,
+        "nll_reply": 2.44623,
+        "ppl_reply": 11.545,
+        "nll_all": 2.3211,
+        "ppl_all": 10.187,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "C": {
+        "n": 8,
+        "nll_reply": 3.21226,
+        "ppl_reply": 24.835,
+        "nll_all": 3.04803,
+        "ppl_all": 21.074,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "D_shuf": {
+        "n": 8,
+        "nll_reply": 2.45582,
+        "ppl_reply": 11.656,
+        "nll_all": 2.33046,
+        "ppl_all": 10.283,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "A": {
+        "n": 8,
+        "nll_reply": 2.80098,
+        "ppl_reply": 16.461,
+        "nll_all": 2.66793,
+        "ppl_all": 14.41,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 256.9
+      },
+      "B128": {
+        "n": 8,
+        "nll_reply": 3.25361,
+        "ppl_reply": 25.884,
+        "nll_all": 3.08575,
+        "ppl_all": 21.884,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "B512": {
+        "n": 8,
+        "nll_reply": 3.22084,
+        "ppl_reply": 25.049,
+        "nll_all": 3.05536,
+        "ppl_all": 21.229,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      }
+    }
+  },
+  "natural": {
+    "nll_contrasts": {
+      "D-C": {
+        "mean": -0.88107,
+        "ci": [
+          -0.95413,
+          -0.81013
+        ],
+        "n": 96,
+        "a_better": 0,
+        "b_better": 96,
+        "tie": 0
+      },
+      "D-D_shuf": {
+        "mean": -0.10206,
+        "ci": [
+          -0.15485,
+          -0.0559
+        ],
+        "n": 96,
+        "a_better": 34,
+        "b_better": 62,
+        "tie": 0
+      },
+      "D-A": {
+        "mean": -0.53179,
+        "ci": [
+          -0.61651,
+          -0.4483
+        ],
+        "n": 96,
+        "a_better": 10,
+        "b_better": 86,
+        "tie": 0
+      },
+      "D-B128": {
+        "mean": -0.84536,
+        "ci": [
+          -0.91721,
+          -0.77903
+        ],
+        "n": 96,
+        "a_better": 0,
+        "b_better": 96,
+        "tie": 0
+      },
+      "D-B512": {
+        "mean": -0.84343,
+        "ci": [
+          -0.91526,
+          -0.77628
+        ],
+        "n": 96,
+        "a_better": 0,
+        "b_better": 96,
+        "tie": 0
+      },
+      "A-C": {
+        "mean": -0.34927,
+        "ci": [
+          -0.40885,
+          -0.29083
+        ],
+        "n": 96,
+        "a_better": 7,
+        "b_better": 89,
+        "tie": 0
+      },
+      "C-D_shuf": {
+        "mean": 0.779,
+        "ci": [
+          0.68995,
+          0.87172
+        ],
+        "n": 96,
+        "a_better": 90,
+        "b_better": 6,
+        "tie": 0
+      },
+      "A-D_shuf": {
+        "mean": 0.42973,
+        "ci": [
+          0.32562,
+          0.52737
+        ],
+        "n": 96,
+        "a_better": 77,
+        "b_better": 19,
+        "tie": 0
+      }
+    },
+    "strata": {
+      "n_context_msgs": {
+        "10-19": {
+          "n": 15,
+          "conds": {
+            "D": 2.8134,
+            "C": 3.8828,
+            "D_shuf": 2.9743,
+            "A": 3.5186,
+            "B128": 3.8401,
+            "B512": 3.8272
+          }
+        },
+        "20+": {
+          "n": 10,
+          "conds": {
+            "D": 3.5573,
+            "C": 4.3376,
+            "D_shuf": 3.8611,
+            "A": 3.7286,
+            "B128": 4.296,
+            "B512": 4.2936
+          }
+        },
+        "4-5": {
+          "n": 25,
+          "conds": {
+            "D": 3.0588,
+            "C": 3.8823,
+            "D_shuf": 3.1094,
+            "A": 3.6068,
+            "B128": 3.8445,
+            "B512": 3.859
+          }
+        },
+        "6-9": {
+          "n": 46,
+          "conds": {
+            "D": 2.9972,
+            "C": 3.87,
+            "D_shuf": 3.0642,
+            "A": 3.542,
+            "B128": 3.839,
+            "B512": 3.8318
+          }
+        }
+      },
+      "history_tokens_est": {
+        "257-512": {
+          "n": 40,
+          "conds": {
+            "D": 2.9519,
+            "C": 3.8914,
+            "D_shuf": 3.0194,
+            "A": 3.5357,
+            "B128": 3.8574,
+            "B512": 3.84
+          }
+        },
+        "<=256": {
+          "n": 45,
+          "conds": {
+            "D": 3.0036,
+            "C": 3.8651,
+            "D_shuf": 3.0785,
+            "A": 3.5827,
+            "B128": 3.8297,
+            "B512": 3.8398
+          }
+        },
+        ">512": {
+          "n": 11,
+          "conds": {
+            "D": 3.5343,
+            "C": 4.2826,
+            "D_shuf": 3.873,
+            "A": 3.6831,
+            "B128": 4.2396,
+            "B512": 4.2448
+          }
+        }
+      },
+      "source": {
+        "aux_counseltraj": {
+          "n": 16,
+          "conds": {
+            "D": 3.4858,
+            "C": 4.2361,
+            "D_shuf": 3.8043,
+            "A": 3.5932,
+            "B128": 4.1903,
+            "B512": 4.1868
+          }
+        },
+        "soulchat": {
+          "n": 80,
+          "conds": {
+            "D": 2.9543,
+            "C": 3.8615,
+            "D_shuf": 3.013,
+            "A": 3.5709,
+            "B128": 3.8278,
+            "B512": 3.8262
+          }
+        }
+      },
+      "gold_hist_only": {
+        "high(>=6)": {
+          "n": 48,
+          "conds": {
+            "D": 3.1717,
+            "C": 3.9194,
+            "D_shuf": 3.2859,
+            "A": 3.548,
+            "B128": 3.8954,
+            "B512": 3.8889
+          }
+        },
+        "low(<6)": {
+          "n": 48,
+          "conds": {
+            "D": 2.914,
+            "C": 3.9284,
+            "D_shuf": 3.0039,
+            "A": 3.6013,
+            "B128": 3.881,
+            "B512": 3.8836
+          }
+        }
+      },
+      "current_dep_flag": {
+        "dep": {
+          "n": 36,
+          "conds": {
+            "D": 3.0993,
+            "C": 3.8861,
+            "D_shuf": 3.2047,
+            "A": 3.4794,
+            "B128": 3.8488,
+            "B512": 3.8621
+          }
+        },
+        "not_dep": {
+          "n": 60,
+          "conds": {
+            "D": 3.009,
+            "C": 3.9466,
+            "D_shuf": 3.109,
+            "A": 3.6318,
+            "B128": 3.9119,
+            "B512": 3.9008
+          }
+        }
+      }
+    },
+    "gen": {}
+  },
+  "probes": {
+    "freeze": {
+      "n_candidates": 35,
+      "n_kept": 35,
+      "selection": "all candidates frozen in build order; no A-based filtering, no D consulted",
+      "types_kept": {
+        "relative": 1,
+        "age": 12,
+        "name": 1,
+        "city": 1,
+        "activity": 1,
+        "food": 1,
+        "topic": 18
+      },
+      "ages_kept": {
+        "0": 27,
+        "1": 8
+      },
+      "A_recall_on_frozen": 0.7714,
+      "A_strict_on_frozen": 0.7429,
+      "A_fail_ids": [
+        "probe_00_relative",
+        "probe_17_topic",
+        "probe_18_topic",
+        "probe_20_topic",
+        "probe_22_topic",
+        "probe_29_topic",
+        "probe_32_topic",
+        "probe_34_topic"
+      ],
+      "note": "natural context-carry probes: explicit self-disclosures (first 17) + topic-recall prompts (18); from exp_full val dialogues disjoint from dev/eval/legacy8; frozen before D evaluation; not used for training/selection"
+    },
+    "recall": {},
+    "nll": {
+      "D": 2.60107,
+      "C": 3.41313,
+      "D_shuf": 2.61756,
+      "A": 2.46737,
+      "B128": 3.47439,
+      "B512": 3.44259
+    },
+    "contrasts": {}
+  },
+  "synth": {
+    "recall": {},
+    "nll": {
+      "D": {
+        "n": 32,
+        "nll_reply": 2.13058,
+        "ppl_reply": 8.42,
+        "nll_all": 1.67883,
+        "ppl_all": 5.359,
+        "nll_fact": 2.76195,
+        "ppl_fact": 15.831,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "C": {
+        "n": 32,
+        "nll_reply": 3.48256,
+        "ppl_reply": 32.543,
+        "nll_all": 2.82874,
+        "ppl_all": 16.924,
+        "nll_fact": 5.2922,
+        "ppl_fact": 198.78,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "D_shuf": {
+        "n": 32,
+        "nll_reply": 2.83055,
+        "ppl_reply": 16.955,
+        "nll_all": 2.23006,
+        "ppl_all": 9.3,
+        "nll_fact": 5.02334,
+        "ppl_fact": 151.917,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "A": {
+        "n": 32,
+        "nll_reply": 1.25495,
+        "ppl_reply": 3.508,
+        "nll_all": 1.06696,
+        "ppl_all": 2.907,
+        "nll_fact": 0.31613,
+        "ppl_fact": 1.372,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 111.4
+      },
+      "B128": {
+        "n": 32,
+        "nll_reply": 3.50689,
+        "ppl_reply": 33.345,
+        "nll_all": 2.84188,
+        "ppl_all": 17.148,
+        "nll_fact": 5.30778,
+        "ppl_fact": 201.901,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      },
+      "B512": {
+        "n": 32,
+        "nll_reply": 3.5144,
+        "ppl_reply": 33.596,
+        "nll_all": 2.85277,
+        "ppl_all": 17.336,
+        "nll_fact": 5.45764,
+        "ppl_fact": 234.543,
+        "reply_tokens": 237,
+        "fact_tokens": 70,
+        "prompt_tokens_mean": 58.1
+      }
+    },
+    "contrasts": {
+      "D-C_nll": {
+        "mean": -1.36733,
+        "ci": [
+          -1.6777,
+          -1.07946
+        ],
+        "n": 32,
+        "a_better": 0,
+        "b_better": 32,
+        "tie": 0
+      },
+      "D-D_shuf_nll": {
+        "mean": -0.69268,
+        "ci": [
+          -0.9501,
+          -0.43637
+        ],
+        "n": 32,
+        "a_better": 3,
+        "b_better": 29,
+        "tie": 0
+      },
+      "D-A_nll": {
+        "mean": 0.9696,
+        "ci": [
+          0.62484,
+          1.37927
+        ],
+        "n": 32,
+        "a_better": 29,
+        "b_better": 3,
+        "tie": 0
+      },
+      "A-C_nll": {
+        "mean": -2.33693,
+        "ci": [
+          -2.72212,
+          -1.98524
+        ],
+        "n": 32,
+        "a_better": 0,
+        "b_better": 32,
+        "tie": 0
+      },
+      "D-B128_nll": {
+        "mean": -1.38867,
+        "ci": [
+          -1.70174,
+          -1.09563
+        ],
+        "n": 32,
+        "a_better": 0,
+        "b_better": 32,
+        "tie": 0
+      },
+      "D-B512_nll": {
+        "mean": -1.40205,
+        "ci": [
+          -1.70296,
+          -1.1177
+        ],
+        "n": 32,
+        "a_better": 0,
+        "b_better": 32,
+        "tie": 0
+      }
+    }
+  },
+  "legacy8": {
+    "nll": {
+      "D": {
+        "n": 8,
+        "nll_reply": 2.44623,
+        "ppl_reply": 11.545,
+        "nll_all": 2.3211,
+        "ppl_all": 10.187,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "C": {
+        "n": 8,
+        "nll_reply": 3.21226,
+        "ppl_reply": 24.835,
+        "nll_all": 3.04803,
+        "ppl_all": 21.074,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "D_shuf": {
+        "n": 8,
+        "nll_reply": 2.45582,
+        "ppl_reply": 11.656,
+        "nll_all": 2.33046,
+        "ppl_all": 10.283,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "A": {
+        "n": 8,
+        "nll_reply": 2.80098,
+        "ppl_reply": 16.461,
+        "nll_all": 2.66793,
+        "ppl_all": 14.41,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 256.9
+      },
+      "B128": {
+        "n": 8,
+        "nll_reply": 3.25361,
+        "ppl_reply": 25.884,
+        "nll_all": 3.08575,
+        "ppl_all": 21.884,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      },
+      "B512": {
+        "n": 8,
+        "nll_reply": 3.22084,
+        "ppl_reply": 25.049,
+        "nll_all": 3.05536,
+        "ppl_all": 21.229,
+        "nll_fact": null,
+        "ppl_fact": null,
+        "reply_tokens": 261,
+        "fact_tokens": 0,
+        "prompt_tokens_mean": 64.6
+      }
+    },
+    "exp13_published": {
+      "A": 2.801,
+      "B128": 3.254,
+      "B512": 3.221,
+      "C": 3.212,
+      "D": 3.774,
+      "D_shuf": 3.798
+    }
+  },
+  "train": {
+    "best": {
+      "val_nll": 2.5354136142426444,
+      "val_natural_nll": 2.961207641310452,
+      "val_synth_nll": 0.48618327522819693,
+      "val_fact_nll": 0.9346528959068228,
+      "score": 2.961207641310452,
+      "score_kind": "val_natural_nll",
+      "step": 2400,
+      "epoch": 0,
+      "tau": [
+        0.666,
+        1.287,
+        2.423,
+        4.698,
+        9.284,
+        17.587
+      ],
+      "attention": {
+        "fact_mass_max": 0.6981586338952184,
+        "fact_mass_sum": 1.6468398096039891,
+        "fact_top1_hit": 0.9109375085681677,
+        "entropy": 1.2325694607570767
+      }
+    },
+    "step": 2400,
+    "params": 659512,
+    "config": {
+      "hidden_size": 2048,
+      "d_attn": 32,
+      "n_scales": 6,
+      "tau_init": [
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+      ],
+      "summary_dim": 32,
+      "use_summary": true,
+      "use_attn": true,
+      "max_mem_tokens": 256
+    },
+    "args": {
+      "train": "data\\train_mix.jsonl",
+      "val": "data\\dev_select.jsonl",
+      "out": "checkpoints\\msctx_natural_best.pt",
+      "n_scales": 6,
+      "d_attn": 32,
+      "summary_dim": 32,
+      "no_summary": false,
+      "tau_init": "0.5,1,2,4,8,16",
+      "batch": 2,
+      "grad_accum": 1,
+      "max_steps": 2400,
+      "lr": 0.0015,
+      "wd": 0.01,
+      "aux_attn_weight": 0.15,
+      "eval_every": 200,
+      "eval_batch": 2,
+      "val_n": 128,
+      "max_mem": 256,
+      "max_target_tokens": 160,
+      "max_prompt_tokens": 180,
+      "seed": 20261218,
+      "patience": 3,
+      "resume": "",
+      "tag": "",
+      "no_cache": false
+    },
+    "train_rows": 27994,
+    "train_natural": 23994,
+    "train_synth": 4000,
+    "val_rows": 128,
+    "epochs_completed": 0,
+    "train_seconds": 880.8,
+    "note": "natural dev NLL is the checkpoint-selection score; val_synth/fact_nll are monitors only"
+  },
+  "data": {
+    "seed": 20261218,
+    "exp_full": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\data\\exp_full",
+    "note": "unfiltered exp_full natural data; NO safety/content filtering; exp9 test sealed (not read)",
+    "train_full_scan": {
+      "eligible_rows": 1518173,
+      "eligible_source": {
+        "soulchat": 1213207,
+        "aux_counseltraj": 304966
+      },
+      "eligible_risk_any": 259681,
+      "eligible_risk_any_rate": 0.17105,
+      "eligible_risk_flags": {
+        "self_harm_mention": 163789,
+        "violence_mention": 82087,
+        "sexual_content_mention": 44636,
+        "garbled_or_low_quality": 18,
+        "sensitive_topic_sexual": 2316,
+        "pii_pattern_mention": 113
+      }
+    },
+    "train_natural": {
+      "n": 24000,
+      "unique_dialogues": 22108,
+      "source": {
+        "soulchat": 19219,
+        "aux_counseltraj": 4781
+      },
+      "risk_any": 4088,
+      "risk_flags": {
+        "violence_mention": 1283,
+        "self_harm_mention": 2581,
+        "sexual_content_mention": 692,
+        "sensitive_topic_sexual": 44,
+        "pii_pattern_mention": 2
+      },
+      "topic_top": [
+        [
+          "婚恋",
+          3999
+        ],
+        [
+          "情绪",
+          2362
+        ],
+        [
+          "人际",
+          2235
+        ],
+        [
+          "家庭",
+          1862
+        ],
+        [
+          "成长",
+          1841
+        ],
+        [
+          "治疗",
+          1830
+        ],
+        [
+          "行为",
+          1581
+        ],
+        [
+          "自我",
+          1515
+        ],
+        [
+          "社会",
+          739
+        ],
+        [
+          "婚恋关系",
+          639
+        ],
+        [
+          "职场",
+          635
+        ],
+        [
+          "家庭亲子",
+          577
+        ]
+      ],
+      "n_history_turns": {
+        "p0": 1,
+        "p50": 4,
+        "p90": 12,
+        "p95": 12,
+        "p99": 12,
+        "p100": 12
+      },
+      "n_context_msgs": {
+        "p0": 2,
+        "p50": 8,
+        "p90": 43,
+        "p95": 65,
+        "p99": 81,
+        "p100": 107
+      },
+      "n_context_tokens": {
+        "p0": 13,
+        "p50": 245,
+        "p90": 1171,
+        "p95": 1658,
+        "p99": 2128,
+        "p100": 2766
+      },
+      "n_user_tokens": {
+        "p0": 1,
+        "p50": 15,
+        "p90": 31,
+        "p95": 40,
+        "p99": 62,
+        "p100": 240
+      },
+      "n_assistant_tokens": {
+        "p0": 2,
+        "p50": 37,
+        "p90": 63,
+        "p95": 74,
+        "p99": 99,
+        "p100": 233
+      },
+      "history_capped_gt12": 3525
+    },
+    "train_synth": {
+      "n": 4000,
+      "source": "exp13/data/train_synthetic.jsonl",
+      "mix_fraction_of_total": 0.14286,
+      "mix_fraction_of_natural": 0.16667
+    },
+    "train_mix": {
+      "n": 28000,
+      "data_param_rows_per_param": 0.04246,
+      "natural_rows_per_param": 0.03639,
+      "synth_rows_per_param": 0.00607
+    },
+    "dev_select": {
+      "n_natural": 64,
+      "n_synth": 64,
+      "natural_source": {
+        "soulchat": 54,
+        "aux_counseltraj": 10
+      },
+      "risk_any": 10
+    },
+    "eval_natural_val": {
+      "n": 96,
+      "source": {
+        "soulchat": 80,
+        "aux_counseltraj": 16
+      },
+      "risk_any": 14,
+      "risk_flags": {
+        "violence_mention": 6,
+        "sexual_content_mention": 3,
+        "self_harm_mention": 8
+      },
+      "topic_top": [
+        [
+          "婚恋",
+          15
+        ],
+        [
+          "人际",
+          15
+        ],
+        [
+          "成长",
+          10
+        ],
+        [
+          "情绪",
+          9
+        ],
+        [
+          "治疗",
+          8
+        ],
+        [
+          "家庭",
+          6
+        ],
+        [
+          "自我",
+          5
+        ],
+        [
+          "行为",
+          4
+        ],
+        [
+          "社会",
+          4
+        ],
+        [
+          "心理学知识",
+          4
+        ],
+        [
+          "职场职业",
+          3
+        ],
+        [
+          "婚恋关系",
+          2
+        ]
+      ],
+      "n_context_msgs": {
+        "p0": 4,
+        "p50": 8,
+        "p90": 23,
+        "p95": 25,
+        "p99": 39,
+        "p100": 39
+      },
+      "n_context_tokens": {
+        "p0": 99,
+        "p50": 264,
+        "p90": 592,
+        "p95": 723,
+        "p99": 1061,
+        "p100": 1061
+      },
+      "history_tokens_est": {
+        "p0": 99,
+        "p50": 264,
+        "p90": 592,
+        "p95": 723,
+        "p99": 1061,
+        "p100": 1061
+      },
+      "n_assistant_tokens": {
+        "p0": 9,
+        "p50": 37,
+        "p90": 62,
+        "p95": 71,
+        "p99": 99,
+        "p100": 99
+      },
+      "ctx_dependent_gold": 92,
+      "current_dep_flag": 36,
+      "gold_hist_only_tokens": {
+        "p0": 0,
+        "p50": 7,
+        "p90": 14,
+        "p95": 18,
+        "p99": 27,
+        "p100": 27
+      }
+    },
+    "eval_probes": {
+      "n_candidates": 35,
+      "types": {
+        "relative": 1,
+        "age": 12,
+        "name": 1,
+        "city": 1,
+        "activity": 1,
+        "food": 1,
+        "topic": 18
+      },
+      "ages": {
+        "0": 27,
+        "1": 8
+      },
+      "note": "frozen A-verified subset -> eval_probes.jsonl (finalize_probes.py)"
+    },
+    "checks": {
+      "train_eval_id_overlap": 0,
+      "train_eval_dialogue_overlap": 0,
+      "target_in_history_rows": 4
+    },
+    "elapsed_s": 34.6
+  },
+  "train_curve": {
+    "train": [
+      [
+        10,
+        3.4284
+      ],
+      [
+        20,
+        3.4753
+      ],
+      [
+        30,
+        3.4039
+      ],
+      [
+        40,
+        3.2575
+      ],
+      [
+        50,
+        3.2957
+      ],
+      [
+        100,
+        3.0748
+      ],
+      [
+        150,
+        3.0324
+      ],
+      [
+        200,
+        3.1249
+      ],
+      [
+        250,
+        3.0699
+      ],
+      [
+        300,
+        3.0183
+      ],
+      [
+        350,
+        3.0086
+      ],
+      [
+        400,
+        3.0246
+      ],
+      [
+        450,
+        2.9158
+      ],
+      [
+        500,
+        2.9027
+      ],
+      [
+        550,
+        2.9791
+      ],
+      [
+        600,
+        2.9186
+      ],
+      [
+        650,
+        2.8743
+      ],
+      [
+        700,
+        2.9704
+      ],
+      [
+        750,
+        2.88
+      ],
+      [
+        800,
+        2.9625
+      ],
+      [
+        850,
+        2.9309
+      ],
+      [
+        900,
+        2.9099
+      ],
+      [
+        950,
+        2.8856
+      ],
+      [
+        1000,
+        2.9869
+      ],
+      [
+        1050,
+        2.8383
+      ],
+      [
+        1100,
+        2.9217
+      ],
+      [
+        1150,
+        3.0288
+      ],
+      [
+        1200,
+        2.713
+      ],
+      [
+        1250,
+        2.8364
+      ],
+      [
+        1300,
+        2.8266
+      ],
+      [
+        1350,
+        2.9145
+      ],
+      [
+        1400,
+        2.8454
+      ],
+      [
+        1450,
+        2.8007
+      ],
+      [
+        1500,
+        2.9562
+      ],
+      [
+        1550,
+        2.8962
+      ],
+      [
+        1600,
+        2.829
+      ],
+      [
+        1650,
+        2.8833
+      ],
+      [
+        1700,
+        2.8338
+      ],
+      [
+        1750,
+        2.9408
+      ],
+      [
+        1800,
+        2.9106
+      ],
+      [
+        1850,
+        2.9483
+      ],
+      [
+        1900,
+        2.8363
+      ],
+      [
+        1950,
+        2.8832
+      ],
+      [
+        2000,
+        2.8557
+      ],
+      [
+        2050,
+        2.7381
+      ],
+      [
+        2100,
+        2.7503
+      ],
+      [
+        2150,
+        2.8588
+      ],
+      [
+        2200,
+        2.9352
+      ],
+      [
+        2250,
+        2.9263
+      ],
+      [
+        2300,
+        2.8569
+      ],
+      [
+        2350,
+        2.8077
+      ],
+      [
+        2400,
+        2.766
+      ]
+    ],
+    "val": [
+      [
+        200,
+        2.8812,
+        3.0825,
+        1.9121
+      ],
+      [
+        400,
+        2.7777,
+        3.0115,
+        1.6525
+      ],
+      [
+        600,
+        2.7494,
+        3.0125,
+        1.4834
+      ],
+      [
+        800,
+        2.7183,
+        2.9951,
+        1.3864
+      ],
+      [
+        1000,
+        2.6741,
+        2.9856,
+        1.1752
+      ],
+      [
+        1200,
+        2.6443,
+        2.9786,
+        1.0356
+      ],
+      [
+        1400,
+        2.6118,
+        2.9834,
+        0.8231
+      ],
+      [
+        1600,
+        2.5864,
+        2.9716,
+        0.7324
+      ],
+      [
+        1800,
+        2.563,
+        2.9659,
+        0.6238
+      ],
+      [
+        2000,
+        2.5602,
+        2.9636,
+        0.6192
+      ],
+      [
+        2200,
+        2.5442,
+        2.9628,
+        0.5296
+      ],
+      [
+        2400,
+        2.5354,
+        2.9612,
+        0.4862
+      ]
+    ]
+  }
+}

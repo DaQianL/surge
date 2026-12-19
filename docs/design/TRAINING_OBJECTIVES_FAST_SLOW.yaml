@@ -1,0 +1,179 @@
+# SurgeMind 训练目标清单（fast 召回 / slow 语气·驱力·情绪）
+# 用户 2026-12-18 23:02 最终顺序：先完善快慢两根弦的涨落机制 → 训练两个或三个小 MLP → 用训练好的 MLP 反过来微调涨落机制 → 快速实现完整机制 → 再扩数据/参数 → 落地产品。
+# 本文件是机器可读的唯一目标清单；人类可读解释见 TRAINING_FRAMEWORK_FAST_SLOW_2026-12-18.md / ARCHITECTURE_ROLES.md / SLOW_BLACKBOX_AND_ALIGNMENT.md。
+# 状态：2026-12-18 23:02 暂停中；明天按 P1→P2→P3→P4 执行。所有内部动力学只有概率/软权重，无硬阈值/硬抢占；安全/预算/审计为外部锚。
+
+meta:
+  version: "1.0"
+  date: "2026-12-18"
+  paused: true
+  owner: "root"
+  objective_source: "user 2026-12-18 22:26/22:32/22:47/23:02"
+  base_model: "Qwen3.5-2B (frozen, 2,274,069,824 params, hidden 2048)"
+  external_headroom: 725930176
+  total_param_cap: 3000000000
+  planned_total_params: "~2.30-2.35B after scaling (pilot ~2.282-2.289B)"
+
+roles:
+  base:
+    does: ["说话", "造词", "组句", "语言组织", "推理"]
+    frozen: true
+    input: "当前消息 + fast 召回包 + slow soft token 前缀（+行为读出，后续）"
+    never_train_on: ["fast/slow 训练反传", "在线 BP", "LoRA"]
+  fast:
+    module: "fast-field recall (exp30_fast_field_recall)"
+    does: ["收到消息或冥想时，按输入 token 关联度+涨落幅度+注意力，以概率召回 token 及相关词包，喂给底座"]
+    does_not: ["说话/组句/语气/风格", "Qwen NLL 训练", "reply NLL", "内容整合（direct 归底座；integrator 独立）"]
+  slow:
+    module: "slow blackbox (exp31_slow_blackbox)"
+    does: ["语气、底层欲望/驱力、情绪、长期关系/张力的黑盒慢状态", "输出 h_slow → K×2048 soft tokens 与 Qwen 输入 embedding 对齐", "慢涨落、惯性、事件响应、历史依赖"]
+    does_not: ["事实内容召回", "组句/措辞", "reply NLL/fact/state-probe 内容目标", "显式手写 tone 词典/5策略/11act 标签作为训练或主评估目标"]
+  behavior:
+    module: "slow/驱力侧行为读出（后续）"
+    does: ["由 slow 状态+情境读出行为策略/回应方式"]
+    does_not: ["独立内容生成", "纯当前文本 n-gram 扩容主模型"]
+  integrator:
+    module: "exp32_integrator (conditional)"
+    trigger: "仅当 direct（soft tokens/召回包直接喂 Qwen）明显不够时"
+    does: ["把 fast 召回包 + slow soft tokens/状态 + 当前消息 映射成底座可用的前缀/调制"]
+    does_not: ["承担 fast 召回或 slow 语气本身", "被 fast/slow 的损失混训"]
+
+stages:
+  P1_complete_fluctuation_mechanisms:
+    goal: "先把快慢两根弦的涨落机制补齐并跑通（不训 MLP）"
+    user_reminder_12_20_string_gaps:
+      note: "用户发回‘涨落符合预期吗：一部分，整体还没到’截图并说‘就是这部分’；P1 必须额外补齐以下 4 项，详见 P1_COUPLING_AND_TRIGGER_SPEC.md。"
+      items:
+        - "整弦自主 tick：fast+slow 无消息一起演化（不再 no-op）；slow_mod 调制 fast（gain_a/noise_amp/med_I/attention_temp/swap_rate/trigger_bias）；无 Qwen；200-1000 tick；restart 一致"
+        - "触发概率标定：p_speak/candidate/链长/软冷却/间隔；quiet vs meditation vs seeded/after-message 分开；quiet 低、med 高、seeded>idle；不硬阈值/clip；raw/effective 分报；中段抑制；high-conf/mid 目标"
+        - "消息 vs 自思软竞争：P(msg wins) 高但<1（如0.85-0.99，可调），非硬打断；报 P(自思继续)/延迟分布；空短消息更低"
+        - "slow 情绪/驱力状态真的影响涨落/冥想/注意力/换手/trigger，且不注入内容/不恶化内容泄漏；同 fast 输入不同 slow state → 场统计/trigger 显著不同"
+        - "幅度→召回概率 P2 召回头验证；P1 只暴露 a/assoc/s/age/attn 与占位诊断，不冒充 P2"
+        - "保持/修好旧‘符合’项：冥想抬升（当前仅略缓）、quiet 换手>med、低幅/弱边先掉/强边后掉（hazard）、复习=边级再绑、干扰代价、old→new 竞争/侧抑制；当前 fast P1 干扰边全保留/longtail 未出早降+平尾/冥想弱，要调"
+      fast_deliver: "exp30/src/string_coupled_p1.py + run_p1_coupled_diagnostics.py + results/p1_coupled_trigger.json + P1_COUPLING.md"
+      slow_deliver: "exp31_slow_blackbox 暴露 slow_mod（gain_a/noise_amp/med_I/attention_temp/swap_rate/trigger_bias）与 quiet/med 自主 tick 接口；欠账矩阵；P1 不训头"
+    known_gaps_from_prior_rounds:
+      note: "用户 2026-12-19 12:20 提醒：之前说的涨落机制欠缺项别忘补。以下来自 exp22 v2 / exp24 / exp23 / exp19 / 文献核查的未完成/弱项；P1 能补的补，补不完的必须在 P1_MECHANISMS.md 明确列为 PENDING/后续，不许静默跳过或宣称已完成。"
+      fast:
+        - "幅度-频率/重组关系：低幅→更高 swap/重组概率、幅度与换手频率正相关、OU/噪声涨落、hazard 随 a/s 梯度；无硬阈值（旧 swap 是显式规则 −βa·avg(a)+几何 proximity，不是涌现/生物事实，必须报为操作化规则并有 no-swap/fixed/random/frozen-edge 因果对照）"
+        - "输入 token 关联与相关词完整包：输入 token↔节点关联（含 OOV token embedding 软投影/全词表可驱动）、多跳/关联 C 注意力、别名/属性/时间/地点/关系词共同召回；不能只抓孤立 fact token"
+        - "干扰/竞争/覆盖/RIF：additive 旧值仍活跃、相似干扰无负效、无 RIF 是此前弱项；补 overwrite/anti-Hebbian、侧抑制、干扰（不相似/强/相似竞争者）、old→new 冲突与 intrusion；cue-only 提取诱导遗忘（RIF）行为弱/混合要如实报；同时测“忘”和“错/intrusion”"
+        - "异质耐久/长尾：单 dur_eta 给不了早降+长尾（dur3.0 反更快崩、0.5 慢崩，mid_A 非单调）；补 per-edge durability（先验由真实共现/频率/返回间隔来，不随意拍）或两档慢迹 subclass；480/960/1920/4800 轨迹多 seed；单 seed 平尾只能留候选"
+        - "复习/间隔/savings：复习必须是边级共激活再绑（co-drive-only 此前无效）；早/晚 ISI × retention；真重学/节省（savings）范式（此前 T_init 3/4 tick 天花板代理弱/负，不算 savings 证据）；Ebbinghaus 只事后 held-out 对照，不七点拟合、不写曲线公式；spacing 收益可能只是再编码"
+        - "对照与指标：no_swap/fixed/random/frozen-edge/no-slow/no-attention；partner_edge_frozen；force_drop 断崖 vs graded swap；soft_recall 饱和不能当主指标；filler 时间干净（末脉冲距探测 ≥60–70 tick，剔除短 lag 近因污染）；n 小/单 seed 限制标注"
+        - "自主性与竞争：无消息自主 tick/冥想/安静 idle 差异；冥想是关联重合/相位自抬升（不是外接第三驱动）；消息 vs 冥想/自思是概率竞争（消息高概率偏置，非 100% 硬打断）；p_speak/触发率标定、候选 vs 实际发送、链长/冷却；不得用阈值随机冒充自由意志"
+        - "持久化/重启一致、软闸门两极化（raw/effective、high-conf/mid/熵/串台）、泄露=0、不硬阈值/clip"
+      slow:
+        - "无消息自主慢涨落/安静 vs 冥想驱动差异；不加载 Qwen；慢状态惯性/衰减/事件响应"
+        - "多 τ 慢通道不塌缩（旧 exp23 几乎没学动、exp27 τ 学动但属内容错角色）；τ 可学/可配与重排报告"
+        - "历史/顺序/反事实敏感；h_slow→K×2048 soft-token 对齐协议；内容泄漏探针（slow 不应预测 fact/gold 内容）；软 gate 两极（该影响语气→高/内容保持→低）；无手写 tone/策略标签、无 reply NLL/fact"
+        - "与 fast 的耦合/消息 vs 自思竞争、以及 direct/整合器/产品接入留 P2–P4；P1 只把机制/接口/诊断补齐"
+      global:
+        - "exp24 未跑：完整 controls、regression（bit-exact/确定性/旧状态迁移/cost/priority）、patch tests、产品 tests；产品 field_real 当前没有边级再塑性/竞争/异质耐久，P1 只在 exp30 实验场做，产品合并留到 P3/P4 回归后"
+        - "exp22 v2：RIF 机制级有但行为弱/混合；savings 弱；无长尾；n=3/6、单 seed、4800 tick 上限/天数未跑；上轮 exp24 filler weak 配对与 exp22 不同（已标）"
+        - "天级/held-out 人类曲线未验证；不宣称类人遗忘/连续自主思考已达成"
+    fast:
+      - "节点快幅度 a + 慢迹 s + 相位/年龄 + 涨落/衰减/软饱和；消息驱动 + 输入 token↔节点关联（可学） + 关联/注意力扩散"
+      - "冥想/无输入：关联重合/相位自抬升；安静 idle 换手、事件 drive 响应；无硬阈值"
+      - "关联维护：再绑（共激活 Hebbian）、覆盖/侧抑制、干扰代价、异质耐久/长尾候选、swap 因果对照；持久化/重启一致"
+      - "自主 tick 在无消息时也演化；输出每节点 a/s/assoc/attention；为召回头暴露输入"
+    slow:
+      - "黑盒多时间尺度慢状态（8–12 通道或 GRU/SSM；τ 可学；惯性/衰减/事件响应/慢涨落）"
+      - "无消息时慢状态也自行演化（语气/驱力的慢漂移，不调用 Qwen）"
+      - "输出 h_slow 与 K×2048 soft-token 接口；与 Qwen input embedding 维度对齐；支持 direct 注入"
+      - "历史依赖/顺序敏感/反事实（同 current 不同历史）；状态持久化/重启"
+    acceptance:
+      - "fast：无 Qwen 下自主 tick/冥想/消息驱动可复现；幅度/关联/attention 与召回头输入对齐；无硬阈值；事件/安静/干扰差异方向可测；无泄漏"
+      - "slow：无 Qwen 下慢状态自主演化；τ 不塌缩；状态对历史敏感、对打乱顺序有差异；soft tokens 形状 K×2048 可直接喂 Qwen；内容泄漏探针可跑"
+      - "两侧均无训练/无 Qwen 反传；测试/诊断脚本可复现；负结果记录"
+    deliverables: ["机制代码+配置+单测/诊断", "机制状态/波动统计/轨迹样例", "STATUS/日志"]
+    owners: ["fast-scale-v2", "slow-scale"]
+
+  P2_train_small_mlps:
+    goal: "在机制完善后，训练两到三个小 MLP（不超过约 20M/个；pilot 总计 10–15M）"
+    mlps:
+      fast_recall_head:
+        owner: "fast-scale-v2"
+        params_pilot: "2-5M 可训练（输入关联/召回/包注意力）；token embedding 复用 Qwen 现有输入 embedding，不新建大表"
+        inputs: ["每节点幅度 a", "慢迹 s", "输入关联 assoc/cue_match", "注意力/匹配", "年龄/角色等"]
+        outputs: ["p_recall_i（校准概率，软采样）", "相关 token 召回包权重 α_g/soft top-k", "包 embedding/权重（给 direct 喂底座）"]
+        labels: ["fact+aliases 严格正(2x)", "同句/相关属性/时间/地点/关系词/gold 相关内容 正(1x)", "old_fact/冲突旧值/干扰/其余 负"]
+        losses: ["BCE(pos_weight 适度)", "概率校准 ECE/Brier（报告原始概率）", "相关 token 包覆盖/precision 小权重", "错历史对比（同 cue 换错 history→p↓，仅场前向）", "可选幅度/关联分箱单调辅助（轻量）"]
+        forbidden_losses: ["Qwen NLL", "reply NLL", "生成风格/语气", "内容 fact-span 代替召回头"]
+        metrics: ["幅度分箱→实际召回率", "输入关联分箱→召回率", "ECE/Brier/reliability/AUC", "fact/related/complete-cluster 覆盖", "包 precision/熵", "D vs D_shuf", "冥想无输入抬升"]
+        downstream_eval: "direct：显式召回 token 上下文 / 召回包 soft prefix vs oracle/C/A；冻结 Qwen 前向；显式 eos=[248046,248044]；probes35/synth32/natural96；raw/首句/语义完整；单独报，不混为 fast 自身指标"
+      slow_soft_token_head:
+        owner: "slow-scale"
+        params_pilot: "6-10M 可训练（状态编码+慢状态+soft-token 输出头；对抗探针训练专用不部署）"
+        inputs: ["对话历史/当前轮的冻结 Qwen 特征或轻特征（Qwen 只前向/缓存，不反传）", "h_slow 黑盒状态"]
+        outputs: ["K×2048 soft tokens（K=4-8；Qwen input embedding 空间，直接拼前缀；天然对齐）", "可选 LM head→Qwen 词表硬 token 仅读出/对照（不作主部署）", "h_slow 内部状态"]
+        targets: ["冻结 Qwen 回复隐状态（末层/末 token 或池化）的低秩/风格分量", "时间连续/惯性/顺序敏感（真序列 vs 打乱）", "同 current 不同历史对照", "内容泄漏对抗/正交瓶颈（slow 不应能预测 fact/gold 内容）", "可选 LLM 教师/judge 黑盒风格改写/盲评"]
+        losses: ["黑盒隐状态预测（低秩/风格）", "内容泄漏对抗/正交（GRL/正交投影/惩罚）", "时间平滑/惯性/next-state", "顺序/历史对照损失", "可选教师/偏好（带内容锚）"]
+        forbidden_losses: ["reply NLL", "fact/state-probe 内容目标", "手写 10 维 tone/5策略/11act 作为训练损失或主评估", "shuf-NLL 内容 margin", "训 Qwen/LoRA/在线 BP"]
+        metrics: ["隐状态预测误差 vs 零/当前文本/打乱/cur-only", "顺序/历史敏感性", "内容泄漏反向探针（不应显著优于 shuffled/current-only）", "direct 生成语气测试：同 current 不同历史 slow prefix vs zero/shuffled；独立 LLM judge 盲评语气/情绪/驱力；内容保持（fact/实体/要点/语义）+ 人评小样；模板率/长度/重复", "soft token 范数/最近邻解读/是否坍缩"]
+        downstream_eval: "direct 软 token 注入冻结 Qwen；显式 eos；内容与语气分开报；direct 不行→另案 integrator，不回头训内容"
+      integrator_mlp_optional:
+        owner: "root/按需"
+        condition: "仅当 direct 明显不够（底座忽略/内容受损/语气不随 slow 变）才启动"
+        params: "5-20M"
+        inputs: ["fast 召回包（token/embedding/权重）", "slow soft tokens/h_slow", "当前消息"]
+        outputs: ["Qwen 前缀/调制 token 或 prefix（可与 Qwen embedding 对齐）"]
+        losses: ["下游利用：内容保持/事实覆盖 + 语气方向（自由 judge/偏好）+ 生成损失；独立于 fast/slow 损失"]
+        evaluate: ["相对 direct 的增量（不只看 NLL）；是否只学风格/丢内容；是否值得加入"]
+        forbidden: ["不把 integrator 损失塞回 fast/slow", "不用 integrator 生成能力冒充 fast 召回"]
+  P3_tune_fluctuation_with_trained_mlps:
+    goal: "用训好的小 MLP 反过来微调涨落机制，快速补齐‘幅度/关联→召回/语气’的闭环"
+    method:
+      fast:
+        - "用 fast_recall_head 的校准/覆盖/D vs D_shuf/完整簇指标作为目标，离线微调场参数（衰减、噪声/涨落幅度、耦合强度、再绑/覆盖/侧抑制/swap/耐久、冥想强度等）"
+        - "小步坐标搜索/参数化可微（若可行）/贝叶斯/遗传小网格；不改 MLP 权重或交替短训；全部离线，运行时仍无 BP"
+        - "目标：高幅/高关联→高召回、低幅→低召回；复习拉回；干扰/安静差异；长尾候选不塌缩；不过拟合；可复现/确定种子"
+      slow:
+        - "用 slow_soft_token_head + direct 语气/内容保持/泄漏探针结果，反调慢状态 τ/惯性/噪声/事件响应/soft-token 映射，使语气可随历史改变且内容不被改写、slow 不泄漏事实"
+        - "可选 LLM judge 盲评/人评小样；避免只学模板/只改长度"
+    iterations: "2-3 轮机制↔MLP 交替足够先闭环；每轮记录指标/负结果；不无限调参"
+    acceptance: ["机制参数有一组可复现的推荐配置；MLP 重新训练后指标不退化","fast 幅度/关联分箱→召回率单调/校准通过；D≫D_shuf","slow direct 有可测语气变化且内容保持/不泄漏；或如实报边界"]
+  P4_scale_then_product:
+    goal: "完整机制 quick pass 后再扩数据/参数，落地产品/APP"
+    scale_targets:
+      fast: "**默认不扩参数（用户 12-19 预测：fast 不需要扩大参数就够）**：pilot 2–5M 召回头/关联编码先跑；只有出现明确欠拟合证据（训练/val 都低、校准/覆盖随容量明显改善、错误主要在关联编码容量）才小步试 5–10M（上限~30M 保留但非默认）；优先加数据/覆盖/标签质量/关联机制/校准/长程与串台评测，而不是堆参数。场节点/关联是每次对话动态状态，不是参数；token embedding 复用 Qwen 现有输入 embedding"
+      slow: "12-20M；更多轮/更长历史/多样语气；多 seed；Qwen 缓存特征更多数据"
+      integrator: "仅 direct 不够时 5-20M 独立实验"
+      total: "默认 ~2.29-2.32B（fast 不扩参数）；若 fast 明确欠拟合才 ~2.30-2.35B；<3B；8GB；Qwen 冻结"
+    data: ["exp25 train_mix/synth_plus（120k/41.1M tokens + 48k synth）", "exp28 labeled 数据只作对话文本/后续行为读出（不作 slow 手写目标）", "旧 eval probes35/synth32/natural96/fact_long64（fact_long 仅诊断/去重）", "如需 +50-150% 数据：fineweb/外部对话源需用户拍板；old/new 去污染全量 PENDING"]
+    product_gate: ["先 direct/ integrator 小样与离线评估；再产品/APP 旁路集成 + 回归（62 tests/verify_all/真实 smoke）","不替换默认直到对照证明；保留旧默认回退；安全/预算/持久化/延迟/内存检查","不打包/不开源；不写人类时间/类人遗忘/意识宣称"]
+
+global_rules:
+  probability_only: "内部无硬约束/硬阈值/必打断/100%优先；用户消息只是高概率偏置；安全/预算/审计为外部锚"
+  no_online_bp: true
+  qwen_frozen: true
+  training_parallelism: "fast/slow 小模型训练可 GPU 并行；Qwen 前向（隐状态抽取/direct 生成/judge）必须单进程串行/复用同一 Qwen 会话（不能同时两个 Qwen 实例）"
+  resource_guard: "GPU 单 Qwen；free virtual <6-7GB 暂停重任务；peak <7.2GB；不并发大 CPU 数据任务"
+  data_hygiene: "test 封存；train/val/test 泄漏检查（pair/current/current-gold）；eval 不被训练；old/new 去污染 PENDING 如实标；实验 unfiltered 不做安全过滤；弱标签只诊断不当真值"
+  reporting: "主/副指标分开；校准/覆盖/完整内容优先于 NLL；负结果保留；不拿 NLL/风格当内容/情绪成功；direct 与 fast 自身指标分开"
+  artifacts: ["docs/design/TRAINING_OBJECTIVES_FAST_SLOW.yaml", "docs/design/TRAINING_FRAMEWORK_FAST_SLOW_2026-12-18.md", "docs/design/ARCHITECTURE_ROLES.md", "docs/design/SLOW_BLACKBOX_AND_ALIGNMENT.md", "docs/design/CURRENT.md", "experiments/exp30_fast_field_recall", "experiments/exp31_slow_blackbox (待建)"]
+
+# 用户 2026-12-18 23:04 补充：所有概率都是软闸门，不设硬闸门；但要把概率两极拉开，更多集中在接近 1 和 0，防止“碰巧”太多/串台。
+soft_gate_polarization:
+  principle: "软闸门 + 两极分布（bimodal）；不是硬阈值/硬截断/硬抢占。两极拉开是为了让该想起来的接近 1、不该想起来的接近 0，减少中概率凑巧被召回/串台；但保留非零概率与可微性。"
+  applies_to: ["fast 召回概率 p_recall", "相关 token 包权重 α_g/包纳入", "输入关联/注意力竞争", "冥想/消息/自发唤起的竞争（消息仍是高概率偏置，不是 100% 硬保证）", "slow 语气/驱力条件 gate 与内容保持 gate", "再绑/覆盖/侧抑制等软开关"]
+  implementation:
+    - "保留两套数：raw_p（原始概率，用于 ECE/Brier/reliability 校准报告）；effective_gate = σ(gain · logit(raw_p)) 或 softmax(logits/τ) 低温（gain 初始 2–4；τ 初始 0.3–0.6，可在 P3 用 MLP 指标微调；gain/τ 是软锐化，不是硬阈值）"
+    - "锐化只改变概率分布、不增强排序；真正把正确/错误 logits 分开靠 margin/对比目标：错历史、错事实/old_fact/干扰/无关 token 作负例，正确 fact/alias/相关词作正例；可加 memory dropout/负例 margin"
+    - "中段抑制正则（训练软目标，不硬切）：penalize p∈中间带（如 [0.25,0.75]）的质量/熵，鼓励向 0/1 两端集中；强度小、与 BCE/校准平衡；不牺牲 Brier/ECE 与 wrong 负例 p→0"
+    - "召回包/竞争采用低温度软 top-k/softmax（按有效 gate 累积质量/soft 采样）；不设硬阈值切断；中段 token 应被自然压到低权重；报告 effective gate 分布"
+    - "slow 条件 gate：需要 slow 影响语气时 gate→1、不需要/内容保持时 gate→0；soft tokens 仍连续可微；内容泄漏 gate 不得因锐化把泄漏藏起来"
+  distribution_targets_pilot:
+    - "high-conf (p≤0.1 或 p≥0.9) 占比目标 ≥85%（先测基线再定，参考非硬性验收；不是靠对 p 直接裁剪/阈值制造）"
+    - "middle-band p∈[0.3,0.7] 占比目标 <10%（pilot 先降一半以上为方向；来源应是 logits 分离/中段正则/低温，不是硬切）"
+    - "raw_p 校准（ECE/Brier）不得因锐化变差；报告 raw 与 effective 两套 calibration/reliability"
+    - "串台/误召回：wrong/old_fact/干扰 token 的 high-conf 比例↓；bundle precision↑；D vs D_shuf 的 p 差/输出相同率↓；同 cue 不同历史不应召回相同错误事实；中段错误 token 不进 soft 包"
+  metrics:
+    - "p/effective gate 直方图与两极化统计：high-conf%、middle-band%、p 熵（raw 与 effective）"
+    - "幅度分箱→召回率（high-conf 子集与全量分别报）"
+    - "关联度分箱→召回率；ECE/Brier/reliability（raw 与 effective）"
+    - "false positive/high-conf wrong token 率、bundle precision、complete-cluster 覆盖率、D vs D_shuf p 差/输出相同率"
+    - "消息 vs 冥想/自思竞争：P(消息抢到焦点) 应高但非 1（保留小概率）；中段模糊竞争占比↓；不硬打断"
+  tuning_loop:
+    - "P2 MLP 训练时加轻量中段/熵正则 + 对比负例；P3 用训练好的 MLP 反调 gain/τ/对比 margin/场耦合；2–3 轮"
+    - "禁止：硬阈值切割、人为把 p 直接 clip 成 0/1 冒充分布、用锐化掩盖错误（wrong p 仍高则扣分）、用中段全删当硬 top-k、牺牲校准换两极化"

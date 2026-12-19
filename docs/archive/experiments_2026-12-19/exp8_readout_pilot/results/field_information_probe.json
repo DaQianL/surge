@@ -1,0 +1,52 @@
+{
+  "A_20drive_20settle": {
+    "n_train": 8000,
+    "n_val": 800,
+    "user_chars_log": {
+      "val_r2": 0.3692,
+      "train_r2": 0.5163,
+      "val_corr": 0.6258
+    },
+    "reply_tokens_log": {
+      "val_r2": 0.1008,
+      "train_r2": 0.2404,
+      "val_corr": 0.3397
+    },
+    "topic_onehot": {
+      "val_argmax_accuracy": 0.2,
+      "majority_baseline": 0.1988,
+      "chance": 0.0833
+    },
+    "reply_empathy_words": {
+      "val_r2": 0.002,
+      "train_r2": 0.1677,
+      "val_corr": 0.2121
+    },
+    "a_cosine_mean": 0.998247
+  },
+  "B_20drive_0settle": {
+    "n_train": 8000,
+    "n_val": 800,
+    "user_chars_log": {
+      "val_r2": 0.3689,
+      "train_r2": 0.5099,
+      "val_corr": 0.625
+    },
+    "reply_tokens_log": {
+      "val_r2": 0.1011,
+      "train_r2": 0.2318,
+      "val_corr": 0.3391
+    },
+    "topic_onehot": {
+      "val_argmax_accuracy": 0.2,
+      "majority_baseline": 0.1988,
+      "chance": 0.0833
+    },
+    "reply_empathy_words": {
+      "val_r2": 0.0024,
+      "train_r2": 0.1642,
+      "val_corr": 0.2136
+    },
+    "a_cosine_mean": 0.961742
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "span_names": [
+    "run_len",
+    "run_pos",
+    "run_is_digit",
+    "digit_value",
+    "run_head",
+    "run_ge2",
+    "is_digit",
+    "digit_count_log",
+    "is_repeated"
+  ],
+  "total_cols": 21,
+  "seconds": 5.4,
+  "rule": "runs from first_pos adjacency (gap<=2.6*median step, min .02), content/digit nodes; digit prefix number = digits in fp order, repeated by node count (cap4), /100; unsupervised (no gold)"
+}

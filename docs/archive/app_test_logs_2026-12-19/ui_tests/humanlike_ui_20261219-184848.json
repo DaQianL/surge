@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-12-19T18:47:58+08:00",
+  "ok": false,
+  "errors": [
+    "TIMEOUT: engine ready"
+  ],
+  "checks": [],
+  "events": [
+    {
+      "t": 50.289,
+      "event": "TIMEOUT",
+      "desc": "engine ready",
+      "op": "idle"
+    }
+  ],
+  "close": null,
+  "guard": null
+}

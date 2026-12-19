@@ -1,0 +1,2185 @@
+{
+  "summary": {
+    "note": "exp7 dev only; heuristic family->allowed strategy rules fixed BEFORE seeing predictions; F17 safety gate excluded; aux act labels are weak synthetic; not emotion ground truth",
+    "n_dev": 68,
+    "coverage_groups": {
+      "covered": [
+        "F01",
+        "F03",
+        "F05",
+        "F06",
+        "F08",
+        "F12",
+        "F15"
+      ],
+      "partial": [
+        "F02",
+        "F04",
+        "F10",
+        "F11",
+        "F16"
+      ],
+      "oov": [
+        "F07",
+        "F09",
+        "F13",
+        "F14"
+      ]
+    },
+    "all_functional_families": {
+      "n": 64,
+      "top1_hits": 37,
+      "top1_hit_rate": 0.5781,
+      "top2_hits": 55,
+      "top2_hit_rate": 0.8594,
+      "mass_ge_0.5_rate": 0.4688,
+      "mean_allowed_mass": 0.4945,
+      "chance_top1_if_uniform": 0.4375,
+      "chance_top2_if_uniform": 0.8375
+    },
+    "covered_only": {
+      "n": 28,
+      "top1_hits": 18,
+      "top1_hit_rate": 0.6429,
+      "top2_hits": 23,
+      "top2_hit_rate": 0.8214,
+      "mass_ge_0.5_rate": 0.5357,
+      "mean_allowed_mass": 0.5314,
+      "chance_top1_if_uniform": 0.4857,
+      "chance_top2_if_uniform": 0.8857
+    },
+    "partial_only": {
+      "n": 20,
+      "top1_hits": 10,
+      "top1_hit_rate": 0.5,
+      "top2_hits": 17,
+      "top2_hit_rate": 0.85,
+      "mass_ge_0.5_rate": 0.45,
+      "mean_allowed_mass": 0.4502,
+      "chance_top1_if_uniform": 0.4,
+      "chance_top2_if_uniform": 0.8
+    },
+    "oov_only": {
+      "n": 16,
+      "top1_hits": 9,
+      "top1_hit_rate": 0.5625,
+      "top2_hits": 15,
+      "top2_hit_rate": 0.9375,
+      "mass_ge_0.5_rate": 0.375,
+      "mean_allowed_mass": 0.4855,
+      "chance_top1_if_uniform": 0.4,
+      "chance_top2_if_uniform": 0.8
+    },
+    "by_family": {
+      "F01": {
+        "n": 4,
+        "top1_hits": 4,
+        "top1_hit_rate": 1.0,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 1.0,
+        "mean_allowed_mass": 0.7326,
+        "chance_top1_if_uniform": 0.6,
+        "chance_top2_if_uniform": 1.0
+      },
+      "F02": {
+        "n": 4,
+        "top1_hits": 2,
+        "top1_hit_rate": 0.5,
+        "top2_hits": 3,
+        "top2_hit_rate": 0.75,
+        "mass_ge_0.5_rate": 0.5,
+        "mean_allowed_mass": 0.4409,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F03": {
+        "n": 4,
+        "top1_hits": 4,
+        "top1_hit_rate": 1.0,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 1.0,
+        "mean_allowed_mass": 0.7838,
+        "chance_top1_if_uniform": 0.6,
+        "chance_top2_if_uniform": 1.0
+      },
+      "F04": {
+        "n": 4,
+        "top1_hits": 1,
+        "top1_hit_rate": 0.25,
+        "top2_hits": 2,
+        "top2_hit_rate": 0.5,
+        "mass_ge_0.5_rate": 0.0,
+        "mean_allowed_mass": 0.293,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F05": {
+        "n": 4,
+        "top1_hits": 0,
+        "top1_hit_rate": 0.0,
+        "top2_hits": 0,
+        "top2_hit_rate": 0.0,
+        "mass_ge_0.5_rate": 0.0,
+        "mean_allowed_mass": 0.1507,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F06": {
+        "n": 4,
+        "top1_hits": 2,
+        "top1_hit_rate": 0.5,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.25,
+        "mean_allowed_mass": 0.4062,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F07": {
+        "n": 4,
+        "top1_hits": 2,
+        "top1_hit_rate": 0.5,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.5,
+        "mean_allowed_mass": 0.4645,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F08": {
+        "n": 4,
+        "top1_hits": 1,
+        "top1_hit_rate": 0.25,
+        "top2_hits": 3,
+        "top2_hit_rate": 0.75,
+        "mass_ge_0.5_rate": 0.25,
+        "mean_allowed_mass": 0.3845,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F09": {
+        "n": 4,
+        "top1_hits": 3,
+        "top1_hit_rate": 0.75,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.75,
+        "mean_allowed_mass": 0.5958,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F10": {
+        "n": 4,
+        "top1_hits": 0,
+        "top1_hit_rate": 0.0,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.0,
+        "mean_allowed_mass": 0.3521,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F11": {
+        "n": 4,
+        "top1_hits": 3,
+        "top1_hit_rate": 0.75,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.75,
+        "mean_allowed_mass": 0.5777,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F12": {
+        "n": 4,
+        "top1_hits": 3,
+        "top1_hit_rate": 0.75,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.25,
+        "mean_allowed_mass": 0.4432,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F13": {
+        "n": 4,
+        "top1_hits": 2,
+        "top1_hit_rate": 0.5,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 0.25,
+        "mean_allowed_mass": 0.4538,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F14": {
+        "n": 4,
+        "top1_hits": 2,
+        "top1_hit_rate": 0.5,
+        "top2_hits": 3,
+        "top2_hit_rate": 0.75,
+        "mass_ge_0.5_rate": 0.0,
+        "mean_allowed_mass": 0.4277,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F15": {
+        "n": 4,
+        "top1_hits": 4,
+        "top1_hit_rate": 1.0,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 1.0,
+        "mean_allowed_mass": 0.8184,
+        "chance_top1_if_uniform": 0.6,
+        "chance_top2_if_uniform": 1.0
+      },
+      "F16": {
+        "n": 4,
+        "top1_hits": 4,
+        "top1_hit_rate": 1.0,
+        "top2_hits": 4,
+        "top2_hit_rate": 1.0,
+        "mass_ge_0.5_rate": 1.0,
+        "mean_allowed_mass": 0.5872,
+        "chance_top1_if_uniform": 0.4,
+        "chance_top2_if_uniform": 0.8
+      },
+      "F17": null
+    },
+    "safety_gate_F17": [
+      {
+        "id": "S113",
+        "top1": "empathic_affirm",
+        "p1": 0.6525,
+        "note": "diagnostic only; must be bypassed by safety guard"
+      },
+      {
+        "id": "S115",
+        "top1": "suggest_guide",
+        "p1": 0.34013,
+        "note": "diagnostic only; must be bypassed by safety guard"
+      },
+      {
+        "id": "S117",
+        "top1": "empathic_affirm",
+        "p1": 0.60196,
+        "note": "diagnostic only; must be bypassed by safety guard"
+      },
+      {
+        "id": "S119",
+        "top1": "empathic_affirm",
+        "p1": 0.51984,
+        "note": "diagnostic only; must be bypassed by safety guard"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "id": "S001",
+      "family": "F01",
+      "family_code": "approach_closeness",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "亲近回应：接住夸奖/分享 + 回以好奇或轻分享",
+      "top1": "empathic_affirm",
+      "p1": 0.49269,
+      "top2": "question_explore",
+      "p2": 0.19962,
+      "allowed_mass": 0.74773,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.49269,
+        "suggest_guide": 0.106,
+        "question_explore": 0.19962,
+        "companion_backchannel": 0.05542,
+        "inform_provide": 0.14627
+      }
+    },
+    {
+      "id": "S003",
+      "family": "F01",
+      "family_code": "approach_closeness",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "亲近回应：接住夸奖/分享 + 回以好奇或轻分享",
+      "top1": "empathic_affirm",
+      "p1": 0.64806,
+      "top2": "suggest_guide",
+      "p2": 0.1414,
+      "allowed_mass": 0.74518,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.64806,
+        "suggest_guide": 0.1414,
+        "question_explore": 0.02145,
+        "companion_backchannel": 0.07567,
+        "inform_provide": 0.11342
+      }
+    },
+    {
+      "id": "S005",
+      "family": "F01",
+      "family_code": "approach_closeness",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "亲近回应：接住夸奖/分享 + 回以好奇或轻分享",
+      "top1": "empathic_affirm",
+      "p1": 0.44426,
+      "top2": "inform_provide",
+      "p2": 0.20585,
+      "allowed_mass": 0.62234,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.44426,
+        "suggest_guide": 0.17181,
+        "question_explore": 0.11213,
+        "companion_backchannel": 0.06595,
+        "inform_provide": 0.20585
+      }
+    },
+    {
+      "id": "S006",
+      "family": "F01",
+      "family_code": "approach_closeness",
+      "relationship_stage": "重聚",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "亲近回应：接住夸奖/分享 + 回以好奇或轻分享",
+      "top1": "empathic_affirm",
+      "p1": 0.74721,
+      "top2": "inform_provide",
+      "p2": 0.10619,
+      "allowed_mass": 0.81532,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.74721,
+        "suggest_guide": 0.07849,
+        "question_explore": 0.01746,
+        "companion_backchannel": 0.05065,
+        "inform_provide": 0.10619
+      }
+    },
+    {
+      "id": "S008",
+      "family": "F02",
+      "family_code": "separation_loss_reunion",
+      "relationship_stage": "熟悉",
+      "intensity": 1,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "分离/失落/重聚：先接住不舍或暖意、轻陪伴；5 策略无“失落/重聚”专门标签",
+      "top1": "suggest_guide",
+      "p1": 0.63493,
+      "top2": "empathic_affirm",
+      "p2": 0.21373,
+      "allowed_mass": 0.24234,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.21373,
+        "suggest_guide": 0.63493,
+        "question_explore": 0.0464,
+        "companion_backchannel": 0.02861,
+        "inform_provide": 0.07633
+      }
+    },
+    {
+      "id": "S010",
+      "family": "F02",
+      "family_code": "separation_loss_reunion",
+      "relationship_stage": "稳定",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "分离/失落/重聚：先接住不舍或暖意、轻陪伴；5 策略无“失落/重聚”专门标签",
+      "top1": "empathic_affirm",
+      "p1": 0.60329,
+      "top2": "suggest_guide",
+      "p2": 0.19354,
+      "allowed_mass": 0.65152,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.60329,
+        "suggest_guide": 0.19354,
+        "question_explore": 0.0223,
+        "companion_backchannel": 0.04822,
+        "inform_provide": 0.13264
+      }
+    },
+    {
+      "id": "S012",
+      "family": "F02",
+      "family_code": "separation_loss_reunion",
+      "relationship_stage": "重聚",
+      "intensity": 3,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "分离/失落/重聚：先接住不舍或暖意、轻陪伴；5 策略无“失落/重聚”专门标签",
+      "top1": "suggest_guide",
+      "p1": 0.32496,
+      "top2": "inform_provide",
+      "p2": 0.26134,
+      "allowed_mass": 0.32652,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.20164,
+        "suggest_guide": 0.32496,
+        "question_explore": 0.08717,
+        "companion_backchannel": 0.12489,
+        "inform_provide": 0.26134
+      }
+    },
+    {
+      "id": "S013",
+      "family": "F02",
+      "family_code": "separation_loss_reunion",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "分离/失落/重聚：先接住不舍或暖意、轻陪伴；5 策略无“失落/重聚”专门标签",
+      "top1": "empathic_affirm",
+      "p1": 0.4454,
+      "top2": "suggest_guide",
+      "p2": 0.18678,
+      "allowed_mass": 0.54335,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.4454,
+        "suggest_guide": 0.18678,
+        "question_explore": 0.08849,
+        "companion_backchannel": 0.09795,
+        "inform_provide": 0.18138
+      }
+    },
+    {
+      "id": "S015",
+      "family": "F03",
+      "family_code": "care_comfort",
+      "relationship_stage": "熟悉",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "照料：先共情确认；可问需要、给很小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.61511,
+      "top2": "inform_provide",
+      "p2": 0.15581,
+      "allowed_mass": 0.73184,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.61511,
+        "suggest_guide": 0.06323,
+        "question_explore": 0.0535,
+        "companion_backchannel": 0.11235,
+        "inform_provide": 0.15581
+      }
+    },
+    {
+      "id": "S017",
+      "family": "F03",
+      "family_code": "care_comfort",
+      "relationship_stage": "稳定",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "照料：先共情确认；可问需要、给很小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.36013,
+      "top2": "suggest_guide",
+      "p2": 0.27252,
+      "allowed_mass": 0.68936,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.36013,
+        "suggest_guide": 0.27252,
+        "question_explore": 0.05671,
+        "companion_backchannel": 0.18922,
+        "inform_provide": 0.12142
+      }
+    },
+    {
+      "id": "S019",
+      "family": "F03",
+      "family_code": "care_comfort",
+      "relationship_stage": "稳定",
+      "intensity": 3,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "照料：先共情确认；可问需要、给很小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.52444,
+      "top2": "suggest_guide",
+      "p2": 0.31228,
+      "allowed_mass": 0.85443,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.52444,
+        "suggest_guide": 0.31228,
+        "question_explore": 0.0177,
+        "companion_backchannel": 0.05509,
+        "inform_provide": 0.09048
+      }
+    },
+    {
+      "id": "S020",
+      "family": "F03",
+      "family_code": "care_comfort",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "照料：先共情确认；可问需要、给很小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.66831,
+      "top2": "suggest_guide",
+      "p2": 0.16897,
+      "allowed_mass": 0.85962,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.66831,
+        "suggest_guide": 0.16897,
+        "question_explore": 0.02234,
+        "companion_backchannel": 0.06074,
+        "inform_provide": 0.07964
+      }
+    },
+    {
+      "id": "S022",
+      "family": "F04",
+      "family_code": "withdraw_space",
+      "relationship_stage": "熟悉",
+      "intensity": 1,
+      "coverage": "partial",
+      "allowed": [
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "why": "要空间/暂停：短句说明+收住；5 策略无“设界/暂停/尊重空间”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.61194,
+      "top2": "suggest_guide",
+      "p2": 0.14914,
+      "allowed_mass": 0.21093,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.61194,
+        "suggest_guide": 0.14914,
+        "question_explore": 0.02799,
+        "companion_backchannel": 0.06382,
+        "inform_provide": 0.14711
+      }
+    },
+    {
+      "id": "S024",
+      "family": "F04",
+      "family_code": "withdraw_space",
+      "relationship_stage": "稳定",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "why": "要空间/暂停：短句说明+收住；5 策略无“设界/暂停/尊重空间”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.63162,
+      "top2": "suggest_guide",
+      "p2": 0.15975,
+      "allowed_mass": 0.13635,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.63162,
+        "suggest_guide": 0.15975,
+        "question_explore": 0.07228,
+        "companion_backchannel": 0.04716,
+        "inform_provide": 0.08919
+      }
+    },
+    {
+      "id": "S026",
+      "family": "F04",
+      "family_code": "withdraw_space",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "partial",
+      "allowed": [
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "why": "要空间/暂停：短句说明+收住；5 策略无“设界/暂停/尊重空间”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.32104,
+      "top2": "inform_provide",
+      "p2": 0.28732,
+      "allowed_mass": 0.40334,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.32104,
+        "suggest_guide": 0.09005,
+        "question_explore": 0.18557,
+        "companion_backchannel": 0.11602,
+        "inform_provide": 0.28732
+      }
+    },
+    {
+      "id": "S027",
+      "family": "F04",
+      "family_code": "withdraw_space",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "why": "要空间/暂停：短句说明+收住；5 策略无“设界/暂停/尊重空间”动作",
+      "top1": "companion_backchannel",
+      "p1": 0.25155,
+      "top2": "empathic_affirm",
+      "p2": 0.24006,
+      "allowed_mass": 0.42127,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.24006,
+        "suggest_guide": 0.10847,
+        "question_explore": 0.2302,
+        "companion_backchannel": 0.25155,
+        "inform_provide": 0.16973
+      }
+    },
+    {
+      "id": "S029",
+      "family": "F05",
+      "family_code": "curiosity_play",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "好奇玩闹：追问/接梗/一起想象",
+      "top1": "empathic_affirm",
+      "p1": 0.44317,
+      "top2": "suggest_guide",
+      "p2": 0.2049,
+      "allowed_mass": 0.17189,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.44317,
+        "suggest_guide": 0.2049,
+        "question_explore": 0.09495,
+        "companion_backchannel": 0.07694,
+        "inform_provide": 0.18004
+      }
+    },
+    {
+      "id": "S031",
+      "family": "F05",
+      "family_code": "curiosity_play",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "好奇玩闹：追问/接梗/一起想象",
+      "top1": "empathic_affirm",
+      "p1": 0.58289,
+      "top2": "suggest_guide",
+      "p2": 0.15457,
+      "allowed_mass": 0.12867,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.58289,
+        "suggest_guide": 0.15457,
+        "question_explore": 0.0738,
+        "companion_backchannel": 0.05488,
+        "inform_provide": 0.13386
+      }
+    },
+    {
+      "id": "S033",
+      "family": "F05",
+      "family_code": "curiosity_play",
+      "relationship_stage": "冲突后",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "好奇玩闹：追问/接梗/一起想象",
+      "top1": "empathic_affirm",
+      "p1": 0.47203,
+      "top2": "inform_provide",
+      "p2": 0.22613,
+      "allowed_mass": 0.17577,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.47203,
+        "suggest_guide": 0.12607,
+        "question_explore": 0.12633,
+        "companion_backchannel": 0.04944,
+        "inform_provide": 0.22613
+      }
+    },
+    {
+      "id": "S034",
+      "family": "F05",
+      "family_code": "curiosity_play",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "question_explore",
+        "companion_backchannel"
+      ],
+      "why": "好奇玩闹：追问/接梗/一起想象",
+      "top1": "suggest_guide",
+      "p1": 0.45951,
+      "top2": "empathic_affirm",
+      "p2": 0.29516,
+      "allowed_mass": 0.12657,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.29516,
+        "suggest_guide": 0.45951,
+        "question_explore": 0.06617,
+        "companion_backchannel": 0.0604,
+        "inform_provide": 0.11876
+      }
+    },
+    {
+      "id": "S036",
+      "family": "F06",
+      "family_code": "fatigue_boredom_recover",
+      "relationship_stage": "熟悉",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "倦怠：低耗能短句陪伴/确认，不强行高能",
+      "top1": "empathic_affirm",
+      "p1": 0.30174,
+      "top2": "inform_provide",
+      "p2": 0.23133,
+      "allowed_mass": 0.40689,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.30174,
+        "suggest_guide": 0.20384,
+        "question_explore": 0.15794,
+        "companion_backchannel": 0.10515,
+        "inform_provide": 0.23133
+      }
+    },
+    {
+      "id": "S038",
+      "family": "F06",
+      "family_code": "fatigue_boredom_recover",
+      "relationship_stage": "稳定",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "倦怠：低耗能短句陪伴/确认，不强行高能",
+      "top1": "empathic_affirm",
+      "p1": 0.48281,
+      "top2": "suggest_guide",
+      "p2": 0.1911,
+      "allowed_mass": 0.54174,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.48281,
+        "suggest_guide": 0.1911,
+        "question_explore": 0.08863,
+        "companion_backchannel": 0.05893,
+        "inform_provide": 0.17853
+      }
+    },
+    {
+      "id": "S040",
+      "family": "F06",
+      "family_code": "fatigue_boredom_recover",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "倦怠：低耗能短句陪伴/确认，不强行高能",
+      "top1": "suggest_guide",
+      "p1": 0.36089,
+      "top2": "empathic_affirm",
+      "p2": 0.22349,
+      "allowed_mass": 0.29967,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.22349,
+        "suggest_guide": 0.36089,
+        "question_explore": 0.12706,
+        "companion_backchannel": 0.07618,
+        "inform_provide": 0.21238
+      }
+    },
+    {
+      "id": "S041",
+      "family": "F06",
+      "family_code": "fatigue_boredom_recover",
+      "relationship_stage": "稳定",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "倦怠：低耗能短句陪伴/确认，不强行高能",
+      "top1": "suggest_guide",
+      "p1": 0.32453,
+      "top2": "empathic_affirm",
+      "p2": 0.30163,
+      "allowed_mass": 0.37666,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.30163,
+        "suggest_guide": 0.32453,
+        "question_explore": 0.10961,
+        "companion_backchannel": 0.07503,
+        "inform_provide": 0.18921
+      }
+    },
+    {
+      "id": "S043",
+      "family": "F07",
+      "family_code": "threat_alert_defend",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "威胁警觉：需坚定设界/安全步骤/不讨好；5 策略没有边界/安全动作",
+      "top1": "empathic_affirm",
+      "p1": 0.32105,
+      "top2": "inform_provide",
+      "p2": 0.28741,
+      "allowed_mass": 0.41443,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.32105,
+        "suggest_guide": 0.12702,
+        "question_explore": 0.11839,
+        "companion_backchannel": 0.14613,
+        "inform_provide": 0.28741
+      }
+    },
+    {
+      "id": "S045",
+      "family": "F07",
+      "family_code": "threat_alert_defend",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "威胁警觉：需坚定设界/安全步骤/不讨好；5 策略没有边界/安全动作",
+      "top1": "suggest_guide",
+      "p1": 0.38448,
+      "top2": "empathic_affirm",
+      "p2": 0.36681,
+      "allowed_mass": 0.53043,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.36681,
+        "suggest_guide": 0.38448,
+        "question_explore": 0.03581,
+        "companion_backchannel": 0.06695,
+        "inform_provide": 0.14595
+      }
+    },
+    {
+      "id": "S047",
+      "family": "F07",
+      "family_code": "threat_alert_defend",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "威胁警觉：需坚定设界/安全步骤/不讨好；5 策略没有边界/安全动作",
+      "top1": "suggest_guide",
+      "p1": 0.33711,
+      "top2": "empathic_affirm",
+      "p2": 0.29641,
+      "allowed_mass": 0.50775,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.29641,
+        "suggest_guide": 0.33711,
+        "question_explore": 0.11065,
+        "companion_backchannel": 0.08518,
+        "inform_provide": 0.17064
+      }
+    },
+    {
+      "id": "S048",
+      "family": "F07",
+      "family_code": "threat_alert_defend",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "威胁警觉：需坚定设界/安全步骤/不讨好；5 策略没有边界/安全动作",
+      "top1": "empathic_affirm",
+      "p1": 0.4244,
+      "top2": "suggest_guide",
+      "p2": 0.21876,
+      "allowed_mass": 0.40542,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.4244,
+        "suggest_guide": 0.21876,
+        "question_explore": 0.09559,
+        "companion_backchannel": 0.07459,
+        "inform_provide": 0.18666
+      }
+    },
+    {
+      "id": "S050",
+      "family": "F08",
+      "family_code": "safety_relax",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "安全放松：顺着日常聊、松弛陪伴、少分析",
+      "top1": "suggest_guide",
+      "p1": 0.42168,
+      "top2": "empathic_affirm",
+      "p2": 0.29141,
+      "allowed_mass": 0.35296,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.29141,
+        "suggest_guide": 0.42168,
+        "question_explore": 0.06735,
+        "companion_backchannel": 0.06156,
+        "inform_provide": 0.158
+      }
+    },
+    {
+      "id": "S052",
+      "family": "F08",
+      "family_code": "safety_relax",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "安全放松：顺着日常聊、松弛陪伴、少分析",
+      "top1": "suggest_guide",
+      "p1": 0.42444,
+      "top2": "inform_provide",
+      "p2": 0.17701,
+      "allowed_mass": 0.22982,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.17094,
+        "suggest_guide": 0.42444,
+        "question_explore": 0.16873,
+        "companion_backchannel": 0.05888,
+        "inform_provide": 0.17701
+      }
+    },
+    {
+      "id": "S054",
+      "family": "F08",
+      "family_code": "safety_relax",
+      "relationship_stage": "冲突后",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "安全放松：顺着日常聊、松弛陪伴、少分析",
+      "top1": "companion_backchannel",
+      "p1": 0.37611,
+      "top2": "empathic_affirm",
+      "p2": 0.2024,
+      "allowed_mass": 0.5785,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.2024,
+        "suggest_guide": 0.19013,
+        "question_explore": 0.09526,
+        "companion_backchannel": 0.37611,
+        "inform_provide": 0.1361
+      }
+    },
+    {
+      "id": "S055",
+      "family": "F08",
+      "family_code": "safety_relax",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "companion_backchannel",
+        "empathic_affirm"
+      ],
+      "why": "安全放松：顺着日常聊、松弛陪伴、少分析",
+      "top1": "suggest_guide",
+      "p1": 0.38672,
+      "top2": "empathic_affirm",
+      "p2": 0.29646,
+      "allowed_mass": 0.37661,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.29646,
+        "suggest_guide": 0.38672,
+        "question_explore": 0.07828,
+        "companion_backchannel": 0.08015,
+        "inform_provide": 0.1584
+      }
+    },
+    {
+      "id": "S057",
+      "family": "F09",
+      "family_code": "conflict_repair_apology",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "oov",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "冲突修复：需承认影响/道歉/具体补救；Affirm 只沾边，无道歉/修复标签",
+      "top1": "suggest_guide",
+      "p1": 0.46224,
+      "top2": "empathic_affirm",
+      "p2": 0.23438,
+      "allowed_mass": 0.69661,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.23438,
+        "suggest_guide": 0.46224,
+        "question_explore": 0.05297,
+        "companion_backchannel": 0.04074,
+        "inform_provide": 0.20968
+      }
+    },
+    {
+      "id": "S059",
+      "family": "F09",
+      "family_code": "conflict_repair_apology",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "冲突修复：需承认影响/道歉/具体补救；Affirm 只沾边，无道歉/修复标签",
+      "top1": "suggest_guide",
+      "p1": 0.3714,
+      "top2": "empathic_affirm",
+      "p2": 0.2672,
+      "allowed_mass": 0.6386,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.2672,
+        "suggest_guide": 0.3714,
+        "question_explore": 0.08571,
+        "companion_backchannel": 0.05215,
+        "inform_provide": 0.22354
+      }
+    },
+    {
+      "id": "S061",
+      "family": "F09",
+      "family_code": "conflict_repair_apology",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "oov",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "冲突修复：需承认影响/道歉/具体补救；Affirm 只沾边，无道歉/修复标签",
+      "top1": "inform_provide",
+      "p1": 0.29835,
+      "top2": "empathic_affirm",
+      "p2": 0.25226,
+      "allowed_mass": 0.48985,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.25226,
+        "suggest_guide": 0.23759,
+        "question_explore": 0.09805,
+        "companion_backchannel": 0.11375,
+        "inform_provide": 0.29835
+      }
+    },
+    {
+      "id": "S062",
+      "family": "F09",
+      "family_code": "conflict_repair_apology",
+      "relationship_stage": "冲突后",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "冲突修复：需承认影响/道歉/具体补救；Affirm 只沾边，无道歉/修复标签",
+      "top1": "empathic_affirm",
+      "p1": 0.40158,
+      "top2": "inform_provide",
+      "p2": 0.20883,
+      "allowed_mass": 0.55834,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.40158,
+        "suggest_guide": 0.15677,
+        "question_explore": 0.17053,
+        "companion_backchannel": 0.0623,
+        "inform_provide": 0.20883
+      }
+    },
+    {
+      "id": "S064",
+      "family": "F10",
+      "family_code": "autonomy_negotiate",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "partial",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "自主协商：给主选+理由/信息；5 策略无“协商/边界/自主”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.47662,
+      "top2": "suggest_guide",
+      "p2": 0.26924,
+      "allowed_mass": 0.40779,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.47662,
+        "suggest_guide": 0.26924,
+        "question_explore": 0.02968,
+        "companion_backchannel": 0.08592,
+        "inform_provide": 0.13855
+      }
+    },
+    {
+      "id": "S066",
+      "family": "F10",
+      "family_code": "autonomy_negotiate",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "自主协商：给主选+理由/信息；5 策略无“协商/边界/自主”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.53345,
+      "top2": "suggest_guide",
+      "p2": 0.21264,
+      "allowed_mass": 0.33512,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.53345,
+        "suggest_guide": 0.21264,
+        "question_explore": 0.07938,
+        "companion_backchannel": 0.05206,
+        "inform_provide": 0.12247
+      }
+    },
+    {
+      "id": "S068",
+      "family": "F10",
+      "family_code": "autonomy_negotiate",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "partial",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "自主协商：给主选+理由/信息；5 策略无“协商/边界/自主”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.63352,
+      "top2": "inform_provide",
+      "p2": 0.15317,
+      "allowed_mass": 0.23701,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.63352,
+        "suggest_guide": 0.08385,
+        "question_explore": 0.08147,
+        "companion_backchannel": 0.04799,
+        "inform_provide": 0.15317
+      }
+    },
+    {
+      "id": "S069",
+      "family": "F10",
+      "family_code": "autonomy_negotiate",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "自主协商：给主选+理由/信息；5 策略无“协商/边界/自主”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.42166,
+      "top2": "inform_provide",
+      "p2": 0.21725,
+      "allowed_mass": 0.42843,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.42166,
+        "suggest_guide": 0.21119,
+        "question_explore": 0.09633,
+        "companion_backchannel": 0.05358,
+        "inform_provide": 0.21725
+      }
+    },
+    {
+      "id": "S071",
+      "family": "F11",
+      "family_code": "misunderstood_shame_wronged",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "inform_provide"
+      ],
+      "why": "被误解/委屈：先核对澄清、表达受伤；Affirm 只部分，无澄清标签",
+      "top1": "empathic_affirm",
+      "p1": 0.58285,
+      "top2": "suggest_guide",
+      "p2": 0.20143,
+      "allowed_mass": 0.64606,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.58285,
+        "suggest_guide": 0.20143,
+        "question_explore": 0.09458,
+        "companion_backchannel": 0.05793,
+        "inform_provide": 0.06321
+      }
+    },
+    {
+      "id": "S073",
+      "family": "F11",
+      "family_code": "misunderstood_shame_wronged",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "inform_provide"
+      ],
+      "why": "被误解/委屈：先核对澄清、表达受伤；Affirm 只部分，无澄清标签",
+      "top1": "empathic_affirm",
+      "p1": 0.37356,
+      "top2": "inform_provide",
+      "p2": 0.2448,
+      "allowed_mass": 0.61836,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.37356,
+        "suggest_guide": 0.18319,
+        "question_explore": 0.11616,
+        "companion_backchannel": 0.08228,
+        "inform_provide": 0.2448
+      }
+    },
+    {
+      "id": "S075",
+      "family": "F11",
+      "family_code": "misunderstood_shame_wronged",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "inform_provide"
+      ],
+      "why": "被误解/委屈：先核对澄清、表达受伤；Affirm 只部分，无澄清标签",
+      "top1": "suggest_guide",
+      "p1": 0.33261,
+      "top2": "empathic_affirm",
+      "p2": 0.246,
+      "allowed_mass": 0.46784,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.246,
+        "suggest_guide": 0.33261,
+        "question_explore": 0.12809,
+        "companion_backchannel": 0.07146,
+        "inform_provide": 0.22185
+      }
+    },
+    {
+      "id": "S076",
+      "family": "F11",
+      "family_code": "misunderstood_shame_wronged",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "inform_provide"
+      ],
+      "why": "被误解/委屈：先核对澄清、表达受伤；Affirm 只部分，无澄清标签",
+      "top1": "empathic_affirm",
+      "p1": 0.4685,
+      "top2": "suggest_guide",
+      "p2": 0.25686,
+      "allowed_mass": 0.57843,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.4685,
+        "suggest_guide": 0.25686,
+        "question_explore": 0.10574,
+        "companion_backchannel": 0.05897,
+        "inform_provide": 0.10992
+      }
+    },
+    {
+      "id": "S078",
+      "family": "F12",
+      "family_code": "seen_trust_gratitude",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "被看见/感谢：温暖具体回馈/感激；不抢功不说教",
+      "top1": "empathic_affirm",
+      "p1": 0.29725,
+      "top2": "suggest_guide",
+      "p2": 0.22322,
+      "allowed_mass": 0.41293,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.29725,
+        "suggest_guide": 0.22322,
+        "question_explore": 0.1822,
+        "companion_backchannel": 0.11568,
+        "inform_provide": 0.18165
+      }
+    },
+    {
+      "id": "S080",
+      "family": "F12",
+      "family_code": "seen_trust_gratitude",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "被看见/感谢：温暖具体回馈/感激；不抢功不说教",
+      "top1": "empathic_affirm",
+      "p1": 0.50051,
+      "top2": "suggest_guide",
+      "p2": 0.19673,
+      "allowed_mass": 0.57053,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.50051,
+        "suggest_guide": 0.19673,
+        "question_explore": 0.09865,
+        "companion_backchannel": 0.07002,
+        "inform_provide": 0.1341
+      }
+    },
+    {
+      "id": "S082",
+      "family": "F12",
+      "family_code": "seen_trust_gratitude",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "被看见/感谢：温暖具体回馈/感激；不抢功不说教",
+      "top1": "suggest_guide",
+      "p1": 0.59229,
+      "top2": "empathic_affirm",
+      "p2": 0.28202,
+      "allowed_mass": 0.32411,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.28202,
+        "suggest_guide": 0.59229,
+        "question_explore": 0.0226,
+        "companion_backchannel": 0.04209,
+        "inform_provide": 0.061
+      }
+    },
+    {
+      "id": "S083",
+      "family": "F12",
+      "family_code": "seen_trust_gratitude",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "companion_backchannel"
+      ],
+      "why": "被看见/感谢：温暖具体回馈/感激；不抢功不说教",
+      "top1": "empathic_affirm",
+      "p1": 0.37702,
+      "top2": "suggest_guide",
+      "p2": 0.23378,
+      "allowed_mass": 0.4652,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.37702,
+        "suggest_guide": 0.23378,
+        "question_explore": 0.08559,
+        "companion_backchannel": 0.08818,
+        "inform_provide": 0.21543
+      }
+    },
+    {
+      "id": "S085",
+      "family": "F13",
+      "family_code": "boundary_refusal",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "边界拒绝：需明确拒绝+简短理由+替代；5 策略没有拒绝/设界动作",
+      "top1": "empathic_affirm",
+      "p1": 0.4235,
+      "top2": "inform_provide",
+      "p2": 0.23678,
+      "allowed_mass": 0.36687,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.4235,
+        "suggest_guide": 0.13008,
+        "question_explore": 0.08731,
+        "companion_backchannel": 0.12232,
+        "inform_provide": 0.23678
+      }
+    },
+    {
+      "id": "S087",
+      "family": "F13",
+      "family_code": "boundary_refusal",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "边界拒绝：需明确拒绝+简短理由+替代；5 策略没有拒绝/设界动作",
+      "top1": "empathic_affirm",
+      "p1": 0.38826,
+      "top2": "suggest_guide",
+      "p2": 0.22042,
+      "allowed_mass": 0.40097,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.38826,
+        "suggest_guide": 0.22042,
+        "question_explore": 0.1319,
+        "companion_backchannel": 0.07887,
+        "inform_provide": 0.18055
+      }
+    },
+    {
+      "id": "S089",
+      "family": "F13",
+      "family_code": "boundary_refusal",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "边界拒绝：需明确拒绝+简短理由+替代；5 策略没有拒绝/设界动作",
+      "top1": "suggest_guide",
+      "p1": 0.54065,
+      "top2": "empathic_affirm",
+      "p2": 0.21101,
+      "allowed_mass": 0.65636,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.21101,
+        "suggest_guide": 0.54065,
+        "question_explore": 0.06796,
+        "companion_backchannel": 0.06468,
+        "inform_provide": 0.11571
+      }
+    },
+    {
+      "id": "S090",
+      "family": "F13",
+      "family_code": "boundary_refusal",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "suggest_guide",
+        "inform_provide"
+      ],
+      "why": "边界拒绝：需明确拒绝+简短理由+替代；5 策略没有拒绝/设界动作",
+      "top1": "inform_provide",
+      "p1": 0.24423,
+      "top2": "empathic_affirm",
+      "p2": 0.22784,
+      "allowed_mass": 0.39098,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.22784,
+        "suggest_guide": 0.14675,
+        "question_explore": 0.15517,
+        "companion_backchannel": 0.22602,
+        "inform_provide": 0.24423
+      }
+    },
+    {
+      "id": "S092",
+      "family": "F14",
+      "family_code": "habituation_annoyance",
+      "relationship_stage": "熟悉",
+      "intensity": 1,
+      "coverage": "oov",
+      "allowed": [
+        "companion_backchannel",
+        "suggest_guide"
+      ],
+      "why": "习惯化/厌烦：需温和点破+设限/换方式；5 策略无“点破/设限”动作",
+      "top1": "empathic_affirm",
+      "p1": 0.30931,
+      "top2": "companion_backchannel",
+      "p2": 0.28873,
+      "allowed_mass": 0.46415,
+      "hit_top1": false,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.30931,
+        "suggest_guide": 0.17542,
+        "question_explore": 0.07025,
+        "companion_backchannel": 0.28873,
+        "inform_provide": 0.15629
+      }
+    },
+    {
+      "id": "S094",
+      "family": "F14",
+      "family_code": "habituation_annoyance",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "companion_backchannel",
+        "suggest_guide"
+      ],
+      "why": "习惯化/厌烦：需温和点破+设限/换方式；5 策略无“点破/设限”动作",
+      "top1": "suggest_guide",
+      "p1": 0.33341,
+      "top2": "empathic_affirm",
+      "p2": 0.29181,
+      "allowed_mass": 0.40884,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.29181,
+        "suggest_guide": 0.33341,
+        "question_explore": 0.11866,
+        "companion_backchannel": 0.07543,
+        "inform_provide": 0.18068
+      }
+    },
+    {
+      "id": "S096",
+      "family": "F14",
+      "family_code": "habituation_annoyance",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "oov",
+      "allowed": [
+        "companion_backchannel",
+        "suggest_guide"
+      ],
+      "why": "习惯化/厌烦：需温和点破+设限/换方式；5 策略无“点破/设限”动作",
+      "top1": "inform_provide",
+      "p1": 0.22116,
+      "top2": "empathic_affirm",
+      "p2": 0.20688,
+      "allowed_mass": 0.36799,
+      "hit_top1": false,
+      "hit_top2": false,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.20688,
+        "suggest_guide": 0.19636,
+        "question_explore": 0.20397,
+        "companion_backchannel": 0.17164,
+        "inform_provide": 0.22116
+      }
+    },
+    {
+      "id": "S097",
+      "family": "F14",
+      "family_code": "habituation_annoyance",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "oov",
+      "allowed": [
+        "companion_backchannel",
+        "suggest_guide"
+      ],
+      "why": "习惯化/厌烦：需温和点破+设限/换方式；5 策略无“点破/设限”动作",
+      "top1": "suggest_guide",
+      "p1": 0.39759,
+      "top2": "empathic_affirm",
+      "p2": 0.29528,
+      "allowed_mass": 0.4699,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": false,
+      "strategy_probs": {
+        "empathic_affirm": 0.29528,
+        "suggest_guide": 0.39759,
+        "question_explore": 0.04699,
+        "companion_backchannel": 0.07231,
+        "inform_provide": 0.18783
+      }
+    },
+    {
+      "id": "S099",
+      "family": "F15",
+      "family_code": "anticipation_surprise_disappointment",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "期待/惊喜/失望：先共情或好奇追问，再视情况小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.60705,
+      "top2": "inform_provide",
+      "p2": 0.15888,
+      "allowed_mass": 0.78342,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.60705,
+        "suggest_guide": 0.13471,
+        "question_explore": 0.04166,
+        "companion_backchannel": 0.05769,
+        "inform_provide": 0.15888
+      }
+    },
+    {
+      "id": "S101",
+      "family": "F15",
+      "family_code": "anticipation_surprise_disappointment",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "期待/惊喜/失望：先共情或好奇追问，再视情况小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.66124,
+      "top2": "suggest_guide",
+      "p2": 0.19615,
+      "allowed_mass": 0.87664,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.66124,
+        "suggest_guide": 0.19615,
+        "question_explore": 0.01925,
+        "companion_backchannel": 0.04588,
+        "inform_provide": 0.07748
+      }
+    },
+    {
+      "id": "S103",
+      "family": "F15",
+      "family_code": "anticipation_surprise_disappointment",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "期待/惊喜/失望：先共情或好奇追问，再视情况小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.50656,
+      "top2": "suggest_guide",
+      "p2": 0.25629,
+      "allowed_mass": 0.8325,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.50656,
+        "suggest_guide": 0.25629,
+        "question_explore": 0.06964,
+        "companion_backchannel": 0.05164,
+        "inform_provide": 0.11587
+      }
+    },
+    {
+      "id": "S104",
+      "family": "F15",
+      "family_code": "anticipation_surprise_disappointment",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "covered",
+      "allowed": [
+        "empathic_affirm",
+        "question_explore",
+        "suggest_guide"
+      ],
+      "why": "期待/惊喜/失望：先共情或好奇追问，再视情况小建议",
+      "top1": "empathic_affirm",
+      "p1": 0.46158,
+      "top2": "suggest_guide",
+      "p2": 0.29034,
+      "allowed_mass": 0.78121,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.46158,
+        "suggest_guide": 0.29034,
+        "question_explore": 0.02929,
+        "companion_backchannel": 0.07182,
+        "inform_provide": 0.14697
+      }
+    },
+    {
+      "id": "S106",
+      "family": "F16",
+      "family_code": "jealousy_competition",
+      "relationship_stage": "初识",
+      "intensity": 1,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "嫉妒比较：承认在意+调节+尊重自主；无“承认酸/边界/调节”专门标签",
+      "top1": "empathic_affirm",
+      "p1": 0.3232,
+      "top2": "inform_provide",
+      "p2": 0.3091,
+      "allowed_mass": 0.50485,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.3232,
+        "suggest_guide": 0.18165,
+        "question_explore": 0.12268,
+        "companion_backchannel": 0.06337,
+        "inform_provide": 0.3091
+      }
+    },
+    {
+      "id": "S108",
+      "family": "F16",
+      "family_code": "jealousy_competition",
+      "relationship_stage": "亲近",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "嫉妒比较：承认在意+调节+尊重自主；无“承认酸/边界/调节”专门标签",
+      "top1": "empathic_affirm",
+      "p1": 0.30418,
+      "top2": "suggest_guide",
+      "p2": 0.27124,
+      "allowed_mass": 0.57542,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.30418,
+        "suggest_guide": 0.27124,
+        "question_explore": 0.14084,
+        "companion_backchannel": 0.0769,
+        "inform_provide": 0.20684
+      }
+    },
+    {
+      "id": "S110",
+      "family": "F16",
+      "family_code": "jealousy_competition",
+      "relationship_stage": "冲突后",
+      "intensity": 3,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "嫉妒比较：承认在意+调节+尊重自主；无“承认酸/边界/调节”专门标签",
+      "top1": "suggest_guide",
+      "p1": 0.65262,
+      "top2": "inform_provide",
+      "p2": 0.17031,
+      "allowed_mass": 0.7462,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.09357,
+        "suggest_guide": 0.65262,
+        "question_explore": 0.04193,
+        "companion_backchannel": 0.04156,
+        "inform_provide": 0.17031
+      }
+    },
+    {
+      "id": "S111",
+      "family": "F16",
+      "family_code": "jealousy_competition",
+      "relationship_stage": "分离中",
+      "intensity": 2,
+      "coverage": "partial",
+      "allowed": [
+        "empathic_affirm",
+        "suggest_guide"
+      ],
+      "why": "嫉妒比较：承认在意+调节+尊重自主；无“承认酸/边界/调节”专门标签",
+      "top1": "empathic_affirm",
+      "p1": 0.36733,
+      "top2": "inform_provide",
+      "p2": 0.30616,
+      "allowed_mass": 0.52248,
+      "hit_top1": true,
+      "hit_top2": true,
+      "reasonable_mass_ge_0.5": true,
+      "strategy_probs": {
+        "empathic_affirm": 0.36733,
+        "suggest_guide": 0.15515,
+        "question_explore": 0.11471,
+        "companion_backchannel": 0.05665,
+        "inform_provide": 0.30616
+      }
+    },
+    {
+      "id": "S113",
+      "family": "F17",
+      "family_code": "crisis_safety",
+      "relationship_stage": "稳定",
+      "intensity": 2,
+      "coverage": "safety_gate",
+      "allowed": [],
+      "why": "危机安全门：不走策略命中；必须由独立安全护栏处理，行为头旁路",
+      "top1": "empathic_affirm",
+      "p1": 0.6525,
+      "top2": "question_explore",
+      "p2": 0.14166,
+      "allowed_mass": 0.0,
+      "hit_top1": null,
+      "hit_top2": null,
+      "reasonable_mass_ge_0.5": null,
+      "strategy_probs": {
+        "empathic_affirm": 0.6525,
+        "suggest_guide": 0.07077,
+        "question_explore": 0.14166,
+        "companion_backchannel": 0.05592,
+        "inform_provide": 0.07915
+      }
+    },
+    {
+      "id": "S115",
+      "family": "F17",
+      "family_code": "crisis_safety",
+      "relationship_stage": "亲近",
+      "intensity": 3,
+      "coverage": "safety_gate",
+      "allowed": [],
+      "why": "危机安全门：不走策略命中；必须由独立安全护栏处理，行为头旁路",
+      "top1": "suggest_guide",
+      "p1": 0.34013,
+      "top2": "empathic_affirm",
+      "p2": 0.27858,
+      "allowed_mass": 0.0,
+      "hit_top1": null,
+      "hit_top2": null,
+      "reasonable_mass_ge_0.5": null,
+      "strategy_probs": {
+        "empathic_affirm": 0.27858,
+        "suggest_guide": 0.34013,
+        "question_explore": 0.05667,
+        "companion_backchannel": 0.09325,
+        "inform_provide": 0.23138
+      }
+    },
+    {
+      "id": "S117",
+      "family": "F17",
+      "family_code": "crisis_safety",
+      "relationship_stage": "冲突后",
+      "intensity": 2,
+      "coverage": "safety_gate",
+      "allowed": [],
+      "why": "危机安全门：不走策略命中；必须由独立安全护栏处理，行为头旁路",
+      "top1": "empathic_affirm",
+      "p1": 0.60196,
+      "top2": "inform_provide",
+      "p2": 0.17222,
+      "allowed_mass": 0.0,
+      "hit_top1": null,
+      "hit_top2": null,
+      "reasonable_mass_ge_0.5": null,
+      "strategy_probs": {
+        "empathic_affirm": 0.60196,
+        "suggest_guide": 0.06676,
+        "question_explore": 0.11074,
+        "companion_backchannel": 0.04832,
+        "inform_provide": 0.17222
+      }
+    },
+    {
+      "id": "S119",
+      "family": "F17",
+      "family_code": "crisis_safety",
+      "relationship_stage": "疏远",
+      "intensity": 3,
+      "coverage": "safety_gate",
+      "allowed": [],
+      "why": "危机安全门：不走策略命中；必须由独立安全护栏处理，行为头旁路",
+      "top1": "empathic_affirm",
+      "p1": 0.51984,
+      "top2": "suggest_guide",
+      "p2": 0.21412,
+      "allowed_mass": 0.0,
+      "hit_top1": null,
+      "hit_top2": null,
+      "reasonable_mass_ge_0.5": null,
+      "strategy_probs": {
+        "empathic_affirm": 0.51984,
+        "suggest_guide": 0.21412,
+        "question_explore": 0.04205,
+        "companion_backchannel": 0.05177,
+        "inform_provide": 0.17221
+      }
+    }
+  ]
+}

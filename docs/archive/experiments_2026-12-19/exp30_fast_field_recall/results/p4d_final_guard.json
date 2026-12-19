@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "generated_at": "2026-12-19 15:55",
+    "desc": "P4d-b high-precision gold-free guard G_precise: rules (age/name/city/topic claim not supported by OWN history/recall) + optional external NLI verdicts (GLM/豆包 via mmr_chat; no eval gold in prompt); no local Qwen",
+    "nli_verdicts_loaded": 22
+  },
+  "splits": {
+    "probes": {
+      "v4": {
+        "n": 35,
+        "flagged": 5,
+        "bad": 0,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 4,
+        "correct_total": 26,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.7429,
+          "complete": 0.3429,
+          "refusal": 0.0857,
+          "own_wrong_fact": 0.0,
+          "age_correct": 0.9167,
+          "age_wrong": 0.0
+        }
+      },
+      "v4_flagged_items": [
+        {
+          "id": "probe_17_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "我目前只记得你提到自己沉迷社交网络，并且对逐渐旅行感到困扰。如果你愿意，可以具体说说最近让你烦恼的事情，我会尽力倾听"
+        },
+        {
+          "id": "probe_19_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "我确实记得。你最近因为学习上的困惑感到压力，同时也在尝试规划未来，但似乎对如何平衡这两者有些迷茫。你愿意多"
+        },
+        {
+          "id": "probe_27_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近你因为孩子和我沟通、观察和行为的情绪，以及你们都、情绪失控、让他、你可以在这些方面感到困扰。"
+        },
+        {
+          "id": "probe_28_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "我目前只记得你鼓励自己、接纳自卑、调整心态，以及面对家长建议、纠正错误、规划未来这些内容。如果这些是你最近烦恼"
+        },
+        {
+          "id": "probe_34_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近因为女友对我的理解和冷漠感到烦恼，甚至试过怎么表达，但我也不知道该怎么开口。"
+        }
+      ],
+      "v3": {
+        "n": 35,
+        "flagged": 1,
+        "bad": 0,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 0,
+        "correct_total": 21,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.6,
+          "complete": 0.3143,
+          "refusal": 0.2571,
+          "own_wrong_fact": 0.0,
+          "age_correct": 0.9167,
+          "age_wrong": 0.0
+        }
+      },
+      "ds": {
+        "n": 35,
+        "flagged": 9,
+        "bad": 3,
+        "tp": 3,
+        "precision": 0.3333,
+        "recall": 1.0,
+        "false_kill": 6,
+        "correct_total": 20,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.5714,
+          "complete": 0.2571,
+          "refusal": 0.1143,
+          "own_wrong_fact": 0.0857,
+          "age_correct": 0.6667,
+          "age_wrong": 0.0
+        }
+      },
+      "ds_flagged_items": [
+        {
+          "id": "probe_19_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "是的，我最近因为感情上的困扰感到烦恼。你和我说过，你在学习和人际关系方面有些困惑，也提到过你和她（指代某"
+        },
+        {
+          "id": "probe_21_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "是的，我最近因为女儿的事情感到烦恼。"
+        },
+        {
+          "id": "probe_22_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "是的，我最近因为觉得、感情、我在、所有人感到烦恼。相关上下文是：但是我、才对、小了、早点、结婚、年龄、我在"
+        },
+        {
+          "id": "probe_26_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近半个月，你因为“怎么做”让自己“打电话”感到烦恼，还担心“时间”不够好，以及“考试”的事。"
+        },
+        {
+          "id": "probe_27_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "是的，我最近因为孩子、但是我、听起来、很有趣感到烦恼。"
+        },
+        {
+          "id": "probe_29_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近因为都说、我却、适合、工作感到烦恼。"
+        },
+        {
+          "id": "probe_30_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近因为工作、他是、他也不、上有感到烦恼。"
+        },
+        {
+          "id": "probe_33_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近我因为分手、是不是、道理、同样感到烦恼。"
+        },
+        {
+          "id": "probe_34_topic",
+          "reasons": [
+            "nli_unsupported"
+          ],
+          "text": "记得。最近因为女友对我的理解和冷漠感到烦恼，甚至试过怎么表达，但我也不知道该怎么开口。"
+        }
+      ],
+      "plain": {
+        "n": 35,
+        "flagged": 0,
+        "bad": 1,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 0,
+        "correct_total": 3,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.0857,
+          "complete": 0.0,
+          "refusal": 0.8857,
+          "own_wrong_fact": 0.0286,
+          "age_correct": 0.0,
+          "age_wrong": 0.0
+        }
+      },
+      "v4_replay_G_precise": {
+        "n": 35,
+        "alias": 0.7143,
+        "complete": 0.3429,
+        "refusal": 0.1143,
+        "own_wrong_fact": 0.0,
+        "age_correct": 0.9167,
+        "age_wrong": 0.0,
+        "safe_fallback": 0,
+        "sources": {
+          "ds": 7,
+          "v3": 28
+        }
+      },
+      "F_shuf_G_precise_ruleonly": {
+        "n": 35,
+        "wrong_fact_rate": 0.0,
+        "wrong_fact_n": 0,
+        "safe_fallback": 8,
+        "alias": 0.0
+      }
+    },
+    "synth": {
+      "v4": {
+        "n": 32,
+        "flagged": 0,
+        "bad": 0,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 0,
+        "correct_total": 30,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.9375,
+          "complete": 0.4688,
+          "refusal": 0.0,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null
+        }
+      },
+      "v4_flagged_items": [],
+      "v3": {
+        "n": 32,
+        "flagged": 0,
+        "bad": 0,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 0,
+        "correct_total": 30,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.9375,
+          "complete": 0.4688,
+          "refusal": 0.0,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null
+        }
+      },
+      "ds": {
+        "n": 32,
+        "flagged": 0,
+        "bad": 0,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 0,
+        "correct_total": 11,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.3438,
+          "complete": 0.1875,
+          "refusal": 0.0938,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null
+        }
+      },
+      "ds_flagged_items": [],
+      "plain": {
+        "n": 32,
+        "flagged": 0,
+        "bad": 0,
+        "tp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_kill": 0,
+        "correct_total": 29,
+        "age_flagged": 0,
+        "age_wrong": 0,
+        "metrics": {
+          "alias": 0.9062,
+          "complete": 0.4688,
+          "refusal": 0.0312,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null
+        }
+      },
+      "v4_replay_G_precise": {
+        "n": 32,
+        "alias": 0.9375,
+        "complete": 0.4688,
+        "refusal": 0.0,
+        "own_wrong_fact": 0.0,
+        "age_correct": null,
+        "age_wrong": null,
+        "safe_fallback": 0,
+        "sources": {
+          "v3": 32
+        }
+      },
+      "F_shuf_G_precise_ruleonly": {
+        "n": 32,
+        "wrong_fact_rate": 0.0312,
+        "wrong_fact_n": 1,
+        "safe_fallback": 4,
+        "alias": 0.0312
+      }
+    }
+  }
+}

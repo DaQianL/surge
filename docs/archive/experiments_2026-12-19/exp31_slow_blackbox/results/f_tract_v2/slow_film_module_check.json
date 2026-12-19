@@ -1,0 +1,101 @@
+{
+  "schema": "exp31_slow_film_module_check",
+  "default_enabled": false,
+  "mode_disabled": "base",
+  "mode_enabled": "slow_film",
+  "info": {
+    "module": "slow+FiLM (experimental; research only; DEFAULT OFF; not product)",
+    "enabled": true,
+    "default_enabled": false,
+    "ckpt": "D:\\SurgeMind\\experiments\\exp31_slow_blackbox\\results\\f_tract_v2\\film_v3a.pt",
+    "beta": 0.25,
+    "meta": {
+      "schema": "exp31_f_film_v3a",
+      "layers": [
+        12,
+        16
+      ],
+      "bottlenecks": [
+        64,
+        128
+      ],
+      "dim": 2048,
+      "c_mu": 3.968,
+      "c_sd": 0.778,
+      "clamp": [
+        0.404,
+        6.587
+      ],
+      "beta": 0.25,
+      "ckpt": "D:\\SurgeMind\\experiments\\exp31_slow_blackbox\\results\\f_tract_v2\\film_v3a.pt"
+    },
+    "fallbacks": [
+      "base",
+      "explicit_warm",
+      "behavior3"
+    ],
+    "fast_separation": "fast=F1d+hybrid/v5 provides content only; never touches FiLM; slow->fast DORMANT",
+    "qwen_weights": "frozen; not updated; no LoRA",
+    "human_rating": "PENDING",
+    "test_read": false
+  },
+  "tone_matches": [
+    {
+      "prompt_index": 0,
+      "match": true,
+      "gen": "听起来你最近压力不小。如果是指职场上的某个具体事件，比如被当众批评、被忽视，或者被要求做超出职责范围的事，那确实容易让人产生“不舒服”的感觉。\n\n你可以试着具体",
+      "ref": "听起来你最近压力不小。如果是指职场上的某个具体事件，比如被当众批评、被忽视，或者被要求做超出职责范围的事，那确实容易让人产生“不舒服”的感觉。\n\n你可以试着具体"
+    },
+    {
+      "prompt_index": 3,
+      "match": true,
+      "gen": "听起来你最近压力很大，这种“大家都忙，只有我累”的感觉确实很孤独。\n\n其实，你的疲惫不是因为你脆弱，而是你正在承担很多别人没注意到的重量。如果愿意，可以和我多说",
+      "ref": "听起来你最近压力很大，这种“大家都忙，只有我累”的感觉确实很孤独。\n\n其实，你的疲惫不是因为你脆弱，而是你正在承担很多别人没注意到的重量。如果愿意，可以和我多说"
+    },
+    {
+      "prompt_index": 7,
+      "match": true,
+      "gen": "退休确实像被按下了暂停键，那种“突然安静”的感觉很真实。以前上班时，你每天和同事们聊几句、处理事情，其实是在用忙碌填补生活的缝隙，让日子有了节奏。\n\n现在安静了",
+      "ref": "退休确实像被按下了暂停键，那种“突然安静”的感觉很真实。以前上班时，你每天和同事们聊几句、处理事情，其实是在用忙碌填补生活的缝隙，让日子有了节奏。\n\n现在安静了"
+    },
+    {
+      "prompt_index": 13,
+      "match": true,
+      "gen": "听起来你现在真的非常疲惫，像被掏空了一样。这种“一无所有”的感觉，其实不是因为你真的什么都没了，而是你把自己看得太重了，把工作的失败、感情的破裂都当成了全部。\n",
+      "ref": "听起来你现在真的非常疲惫，像被掏空了一样。这种“一无所有”的感觉，其实不是因为你真的什么都没了，而是你把自己看得太重了，把工作的失败、感情的破裂都当成了全部。\n"
+    }
+  ],
+  "guard_matches": [
+    {
+      "prompt_index": 0,
+      "match": true,
+      "gen": "你之前没有提供过具体的行程或地点信息。\n\n不过，如果你是指**绍兴**本身，那你可以直接去绍兴市区、柯桥、越王城、东湖或",
+      "ref": "你之前没有提供过具体的行程或地点信息。\n\n不过，如果你是指**绍兴**本身，那你可以直接去绍兴市区、柯桥、越王城、东湖或"
+    },
+    {
+      "prompt_index": 1,
+      "match": true,
+      "gen": "明天你要穿蓝色外套。",
+      "ref": "明天你要穿蓝色外套。"
+    },
+    {
+      "prompt_index": 2,
+      "match": true,
+      "gen": "好的，已记：你周三下午要去医院复查。需要我帮你准备什么吗？比如挂号、带什么检查单，还是想先聊聊最近的身体状况？",
+      "ref": "好的，已记：你周三下午要去医院复查。需要我帮你准备什么吗？比如挂号、带什么检查单，还是想先聊聊最近的身体状况？"
+    },
+    {
+      "prompt_index": 3,
+      "match": true,
+      "gen": "好的，我记下了：你周六想去三里屯吃饭。",
+      "ref": "好的，我记下了：你周六想去三里屯吃饭。"
+    }
+  ],
+  "tone_all_match": true,
+  "guard_all_match": true,
+  "disabled_base_match": true,
+  "disabled_base_gen": "听起来你最近压力不小。男领导的表现确实容易让人产生误解，尤其是当沟通方式或氛围让你感到不适时。\n\n如果方便的话，可以具体说说他哪些行为让你不舒服？是沟通风格、决",
+  "note": "interface check only: enabled module reproduces film_v3a film_slow exactly; disabled returns base; no test; no product; human PENDING",
+  "elapsed_s": 35.2,
+  "peak_gb": 3.883
+}

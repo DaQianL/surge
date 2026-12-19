@@ -1,0 +1,76 @@
+{
+  "run": "smoke_static3",
+  "mode": "static",
+  "state": "completed",
+  "started_at": "2026-12-18 18:32:59",
+  "args": {
+    "mode": "static",
+    "field_tag": "",
+    "train_n": 64,
+    "epochs": 1,
+    "batch_max": 4,
+    "token_budget": 400,
+    "lr": 0.01,
+    "wd": 0.0,
+    "head_hidden": 32,
+    "residual_std": 0.001,
+    "static_init": "",
+    "out": "smoke_static3",
+    "seed": 0,
+    "eval_every": 3,
+    "val_n": 24,
+    "max_steps": 6,
+    "max_prompt_tok": 128,
+    "max_target_tok": 80,
+    "hash_base": false,
+    "save_every": 0
+  },
+  "finished_at": "2026-12-18 18:33:12",
+  "wall_s": 13.6,
+  "steps": 6,
+  "trainable_params": 16384,
+  "best_val": {
+    "nll": 3.3907238139884046,
+    "step": 3,
+    "ppl": 29.687432674572197,
+    "epoch": 1
+  },
+  "history": [
+    {
+      "step": 3,
+      "epoch": 1,
+      "train_running_loss": 3.627274889823718,
+      "val_nll": 3.3907238139884046,
+      "val_ppl": 29.687432674572197,
+      "elapsed_s": 11.8
+    },
+    {
+      "step": 6,
+      "epoch": 1,
+      "train_running_loss": 3.4508445294983185,
+      "val_nll": 3.4018589216540143,
+      "val_ppl": 30.019852765730985,
+      "elapsed_s": 13.6
+    }
+  ],
+  "val_none": {
+    "nll": 3.7369327894264766,
+    "ppl": 41.969064586462856,
+    "tokens": 1202,
+    "examples": 24
+  },
+  "val_topk": {
+    "nll": 3.656694612169821,
+    "ppl": 38.73310311935679,
+    "tokens": 1202,
+    "examples": 24,
+    "elapsed_s": 0.94
+  },
+  "val_init": {
+    "nll": null
+  },
+  "base_hash_before": null,
+  "base_hash_after": null,
+  "base_hash_match": null,
+  "peak_alloc_gb": 6.04
+}

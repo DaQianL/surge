@@ -1,0 +1,1218 @@
+{
+  "rows": {
+    "f1d_off": {
+      "probes": {
+        "D_minus_Dshuf": 0.08932,
+        "fact_cov": 0.0411,
+        "rel_cov": 0.02143,
+        "precision": 0.29778,
+        "raw_high_conf": 0.62753,
+        "raw_mid": 0.10776,
+        "raw_ece": 0.0523,
+        "eff_high_conf": 0.90717
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.52942,
+        "fact_cov": 0.18301,
+        "rel_cov": 0.11431,
+        "precision": 0.83402,
+        "raw_high_conf": 0.81257,
+        "raw_mid": 0.086,
+        "raw_ece": 0.07986,
+        "eff_high_conf": 0.91731
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.70529,
+        "fact_cov": 0.19251,
+        "rel_cov": 0.19991,
+        "precision": 0.87521,
+        "raw_high_conf": 0.85217,
+        "raw_mid": 0.06772,
+        "raw_ece": 0.02855,
+        "eff_high_conf": 0.94182
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.19088,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01091,
+        "precision": 0.22215,
+        "raw_high_conf": 0.55533,
+        "raw_mid": 0.13092,
+        "raw_ece": 0.04979,
+        "eff_high_conf": 0.89216
+      }
+    },
+    "f1d_real": {
+      "probes": {
+        "D_minus_Dshuf": 0.08404,
+        "fact_cov": 0.04117,
+        "rel_cov": 0.02137,
+        "precision": 0.29734,
+        "raw_high_conf": 0.63865,
+        "raw_mid": 0.10044,
+        "raw_ece": 0.0552,
+        "eff_high_conf": 0.91362
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.53043,
+        "fact_cov": 0.18041,
+        "rel_cov": 0.11762,
+        "precision": 0.83988,
+        "raw_high_conf": 0.80926,
+        "raw_mid": 0.0882,
+        "raw_ece": 0.07909,
+        "eff_high_conf": 0.92062
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.69768,
+        "fact_cov": 0.18678,
+        "rel_cov": 0.20453,
+        "precision": 0.87474,
+        "raw_high_conf": 0.85122,
+        "raw_mid": 0.06533,
+        "raw_ece": 0.03125,
+        "eff_high_conf": 0.94325
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.17796,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01093,
+        "precision": 0.2225,
+        "raw_high_conf": 0.57824,
+        "raw_mid": 0.11507,
+        "raw_ece": 0.04435,
+        "eff_high_conf": 0.90359
+      }
+    },
+    "base600_off": {
+      "probes": {
+        "D_minus_Dshuf": 0.05655,
+        "fact_cov": 0.03519,
+        "rel_cov": 0.01427,
+        "precision": 0.21371,
+        "raw_high_conf": 0.494,
+        "raw_mid": 0.19824,
+        "raw_ece": 0.08758,
+        "eff_high_conf": 0.82899
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.2158,
+        "fact_cov": 0.18178,
+        "rel_cov": 0.08837,
+        "precision": 0.73795,
+        "raw_high_conf": 0.76626,
+        "raw_mid": 0.10695,
+        "raw_ece": 0.12243,
+        "eff_high_conf": 0.90518
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.1807,
+        "fact_cov": 0.17962,
+        "rel_cov": 0.12456,
+        "precision": 0.66654,
+        "raw_high_conf": 0.81164,
+        "raw_mid": 0.09347,
+        "raw_ece": 0.06879,
+        "eff_high_conf": 0.91559
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.08119,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01017,
+        "precision": 0.20706,
+        "raw_high_conf": 0.63158,
+        "raw_mid": 0.1026,
+        "raw_ece": 0.04048,
+        "eff_high_conf": 0.91607
+      }
+    },
+    "base600_real": {
+      "probes": {
+        "D_minus_Dshuf": 0.04569,
+        "fact_cov": 0.0358,
+        "rel_cov": 0.01442,
+        "precision": 0.21646,
+        "raw_high_conf": 0.54143,
+        "raw_mid": 0.15198,
+        "raw_ece": 0.07806,
+        "eff_high_conf": 0.87467
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.2032,
+        "fact_cov": 0.18272,
+        "rel_cov": 0.09127,
+        "precision": 0.75056,
+        "raw_high_conf": 0.77619,
+        "raw_mid": 0.10805,
+        "raw_ece": 0.12756,
+        "eff_high_conf": 0.90739
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.15759,
+        "fact_cov": 0.1779,
+        "rel_cov": 0.12846,
+        "precision": 0.67248,
+        "raw_high_conf": 0.8164,
+        "raw_mid": 0.08631,
+        "raw_ece": 0.07296,
+        "eff_high_conf": 0.92275
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.07461,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01027,
+        "precision": 0.20896,
+        "raw_high_conf": 0.66135,
+        "raw_mid": 0.08493,
+        "raw_ece": 0.03973,
+        "eff_high_conf": 0.9307
+      }
+    },
+    "f1d_zero": {
+      "probes": {
+        "D_minus_Dshuf": 0.08897,
+        "fact_cov": 0.04105,
+        "rel_cov": 0.02139,
+        "precision": 0.29726,
+        "raw_high_conf": 0.62401,
+        "raw_mid": 0.10454,
+        "raw_ece": 0.05142,
+        "eff_high_conf": 0.90747
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.53381,
+        "fact_cov": 0.18022,
+        "rel_cov": 0.11717,
+        "precision": 0.83783,
+        "raw_high_conf": 0.81036,
+        "raw_mid": 0.08931,
+        "raw_ece": 0.07955,
+        "eff_high_conf": 0.92172
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.70363,
+        "fact_cov": 0.18712,
+        "rel_cov": 0.20356,
+        "precision": 0.87309,
+        "raw_high_conf": 0.84979,
+        "raw_mid": 0.06724,
+        "raw_ece": 0.02982,
+        "eff_high_conf": 0.94182
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.18191,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01089,
+        "precision": 0.22158,
+        "raw_high_conf": 0.564,
+        "raw_mid": 0.12071,
+        "raw_ece": 0.04624,
+        "eff_high_conf": 0.89873
+      }
+    },
+    "f1d_shuf": {
+      "probes": {
+        "D_minus_Dshuf": 0.08483,
+        "fact_cov": 0.04128,
+        "rel_cov": 0.02139,
+        "precision": 0.29776,
+        "raw_high_conf": 0.63777,
+        "raw_mid": 0.09956,
+        "raw_ece": 0.05536,
+        "eff_high_conf": 0.91391
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.52971,
+        "fact_cov": 0.18021,
+        "rel_cov": 0.11768,
+        "precision": 0.83965,
+        "raw_high_conf": 0.81257,
+        "raw_mid": 0.0882,
+        "raw_ece": 0.07975,
+        "eff_high_conf": 0.91621
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.69869,
+        "fact_cov": 0.18673,
+        "rel_cov": 0.20467,
+        "precision": 0.87498,
+        "raw_high_conf": 0.84979,
+        "raw_mid": 0.06581,
+        "raw_ece": 0.0314,
+        "eff_high_conf": 0.94278
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.17414,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01091,
+        "precision": 0.22216,
+        "raw_high_conf": 0.57648,
+        "raw_mid": 0.11695,
+        "raw_ece": 0.04433,
+        "eff_high_conf": 0.90243
+      }
+    },
+    "f1d_med": {
+      "probes": {
+        "D_minus_Dshuf": 0.04683,
+        "fact_cov": 0.04891,
+        "rel_cov": 0.02366,
+        "precision": 0.33572,
+        "raw_high_conf": 0.78389,
+        "raw_mid": 0.05827,
+        "raw_ece": 0.06781,
+        "eff_high_conf": 0.94993
+      },
+      "synth": {
+        "D_minus_Dshuf": 0.29259,
+        "fact_cov": 0.15096,
+        "rel_cov": 0.11808,
+        "precision": 0.77347,
+        "raw_high_conf": 0.8269,
+        "raw_mid": 0.07828,
+        "raw_ece": 0.12361,
+        "eff_high_conf": 0.92944
+      },
+      "fact_long": {
+        "D_minus_Dshuf": 0.38851,
+        "fact_cov": 0.15448,
+        "rel_cov": 0.21405,
+        "precision": 0.83218,
+        "raw_high_conf": 0.88269,
+        "raw_mid": 0.05389,
+        "raw_ece": 0.0697,
+        "eff_high_conf": 0.95374
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.14448,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01161,
+        "precision": 0.2363,
+        "raw_high_conf": 0.71071,
+        "raw_mid": 0.09128,
+        "raw_ece": 0.05198,
+        "eff_high_conf": 0.92236
+      }
+    },
+    "slow_real": {
+      "probes": {
+        "D_minus_Dshuf": -0.18922,
+        "fact_cov": 0.02406,
+        "rel_cov": 0.0211,
+        "precision": 0.26087,
+        "raw_high_conf": 0.73821,
+        "raw_mid": 0.10717,
+        "raw_ece": 0.15311,
+        "eff_high_conf": 0.90922
+      },
+      "synth": {
+        "D_minus_Dshuf": -0.13552,
+        "fact_cov": 0.21245,
+        "rel_cov": 0.10591,
+        "precision": 0.87189,
+        "raw_high_conf": 0.88313,
+        "raw_mid": 0.03749,
+        "raw_ece": 0.09262,
+        "eff_high_conf": 0.96803
+      },
+      "fact_long": {
+        "D_minus_Dshuf": -0.09133,
+        "fact_cov": 0.16953,
+        "rel_cov": 0.22171,
+        "precision": 0.88131,
+        "raw_high_conf": 0.90081,
+        "raw_mid": 0.03195,
+        "raw_ece": 0.02783,
+        "eff_high_conf": 0.97425
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.04523,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01154,
+        "precision": 0.23486,
+        "raw_high_conf": 0.73965,
+        "raw_mid": 0.1122,
+        "raw_ece": 0.10044,
+        "eff_high_conf": 0.9021
+      }
+    },
+    "slow_zero": {
+      "probes": {
+        "D_minus_Dshuf": -0.1906,
+        "fact_cov": 0.02392,
+        "rel_cov": 0.02099,
+        "precision": 0.25947,
+        "raw_high_conf": 0.73382,
+        "raw_mid": 0.10952,
+        "raw_ece": 0.15187,
+        "eff_high_conf": 0.90337
+      },
+      "synth": {
+        "D_minus_Dshuf": -0.13445,
+        "fact_cov": 0.21204,
+        "rel_cov": 0.10645,
+        "precision": 0.87289,
+        "raw_high_conf": 0.88203,
+        "raw_mid": 0.03749,
+        "raw_ece": 0.09075,
+        "eff_high_conf": 0.96692
+      },
+      "fact_long": {
+        "D_minus_Dshuf": -0.08936,
+        "fact_cov": 0.16916,
+        "rel_cov": 0.22209,
+        "precision": 0.88148,
+        "raw_high_conf": 0.89843,
+        "raw_mid": 0.031,
+        "raw_ece": 0.02867,
+        "eff_high_conf": 0.97473
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.04325,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01152,
+        "precision": 0.23448,
+        "raw_high_conf": 0.7381,
+        "raw_mid": 0.1132,
+        "raw_ece": 0.10048,
+        "eff_high_conf": 0.90072
+      }
+    },
+    "slow_shuf": {
+      "probes": {
+        "D_minus_Dshuf": -0.18999,
+        "fact_cov": 0.02396,
+        "rel_cov": 0.02101,
+        "precision": 0.25978,
+        "raw_high_conf": 0.73763,
+        "raw_mid": 0.10571,
+        "raw_ece": 0.15172,
+        "eff_high_conf": 0.90717
+      },
+      "synth": {
+        "D_minus_Dshuf": -0.13384,
+        "fact_cov": 0.21271,
+        "rel_cov": 0.10624,
+        "precision": 0.87369,
+        "raw_high_conf": 0.88644,
+        "raw_mid": 0.03638,
+        "raw_ece": 0.09156,
+        "eff_high_conf": 0.96803
+      },
+      "fact_long": {
+        "D_minus_Dshuf": -0.08674,
+        "fact_cov": 0.16985,
+        "rel_cov": 0.22155,
+        "precision": 0.88157,
+        "raw_high_conf": 0.89986,
+        "raw_mid": 0.03052,
+        "raw_ece": 0.02893,
+        "eff_high_conf": 0.97425
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.04092,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01153,
+        "precision": 0.23473,
+        "raw_high_conf": 0.73937,
+        "raw_mid": 0.11176,
+        "raw_ece": 0.10077,
+        "eff_high_conf": 0.90271
+      }
+    },
+    "slow_med": {
+      "probes": {
+        "D_minus_Dshuf": -0.19018,
+        "fact_cov": 0.02403,
+        "rel_cov": 0.02086,
+        "precision": 0.2583,
+        "raw_high_conf": 0.73294,
+        "raw_mid": 0.10835,
+        "raw_ece": 0.1555,
+        "eff_high_conf": 0.90659
+      },
+      "synth": {
+        "D_minus_Dshuf": -0.14124,
+        "fact_cov": 0.21565,
+        "rel_cov": 0.10117,
+        "precision": 0.86229,
+        "raw_high_conf": 0.88093,
+        "raw_mid": 0.03859,
+        "raw_ece": 0.09155,
+        "eff_high_conf": 0.96472
+      },
+      "fact_long": {
+        "D_minus_Dshuf": -0.09561,
+        "fact_cov": 0.17092,
+        "rel_cov": 0.21756,
+        "precision": 0.87408,
+        "raw_high_conf": 0.90033,
+        "raw_mid": 0.03195,
+        "raw_ece": 0.03144,
+        "eff_high_conf": 0.97377
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.0308,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01162,
+        "precision": 0.23648,
+        "raw_high_conf": 0.74765,
+        "raw_mid": 0.10756,
+        "raw_ece": 0.09776,
+        "eff_high_conf": 0.90685
+      }
+    },
+    "slow_off": {
+      "probes": {
+        "D_minus_Dshuf": -0.17464,
+        "fact_cov": 0.02273,
+        "rel_cov": 0.02084,
+        "precision": 0.25555,
+        "raw_high_conf": 0.71274,
+        "raw_mid": 0.11742,
+        "raw_ece": 0.15683,
+        "eff_high_conf": 0.89663
+      },
+      "synth": {
+        "D_minus_Dshuf": -0.13538,
+        "fact_cov": 0.20663,
+        "rel_cov": 0.10806,
+        "precision": 0.86617,
+        "raw_high_conf": 0.88313,
+        "raw_mid": 0.0419,
+        "raw_ece": 0.09423,
+        "eff_high_conf": 0.95921
+      },
+      "fact_long": {
+        "D_minus_Dshuf": -0.08701,
+        "fact_cov": 0.16655,
+        "rel_cov": 0.22686,
+        "precision": 0.88772,
+        "raw_high_conf": 0.89843,
+        "raw_mid": 0.02432,
+        "raw_ece": 0.027,
+        "eff_high_conf": 0.97854
+      },
+      "natural": {
+        "D_minus_Dshuf": 0.09178,
+        "fact_cov": 0.0,
+        "rel_cov": 0.01141,
+        "precision": 0.23228,
+        "raw_high_conf": 0.72628,
+        "raw_mid": 0.11955,
+        "raw_ece": 0.10328,
+        "eff_high_conf": 0.89398
+      }
+    }
+  },
+  "M": {
+    "slow_dim": 19,
+    "slow_input_std_across_dev_items": [
+      0.0135,
+      0.0173,
+      0.0129,
+      0.0108,
+      0.0148,
+      0.0484,
+      0.0214,
+      0.0207,
+      0.0308,
+      0.0225,
+      0.0139,
+      0.0107,
+      0.0053,
+      0.0029,
+      0.0026,
+      0.0015,
+      0.0005,
+      0.0005,
+      0.0
+    ],
+    "slow_input_mean": [
+      0.9966,
+      1.5233,
+      0.9742,
+      1.0386,
+      1.4713,
+      -0.5002,
+      0.5986,
+      0.547,
+      0.4318,
+      0.3145,
+      0.1884,
+      0.1142,
+      0.0627,
+      0.0354,
+      0.0208,
+      0.0118,
+      0.0064,
+      0.004,
+      1.0
+    ],
+    "slow_gate_std": 0.00527,
+    "slow_gate_range": [
+      0.9774,
+      1.0093
+    ],
+    "slow_gate_mean": 0.9869,
+    "slow_gate_real_minus_zero_mean": 1.2447,
+    "slow_gate_real_minus_zero_absmean": 1.2447,
+    "slow_film_gamma_std": [
+      0.00201,
+      0.00394,
+      0.00028,
+      0.00053,
+      0.00317,
+      0.00064,
+      0.00048,
+      0.00088,
+      0.00281,
+      0.00368,
+      0.00112,
+      0.00043
+    ],
+    "slow_film_beta_std": [
+      0.00326,
+      0.00363,
+      0.00226,
+      0.00123,
+      0.00232,
+      0.00103,
+      0.00188,
+      0.00067,
+      0.00198,
+      0.00226,
+      0.00129,
+      0.00191
+    ],
+    "slow_film_real_minus_zero_absmean": 0.324,
+    "wiring": {
+      "persistent_natural": true,
+      "slow_on_swap_base": 0.02,
+      "trigger_wired": "cue/history drive strength 3.0*(1+0.20*trigger_bias)",
+      "slow_off_equiv_maxdiff": 0.0,
+      "controls_valid": [
+        "real",
+        "zero",
+        "shuf",
+        "med",
+        "off"
+      ],
+      "slow_mod_source": "run6 learned slow_mod (75% P1+25% learned)",
+      "slow_mod_std_probes": {
+        "gain_a": 0.0122,
+        "noise_amp": 0.0132,
+        "med_I": 0.0055,
+        "attention_temp": 0.0059,
+        "swap_rate": 0.0086,
+        "trigger_bias": 0.0291
+      },
+      "h_cos_real_zero_probes": 0.5133,
+      "h_cos_real_shuf_probes": 0.7237,
+      "h_summary_dims": 13,
+      "conditioning": "slow6+hsum13 -> FiLM on 12 field feats + slow_gate bias; trained with mix real/zero/shuf/med/off (3000 recs from 600 pilot)"
+    }
+  },
+  "C": {
+    "slow_real": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.2785,
+          "ci95": [
+            -0.3949,
+            -0.1702
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.2785,
+        "fact_cov_diff": -0.017,
+        "precision_diff": -0.0369,
+        "raw_ece_diff": 0.1008,
+        "raw_high_conf_diff": 0.1107,
+        "raw_mid_diff": -0.0006
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": -0.6649,
+          "ci95": [
+            -0.7599,
+            -0.5667
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": -0.6649,
+        "fact_cov_diff": 0.0294,
+        "precision_diff": 0.0379,
+        "raw_ece_diff": 0.0128,
+        "raw_high_conf_diff": 0.0706,
+        "raw_mid_diff": -0.0485
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.7966,
+          "ci95": [
+            -0.8627,
+            -0.7292
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.7966,
+        "fact_cov_diff": -0.023,
+        "precision_diff": 0.0061,
+        "raw_ece_diff": -0.0007,
+        "raw_high_conf_diff": 0.0486,
+        "raw_mid_diff": -0.0358
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.1417,
+          "ci95": [
+            -0.1784,
+            -0.1045
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.1457,
+        "fact_cov_diff": 0,
+        "precision_diff": 0.0127,
+        "raw_ece_diff": 0.0507,
+        "raw_high_conf_diff": 0.1843,
+        "raw_mid_diff": -0.0187
+      }
+    },
+    "slow_off": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.264,
+          "ci95": [
+            -0.3781,
+            -0.1599
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.264,
+        "fact_cov_diff": -0.0184,
+        "precision_diff": -0.0422,
+        "raw_ece_diff": 0.1045,
+        "raw_high_conf_diff": 0.0852,
+        "raw_mid_diff": 0.0097
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": -0.6648,
+          "ci95": [
+            -0.7616,
+            -0.5614
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": -0.6648,
+        "fact_cov_diff": 0.0236,
+        "precision_diff": 0.0322,
+        "raw_ece_diff": 0.0144,
+        "raw_high_conf_diff": 0.0706,
+        "raw_mid_diff": -0.0441
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.7923,
+          "ci95": [
+            -0.8569,
+            -0.7262
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.7923,
+        "fact_cov_diff": -0.026,
+        "precision_diff": 0.0125,
+        "raw_ece_diff": -0.0015,
+        "raw_high_conf_diff": 0.0463,
+        "raw_mid_diff": -0.0434
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.0953,
+          "ci95": [
+            -0.1303,
+            -0.0599
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.0991,
+        "fact_cov_diff": 0,
+        "precision_diff": 0.0101,
+        "raw_ece_diff": 0.0535,
+        "raw_high_conf_diff": 0.171,
+        "raw_mid_diff": -0.0114
+      }
+    },
+    "slow_zero": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.2799,
+          "ci95": [
+            -0.396,
+            -0.1708
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.2799,
+        "fact_cov_diff": -0.0172,
+        "precision_diff": -0.0383,
+        "raw_ece_diff": 0.0996,
+        "raw_high_conf_diff": 0.1063,
+        "raw_mid_diff": 0.0018
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": -0.6639,
+          "ci95": [
+            -0.7588,
+            -0.5654
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": -0.6639,
+        "fact_cov_diff": 0.029,
+        "precision_diff": 0.0389,
+        "raw_ece_diff": 0.0109,
+        "raw_high_conf_diff": 0.0695,
+        "raw_mid_diff": -0.0485
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.7946,
+          "ci95": [
+            -0.8608,
+            -0.7271
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.7946,
+        "fact_cov_diff": -0.0233,
+        "precision_diff": 0.0063,
+        "raw_ece_diff": 0.0001,
+        "raw_high_conf_diff": 0.0463,
+        "raw_mid_diff": -0.0367
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.143,
+          "ci95": [
+            -0.1798,
+            -0.1054
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.1476,
+        "fact_cov_diff": 0,
+        "precision_diff": 0.0123,
+        "raw_ece_diff": 0.0507,
+        "raw_high_conf_diff": 0.1828,
+        "raw_mid_diff": -0.0177
+      }
+    },
+    "slow_shuf": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.2793,
+          "ci95": [
+            -0.3955,
+            -0.1704
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.2793,
+        "fact_cov_diff": -0.0171,
+        "precision_diff": -0.038,
+        "raw_ece_diff": 0.0994,
+        "raw_high_conf_diff": 0.1101,
+        "raw_mid_diff": -0.002
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": -0.6633,
+          "ci95": [
+            -0.7593,
+            -0.5627
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": -0.6633,
+        "fact_cov_diff": 0.0297,
+        "precision_diff": 0.0397,
+        "raw_ece_diff": 0.0117,
+        "raw_high_conf_diff": 0.0739,
+        "raw_mid_diff": -0.0496
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.792,
+          "ci95": [
+            -0.8587,
+            -0.7233
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.792,
+        "fact_cov_diff": -0.0227,
+        "precision_diff": 0.0064,
+        "raw_ece_diff": 0.0004,
+        "raw_high_conf_diff": 0.0477,
+        "raw_mid_diff": -0.0372
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.1454,
+          "ci95": [
+            -0.1833,
+            -0.1074
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.15,
+        "fact_cov_diff": 0,
+        "precision_diff": 0.0126,
+        "raw_ece_diff": 0.051,
+        "raw_high_conf_diff": 0.184,
+        "raw_mid_diff": -0.0192
+      }
+    },
+    "slow_med": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.2795,
+          "ci95": [
+            -0.3937,
+            -0.1717
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.2795,
+        "fact_cov_diff": -0.0171,
+        "precision_diff": -0.0395,
+        "raw_ece_diff": 0.1032,
+        "raw_high_conf_diff": 0.1054,
+        "raw_mid_diff": 0.0006
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": -0.6707,
+          "ci95": [
+            -0.7662,
+            -0.5719
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": -0.6707,
+        "fact_cov_diff": 0.0326,
+        "precision_diff": 0.0283,
+        "raw_ece_diff": 0.0117,
+        "raw_high_conf_diff": 0.0684,
+        "raw_mid_diff": -0.0474
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.8009,
+          "ci95": [
+            -0.8686,
+            -0.7316
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.8009,
+        "fact_cov_diff": -0.0216,
+        "precision_diff": -0.0011,
+        "raw_ece_diff": 0.0029,
+        "raw_high_conf_diff": 0.0482,
+        "raw_mid_diff": -0.0358
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.1548,
+          "ci95": [
+            -0.1911,
+            -0.1179
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.1601,
+        "fact_cov_diff": 0,
+        "precision_diff": 0.0143,
+        "raw_ece_diff": 0.048,
+        "raw_high_conf_diff": 0.1923,
+        "raw_mid_diff": -0.0234
+      }
+    },
+    "f1d_real": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.0053,
+          "ci95": [
+            -0.01,
+            -0.0011
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.0053,
+        "fact_cov_diff": 0.0001,
+        "precision_diff": -0.0004,
+        "raw_ece_diff": 0.0029,
+        "raw_high_conf_diff": 0.0111,
+        "raw_mid_diff": -0.0073
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": 0.001,
+          "ci95": [
+            -0.0049,
+            0.0082
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": 0.001,
+        "fact_cov_diff": -0.0026,
+        "precision_diff": 0.0059,
+        "raw_ece_diff": -0.0008,
+        "raw_high_conf_diff": -0.0033,
+        "raw_mid_diff": 0.0022
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.0076,
+          "ci95": [
+            -0.018,
+            0.0017
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.0076,
+        "fact_cov_diff": -0.0057,
+        "precision_diff": -0.0005,
+        "raw_ece_diff": 0.0027,
+        "raw_high_conf_diff": -0.001,
+        "raw_mid_diff": -0.0024
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.0136,
+          "ci95": [
+            -0.0181,
+            -0.009
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.0129,
+        "fact_cov_diff": 0,
+        "precision_diff": 0.0004,
+        "raw_ece_diff": -0.0054,
+        "raw_high_conf_diff": 0.0229,
+        "raw_mid_diff": -0.0159
+      }
+    },
+    "base600_real": {
+      "probes": {
+        "D_diff_vs_f1d": {
+          "diff": -0.0436,
+          "ci95": [
+            -0.0801,
+            -0.0108
+          ],
+          "n": 35
+        },
+        "D_DminusDshuf_point_diff": -0.0436,
+        "fact_cov_diff": -0.0053,
+        "precision_diff": -0.0813,
+        "raw_ece_diff": 0.0258,
+        "raw_high_conf_diff": -0.0861,
+        "raw_mid_diff": 0.0442
+      },
+      "synth": {
+        "D_diff_vs_f1d": {
+          "diff": -0.3262,
+          "ci95": [
+            -0.4132,
+            -0.2436
+          ],
+          "n": 32
+        },
+        "D_DminusDshuf_point_diff": -0.3262,
+        "fact_cov_diff": -0.0003,
+        "precision_diff": -0.0835,
+        "raw_ece_diff": 0.0477,
+        "raw_high_conf_diff": -0.0364,
+        "raw_mid_diff": 0.0221
+      },
+      "fact_long": {
+        "D_diff_vs_f1d": {
+          "diff": -0.5477,
+          "ci95": [
+            -0.6037,
+            -0.4924
+          ],
+          "n": 64
+        },
+        "D_DminusDshuf_point_diff": -0.5477,
+        "fact_cov_diff": -0.0146,
+        "precision_diff": -0.2027,
+        "raw_ece_diff": 0.0444,
+        "raw_high_conf_diff": -0.0358,
+        "raw_mid_diff": 0.0186
+      },
+      "natural": {
+        "D_diff_vs_f1d": {
+          "diff": -0.1164,
+          "ci95": [
+            -0.134,
+            -0.0991
+          ],
+          "n": 93
+        },
+        "D_DminusDshuf_point_diff": -0.1163,
+        "fact_cov_diff": 0,
+        "precision_diff": -0.0132,
+        "raw_ece_diff": -0.0101,
+        "raw_high_conf_diff": 0.106,
+        "raw_mid_diff": -0.046
+      }
+    }
+  },
+  "S": {
+    "zero": {
+      "probes": {
+        "diff": 0.0014,
+        "ci95": [
+          -0.0005,
+          0.0034
+        ],
+        "n": 35
+      },
+      "synth": {
+        "diff": -0.0011,
+        "ci95": [
+          -0.0041,
+          0.0021
+        ],
+        "n": 32
+      },
+      "fact_long": {
+        "diff": -0.002,
+        "ci95": [
+          -0.0042,
+          0.0001
+        ],
+        "n": 64
+      },
+      "natural": {
+        "diff": 0.0013,
+        "ci95": [
+          -0.001,
+          0.0036
+        ],
+        "n": 93
+      }
+    },
+    "f1d_zero": {
+      "probes": {
+        "diff": -0.0049,
+        "ci95": [
+          -0.0078,
+          -0.0024
+        ],
+        "n": 35
+      },
+      "synth": {
+        "diff": -0.0034,
+        "ci95": [
+          -0.0056,
+          -0.0013
+        ],
+        "n": 32
+      },
+      "fact_long": {
+        "diff": -0.0059,
+        "ci95": [
+          -0.009,
+          -0.0033
+        ],
+        "n": 64
+      },
+      "natural": {
+        "diff": -0.0044,
+        "ci95": [
+          -0.0078,
+          -0.0011
+        ],
+        "n": 93
+      }
+    },
+    "shuf": {
+      "probes": {
+        "diff": 0.0008,
+        "ci95": [
+          -0.0031,
+          0.0048
+        ],
+        "n": 35
+      },
+      "synth": {
+        "diff": -0.0017,
+        "ci95": [
+          -0.0056,
+          0.0024
+        ],
+        "n": 32
+      },
+      "fact_long": {
+        "diff": -0.0046,
+        "ci95": [
+          -0.0092,
+          -0.0005
+        ],
+        "n": 64
+      },
+      "natural": {
+        "diff": 0.0037,
+        "ci95": [
+          -0.001,
+          0.0083
+        ],
+        "n": 93
+      }
+    },
+    "f1d_shuf": {
+      "probes": {
+        "diff": -0.0008,
+        "ci95": [
+          -0.0045,
+          0.0029
+        ],
+        "n": 35
+      },
+      "synth": {
+        "diff": 0.0007,
+        "ci95": [
+          -0.0028,
+          0.0044
+        ],
+        "n": 32
+      },
+      "fact_long": {
+        "diff": -0.001,
+        "ci95": [
+          -0.004,
+          0.0017
+        ],
+        "n": 64
+      },
+      "natural": {
+        "diff": 0.003,
+        "ci95": [
+          -0.003,
+          0.0091
+        ],
+        "n": 93
+      }
+    }
+  }
+}

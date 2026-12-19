@@ -1,0 +1,79 @@
+{
+  "experiment": "SurgeMind exp0_field_lm",
+  "run_name": "pilot1_attention_s0",
+  "arm": "attention",
+  "seed": 0,
+  "status": "completed",
+  "steps_completed": 500,
+  "param_count_trainable": 7535,
+  "wall_s": 13.133317899999383,
+  "final_train_batch": {
+    "loss_batch_last": 2.5357245005501987,
+    "batch_loss_last100_mean": 2.560193897281593
+  },
+  "final_val": {
+    "val_loss_nats": 2.5473476502728096,
+    "val_ppl": 12.77317987336255,
+    "val_bits_per_char": 3.675045822468736,
+    "val_tokens": 111488,
+    "val_windows": 1742,
+    "val_window_len": 64
+  },
+  "val_history": [
+    {
+      "step": 1,
+      "val_loss_nats": 4.230616547768408,
+      "val_ppl": 68.7596126934593,
+      "val_bits_per_char": 6.1034895133682685,
+      "val_tokens": 111488,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 100,
+      "val_loss_nats": 2.9931341705783074,
+      "val_ppl": 19.94810538345648,
+      "val_bits_per_char": 4.318179824608625,
+      "val_tokens": 111488,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 200,
+      "val_loss_nats": 2.7010104513725652,
+      "val_ppl": 14.894774568968955,
+      "val_bits_per_char": 3.8967343835844606,
+      "val_tokens": 111488,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 300,
+      "val_loss_nats": 2.616625378267481,
+      "val_ppl": 13.689448837555178,
+      "val_bits_per_char": 3.7749924570907027,
+      "val_tokens": 111488,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 400,
+      "val_loss_nats": 2.572684427824397,
+      "val_ppl": 13.100945822929184,
+      "val_bits_per_char": 3.711599065794518,
+      "val_tokens": 111488,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 500,
+      "val_loss_nats": 2.5473476502728096,
+      "val_ppl": 12.77317987336255,
+      "val_bits_per_char": 3.675045822468736,
+      "val_tokens": 111488,
+      "val_windows": 1742,
+      "val_window_len": 64
+    }
+  ],
+  "finished_at": "2026-12-17T21:45:09+08:00"
+}

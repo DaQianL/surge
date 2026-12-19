@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "D:\SurgeMind\experiments\exp8_readout_pilot\src\train_readout.py", line 217, in main
+    opt = torch.optim.AdamW(need_grad_params, lr=a.lr if a.lr is not None else 1e-2, weight_decay=a.wd)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\optim\adamw.py", line 35, in __init__
+    super().__init__(
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\optim\adam.py", line 102, in __init__
+    super().__init__(params, defaults)
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\optim\optimizer.py", line 424, in __init__
+    self.add_param_group(cast(dict[str, Any], param_group))
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\_dynamo\eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\optim\optimizer.py", line 1179, in add_param_group
+    raise ValueError("can't optimize a non-leaf Tensor")
+ValueError: can't optimize a non-leaf Tensor

@@ -1,0 +1,22 @@
+{
+  "schema": "exp21_human_curve_probes_manifest_v1",
+  "built_at": "2026-12-18T20:43:52+08:00",
+  "n": 8,
+  "by_type": {
+    "pref": 3,
+    "plan": 3,
+    "entity": 2
+  },
+  "source_item_ids": [
+    "syn_dev_pref_00_a4_seen",
+    "syn_dev_pref_01_a6_seen",
+    "syn_dev_pref_05_a1_seen",
+    "syn_dev_plan_00_a1_seen",
+    "syn_dev_plan_01_a2_seen",
+    "syn_dev_plan_02_a6_seen",
+    "syn_dev_ent_00_a8_seen",
+    "syn_dev_ent_01_a4_seen"
+  ],
+  "note": "dev-only probes derived from main synthetic anchored items for emergent forgetting protocol; Ebbinghaus anchors are held-out shape references only, not fitted / not hardcoded targets",
+  "sha256": "f1a09d01d31ee2145bc3351b42cb699fa22e5cadce815c6f4b866bfea324d8cb"
+}

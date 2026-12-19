@@ -1,0 +1,207 @@
+{
+  "schema": "exp31_f_film_train_v1",
+  "args": {
+    "steps": 120,
+    "lr": 0.001,
+    "bottleneck": 64,
+    "lam_kl": 0.5,
+    "lam_style": 0.2,
+    "max_len": 144,
+    "accum": 2,
+    "seed": 20261219,
+    "tag": "film_l16",
+    "save": true,
+    "eval_only": false
+  },
+  "film_params": 315520,
+  "film_layer": 16,
+  "c_dim": 1,
+  "extra_dim": 768,
+  "note": "FiLM input = [c (actual warmth scalar), h_slow(768) from run6 one-step on prompt hidden+light]; oracle-c training; FiLM-slow eval uses calibrated slow c; h_slow approximated OOD for tone prompts",
+  "train": [
+    {
+      "step": 0,
+      "ce": 4.0156,
+      "kl": 0.0,
+      "style_mse": 6.4775,
+      "grad_norm": 0.954,
+      "elapsed_s": 1.9,
+      "peak_gb": 4.338
+    },
+    {
+      "step": 10,
+      "ce": 3.9531,
+      "kl": 0.0283,
+      "style_mse": 3.6407,
+      "grad_norm": 0.7232,
+      "elapsed_s": 8.6,
+      "peak_gb": 4.338
+    },
+    {
+      "step": 20,
+      "ce": 3.4062,
+      "kl": 0.1904,
+      "style_mse": 0.4444,
+      "grad_norm": 0.7461,
+      "elapsed_s": 15.2,
+      "peak_gb": 4.341
+    },
+    {
+      "step": 30,
+      "ce": 3.2188,
+      "kl": 0.293,
+      "style_mse": 1.7286,
+      "grad_norm": 0.7519,
+      "elapsed_s": 21.9,
+      "peak_gb": 4.341
+    },
+    {
+      "step": 40,
+      "ce": 3.5312,
+      "kl": 0.2441,
+      "style_mse": 2.4854,
+      "grad_norm": 0.6751,
+      "elapsed_s": 28.7,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 50,
+      "ce": 3.3672,
+      "kl": 0.1938,
+      "style_mse": 0.5313,
+      "grad_norm": 0.7397,
+      "elapsed_s": 35.4,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 60,
+      "ce": 3.2188,
+      "kl": 0.2544,
+      "style_mse": 0.1975,
+      "grad_norm": 0.6657,
+      "elapsed_s": 42.2,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 70,
+      "ce": 3.2891,
+      "kl": 0.2637,
+      "style_mse": 1.1262,
+      "grad_norm": 0.746,
+      "elapsed_s": 48.9,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 80,
+      "ce": 3.4375,
+      "kl": 0.2368,
+      "style_mse": 0.2594,
+      "grad_norm": 0.7139,
+      "elapsed_s": 55.7,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 90,
+      "ce": 3.1641,
+      "kl": 0.231,
+      "style_mse": 0.607,
+      "grad_norm": 0.7822,
+      "elapsed_s": 62.2,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 100,
+      "ce": 3.5156,
+      "kl": 0.3398,
+      "style_mse": 0.8166,
+      "grad_norm": 0.817,
+      "elapsed_s": 68.9,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 110,
+      "ce": 2.7734,
+      "kl": 0.3213,
+      "style_mse": 0.3569,
+      "grad_norm": 0.8074,
+      "elapsed_s": 75.6,
+      "peak_gb": 4.369
+    },
+    {
+      "step": 119,
+      "ce": 3.5938,
+      "kl": 0.3418,
+      "style_mse": 6.0355,
+      "grad_norm": 0.8241,
+      "elapsed_s": 81.5,
+      "peak_gb": 4.369
+    }
+  ],
+  "heldout": [],
+  "train_summary": {
+    "n": 30,
+    "ce": 3.2286,
+    "kl": 0.3731,
+    "style_mse": 2.5388,
+    "s_film_mean": 0.471,
+    "s_target_mean": -0.573,
+    "source": {
+      "n": 10,
+      "ce": 3.1547,
+      "s_film": 0.406,
+      "s_target": -0.481,
+      "style_mse": 1.3235,
+      "kl": 0.3662
+    },
+    "warm": {
+      "n": 10,
+      "ce": 3.1328,
+      "s_film": 0.731,
+      "s_target": 0.388,
+      "style_mse": 1.8978,
+      "kl": 0.3317
+    },
+    "cold": {
+      "n": 10,
+      "ce": 3.3984,
+      "s_film": 0.277,
+      "s_target": -1.625,
+      "style_mse": 4.3952,
+      "kl": 0.4213
+    }
+  },
+  "heldout_summary": {
+    "n": 48,
+    "ce": 3.9297,
+    "kl": 0.3411,
+    "style_mse": 2.006,
+    "s_film_mean": 0.496,
+    "s_target_mean": -0.533,
+    "source": {
+      "n": 16,
+      "ce": 3.8223,
+      "s_film": 0.515,
+      "s_target": -0.398,
+      "style_mse": 1.4412,
+      "kl": 0.334
+    },
+    "warm": {
+      "n": 16,
+      "ce": 3.8027,
+      "s_film": 0.568,
+      "s_target": 0.201,
+      "style_mse": 0.6554,
+      "kl": 0.3139
+    },
+    "cold": {
+      "n": 16,
+      "ce": 4.1641,
+      "s_film": 0.404,
+      "s_target": -1.403,
+      "style_mse": 3.9213,
+      "kl": 0.3755
+    }
+  },
+  "elapsed_s": 112.9,
+  "peak_gb": 4.369
+}

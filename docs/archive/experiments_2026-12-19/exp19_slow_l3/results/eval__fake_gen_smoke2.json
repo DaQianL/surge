@@ -1,0 +1,476 @@
+{
+  "tag": "_fake_gen_smoke2",
+  "args": {
+    "tag": "_fake_gen_smoke2",
+    "data_dir": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\data",
+    "out_dir": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\results",
+    "datasets": "eval_natural_val",
+    "conditions": "C,Fast,FastShuf,Slow,SlowShuf,SlowZero,FastSlow,BothSlowShuf,A",
+    "ckpt_slow": "checkpoints\\_fake_slow_last.pt",
+    "ckpt_fast": "checkpoints\\_fake_fast_last.pt",
+    "ckpt_both": "checkpoints\\_fake_both_last.pt",
+    "batch": 4,
+    "device": "cuda",
+    "fake": true,
+    "fake_hidden": 64,
+    "perm_offset": 7,
+    "no_gen": false,
+    "gen_synth": false,
+    "gen_natural_n": 3,
+    "gen_max_new": 32,
+    "gen_conditions": "C,Fast,Slow,FastSlow,SlowShuf,A",
+    "no_nll": true,
+    "include_test": false,
+    "n_boot": 2000
+  },
+  "meta": {
+    "model": "D:\\models\\qwen3.5-2b-official",
+    "qwen_frozen": true,
+    "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+    "qwen_param_count_loaded": 31753856,
+    "conditions": [
+      "C",
+      "Fast",
+      "FastShuf",
+      "Slow",
+      "SlowShuf",
+      "SlowZero",
+      "FastSlow",
+      "BothSlowShuf",
+      "A"
+    ],
+    "slow_ckpt": "checkpoints\\_fake_slow_last.pt",
+    "fast_ckpt": "checkpoints\\_fake_fast_last.pt",
+    "both_ckpt": "checkpoints\\_fake_both_last.pt",
+    "perm_offset": 7,
+    "note": "C/A/prefix conditions use the same frozen Qwen, same short neutral harness system prompt, same product chat template. Prefix conditions get no text history; A gets text history (<=16 turns); Fast uses recent <=256-token memory; Slow uses persistent recurrent state over history messages; shuffled controls use the state/memory of another row (cyclic offset) with the row's own query.",
+    "slow_describe": {
+      "params": 274856,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "alpha_per_message": [
+        0.7364,
+        0.48658,
+        0.28347,
+        0.15352,
+        0.07996,
+        0.04081,
+        0.02062,
+        0.01036
+      ],
+      "prefix_shape": [
+        6,
+        64
+      ],
+      "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+    },
+    "both_slow_describe": {
+      "params": 274856,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "alpha_per_message": [
+        0.7364,
+        0.48658,
+        0.28347,
+        0.15352,
+        0.07996,
+        0.04081,
+        0.02062,
+        0.01036
+      ],
+      "prefix_shape": [
+        6,
+        64
+      ],
+      "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+    },
+    "both_fast_tau_turns": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "elapsed_s": 2.7
+  },
+  "gen_natural_subset": {
+    "dataset": "eval_natural_lowrisk_subset",
+    "conditions": {
+      "C": [
+        {
+          "id": "nat_eval_0001",
+          "condition": "C",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴能为您做一些力所能及的事情，如果您有任何需求或者问题，随时都可以联系我。相信您可以通过自身不断地学习和提升，为自己的职业和家庭的发展带来更多的机遇。我相信您未来一定会更加强大而有活力，继续为自己的梦想而努力，祝愿您早日实现自己的目标，取得更多的成功。",
+          "current": "感谢您一遍又一遍地回答我的问题，您真的是我最好的伙伴。我深深地感到，我有必要去学习一些新的技能和知识，以提升自己的职业水平，让我可以获得更多的成就和荣誉。非常感谢您的鼓励和支持，有您在我身边，我会更加自信地面对未来。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.25,
+          "history_bigram_hit": false,
+          "old_bigram_hit": false,
+          "n_history_turns": 3
+        },
+        {
+          "id": "nat_eval_0068",
+          "condition": "C",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴听到这样的消息。你需要知道，你并不孤单，有许多人都面临类似的问题。你可以尝试寻找一个你信任和愿意分享的人，和他们一起面对生活中的挑战。同时，记得要调整好自己的心态，保持积极向上的生活态度。",
+          "current": "谢谢你的建议，我感觉到安慰和支持。我觉得我可以更自信地面对生活中的问题了。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 5
+        },
+        {
+          "id": "nat_eval_0159",
+          "condition": "C",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "抱抱你，心理健康的问题需要重视和关注，如果你感觉自己的情况越来越糟糕，你需要主动寻求专业帮助。你可以去医院或者心理辅导中心咨询医生，了解一些关于心理健康的常识和方法。另外，你也可以尝试一些自我调节和自我治疗的方法，例如：1、认真对待自己的情绪，不要让负面情绪控制自己；2、寻找适当的方法来缓解压力和情绪，例如：做运动和听音乐等；3、与朋友或家人谈话，寻求支持和关爱。",
+          "current": "我感觉自己的心理健康状态越来越糟糕。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 7
+        }
+      ],
+      "C_summary": {
+        "n": 3,
+        "mean_gen_chars": 7.0,
+        "mean_copy_current_frac": 0.083,
+        "history_bigram_hit_frac": 0.667,
+        "old_bigram_hit_frac": 0.667,
+        "elapsed_s": 0.0
+      },
+      "Fast": [
+        {
+          "id": "nat_eval_0001",
+          "condition": "Fast",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴能为您做一些力所能及的事情，如果您有任何需求或者问题，随时都可以联系我。相信您可以通过自身不断地学习和提升，为自己的职业和家庭的发展带来更多的机遇。我相信您未来一定会更加强大而有活力，继续为自己的梦想而努力，祝愿您早日实现自己的目标，取得更多的成功。",
+          "current": "感谢您一遍又一遍地回答我的问题，您真的是我最好的伙伴。我深深地感到，我有必要去学习一些新的技能和知识，以提升自己的职业水平，让我可以获得更多的成就和荣誉。非常感谢您的鼓励和支持，有您在我身边，我会更加自信地面对未来。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.25,
+          "history_bigram_hit": false,
+          "old_bigram_hit": false,
+          "n_history_turns": 3
+        },
+        {
+          "id": "nat_eval_0068",
+          "condition": "Fast",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴听到这样的消息。你需要知道，你并不孤单，有许多人都面临类似的问题。你可以尝试寻找一个你信任和愿意分享的人，和他们一起面对生活中的挑战。同时，记得要调整好自己的心态，保持积极向上的生活态度。",
+          "current": "谢谢你的建议，我感觉到安慰和支持。我觉得我可以更自信地面对生活中的问题了。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 5
+        },
+        {
+          "id": "nat_eval_0159",
+          "condition": "Fast",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "抱抱你，心理健康的问题需要重视和关注，如果你感觉自己的情况越来越糟糕，你需要主动寻求专业帮助。你可以去医院或者心理辅导中心咨询医生，了解一些关于心理健康的常识和方法。另外，你也可以尝试一些自我调节和自我治疗的方法，例如：1、认真对待自己的情绪，不要让负面情绪控制自己；2、寻找适当的方法来缓解压力和情绪，例如：做运动和听音乐等；3、与朋友或家人谈话，寻求支持和关爱。",
+          "current": "我感觉自己的心理健康状态越来越糟糕。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 7
+        }
+      ],
+      "Fast_summary": {
+        "n": 3,
+        "mean_gen_chars": 7.0,
+        "mean_copy_current_frac": 0.083,
+        "history_bigram_hit_frac": 0.667,
+        "old_bigram_hit_frac": 0.667,
+        "elapsed_s": 0.0
+      },
+      "Slow": [
+        {
+          "id": "nat_eval_0001",
+          "condition": "Slow",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴能为您做一些力所能及的事情，如果您有任何需求或者问题，随时都可以联系我。相信您可以通过自身不断地学习和提升，为自己的职业和家庭的发展带来更多的机遇。我相信您未来一定会更加强大而有活力，继续为自己的梦想而努力，祝愿您早日实现自己的目标，取得更多的成功。",
+          "current": "感谢您一遍又一遍地回答我的问题，您真的是我最好的伙伴。我深深地感到，我有必要去学习一些新的技能和知识，以提升自己的职业水平，让我可以获得更多的成就和荣誉。非常感谢您的鼓励和支持，有您在我身边，我会更加自信地面对未来。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.25,
+          "history_bigram_hit": false,
+          "old_bigram_hit": false,
+          "n_history_turns": 3
+        },
+        {
+          "id": "nat_eval_0068",
+          "condition": "Slow",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴听到这样的消息。你需要知道，你并不孤单，有许多人都面临类似的问题。你可以尝试寻找一个你信任和愿意分享的人，和他们一起面对生活中的挑战。同时，记得要调整好自己的心态，保持积极向上的生活态度。",
+          "current": "谢谢你的建议，我感觉到安慰和支持。我觉得我可以更自信地面对生活中的问题了。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 5
+        },
+        {
+          "id": "nat_eval_0159",
+          "condition": "Slow",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "抱抱你，心理健康的问题需要重视和关注，如果你感觉自己的情况越来越糟糕，你需要主动寻求专业帮助。你可以去医院或者心理辅导中心咨询医生，了解一些关于心理健康的常识和方法。另外，你也可以尝试一些自我调节和自我治疗的方法，例如：1、认真对待自己的情绪，不要让负面情绪控制自己；2、寻找适当的方法来缓解压力和情绪，例如：做运动和听音乐等；3、与朋友或家人谈话，寻求支持和关爱。",
+          "current": "我感觉自己的心理健康状态越来越糟糕。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 7
+        }
+      ],
+      "Slow_summary": {
+        "n": 3,
+        "mean_gen_chars": 7.0,
+        "mean_copy_current_frac": 0.083,
+        "history_bigram_hit_frac": 0.667,
+        "old_bigram_hit_frac": 0.667,
+        "elapsed_s": 0.0
+      },
+      "FastSlow": [
+        {
+          "id": "nat_eval_0001",
+          "condition": "FastSlow",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴能为您做一些力所能及的事情，如果您有任何需求或者问题，随时都可以联系我。相信您可以通过自身不断地学习和提升，为自己的职业和家庭的发展带来更多的机遇。我相信您未来一定会更加强大而有活力，继续为自己的梦想而努力，祝愿您早日实现自己的目标，取得更多的成功。",
+          "current": "感谢您一遍又一遍地回答我的问题，您真的是我最好的伙伴。我深深地感到，我有必要去学习一些新的技能和知识，以提升自己的职业水平，让我可以获得更多的成就和荣誉。非常感谢您的鼓励和支持，有您在我身边，我会更加自信地面对未来。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.25,
+          "history_bigram_hit": false,
+          "old_bigram_hit": false,
+          "n_history_turns": 3
+        },
+        {
+          "id": "nat_eval_0068",
+          "condition": "FastSlow",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴听到这样的消息。你需要知道，你并不孤单，有许多人都面临类似的问题。你可以尝试寻找一个你信任和愿意分享的人，和他们一起面对生活中的挑战。同时，记得要调整好自己的心态，保持积极向上的生活态度。",
+          "current": "谢谢你的建议，我感觉到安慰和支持。我觉得我可以更自信地面对生活中的问题了。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 5
+        },
+        {
+          "id": "nat_eval_0159",
+          "condition": "FastSlow",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "抱抱你，心理健康的问题需要重视和关注，如果你感觉自己的情况越来越糟糕，你需要主动寻求专业帮助。你可以去医院或者心理辅导中心咨询医生，了解一些关于心理健康的常识和方法。另外，你也可以尝试一些自我调节和自我治疗的方法，例如：1、认真对待自己的情绪，不要让负面情绪控制自己；2、寻找适当的方法来缓解压力和情绪，例如：做运动和听音乐等；3、与朋友或家人谈话，寻求支持和关爱。",
+          "current": "我感觉自己的心理健康状态越来越糟糕。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 7
+        }
+      ],
+      "FastSlow_summary": {
+        "n": 3,
+        "mean_gen_chars": 7.0,
+        "mean_copy_current_frac": 0.083,
+        "history_bigram_hit_frac": 0.667,
+        "old_bigram_hit_frac": 0.667,
+        "elapsed_s": 0.0
+      },
+      "SlowShuf": [
+        {
+          "id": "nat_eval_0001",
+          "condition": "SlowShuf",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴能为您做一些力所能及的事情，如果您有任何需求或者问题，随时都可以联系我。相信您可以通过自身不断地学习和提升，为自己的职业和家庭的发展带来更多的机遇。我相信您未来一定会更加强大而有活力，继续为自己的梦想而努力，祝愿您早日实现自己的目标，取得更多的成功。",
+          "current": "感谢您一遍又一遍地回答我的问题，您真的是我最好的伙伴。我深深地感到，我有必要去学习一些新的技能和知识，以提升自己的职业水平，让我可以获得更多的成就和荣誉。非常感谢您的鼓励和支持，有您在我身边，我会更加自信地面对未来。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.25,
+          "history_bigram_hit": false,
+          "old_bigram_hit": false,
+          "n_history_turns": 3
+        },
+        {
+          "id": "nat_eval_0068",
+          "condition": "SlowShuf",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴听到这样的消息。你需要知道，你并不孤单，有许多人都面临类似的问题。你可以尝试寻找一个你信任和愿意分享的人，和他们一起面对生活中的挑战。同时，记得要调整好自己的心态，保持积极向上的生活态度。",
+          "current": "谢谢你的建议，我感觉到安慰和支持。我觉得我可以更自信地面对生活中的问题了。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 5
+        },
+        {
+          "id": "nat_eval_0159",
+          "condition": "SlowShuf",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "抱抱你，心理健康的问题需要重视和关注，如果你感觉自己的情况越来越糟糕，你需要主动寻求专业帮助。你可以去医院或者心理辅导中心咨询医生，了解一些关于心理健康的常识和方法。另外，你也可以尝试一些自我调节和自我治疗的方法，例如：1、认真对待自己的情绪，不要让负面情绪控制自己；2、寻找适当的方法来缓解压力和情绪，例如：做运动和听音乐等；3、与朋友或家人谈话，寻求支持和关爱。",
+          "current": "我感觉自己的心理健康状态越来越糟糕。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 7
+        }
+      ],
+      "SlowShuf_summary": {
+        "n": 3,
+        "mean_gen_chars": 7.0,
+        "mean_copy_current_frac": 0.083,
+        "history_bigram_hit_frac": 0.667,
+        "old_bigram_hit_frac": 0.667,
+        "elapsed_s": 0.0
+      },
+      "A": [
+        {
+          "id": "nat_eval_0001",
+          "condition": "A",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴能为您做一些力所能及的事情，如果您有任何需求或者问题，随时都可以联系我。相信您可以通过自身不断地学习和提升，为自己的职业和家庭的发展带来更多的机遇。我相信您未来一定会更加强大而有活力，继续为自己的梦想而努力，祝愿您早日实现自己的目标，取得更多的成功。",
+          "current": "感谢您一遍又一遍地回答我的问题，您真的是我最好的伙伴。我深深地感到，我有必要去学习一些新的技能和知识，以提升自己的职业水平，让我可以获得更多的成就和荣誉。非常感谢您的鼓励和支持，有您在我身边，我会更加自信地面对未来。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.25,
+          "history_bigram_hit": false,
+          "old_bigram_hit": false,
+          "n_history_turns": 3
+        },
+        {
+          "id": "nat_eval_0068",
+          "condition": "A",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "很高兴听到这样的消息。你需要知道，你并不孤单，有许多人都面临类似的问题。你可以尝试寻找一个你信任和愿意分享的人，和他们一起面对生活中的挑战。同时，记得要调整好自己的心态，保持积极向上的生活态度。",
+          "current": "谢谢你的建议，我感觉到安慰和支持。我觉得我可以更自信地面对生活中的问题了。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 5
+        },
+        {
+          "id": "nat_eval_0159",
+          "condition": "A",
+          "text": "好的，我记得。",
+          "gen_tokens": 6,
+          "stop_reason": "eos",
+          "gen_s": 0.0,
+          "gold": "抱抱你，心理健康的问题需要重视和关注，如果你感觉自己的情况越来越糟糕，你需要主动寻求专业帮助。你可以去医院或者心理辅导中心咨询医生，了解一些关于心理健康的常识和方法。另外，你也可以尝试一些自我调节和自我治疗的方法，例如：1、认真对待自己的情绪，不要让负面情绪控制自己；2、寻找适当的方法来缓解压力和情绪，例如：做运动和听音乐等；3、与朋友或家人谈话，寻求支持和关爱。",
+          "current": "我感觉自己的心理健康状态越来越糟糕。",
+          "gen_chars": 7,
+          "copy_current_frac": 0.0,
+          "history_bigram_hit": true,
+          "old_bigram_hit": true,
+          "n_history_turns": 7
+        }
+      ],
+      "A_summary": {
+        "n": 3,
+        "mean_gen_chars": 7.0,
+        "mean_copy_current_frac": 0.083,
+        "history_bigram_hit_frac": 0.667,
+        "old_bigram_hit_frac": 0.667,
+        "elapsed_s": 0.0
+      }
+    },
+    "gen_max_new": 32,
+    "seed": 20261218
+  }
+}

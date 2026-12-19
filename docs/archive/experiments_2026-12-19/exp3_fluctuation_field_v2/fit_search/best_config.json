@@ -1,0 +1,418 @@
+{
+  "recommended_mechanism_frozen": {
+    "rationale": "v2 FieldV2Config defaults; only change = local bond partner exchange (swap_mode='bond') to avoid row-swap cascade. NOT tuned on Ebbinghaus.",
+    "config": {
+      "swap_mode": "bond"
+    },
+    "full_config_note": "all other FieldV2Config defaults (kappa=2.56/0.65, med_I=.55, lam_s=.008, eta_fs=.5, swap_p0=.02, swap_beta_a=2, swap_beta_s=5, swap_gamma_deg=.8, consol_sigma=0)",
+    "formal_eval": {
+      "primary_0_19": {
+        "n_seeds": 20,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "mean_curve": [
+          0.9833333333333334,
+          1.0,
+          1.0,
+          1.0,
+          0.9333333333333332,
+          0.8333333333333333,
+          0.5833333333333333
+        ],
+        "std_curve": [
+          0.07453559924999302,
+          0.0,
+          0.0,
+          0.0,
+          0.1367971136113539,
+          0.1709963920141924,
+          0.23878346647045964
+        ],
+        "rmse": 0.564153784054926,
+        "mean_swaps": 11.3,
+        "max_swaps": 17,
+        "mean_elapsed_s": 1.0735000000000001,
+        "mean_max_s": 1.051885,
+        "elapsed_wall_s": 21.5
+      },
+      "fresh_100_119": {
+        "n_seeds": 20,
+        "seeds": [
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119
+        ],
+        "mean_curve": [
+          1.0,
+          1.0,
+          0.9166666666666666,
+          0.9500000000000002,
+          0.8166666666666667,
+          0.9333333333333333,
+          0.4833333333333333
+        ],
+        "std_curve": [
+          0.0,
+          0.0,
+          0.18337320140672692,
+          0.12211584951084109,
+          0.22877758038441992,
+          0.13679711361135385,
+          0.27519264916063213
+        ],
+        "rmse": 0.5344939455015162,
+        "mean_swaps": 9.3,
+        "max_swaps": 19,
+        "mean_elapsed_s": 1.1035,
+        "mean_max_s": 1.061065,
+        "elapsed_wall_s": 22.1
+      }
+    },
+    "priority_compat": [
+      {
+        "idle_max": 1.137,
+        "idle_active_ticks": 260,
+        "idle_swaps": 2,
+        "seeded_max": 1.184,
+        "seeded_active_ticks": 280,
+        "msg_C_peak": 2.243,
+        "msg_takeover": 0,
+        "intr_A_pre": 1.176,
+        "intr_C_peak": 2.222,
+        "intr_takeover": 0
+      },
+      {
+        "idle_max": 1.159,
+        "idle_active_ticks": 103,
+        "idle_swaps": 1,
+        "seeded_max": 1.219,
+        "seeded_active_ticks": 240,
+        "msg_C_peak": 2.153,
+        "msg_takeover": 0,
+        "intr_A_pre": 1.2,
+        "intr_C_peak": 2.175,
+        "intr_takeover": 0
+      }
+    ],
+    "ebbinghaus_posthoc_verdict": "does NOT match: too high early and stays high; direct RMSE 0.56/0.53; shape not Ebbinghaus-like"
+  },
+  "target_fit_diagnostic_only": {
+    "strong_warning": "These were selected using Ebbinghaus 7-point RMSE; use only as diagnostic upper bound of curve tunability, NOT as causal/mechanism result and NOT runtime-compatible.",
+    "candidates": {
+      "A": {
+        "overrides": {
+          "kappa": 3.6,
+          "swap_p0": 0.02,
+          "swap_beta_a": 2.0,
+          "swap_beta_s": 5.0,
+          "swap_gamma_deg": 0.8,
+          "swap_mode": "bond"
+        },
+        "formal_eval": {
+          "primary_0_19": {
+            "n_seeds": 20,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "mean_curve": [
+              0.5999999999999999,
+              0.6166666666666666,
+              0.4666666666666667,
+              0.4333333333333333,
+              0.2833333333333333,
+              0.2333333333333333,
+              0.08333333333333333
+            ],
+            "std_curve": [
+              0.29814239699997197,
+              0.34666329283108593,
+              0.3651483716701108,
+              0.2881682419568725,
+              0.2916979933051401,
+              0.21898222844392876,
+              0.1833732014067269
+            ],
+            "rmse": 0.0990492902789409,
+            "mean_swaps": 25.55,
+            "max_swaps": 38,
+            "mean_elapsed_s": 0.8979999999999999,
+            "mean_max_s": 1.0331,
+            "elapsed_wall_s": 18.0
+          },
+          "fresh_100_119": {
+            "n_seeds": 20,
+            "seeds": [
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119
+            ],
+            "mean_curve": [
+              0.55,
+              0.5833333333333333,
+              0.4833333333333334,
+              0.35,
+              0.2,
+              0.21666666666666665,
+              0.05
+            ],
+            "std_curve": [
+              0.31110066816224313,
+              0.35664125175887934,
+              0.29568040277433894,
+              0.27519264916063213,
+              0.3487655758537313,
+              0.22360679774997896,
+              0.12211584951084108
+            ],
+            "rmse": 0.10019647365717683,
+            "mean_swaps": 28.2,
+            "max_swaps": 37,
+            "mean_elapsed_s": 0.9020000000000001,
+            "mean_max_s": 1.05205,
+            "elapsed_wall_s": 18.0
+          }
+        },
+        "priority_compat": [
+          {
+            "idle_max": 0.702,
+            "idle_active_ticks": 0,
+            "idle_swaps": 9,
+            "seeded_max": 0.716,
+            "seeded_active_ticks": 0,
+            "msg_C_peak": 2.142,
+            "msg_takeover": 0,
+            "intr_A_pre": 0.671,
+            "intr_C_peak": 2.133,
+            "intr_takeover": 0
+          },
+          {
+            "idle_max": 0.638,
+            "idle_active_ticks": 0,
+            "idle_swaps": 7,
+            "seeded_max": 1.021,
+            "seeded_active_ticks": 9,
+            "msg_C_peak": 2.111,
+            "msg_takeover": 0,
+            "intr_A_pre": 1.021,
+            "intr_C_peak": 2.1,
+            "intr_takeover": 0
+          }
+        ],
+        "note": "direct fit good but breaks priority (idle/seeded mostly below talk threshold)"
+      },
+      "B": {
+        "overrides": {
+          "kappa": 3.6,
+          "swap_p0": 0.01,
+          "swap_beta_a": 2.0,
+          "swap_beta_s": 5.0,
+          "swap_gamma_deg": 0.8,
+          "swap_mode": "bond"
+        },
+        "formal_eval": {
+          "primary_0_19": {
+            "n_seeds": 20,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "mean_curve": [
+              0.5999999999999999,
+              0.6333333333333333,
+              0.5666666666666667,
+              0.4000000000000001,
+              0.3166666666666666,
+              0.3166666666666667,
+              0.2333333333333333
+            ],
+            "std_curve": [
+              0.29814239699997197,
+              0.3570509489091986,
+              0.3761920624312232,
+              0.2778362511554969,
+              0.29568040277433894,
+              0.350020884924087,
+              0.24423169902168218
+            ],
+            "rmse": 0.11361854867570964,
+            "mean_swaps": 13.4,
+            "max_swaps": 20,
+            "mean_elapsed_s": 0.9160000000000001,
+            "mean_max_s": 1.02962,
+            "elapsed_wall_s": 18.3
+          },
+          "fresh_100_119": {
+            "n_seeds": 20,
+            "seeds": [
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119
+            ],
+            "mean_curve": [
+              0.6,
+              0.5,
+              0.5166666666666668,
+              0.38333333333333325,
+              0.3333333333333333,
+              0.23333333333333334,
+              0.16666666666666669
+            ],
+            "std_curve": [
+              0.29814239699997197,
+              0.36674640281345383,
+              0.2530515515054161,
+              0.2916979933051401,
+              0.3899317679104013,
+              0.24423169902168215,
+              0.22941573387056177
+            ],
+            "rmse": 0.07217461190179418,
+            "mean_swaps": 13.7,
+            "max_swaps": 21,
+            "mean_elapsed_s": 0.9094999999999999,
+            "mean_max_s": 1.0362049999999998,
+            "elapsed_wall_s": 18.2
+          }
+        },
+        "note": "direct fit best fresh RMSE 0.072; priority not separately tested, same lowered kappa, do not assume compatible"
+      }
+    }
+  },
+  "seeds_used": {
+    "search_exploratory": "row/bond scans seeds 0-1; het2/targetfit scans seeds 0-5",
+    "formal_primary": "seeds 0-19",
+    "formal_fresh": "seeds 100-119",
+    "search_overlap_with_primary": "yes (search used 0-5 before user requested 200+); disclose as calibration overlap"
+  },
+  "runtime": {
+    "per_run_wall_s": "~1.0-1.2s on CPU (T=4860, 32 tokens)",
+    "env": "D:\\SurgeMind\\.venv_cpu\\Scripts\\python.exe, NumPy only"
+  },
+  "swap_diagnostics": {
+    "mechanism_primary": {
+      "mean_swaps": 11.3,
+      "max_swaps": 17,
+      "final_edges": 35
+    },
+    "mechanism_fresh": {
+      "mean_swaps": 9.3,
+      "max_swaps": 19
+    },
+    "targetfitA_primary": {
+      "mean_swaps": 25.6,
+      "max_swaps": 38
+    },
+    "targetfitB_primary": {
+      "mean_swaps": 13.4,
+      "max_swaps": 20
+    }
+  }
+}

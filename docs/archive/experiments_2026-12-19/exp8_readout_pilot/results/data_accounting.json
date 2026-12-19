@@ -1,0 +1,88 @@
+{
+  "raw_scan": {
+    "conversations_seen": 258353,
+    "pairs_total": 1488170,
+    "skip_crisis": 14605,
+    "skip_user_len": 8304,
+    "skip_asst_len": 2354,
+    "skip_dup_conv": 141,
+    "skip_bad_msgs": 151,
+    "skip_dup_pair": 92,
+    "skip_topic_sexual": 172,
+    "skip_url_phone": 15,
+    "drop_val_user_overlap_train": 8885,
+    "drop_test_user_overlap_train": 8957
+  },
+  "chosen": {
+    "train": 8000,
+    "val": 800,
+    "test": 1000
+  },
+  "conv_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "exp7_exclusion": {
+    "scenario_file": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+    "n_user_texts": 239,
+    "overlap_pairs_dropped": 0
+  },
+  "token_filter": "prompt_len<=128 and target_len<=80",
+  "train": {
+    "pairs_total": 8000,
+    "pairs_filtered": 7449,
+    "prompt_tokens": 385266,
+    "target_tokens": 313971,
+    "mean_prompt": 51.72,
+    "mean_target": 42.15
+  },
+  "train_subset_4000": {
+    "pairs": 4000,
+    "prompt_tokens": 207229,
+    "target_tokens": 169209,
+    "total_tokens": 376438
+  },
+  "val": {
+    "pairs_total": 800,
+    "pairs_filtered": 740,
+    "prompt_tokens": 38606,
+    "target_tokens": 31671,
+    "mean_prompt": 52.17,
+    "mean_target": 42.8
+  },
+  "test": {
+    "pairs_total": 1000,
+    "pairs_filtered": 929,
+    "prompt_tokens": 48254,
+    "target_tokens": 39751,
+    "mean_prompt": 51.94,
+    "mean_target": 42.79
+  },
+  "params": {
+    "qwen_official_checkpoint": 2274069824,
+    "qwen_text_loaded": 1881825088,
+    "field_real": 0,
+    "static_delta": 16384,
+    "head_total": 566336,
+    "head_trainable_residual": 549952,
+    "head_breakdown": {
+      "fc1.weight": 24576,
+      "fc1.bias": 32,
+      "fc2.weight": 1024,
+      "fc2.bias": 32,
+      "fc3.weight": 524288,
+      "fc3.bias": 16384
+    },
+    "conservative_total_with_head": 2274636160,
+    "limit": 3000000000,
+    "headroom": 725363840
+  },
+  "data_parameter_ratio": {
+    "pairs_per_head_param": 0.00706,
+    "pairs_per_head_trainable_param": 0.00727,
+    "pairs_per_static_param": 0.2441,
+    "exp9_guideline_pairs_per_param_min": 0.025,
+    "note": "pilot ratio is below exp9's suggested 0.025 for 1-3M heads; this pilot is deliberately small-data/small-net (0.57M) and time-boxed."
+  }
+}

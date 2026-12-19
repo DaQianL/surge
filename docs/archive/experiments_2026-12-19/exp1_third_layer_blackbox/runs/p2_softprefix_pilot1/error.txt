@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\SurgeMind\experiments\exp1_third_layer_blackbox\src\soft_prefix_smoke.py", line 150, in main
+    ev_tr0 = eval_nll(model, tok, ex_tr, None, "cuda", max_examples=min(32, len(ex_tr)))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SurgeMind\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SurgeMind\experiments\exp1_third_layer_blackbox\src\soft_prefix_smoke.py", line 71, in eval_nll
+    labels = torch.cat([torch.full((1, inp.shape[1] - tid.shape[1]), -100, dtype=torch.long, device=device), tid], dim=1)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Trying to create tensor with negative dimension -38: [1, -38]

@@ -1,0 +1,885 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        9
+      ]
+    ],
+    "date-time": "2026-12-09T07:20:35Z",
+    "timestamp": 1796800835079,
+    "version": "4.11.3"
+  },
+  "reference-count": 59,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "12",
+  "content-domain": {
+    "domain": [
+      "www.ploscompbiol.org"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "PLoS Comput Biol"
+  ],
+  "DOI": "10.1371/journal.pcbi.1000248",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2008,
+        12,
+        26
+      ]
+    ],
+    "date-time": "2008-12-26T21:12:59Z",
+    "timestamp": 1230325979000
+  },
+  "page": "e1000248",
+  "update-policy": "https://doi.org/10.1371/journal.pcbi.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 128,
+  "title": [
+    "Tag-Trigger-Consolidation: A Model of Early and Late Long-Term-Potentiation and Depression"
+  ],
+  "prefix": "10.1371",
+  "volume": "4",
+  "author": [
+    {
+      "given": "Claudia",
+      "family": "Clopath",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lorric",
+      "family": "Ziegler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eleni",
+      "family": "Vasilaki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lars",
+      "family": "Büsing",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wulfram",
+      "family": "Gerstner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "340",
+  "published-online": {
+    "date-parts": [
+      [
+        2008,
+        12,
+        26
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "crossref",
+      "first-page": "31",
+      "DOI": "10.1038/361031a0",
+      "article-title": "A synaptic model of memory: long-term potentiation in the hippocampus.",
+      "volume": "361",
+      "author": "TVP Bliss",
+      "year": "1993",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1016/j.neuron.2004.09.012",
+      "article-title": "LTP and LTD: an embarassment of riches.",
+      "volume": "44",
+      "author": "RC Malenka",
+      "year": "2004",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "crossref",
+      "first-page": "357",
+      "DOI": "10.1113/jphysiol.1973.sp010274",
+      "article-title": "Long-lasting potentation of synaptic transmission in the dendate area of unanaesthetized rabbit following stimulation of the perforant path.",
+      "volume": "232",
+      "author": "T Bliss",
+      "year": "1973",
+      "journal-title": "J Physiol"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "crossref",
+      "first-page": "4363",
+      "DOI": "10.1073/pnas.89.10.4363",
+      "article-title": "Homosynaptic long-term depression in area CA1 of hippocampus and effects of N-methyl-<sc>d</sc>-aspartate receptor blockade.",
+      "volume": "89",
+      "author": "SM Dudek",
+      "year": "1992",
+      "journal-title": "Proc Natl Acad Sci U S A"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "crossref",
+      "first-page": "69",
+      "DOI": "10.1038/347069a0",
+      "article-title": "Different voltage dependent thresholds for inducing long-term depression and long-term potentiation in slices of rat visual cortex.",
+      "volume": "347",
+      "author": "A Artola",
+      "year": "1990",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "crossref",
+      "first-page": "213",
+      "DOI": "10.1126/science.275.5297.213",
+      "article-title": "Regulation of synaptic efficacy by coincidence of postysnaptic AP and EPSP.",
+      "volume": "275",
+      "author": "H Markram",
+      "year": "1997",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "crossref",
+      "first-page": "9679",
+      "DOI": "10.1073/pnas.0502332102",
+      "article-title": "Graded bidirectional synaptic plasticity is composed of switch-like unitary events.",
+      "volume": "102",
+      "author": "D O'Connor",
+      "year": "2005",
+      "journal-title": "Proc Natl Acad Sci USA"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "crossref",
+      "first-page": "139",
+      "DOI": "10.1146/annurev.neuro.24.1.139",
+      "article-title": "Synaptic modification of correlated activity: Hebb&apos;s postulate revisited.",
+      "volume": "24",
+      "author": "G Bi",
+      "year": "2001",
+      "journal-title": "Annu Rev Neurosci"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "crossref",
+      "first-page": "735",
+      "DOI": "10.1098/rstb.2002.1222",
+      "article-title": "How long will long-term potentiation last?",
+      "volume": "358",
+      "author": "W Abraham",
+      "year": "2003",
+      "journal-title": "Philos Trans R Soc Lond B Biol Sci"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "crossref",
+      "first-page": "39",
+      "DOI": "10.1016/0361-9230(84)90005-4",
+      "article-title": "Anisomycin blocks the late phase of long-term potentiation in the dentate gyrus of freely moving rats.",
+      "volume": "13",
+      "author": "M Krug",
+      "year": "1984",
+      "journal-title": "Brain Res Bull"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "crossref",
+      "first-page": "5750",
+      "DOI": "10.1523/JNEUROSCI.1104-05.2005",
+      "article-title": "Synaptic tagging and cross-tagging: the role of protein kinase M<italic>ζ</italic> in maintaining long-term potentiation but not long-term depression.",
+      "volume": "25",
+      "author": "S Sajikumar",
+      "year": "2005",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "crossref",
+      "first-page": "533",
+      "DOI": "10.1038/385533a0",
+      "article-title": "Synaptic tagging and long-term potentiation.",
+      "volume": "385",
+      "author": "U Frey",
+      "year": "1997",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "crossref",
+      "first-page": "24",
+      "DOI": "10.1016/j.neuropharm.2006.07.026",
+      "article-title": "The late maintenance of hippocampal ltp: requirements, phases,synaptic tagging, late associativity and implications.",
+      "volume": "52",
+      "author": "K Reymann",
+      "year": "2007",
+      "journal-title": "Neuropharmacology"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "crossref",
+      "first-page": "1141",
+      "DOI": "10.1126/science.1128657",
+      "article-title": "Storage of spatial information by the maintenance mechanism of LTP.",
+      "volume": "313",
+      "author": "E Pastalkova",
+      "year": "2006",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1038/312101a0",
+      "article-title": "Memory and molecular turnover.",
+      "volume": "312",
+      "author": "F Crick",
+      "year": "1984",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "crossref",
+      "first-page": "3055",
+      "DOI": "10.1073/pnas.82.9.3055",
+      "article-title": "A mechanism for memory storage insensitive to molecular turnover: a bistable autophosphorylating kinase.",
+      "volume": "82",
+      "author": "J Lisman",
+      "year": "1985",
+      "journal-title": "Proc Natl Acad Sci U S A"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "crossref",
+      "first-page": "472",
+      "DOI": "10.1016/j.neuron.2008.04.030",
+      "article-title": "Glutamate receptor dynamics in dendritic microdomains.",
+      "volume": "58",
+      "author": "TM Newpher",
+      "year": "2008",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "crossref",
+      "first-page": "149",
+      "DOI": "10.1146/annurev.neuro.21.1.149",
+      "article-title": "Cortical plasticity: from synapses to maps.",
+      "volume": "21",
+      "author": "D Buonomano",
+      "year": "1998",
+      "journal-title": "Annu Rev Neurosci"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "crossref",
+      "first-page": "4919",
+      "DOI": "10.1364/AO.26.004919",
+      "article-title": "ART 2: self-organization of stable category recognition codes for analog input patterns.",
+      "volume": "26",
+      "author": "G Carpenter",
+      "year": "1987",
+      "journal-title": "Appl Opt"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "crossref",
+      "first-page": "349",
+      "DOI": "10.1209/0295-5075/1/10/008",
+      "article-title": "Networks of formal neurons and memory palimpsests.",
+      "volume": "1",
+      "author": "JP Nadal",
+      "year": "1986",
+      "journal-title": "Europhys Lett"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "crossref",
+      "first-page": "957",
+      "DOI": "10.1162/neco.1994.6.5.957",
+      "article-title": "Learning in neural networks with material synapses.",
+      "volume": "6",
+      "author": "D Amit",
+      "year": "1994",
+      "journal-title": "Neural Comput"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "crossref",
+      "first-page": "599",
+      "DOI": "10.1016/j.neuron.2005.02.001",
+      "article-title": "Cascade models of synaptically stored memories.",
+      "volume": "45",
+      "author": "S Fusi",
+      "year": "2005",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "crossref",
+      "first-page": "2554",
+      "DOI": "10.1073/pnas.79.8.2554",
+      "article-title": "Neural networks and physical systems with emergent collective computational abilities.",
+      "volume": "79",
+      "author": "JJ Hopfield",
+      "year": "1982",
+      "journal-title": "Proc Natl Acad Sci U S A"
+    },
+    {
+      "key": "ref24",
+      "doi-asserted-by": "crossref",
+      "first-page": "76",
+      "DOI": "10.1038/383076a0",
+      "article-title": "A neuronal learning rule for sub-millisecond temporal coding.",
+      "volume": "383",
+      "author": "W Gerstner",
+      "year": "1996",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "crossref",
+      "first-page": "4498",
+      "DOI": "10.1103/PhysRevE.59.4498",
+      "article-title": "Hebbian learning and spiking neurons.",
+      "volume": "59",
+      "author": "R Kempter",
+      "year": "1999",
+      "journal-title": "Phys Rev E"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "crossref",
+      "first-page": "919",
+      "DOI": "10.1038/78829",
+      "article-title": "Competitive Hebbian learning through spike-time-dependent synaptic plasticity.",
+      "volume": "3",
+      "author": "S Song",
+      "year": "2000",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "crossref",
+      "first-page": "9574",
+      "DOI": "10.1073/pnas.86.23.9574",
+      "article-title": "A mechanism for Hebb and anti-Hebb processes underlying learning and memory.",
+      "volume": "86",
+      "author": "J Lisman",
+      "year": "1989",
+      "journal-title": "Proc Natl Acad Sci U S A"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "crossref",
+      "first-page": "e107",
+      "DOI": "10.1371/journal.pbio.0030107",
+      "article-title": "The stability of s stochastic CaMKII switch: dependenc on the number of enzyme molecules and protein turnover.",
+      "volume": "3",
+      "author": "P Miller",
+      "year": "2005",
+      "journal-title": "PLoS Biol"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "crossref",
+      "first-page": "e 221",
+      "DOI": "10.1371/journal.pcbi.0030221",
+      "article-title": "Stdp in a bistable synapse model based on CaMKII and associate signaling pathways.",
+      "volume": "3",
+      "author": "M Graupner",
+      "year": "2007",
+      "journal-title": "PLoS Comput Biol"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "crossref",
+      "first-page": "5068",
+      "DOI": "10.1523/JNEUROSCI.4940-06.2007",
+      "article-title": "Identification of compartment- and process-specific molecules required for ‘synaptic tagging’ during long-term potentiation and long-term depression in hippocampal CA1.",
+      "volume": "27",
+      "author": "S Sajikumar",
+      "year": "2007",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "crossref",
+      "first-page": "5357",
+      "DOI": "10.1523/JNEUROSCI.17-14-05357.1997",
+      "article-title": "Postsynaptic inhibitors of calcium/calmodulin-dependent protein kinase type II block induction but not maintenance of pairing induced long-term potentiation.",
+      "volume": "17",
+      "author": "N Othmakhov",
+      "year": "1997",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "crossref",
+      "first-page": "12",
+      "DOI": "10.1016/j.nlm.2004.03.003",
+      "article-title": "Late-associativity, synaptic tagging, and the role of dopamine during LTP and LTD.",
+      "volume": "82",
+      "author": "S Sajikumar",
+      "year": "2004",
+      "journal-title": "Neurobiol Learn Mem"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "crossref",
+      "first-page": "32",
+      "DOI": "10.1523/JNEUROSCI.02-01-00032.1982",
+      "article-title": "Theory of the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex.",
+      "volume": "2",
+      "author": "E Bienenstock",
+      "year": "1982",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref34",
+      "doi-asserted-by": "crossref",
+      "first-page": "459",
+      "DOI": "10.1007/s00422-002-0356-8",
+      "article-title": "Hebbian spike-driven synaptic plasticity for learning patterns of mean firing rates.",
+      "volume": "87",
+      "author": "S Fusi",
+      "year": "2002",
+      "journal-title": "Biol Cybern"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "crossref",
+      "first-page": "9673",
+      "DOI": "10.1523/JNEUROSCI.1425-06.2006",
+      "article-title": "Triplets of spikes in a model of spike timing-dependent plasticity.",
+      "volume": "26",
+      "author": "JP Pfister",
+      "year": "2006",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1017/CBO9780511815706",
+      "article-title": "Spiking Neuron Models",
+      "author": "W Gerstner",
+      "year": "2002"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "crossref",
+      "first-page": "4732",
+      "DOI": "10.1073/pnas.95.8.4732",
+      "article-title": "All-or-none potentiation of ca3-ca1 synapses.",
+      "volume": "95",
+      "author": "C Petersen",
+      "year": "1998",
+      "journal-title": "Proc Natl Acad Sci U S A"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "crossref",
+      "first-page": "480",
+      "DOI": "10.1016/0166-2236(93)90081-V",
+      "article-title": "Long-term depression of excitatory synaptic transmission and its relationship to long-term potentiation.",
+      "volume": "16",
+      "author": "A Artola",
+      "year": "1993",
+      "journal-title": "Trends Neurosci"
+    },
+    {
+      "key": "ref39",
+      "doi-asserted-by": "crossref",
+      "first-page": "2451",
+      "DOI": "10.1523/JNEUROSCI.20-07-02451.2000",
+      "article-title": "Synaptic activation modulates the induction of bidirectional synaptic changes in adult mouse hippocamus.",
+      "volume": "20",
+      "author": "A Ngezahayo",
+      "year": "2000",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "crossref",
+      "first-page": "69",
+      "DOI": "10.1016/0006-8993(90)91578-5",
+      "article-title": "Dopaminergic antagonists prevent long-term maintenance of posttetanic LTP in the CA1 region of rat hippocampal slices.",
+      "volume": "522",
+      "author": "U Frey",
+      "year": "1990",
+      "journal-title": "Brain Res"
+    },
+    {
+      "key": "ref41",
+      "doi-asserted-by": "crossref",
+      "first-page": "e20",
+      "DOI": "10.1371/journal.pcbi.0010020",
+      "article-title": "Molecular switches at the synapse emerge from receptor and kinase traffic.",
+      "volume": "1",
+      "author": "A Hayer",
+      "year": "2005",
+      "journal-title": "PLoS Comput Biol"
+    },
+    {
+      "key": "ref42",
+      "doi-asserted-by": "crossref",
+      "first-page": "3637",
+      "DOI": "10.1152/jn.00686.2005",
+      "article-title": "Adaptive exponential integrate-and-fire model as an effective description of neuronal activity.",
+      "volume": "94",
+      "author": "R Brette",
+      "year": "2005",
+      "journal-title": "J Neurophysiol"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "crossref",
+      "first-page": "1565",
+      "DOI": "10.1152/jn.00047.2005",
+      "article-title": "Dissection of bidirectional synaptic plasticity into saturable unidirectional processes.",
+      "volume": "94",
+      "author": "D O'Connor",
+      "year": "2005",
+      "journal-title": "J Neurophysiol"
+    },
+    {
+      "key": "ref44",
+      "doi-asserted-by": "crossref",
+      "first-page": "5323",
+      "DOI": "10.1073/pnas.95.9.5323",
+      "article-title": "Differential signaling via the same axon of neocortical pyramidal neurons.",
+      "volume": "95",
+      "author": "H Markram",
+      "year": "1998",
+      "journal-title": "Proc Natl Acad Sci U S A"
+    },
+    {
+      "key": "ref45",
+      "doi-asserted-by": "crossref",
+      "first-page": "2760",
+      "DOI": "10.1529/biophysj.105.072470",
+      "article-title": "A model of the roles of essential kinases in the induction and expression of late long-term potentiation.",
+      "volume": "90",
+      "author": "P Smolen",
+      "year": "2006",
+      "journal-title": "Biophys J"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "crossref",
+      "first-page": "175",
+      "DOI": "10.1038/nrn753",
+      "article-title": "The molecular basis of CaMKII function in synaptic and behavioural memory.",
+      "volume": "3",
+      "author": "J Lisman",
+      "year": "2002",
+      "journal-title": "Nat Rev Neurosci"
+    },
+    {
+      "key": "ref47",
+      "doi-asserted-by": "crossref",
+      "first-page": "575",
+      "DOI": "10.1038/nrn1937",
+      "article-title": "A clustered plasticity model of long-term memory engrams.",
+      "volume": "7",
+      "author": "A Govindarajan",
+      "year": "2006",
+      "journal-title": "Nat Rev Neurosci"
+    },
+    {
+      "key": "ref48",
+      "doi-asserted-by": "crossref",
+      "first-page": "639",
+      "DOI": "10.1162/neco.2007.19.3.639",
+      "article-title": "Optimality model of unsupervised spike-timing dependent plasticity: synaptic memory and weight distribution.",
+      "volume": "19",
+      "author": "T Toyoizumi",
+      "year": "2007",
+      "journal-title": "Neural Comput"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "crossref",
+      "first-page": "829",
+      "DOI": "10.1098/rstb.2002.1242",
+      "article-title": "Long-term potentiation: outstanding questions and attempted synthesis.",
+      "volume": "358",
+      "author": "J Lisman",
+      "year": "2003",
+      "journal-title": "Phil Trans R Soc Lond B: Biol Sci"
+    },
+    {
+      "key": "ref50",
+      "doi-asserted-by": "crossref",
+      "first-page": "478",
+      "DOI": "10.1038/nn1667",
+      "article-title": "Neuronal activity determines the protein synthesis dependence of long-term potentiation.",
+      "volume": "9",
+      "author": "R Fonseca",
+      "year": "2003",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref51",
+      "doi-asserted-by": "crossref",
+      "first-page": "503",
+      "DOI": "10.1016/j.neuroscience.2004.08.014",
+      "article-title": "Resetting of ‘synaptic tags’ is time- and activity-dependent in rat hippocampal CA1 in vitro.",
+      "volume": "129",
+      "author": "S Sajikumar",
+      "year": "2004",
+      "journal-title": "Neuroscience"
+    },
+    {
+      "key": "ref52",
+      "article-title": "Reinforcement Learning",
+      "author": "R Sutton",
+      "year": "1998"
+    },
+    {
+      "key": "ref53",
+      "doi-asserted-by": "crossref",
+      "first-page": "287",
+      "DOI": "10.1007/s004220000171",
+      "article-title": "Spatial cognition and neuro-mimetic navigation: a model of hippocampal place cell activity.",
+      "volume": "83",
+      "author": "A Arleo",
+      "year": "2000",
+      "journal-title": "Biol Cybern"
+    },
+    {
+      "key": "ref54",
+      "doi-asserted-by": "crossref",
+      "first-page": "1309",
+      "DOI": "10.1162/neco.2006.18.6.1318",
+      "article-title": "Optimal spike-timing dependent plasticity for precise action potential firing in supervised learning.",
+      "volume": "18",
+      "author": "JP Pfister",
+      "year": "2006",
+      "journal-title": "Neural Comput"
+    },
+    {
+      "key": "ref55",
+      "doi-asserted-by": "crossref",
+      "first-page": "2443",
+      "DOI": "10.1093/cercor/bhl152",
+      "article-title": "Solving the distal reward problem through linkage of STDP and dopamine signaling.",
+      "volume": "17",
+      "author": "E Izhikevich",
+      "year": "2007",
+      "journal-title": "Cereb Cortex"
+    },
+    {
+      "key": "ref56",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1000180",
+      "DOI": "10.1371/journal.pcbi.1000180",
+      "article-title": "A learning theory for reward-modulated spike-timing-dependent plasticity with application to biofeedback.",
+      "volume": "4",
+      "author": "R Legenstein",
+      "year": "2008",
+      "journal-title": "PLoS Comput Biol"
+    },
+    {
+      "key": "ref57",
+      "doi-asserted-by": "crossref",
+      "first-page": "1593",
+      "DOI": "10.1126/science.275.5306.1593",
+      "article-title": "A neural substrate for prediction and reward.",
+      "volume": "275",
+      "author": "W Schultz",
+      "year": "1997",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref58",
+      "doi-asserted-by": "crossref",
+      "first-page": "1547",
+      "DOI": "10.1016/j.neuropharm.2007.02.010",
+      "article-title": "Synergistic requirements for the induction of dopaminergic D1/D5-receptor-mediated LTP in hippocampal slices of rat CA1 in vitro.",
+      "volume": "52",
+      "author": "S Navakkode",
+      "year": "1007",
+      "journal-title": "Neuropharmacology"
+    },
+    {
+      "key": "ref59",
+      "doi-asserted-by": "crossref",
+      "first-page": "656",
+      "DOI": "10.1152/jn.01107.2007",
+      "article-title": "Dynamic I-V curves are reliable predictors of naturalistic pyramidal-neuron voltage traces.",
+      "volume": "99",
+      "author": "L Badel",
+      "year": "2008",
+      "journal-title": "J Neurophysiol"
+    }
+  ],
+  "container-title": [
+    "PLoS Computational Biology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://dx.plos.org/10.1371/journal.pcbi.1000248",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2019,
+        5,
+        16
+      ]
+    ],
+    "date-time": "2019-05-16T18:22:46Z",
+    "timestamp": 1558030966000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pcbi.1000248"
+    }
+  },
+  "subtitle": [],
+  "editor": [
+    {
+      "given": "Lyle J.",
+      "family": "Graham",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "editor"
+        }
+      ]
+    }
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2008,
+        12,
+        26
+      ]
+    ]
+  },
+  "references-count": 59,
+  "journal-issue": {
+    "issue": "12",
+    "published-online": {
+      "date-parts": [
+        [
+          2008,
+          12,
+          26
+        ]
+      ]
+    }
+  },
+  "URL": "https://doi.org/10.1371/journal.pcbi.1000248",
+  "relation": {
+    "has-part": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pcbi.1000248.g001",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pcbi.1000248.g002",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pcbi.1000248.g003",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pcbi.1000248.g004",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pcbi.1000248.g005",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pcbi.1000248.t001",
+        "asserted-by": "subject"
+      }
+    ]
+  },
+  "ISSN": [
+    "1553-7358"
+  ],
+  "issn-type": [
+    {
+      "value": "1553-7358",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2008,
+        12,
+        26
+      ]
+    ]
+  }
+}

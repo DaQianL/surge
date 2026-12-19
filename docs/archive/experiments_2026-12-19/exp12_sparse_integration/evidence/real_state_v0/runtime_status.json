@@ -1,0 +1,82 @@
+{
+  "updated_at": "2026-12-18T19:10:07+08:00",
+  "product": "SurgeChat",
+  "version": "0.1.0",
+  "conversation_id": "exp12_real_v0",
+  "mock": false,
+  "backend": "field_real",
+  "readout": "soft_prefix_topk",
+  "param_budget": {
+    "measured_at": "2026-12-18T19:10:07+08:00",
+    "limit_total_params": 3000000000,
+    "qwen": {
+      "model_path": "D:\\models\\qwen3.5-2b-official",
+      "checkpoint_params": 2274069824,
+      "checkpoint_breakdown": {
+        "text_other": 1373265728,
+        "text_embed": 508559360,
+        "vision": 331416576,
+        "mtp": 60828160
+      },
+      "checkpoint_bytes": 4548144832,
+      "runtime_loaded_params": 1881825088,
+      "runtime_text_only": true,
+      "mock": false,
+      "note": "checkpoint_params = full official Qwen3.5-2B (vision+MTP+text, frozen). runtime_loaded_params = params AutoModelForCausalLM actually instantiates for text chat (text decoder only; vision/MTP towers are not loaded). Budget uses checkpoint_params conservatively."
+    },
+    "ours": {
+      "field_backend": "field_real",
+      "field_params": 0,
+      "readout_mode": "soft_prefix_topk",
+      "readout_head_params": 0,
+      "adapter_params": 0,
+      "extra": {},
+      "total_params": 0
+    },
+    "conservative_total_params": 2274069824,
+    "runtime_loaded_total_params": 1881825088,
+    "headroom_params": 725930176,
+    "within_budget": true,
+    "budget_formula": "checkpoint_params(official Qwen) + ours <= 3,000,000,000; ours <= 725,930,176",
+    "vram": {
+      "cuda": true,
+      "device": "cuda",
+      "allocated_gb": 3.505,
+      "peak_allocated_gb": 3.506,
+      "reserved_gb": 3.51,
+      "used_gb": 4.58,
+      "free_gb": 3.416,
+      "total_gb": 7.996,
+      "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+    },
+    "state_bytes": {},
+    "notes": [
+      "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检。",
+      "v0 实际加载的 Qwen 文本解码器为 1.882B；按完整官方 checkpoint 2.274B 计入预算更保守。",
+      "field_real 场在运行期只有状态数组（非参数）；exp6 神经场/读出头若启用，其参数已计入 ours。"
+    ]
+  },
+  "param_hash_before": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 0,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  },
+  "vram": {
+    "cuda": true,
+    "device": "cuda",
+    "allocated_gb": 3.505,
+    "peak_allocated_gb": 3.506,
+    "reserved_gb": 3.51,
+    "used_gb": 4.58,
+    "free_gb": 3.416,
+    "total_gb": 7.996,
+    "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+  },
+  "state_dir": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_state_v0\\exp12_real_v0"
+}

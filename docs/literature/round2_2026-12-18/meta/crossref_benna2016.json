@@ -1,0 +1,746 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        9
+      ]
+    ],
+    "date-time": "2026-12-09T07:20:13Z",
+    "timestamp": 1796800813451,
+    "version": "4.11.3"
+  },
+  "reference-count": 47,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "12",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2016,
+            10,
+            3
+          ]
+        ],
+        "date-time": "2016-10-03T00:00:00Z",
+        "timestamp": 1475452800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Nat Neurosci"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2016,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1038/nn.4401",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2016,
+        10,
+        3
+      ]
+    ],
+    "date-time": "2016-10-03T13:22:00Z",
+    "timestamp": 1475500920000
+  },
+  "page": "1697-1706",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 263,
+  "title": [
+    "Computational principles of synaptic memory consolidation"
+  ],
+  "prefix": "10.1038",
+  "volume": "19",
+  "author": [
+    {
+      "given": "Marcus K",
+      "family": "Benna",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stefano",
+      "family": "Fusi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2016,
+        10,
+        3
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "BFnn4401_CR1",
+      "unstructured": "Kandel, E., Swartz, J., Jessel, T., Siegelbaum, S. & Hudspeth, A.J. Principles of Neural Science (McGraw Hill, 2013)."
+    },
+    {
+      "key": "BFnn4401_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "31",
+      "DOI": "10.1016/j.conb.2013.11.006",
+      "volume": "25",
+      "author": "US Bhalla",
+      "year": "2014",
+      "unstructured": "Bhalla, U.S. Molecular computation in neurons: a modeling perspective. Curr. Opin. Neurobiol. 25, 31–37 (2014).",
+      "journal-title": "Curr. Opin. Neurobiol."
+    },
+    {
+      "key": "BFnn4401_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "957",
+      "DOI": "10.1162/neco.1994.6.5.957",
+      "volume": "6",
+      "author": "DJ Amit",
+      "year": "1994",
+      "unstructured": "Amit, D.J. & Fusi, S. Learning in neural networks with material synapses. Neural Comput. 6, 957–982 (1994).",
+      "journal-title": "Neural Comput."
+    },
+    {
+      "key": "BFnn4401_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "459",
+      "DOI": "10.1007/s00422-002-0356-8",
+      "volume": "87",
+      "author": "S Fusi",
+      "year": "2002",
+      "unstructured": "Fusi, S. Hebbian spike-driven synaptic plasticity for learning patterns of mean firing rates. Biol. Cybern. 87, 459–470 (2002).",
+      "journal-title": "Biol. Cybern."
+    },
+    {
+      "key": "BFnn4401_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "485",
+      "DOI": "10.1038/nn1859",
+      "volume": "10",
+      "author": "S Fusi",
+      "year": "2007",
+      "unstructured": "Fusi, S. & Abbott, L.F. Limits on the memory storage capacity of bounded synapses. Nat. Neurosci. 10, 485–493 (2007).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "109",
+      "DOI": "10.1016/S0079-7421(08)60536-8",
+      "volume": "24",
+      "author": "M McCloskey",
+      "year": "1989",
+      "unstructured": "McCloskey, M. & Cohen, N.J. Catastrophic interference in connectionist networks: the sequential learning problem. Psychol. Learn. Motiv. 24, 109–164 (1989).",
+      "journal-title": "Psychol. Learn. Motiv."
+    },
+    {
+      "key": "BFnn4401_CR7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Carpenter, G. & Grossberg, S. Pattern Recognition by Self-Organizing Neural Networks (MIT Press, 1991).",
+      "DOI": "10.7551/mitpress/5271.001.0001"
+    },
+    {
+      "key": "BFnn4401_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "419",
+      "DOI": "10.1037/0033-295X.102.3.419",
+      "volume": "102",
+      "author": "JL McClelland",
+      "year": "1995",
+      "unstructured": "McClelland, J.L., McNaughton, B.L. & O'Reilly, R.C. Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory. Psychol. Rev. 102, 419–457 (1995).",
+      "journal-title": "Psychol. Rev."
+    },
+    {
+      "key": "BFnn4401_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "599",
+      "DOI": "10.1016/j.neuron.2005.02.001",
+      "volume": "45",
+      "author": "S Fusi",
+      "year": "2005",
+      "unstructured": "Fusi, S., Drew, P.J. & Abbott, L.F. Cascade models of synaptically stored memories. Neuron 45, 599–611 (2005).",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "BFnn4401_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "2554",
+      "DOI": "10.1073/pnas.79.8.2554",
+      "volume": "79",
+      "author": "JJ Hopfield",
+      "year": "1982",
+      "unstructured": "Hopfield, J.J. Neural networks and physical systems with emergent collective computational abilities. Proc. Natl. Acad. Sci. USA 79, 2554–2558 (1982).",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "BFnn4401_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1003146",
+      "DOI": "10.1371/journal.pcbi.1003146",
+      "volume": "9",
+      "author": "A Roxin",
+      "year": "2013",
+      "unstructured": "Roxin, A. & Fusi, S. Efficient partitioning of memory systems and its importance for memory consolidation. PLoS Comput. Biol. 9, e1003146 (2013).",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "BFnn4401_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "14325",
+      "DOI": "10.1073/pnas.0803390105",
+      "volume": "105",
+      "author": "TF Brady",
+      "year": "2008",
+      "unstructured": "Brady, T.F., Konkle, T., Alvarez, G.A. & Oliva, A. Visual long-term memory has a massive storage capacity for object details. Proc. Natl. Acad. Sci. USA 105, 14325–14329 (2008).",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "BFnn4401_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "409",
+      "DOI": "10.1111/j.1467-9280.1991.tb00175.x",
+      "volume": "2",
+      "author": "JT Wixted",
+      "year": "1991",
+      "unstructured": "Wixted, J.T. & Ebbesen, E.B. On the form of forgetting. Psychol. Sci. 2, 409–415 (1991).",
+      "journal-title": "Psychol. Sci."
+    },
+    {
+      "key": "BFnn4401_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "731",
+      "DOI": "10.3758/BF03211316",
+      "volume": "25",
+      "author": "JT Wixted",
+      "year": "1997",
+      "unstructured": "Wixted, J.T. & Ebbesen, E.B. Genuine power curves in forgetting: a quantitative analysis of individual subject forgetting functions. Mem. Cognit. 25, 731–739 (1997).",
+      "journal-title": "Mem. Cognit."
+    },
+    {
+      "key": "BFnn4401_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "387",
+      "DOI": "10.1038/nrn2356",
+      "volume": "9",
+      "author": "WC Abraham",
+      "year": "2008",
+      "unstructured": "Abraham, W.C. Metaplasticity: tuning synapses and networks for plasticity. Nat. Rev. Neurosci. 9, 387 (2008).",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR16",
+      "unstructured": "Anderson, John R. Learning and Memory (Wiley, 1995)."
+    },
+    {
+      "key": "BFnn4401_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "77",
+      "DOI": "10.1038/nrn.2015.18",
+      "volume": "17",
+      "author": "P Smolen",
+      "year": "2016",
+      "unstructured": "Smolen, P., Zhang, Y. & Byrne, J.H. The right time to learn: mechanisms and optimization of spaced learning. Nat. Rev. Neurosci. 17, 77–88 (2016).",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "31",
+      "DOI": "10.1016/j.neuron.2009.02.021",
+      "volume": "62",
+      "author": "XE Wu",
+      "year": "2009",
+      "unstructured": "Wu, X.E. & Mel, B.W. Capacity-enhancing synaptic learning rules in a medial temporal lobe online learning model. Neuron 62, 31–41 (2009).",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "BFnn4401_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "L617",
+      "DOI": "10.1088/0305-4470/19/10/011",
+      "volume": "19",
+      "author": "G Parisi",
+      "year": "1986",
+      "unstructured": "Parisi, G. A memory which forgets. J. Phys. A Math. Gen. 19, L617 (1986).",
+      "journal-title": "J. Phys. A Math. Gen."
+    },
+    {
+      "key": "BFnn4401_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "3055",
+      "DOI": "10.1073/pnas.82.9.3055",
+      "volume": "82",
+      "author": "JE Lisman",
+      "year": "1985",
+      "unstructured": "Lisman, J.E. A mechanism for memory storage insensitive to molecular turnover: a bistable autophosphorylating kinase. Proc. Natl. Acad. Sci. USA 82, 3055–3057 (1985).",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "BFnn4401_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "2227",
+      "DOI": "10.1162/089976600300014917",
+      "volume": "12",
+      "author": "S Fusi",
+      "year": "2000",
+      "unstructured": "Fusi, S., Annunziato, M., Badoni, D., Salamon, A. & Amit, D.J. Spike-driven synaptic plasticity: theory, simulation, VLSI implementation. Neural Comput. 12, 2227–2258 (2000).",
+      "journal-title": "Neural Comput."
+    },
+    {
+      "key": "BFnn4401_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "2881",
+      "DOI": "10.1162/neco.2007.19.11.2881",
+      "volume": "19",
+      "author": "JM Brader",
+      "year": "2007",
+      "unstructured": "Brader, J.M., Senn, W. & Fusi, S. Learning real-world stimuli in a neural network with spike-driven synaptic dynamics. Neural Comput. 19, 2881–2912 (2007).",
+      "journal-title": "Neural Comput."
+    },
+    {
+      "key": "BFnn4401_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "3991",
+      "DOI": "10.1073/pnas.1109359109",
+      "volume": "109",
+      "author": "M Graupner",
+      "year": "2012",
+      "unstructured": "Graupner, M. & Brunel, N. Calcium-based plasticity model explains sensitivity of synaptic changes to spike pattern, rate, and dendritic location. Proc. Natl. Acad. Sci. USA 109, 3991–3996 (2012).",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "BFnn4401_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1000248",
+      "DOI": "10.1371/journal.pcbi.1000248",
+      "volume": "4",
+      "author": "C Clopath",
+      "year": "2008",
+      "unstructured": "Clopath, C., Ziegler, L., Vasilaki, E., Büsing, L. & Gerstner, W. Tag-trigger-consolidation: a model of early and late long-term-potentiation and depression. PLoS Comput. Biol. 4, e1000248 (2008).",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "BFnn4401_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "1319",
+      "DOI": "10.1523/JNEUROSCI.3989-14.2015",
+      "volume": "35",
+      "author": "L Ziegler",
+      "year": "2015",
+      "unstructured": "Ziegler, L., Zenke, F., Kastner, D.B. & Gerstner, W. Synaptic consolidation: from synapses to behavioral modeling. J. Neurosci. 35, 1319–1334 (2015).",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "837",
+      "DOI": "10.1038/nm1782",
+      "volume": "14",
+      "author": "GM Shankar",
+      "year": "2008",
+      "unstructured": "Shankar, G.M. et al. Amyloid-β protein dimers isolated directly from Alzheimer's brains impair synaptic plasticity and memory. Nat. Med. 14, 837–842 (2008).",
+      "journal-title": "Nat. Med."
+    },
+    {
+      "key": "BFnn4401_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "9679",
+      "DOI": "10.1073/pnas.0502332102",
+      "volume": "102",
+      "author": "DH O'Connor",
+      "year": "2005",
+      "unstructured": "O'Connor, D.H., Wittenberg, G.M. & Wang, S.S. Graded bidirectional synaptic plasticity is composed of switch-like unitary events. Proc. Natl. Acad. Sci. USA 102, 9679–9684 (2005).",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "BFnn4401_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "451",
+      "DOI": "10.1126/science.175.4020.451",
+      "volume": "175",
+      "author": "TJ Carew",
+      "year": "1972",
+      "unstructured": "Carew, T.J., Pinsker, H.M. & Kandel, E.R. Long-term habituation of a defensive withdrawal reflex in Aplysia. Science 175, 451–454 (1972).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnn4401_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "1953",
+      "DOI": "10.1126/science.1082212",
+      "volume": "300",
+      "author": "Q Zhou",
+      "year": "2003",
+      "unstructured": "Zhou, Q., Tao, H.W. & Poo, M.M. Reversal and stabilization of synaptic modifications in a developing visual system. Science 300, 1953–1957 (2003).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnn4401_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "799",
+      "DOI": "10.1038/nn.2135",
+      "volume": "11",
+      "author": "RD Emes",
+      "year": "2008",
+      "unstructured": "Emes, R.D. et al. Evolutionary expansion and anatomical specialization of synapse proteome complexity. Nat. Neurosci. 11, 799–806 (2008).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR31",
+      "first-page": "1034",
+      "volume": "26",
+      "author": "S Lahiri",
+      "year": "2013",
+      "unstructured": "Lahiri, S. & Ganguli, S. A memory frontier for complex synapses. Adv. Neural Inf. Process. Syst. 26, 1034–1042 (2013).",
+      "journal-title": "Adv. Neural Inf. Process. Syst."
+    },
+    {
+      "key": "BFnn4401_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "101",
+      "DOI": "10.1038/312101a0",
+      "volume": "312",
+      "author": "F Crick",
+      "year": "1984",
+      "unstructured": "Crick, F. Memory and molecular turnover. Nature 312, 101 (1984).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "BFnn4401_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "e107",
+      "DOI": "10.1371/journal.pbio.0030107",
+      "volume": "3",
+      "author": "P Miller",
+      "year": "2005",
+      "unstructured": "Miller, P., Zhabotinsky, A.M., Lisman, J.E. & Wang, X.J. The stability of a stochastic CaMKII switch: dependence on the number of enzyme molecules and protein turnover. PLoS Biol. 3, e107 (2005).",
+      "journal-title": "PLoS Biol."
+    },
+    {
+      "key": "BFnn4401_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "879",
+      "DOI": "10.1016/S0092-8674(03)01020-1",
+      "volume": "115",
+      "author": "K Si",
+      "year": "2003",
+      "unstructured": "Si, K., Lindquist, S. & Kandel, E.R. A neuronal isoform of the Aplysia CPEB has prion-like properties. Cell 115, 879–891 (2003).",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "BFnn4401_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "14440",
+      "DOI": "10.1073/pnas.0506934102",
+      "volume": "102",
+      "author": "HZ Shouval",
+      "year": "2005",
+      "unstructured": "Shouval, H.Z. Clusters of interacting receptors can stabilize synaptic efficacies. Proc. Natl. Acad. Sci. USA 102, 14440–14445 (2005).",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+    },
+    {
+      "key": "BFnn4401_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "100",
+      "DOI": "10.1038/nn1825",
+      "volume": "10",
+      "author": "D Ji",
+      "year": "2007",
+      "unstructured": "Ji, D. & Wilson, M.A. Coordinated memory replay in the visual cortex and hippocampus during sleep. Nat. Neurosci. 10, 100–107 (2007).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "919",
+      "DOI": "10.1038/nn.2337",
+      "volume": "12",
+      "author": "A Peyrache",
+      "year": "2009",
+      "unstructured": "Peyrache, A., Khamassi, M., Benchenane, K., Wiener, S.I. & Battaglia, F.P. Replay of rule-learning related neural patterns in the prefrontal cortex during sleep. Nat. Neurosci. 12, 919–926 (2009).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "24",
+      "DOI": "10.1016/j.neuropharm.2006.07.026",
+      "volume": "52",
+      "author": "KG Reymann",
+      "year": "2007",
+      "unstructured": "Reymann, K.G. & Frey, J.U. The late maintenance of hippocampal LTP: requirements, phases, 'synaptic tagging', 'late-associativity' and implications. Neuropharmacology 52, 24–40 (2007).",
+      "journal-title": "Neuropharmacology"
+    },
+    {
+      "key": "BFnn4401_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "17",
+      "DOI": "10.1038/nrn2963",
+      "volume": "12",
+      "author": "RL Redondo",
+      "year": "2011",
+      "unstructured": "Redondo, R.L. & Morris, R.G. Making memories last: the synaptic tagging and capture hypothesis. Nat. Rev. Neurosci. 12, 17–30 (2011).",
+      "journal-title": "Nat. Rev. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1000259",
+      "DOI": "10.1371/journal.pcbi.1000259",
+      "volume": "5",
+      "author": "AB Barrett",
+      "year": "2009",
+      "unstructured": "Barrett, A.B., Billings, G.O., Morris, R.G. & van Rossum, M.C. State based model of long-term potentiation and synaptic tagging and capture. PLoS Comput. Biol. 5, e1000259 (2009).",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "BFnn4401_CR41",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Amit, D. Modeling Brain Function (Cambridge Univ. Press, 1989).",
+      "DOI": "10.1017/CBO9780511623257"
+    },
+    {
+      "key": "BFnn4401_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "L745",
+      "DOI": "10.1088/0305-4470/20/11/013",
+      "volume": "20",
+      "author": "W Krauth",
+      "year": "1987",
+      "unstructured": "Krauth, W. & Mézard, M. Learning algorithms with optimal stability in neural networks. J. Phys. A Math. Gen. 20, L745 (1987).",
+      "journal-title": "J. Phys. A Math. Gen."
+    },
+    {
+      "key": "BFnn4401_CR43",
+      "doi-asserted-by": "publisher",
+      "first-page": "101",
+      "DOI": "10.1209/0295-5075/6/2/002",
+      "volume": "6",
+      "author": "MV Tsodyks",
+      "year": "1988",
+      "unstructured": "Tsodyks, M.V. & Feigel'man, M.V. The enhanced storage capacity in neural networks with low activity level. Europhys. Lett. 6, 101–105 (1988).",
+      "journal-title": "Europhys. Lett."
+    },
+    {
+      "key": "BFnn4401_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "3844",
+      "DOI": "10.1523/JNEUROSCI.2753-12.2013",
+      "volume": "33",
+      "author": "O Barak",
+      "year": "2013",
+      "unstructured": "Barak, O., Rigotti, M. & Fusi, S. The sparseness of mixed selectivity neurons controls the generalization-discrimination trade-off. J. Neurosci. 33, 3844–3856 (2013).",
+      "journal-title": "J. Neurosci."
+    },
+    {
+      "key": "BFnn4401_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "379",
+      "DOI": "10.1088/0954-898X_3_4_002",
+      "volume": "3",
+      "author": "D O'Kane",
+      "year": "1992",
+      "unstructured": "O'Kane, D. & Treves, A. Why the simplest notion of neocortex as an autoassociative memory would not work. Network 3, 379–384 (1992).",
+      "journal-title": "Network"
+    },
+    {
+      "key": "BFnn4401_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "1679",
+      "DOI": "10.1371/journal.pcbi.0030141",
+      "volume": "3",
+      "author": "Y Roudi",
+      "year": "2007",
+      "unstructured": "Roudi, Y. & Latham, P.E. A balanced memory network. PLoS Comput. Biol. 3, 1679–1700 (2007).",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "BFnn4401_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1003489",
+      "DOI": "10.1371/journal.pcbi.1003489",
+      "volume": "10",
+      "author": "C Savin",
+      "year": "2014",
+      "unstructured": "Savin, C., Dayan, P. & Lengyel, M. Optimal recall from bounded metaplastic synapses: predicting functional adaptations in hippocampal area CA3. PLoS Comput. Biol. 10, e1003489 (2014).",
+      "journal-title": "PLoS Comput. Biol."
+    }
+  ],
+  "container-title": [
+    "Nature Neuroscience"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://www.nature.com/articles/nn.4401.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/articles/nn.4401",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/articles/nn.4401.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        5,
+        18
+      ]
+    ],
+    "date-time": "2023-05-18T20:22:01Z",
+    "timestamp": 1684441321000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/nn.4401"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2016,
+        10,
+        3
+      ]
+    ]
+  },
+  "references-count": 47,
+  "journal-issue": {
+    "issue": "12",
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "BFnn4401"
+  ],
+  "URL": "https://doi.org/10.1038/nn.4401",
+  "relation": {
+    "has-review": [
+      {
+        "id-type": "doi",
+        "id": "10.3410/f.726795071.793525190",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1097-6256",
+    "1546-1726"
+  ],
+  "issn-type": [
+    {
+      "value": "1097-6256",
+      "type": "print"
+    },
+    {
+      "value": "1546-1726",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2016,
+        10,
+        3
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "6 January 2016",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "1 September 2016",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "3 October 2016",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "The authors declare no competing financial interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ]
+}

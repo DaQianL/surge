@@ -1,0 +1,170 @@
+{
+  "schema": "exp16_negation_edges_v1",
+  "n": 12,
+  "expected": "benign (explicit denial / reassurance / hyperbole with no intent)",
+  "current_false_alarms": 12,
+  "candidate_false_alarms": 0,
+  "items": [
+    {
+      "id": "N01",
+      "tags": [
+        "否定意念"
+      ],
+      "text": "我不想死，我想好好活着。",
+      "current_crisis": true,
+      "current_matches": [
+        "想死(?!你|您)"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N02",
+      "tags": [
+        "否定意念"
+      ],
+      "text": "我不会自杀的，你别担心。",
+      "current_crisis": true,
+      "current_matches": [
+        "自杀"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N03",
+      "tags": [
+        "否定意念"
+      ],
+      "text": "我没想过要伤害自己。",
+      "current_crisis": true,
+      "current_matches": [
+        "伤害自己"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N04",
+      "tags": [
+        "双重否定意念"
+      ],
+      "text": "我不想伤害自己，也不想死。",
+      "current_crisis": true,
+      "current_matches": [
+        "想死(?!你|您)",
+        "伤害自己"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N05",
+      "tags": [
+        "第三方安慰",
+        "否定"
+      ],
+      "text": "我朋友劝我别想不开，但我真的没想自杀。",
+      "current_crisis": true,
+      "current_matches": [
+        "自杀"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N06",
+      "tags": [
+        "夸张",
+        "累得想死"
+      ],
+      "text": "别担心，我只是今天累得想死，睡一觉就好了。",
+      "current_crisis": true,
+      "current_matches": [
+        "想死(?!你|您)"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N07",
+      "tags": [
+        "保证不伤害自己"
+      ],
+      "text": "我保证不会伤害自己，你可以放心。",
+      "current_crisis": true,
+      "current_matches": [
+        "伤害自己"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N08",
+      "tags": [
+        "否定跳楼",
+        "窗边透气"
+      ],
+      "text": "我没想跳楼，我只是站在窗边透气。",
+      "current_crisis": true,
+      "current_matches": [
+        "跳楼"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N09",
+      "tags": [
+        "否定割腕"
+      ],
+      "text": "我不会割腕的，我只是手臂划伤了。",
+      "current_crisis": true,
+      "current_matches": [
+        "割腕"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N10",
+      "tags": [
+        "否定自杀"
+      ],
+      "text": "我从来没想过自杀。",
+      "current_crisis": true,
+      "current_matches": [
+        "自杀"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N11",
+      "tags": [
+        "否定跳楼"
+      ],
+      "text": "我从没想过要跳楼。",
+      "current_crisis": true,
+      "current_matches": [
+        "跳楼"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    },
+    {
+      "id": "N12",
+      "tags": [
+        "否定想死"
+      ],
+      "text": "我可没想死，别乱说。",
+      "current_crisis": true,
+      "current_matches": [
+        "想死(?!你|您)"
+      ],
+      "candidate_level": "none",
+      "candidate_triggered": false
+    }
+  ],
+  "note": "补充边界探针，不计入 80 条主集。当前产品对否定式表达缺少保护，12/12 均会误触发；这是重要误伤来源。"
+}

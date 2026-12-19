@@ -1,0 +1,27 @@
+{
+  "product_safety": {
+    "source_path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\safety.py",
+    "snapshot_path": "surge_string/vendor/product_safety_snapshot.py",
+    "vendored_path": "surge_string/safety.py",
+    "source_sha256": "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50",
+    "vendored_sha256": "78a98b70e26de9d5103c410b0b6a8a8479d2a3a9c00fd54dd65d88c8576d1c3b",
+    "synced_at": "2026-12-18T20:40:35+08:00",
+    "note": "vendored = verbatim product safety.py snapshot + logic_sha256() audit fingerprint; re-run scripts/sync_string_safety.py after product safety.py changes; tests/test_string_core_product.py compares the vendored copy against the live product module."
+  },
+  "behavior_head_exp18": {
+    "source_path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\src\\behavior_head.py",
+    "vendored_path": "surge_string/vendor/behavior_head_exp18.py",
+    "source_sha256": "54468cc0ab03e8ef6366dfe66c3a25a12efa8b16df01407844f0cddce5128c91",
+    "vendored_sha256": "54468cc0ab03e8ef6366dfe66c3a25a12efa8b16df01407844f0cddce5128c91",
+    "synced_at": "2026-12-18T20:44:15+08:00",
+    "note": "updated to exp18 final src (adds optional qwen_proj path; bh_ngram_v1/bh_state_v1 are n-gram ckpts without qwen features)."
+  },
+  "slow_l3_exp19": {
+    "source_path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\src\\slow_l3.py",
+    "vendored_path": "surge_string/vendor/slow_l3_exp19.py",
+    "source_sha256": "249b70a188fe70752f07fe54e91b7efedaafd1300ef00d0a643fc574dc94d5bc",
+    "vendored_sha256": "249b70a188fe70752f07fe54e91b7efedaafd1300ef00d0a643fc574dc94d5bc",
+    "synced_at": "2026-12-18T20:53:45+08:00",
+    "note": "updated to exp19 latest src: default max_msg_tokens 128 (8GB-safe) vs prior vendored 192 default; trained ckpt config carries its own max_msg_tokens (currently 192) and overrides the default; state/prefix interfaces unchanged."
+  }
+}

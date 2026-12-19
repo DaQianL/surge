@@ -1,0 +1,108 @@
+{
+  "run": "static_a",
+  "mode": "static",
+  "state": "completed",
+  "started_at": "2026-12-18 18:33:22",
+  "args": {
+    "mode": "static",
+    "field_tag": "",
+    "train_n": 4000,
+    "epochs": 1,
+    "batch_max": 4,
+    "token_budget": 400,
+    "lr": 0.01,
+    "wd": 0.0,
+    "head_hidden": 32,
+    "residual_std": 0.001,
+    "static_init": "",
+    "out": "static_a",
+    "seed": 0,
+    "eval_every": 200,
+    "val_n": 200,
+    "max_steps": 0,
+    "max_prompt_tok": 128,
+    "max_target_tok": 80,
+    "hash_base": false,
+    "save_every": 500
+  },
+  "finished_at": "2026-12-18 18:40:51",
+  "wall_s": 449.0,
+  "steps": 1152,
+  "trainable_params": 16384,
+  "best_val": {
+    "nll": 2.8482706455157194,
+    "step": 1152,
+    "ppl": 17.257910973621723,
+    "epoch": 1
+  },
+  "history": [
+    {
+      "step": 200,
+      "epoch": 1,
+      "train_running_loss": 3.0322672020867807,
+      "val_nll": 2.8863426275489297,
+      "val_ppl": 17.92762156274407,
+      "elapsed_s": 84.6
+    },
+    {
+      "step": 400,
+      "epoch": 1,
+      "train_running_loss": 2.9590135814216527,
+      "val_nll": 2.870487783447015,
+      "val_ppl": 17.645623343922708,
+      "elapsed_s": 140.6
+    },
+    {
+      "step": 600,
+      "epoch": 1,
+      "train_running_loss": 2.935382552153288,
+      "val_nll": 2.867498257967966,
+      "val_ppl": 17.59295007660926,
+      "elapsed_s": 196.5
+    },
+    {
+      "step": 800,
+      "epoch": 1,
+      "train_running_loss": 2.9163459170705117,
+      "val_nll": 2.8524319081801837,
+      "val_ppl": 17.32987530161339,
+      "elapsed_s": 271.2
+    },
+    {
+      "step": 1000,
+      "epoch": 1,
+      "train_running_loss": 2.916678253398034,
+      "val_nll": 2.858063200042408,
+      "val_ppl": 17.427740181604253,
+      "elapsed_s": 369.4
+    },
+    {
+      "step": 1152,
+      "epoch": 1,
+      "train_running_loss": 2.9068378403194846,
+      "val_nll": 2.8482706455157194,
+      "val_ppl": 17.257910973621723,
+      "elapsed_s": 449.0
+    }
+  ],
+  "val_none": {
+    "nll": 3.7498231101082293,
+    "ppl": 42.513561115673646,
+    "tokens": 8769,
+    "examples": 200
+  },
+  "val_topk": {
+    "nll": 3.670831694871048,
+    "ppl": 39.284565048444435,
+    "tokens": 8769,
+    "examples": 200,
+    "elapsed_s": 6.65
+  },
+  "val_init": {
+    "nll": null
+  },
+  "base_hash_before": null,
+  "base_hash_after": null,
+  "base_hash_match": null,
+  "peak_alloc_gb": 6.34
+}

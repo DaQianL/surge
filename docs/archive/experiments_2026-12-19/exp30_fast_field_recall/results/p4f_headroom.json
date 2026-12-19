@@ -1,0 +1,192 @@
+{
+  "base": {
+    "score": 0.9532,
+    "D_minus_Dshuf": 0.42238,
+    "fact_cov": 0.21054,
+    "rel_cov": 0.03923,
+    "precision": 0.62716,
+    "raw_high_conf": 0.63562,
+    "raw_mid": 0.10531,
+    "eff_high_conf": 0.91192,
+    "raw_brier": 0.08148,
+    "raw_ece": 0.03301
+  },
+  "oracle_bias_fact": null,
+  "oracle_bias_pos": null,
+  "grid": {
+    "off": {
+      "score": 0.9532,
+      "D_minus_Dshuf": 0.42238,
+      "fact_cov": 0.21054,
+      "rel_cov": 0.03923,
+      "precision": 0.62716,
+      "raw_high_conf": 0.63562,
+      "raw_mid": 0.10531,
+      "eff_high_conf": 0.91192,
+      "raw_brier": 0.08148,
+      "raw_ece": 0.03301
+    },
+    "real_mean": {
+      "score": 0.94378,
+      "D_minus_Dshuf": 0.41355,
+      "fact_cov": 0.20689,
+      "rel_cov": 0.04009,
+      "precision": 0.62876,
+      "raw_high_conf": 0.66149,
+      "raw_mid": 0.08936,
+      "eff_high_conf": 0.92555,
+      "raw_brier": 0.0797,
+      "raw_ece": 0.02746
+    },
+    "noise0.7": {
+      "score": 0.95295,
+      "D_minus_Dshuf": 0.42222,
+      "fact_cov": 0.21008,
+      "rel_cov": 0.03936,
+      "precision": 0.6275,
+      "raw_high_conf": 0.63635,
+      "raw_mid": 0.10531,
+      "eff_high_conf": 0.91198,
+      "raw_brier": 0.0814,
+      "raw_ece": 0.03287
+    },
+    "noise1.0": {
+      "score": 0.95284,
+      "D_minus_Dshuf": 0.42152,
+      "fact_cov": 0.21022,
+      "rel_cov": 0.03935,
+      "precision": 0.62768,
+      "raw_high_conf": 0.6369,
+      "raw_mid": 0.10525,
+      "eff_high_conf": 0.91186,
+      "raw_brier": 0.08144,
+      "raw_ece": 0.0329
+    },
+    "noise1.3": {
+      "score": 0.95294,
+      "D_minus_Dshuf": 0.42069,
+      "fact_cov": 0.21038,
+      "rel_cov": 0.03935,
+      "precision": 0.62788,
+      "raw_high_conf": 0.63769,
+      "raw_mid": 0.1061,
+      "eff_high_conf": 0.91204,
+      "raw_brier": 0.0815,
+      "raw_ece": 0.03302
+    },
+    "gain0.9": {
+      "score": 0.90776,
+      "D_minus_Dshuf": 0.33604,
+      "fact_cov": 0.20405,
+      "rel_cov": 0.04244,
+      "precision": 0.64364,
+      "raw_high_conf": 0.80351,
+      "raw_mid": 0.04845,
+      "eff_high_conf": 0.9583,
+      "raw_brier": 0.07937,
+      "raw_ece": 0.04212
+    },
+    "gain1.1": {
+      "score": 0.9944,
+      "D_minus_Dshuf": 0.44812,
+      "fact_cov": 0.21683,
+      "rel_cov": 0.0372,
+      "precision": 0.61991,
+      "raw_high_conf": 0.57116,
+      "raw_mid": 0.17482,
+      "eff_high_conf": 0.85111,
+      "raw_brier": 0.0921,
+      "raw_ece": 0.06484
+    },
+    "med0.7": {
+      "score": 0.94484,
+      "D_minus_Dshuf": 0.40984,
+      "fact_cov": 0.20803,
+      "rel_cov": 0.0399,
+      "precision": 0.62888,
+      "raw_high_conf": 0.65906,
+      "raw_mid": 0.09112,
+      "eff_high_conf": 0.92513,
+      "raw_brier": 0.0801,
+      "raw_ece": 0.02776
+    },
+    "med1.3": {
+      "score": 0.95888,
+      "D_minus_Dshuf": 0.42851,
+      "fact_cov": 0.21248,
+      "rel_cov": 0.03887,
+      "precision": 0.62707,
+      "raw_high_conf": 0.62217,
+      "raw_mid": 0.11578,
+      "eff_high_conf": 0.90108,
+      "raw_brier": 0.08296,
+      "raw_ece": 0.03839
+    },
+    "attn0.8": {
+      "score": 0.95036,
+      "D_minus_Dshuf": 0.42011,
+      "fact_cov": 0.20961,
+      "rel_cov": 0.03946,
+      "precision": 0.62766,
+      "raw_high_conf": 0.64439,
+      "raw_mid": 0.1022,
+      "eff_high_conf": 0.91563,
+      "raw_brier": 0.08094,
+      "raw_ece": 0.03103
+    },
+    "attn1.2": {
+      "score": 0.95513,
+      "D_minus_Dshuf": 0.42262,
+      "fact_cov": 0.21082,
+      "rel_cov": 0.03924,
+      "precision": 0.62764,
+      "raw_high_conf": 0.63118,
+      "raw_mid": 0.10853,
+      "eff_high_conf": 0.90967,
+      "raw_brier": 0.08194,
+      "raw_ece": 0.03489
+    },
+    "trig-1": {
+      "score": 0.93766,
+      "D_minus_Dshuf": 0.41164,
+      "fact_cov": 0.20302,
+      "rel_cov": 0.04068,
+      "precision": 0.62782,
+      "raw_high_conf": 0.6814,
+      "raw_mid": 0.07834,
+      "eff_high_conf": 0.93341,
+      "raw_brier": 0.0784,
+      "raw_ece": 0.02509
+    },
+    "trig+1": {
+      "score": 0.96512,
+      "D_minus_Dshuf": 0.42549,
+      "fact_cov": 0.21599,
+      "rel_cov": 0.03819,
+      "precision": 0.62671,
+      "raw_high_conf": 0.61164,
+      "raw_mid": 0.1271,
+      "eff_high_conf": 0.89238,
+      "raw_brier": 0.08497,
+      "raw_ece": 0.04343
+    },
+    "oracle_mod_fact": {
+      "score": 0.90347,
+      "D_minus_Dshuf": 0.38892,
+      "fact_cov": 0.21123,
+      "rel_cov": 0.04021,
+      "precision": 0.6361,
+      "raw_high_conf": 0.79937,
+      "raw_mid": 0.04961,
+      "eff_high_conf": 0.95721,
+      "raw_brier": 0.07741,
+      "raw_ece": 0.03853
+    }
+  },
+  "note": "dev-192 oracle upper bound only (uses dev labels to pick per-item bias/mod); not a deployable result; no eval/test used; F1d frozen; CPU only",
+  "deltas": {
+    "oracle_mod_score_minus_base": -0.0497,
+    "oracle_mod_D_minus_base": -0.0335,
+    "oracle_mod_fact_cov_minus_base": 0.0007
+  }
+}

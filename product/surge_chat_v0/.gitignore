@@ -1,0 +1,18 @@
+# runtime state / logs (keep local; raw verification logs are delivered separately)
+state/
+logs/
+config/measured_runtime.json
+
+# test scratch
+_path_test_*/
+*.tmp.*
+__pycache__/
+*.pyc
+
+# research-only data derived from SoulChat + Qwen embedding rows:
+# do NOT publish these to a public repository without checking upstream terms.
+# Keep them locally for research use; regenerate from your own licensed corpus/tokenizer
+# or use scripts/make_synthetic_field_data.py for --mock / field-only tests.
+data/real_tokens_*.npz
+data/real_tokens_*.json
+data/synthetic_tokens.npz

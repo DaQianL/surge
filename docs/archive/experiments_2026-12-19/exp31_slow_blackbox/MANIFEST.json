@@ -1,0 +1,5946 @@
+{
+  "experiment": "exp31_slow_blackbox",
+  "phase": "P1_complete_fluctuation_mechanisms (slow)",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 18:03:53",
+  "status": "P1_done_no_training_no_qwen",
+  "constraints": {
+    "cpu_only": true,
+    "threads": 2,
+    "no_qwen_loaded": true,
+    "no_qwen_forward_backward": true,
+    "no_training": true,
+    "no_mlp_trained": true,
+    "no_handwritten_tone_strategy_labels": true,
+    "no_content_fact_target": true,
+    "no_reply_nll": true,
+    "no_hard_gate_clip": true,
+    "product_untouched": true,
+    "data_not_deleted": true,
+    "sealed_tests_unread": true,
+    "exp27_archive_untouched": true,
+    "old_exp31_slow_affect_superseded": true
+  },
+  "files": [
+    {
+      "path": "B_TRACT_PLAN.md",
+      "bytes": 9136,
+      "sha256": "a0c0ba1f8e972a5a187ab4f7d445ce836ead857e3953560d8a640e1041c1b766"
+    },
+    {
+      "path": "B_TRACT_REPORT.md",
+      "bytes": 22069,
+      "sha256": "28125091dde7f3c91e2e7f37e02ec0995f77125e41b1b5ffd3214cc164a33aee"
+    },
+    {
+      "path": "F_TRACT_PLAN.md",
+      "bytes": 5384,
+      "sha256": "b6fb735a746d30af0ba37ff1c4a90b4de30229bca7490f7298d99a67b0f0adff"
+    },
+    {
+      "path": "F_TRACT_REPORT.md",
+      "bytes": 11810,
+      "sha256": "8ae4e382c45f014df2e25969adced9619217c6197d9b2f0f07d7fbc140b7513b"
+    },
+    {
+      "path": "F_V2_REPORT.md",
+      "bytes": 14044,
+      "sha256": "e15731241bf66ffabca849ca49b6ea0c2ea67b9abce4685b45af7975c04434dd"
+    },
+    {
+      "path": "F_V3_REPORT.md",
+      "bytes": 16797,
+      "sha256": "8541af20188e1f168029078b2ee2841995711a67620b5d2ad1cd3097131fe96a"
+    },
+    {
+      "path": "OPEN_SOURCE_HANDOFF_SLOW.md",
+      "bytes": 15632,
+      "sha256": "d1eb19ca87d0b0ef989be7f2b1405dfa489041db37c67219cd7250099ab93d09"
+    },
+    {
+      "path": "P1_MECHANISMS.md",
+      "bytes": 39237,
+      "sha256": "c090b6e3af1d4ec312fb76ff7ff69ddc4e57c784ce24d7d5ebe1ebb4bb0f6e18"
+    },
+    {
+      "path": "P2_PLAN.md",
+      "bytes": 36786,
+      "sha256": "f76a5176383ad9781d43aa132bb54dcc61d1792712ce0734e3e67ad759136cd4"
+    },
+    {
+      "path": "P2_REPORT.md",
+      "bytes": 17615,
+      "sha256": "957d09dbfd58ce97e360a1bb605421b017131b60eeaff5b93da26b35249bc954"
+    },
+    {
+      "path": "P3_PLAN.md",
+      "bytes": 17619,
+      "sha256": "16e6a69fe92f4abc813f8ed055fae2e1a04a8115f9b8e86e97c4a029c840898c"
+    },
+    {
+      "path": "P3_REPORT.md",
+      "bytes": 28280,
+      "sha256": "1a69ed3295510110b82868a3a6a97ae34be2870eb28be81c439acdaa905d605c"
+    },
+    {
+      "path": "P3D_REPORT.md",
+      "bytes": 24437,
+      "sha256": "643b7df732f6b78ef628da3428558017af016063a84cbd0fdf9bf88dddc7c097"
+    },
+    {
+      "path": "P4_PLAN.md",
+      "bytes": 26167,
+      "sha256": "3abe3e98176477458c5c1890c06889ddb56c3ffd3fc093ec5b28b847677fad43"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 6917,
+      "sha256": "5db0e9f33c1514d8816a835ade4322d686c952e02b3fb4a9b27e08c1e0c574f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 20210,
+      "sha256": "5bd5adf7b973f85e876fa2156b220f615a7fc86584b63ad4684104d426e4ff60"
+    },
+    {
+      "path": "S2B2_DIAG.md",
+      "bytes": 16335,
+      "sha256": "e67db424c6e61efaebec16ab3acc3def020efcaf16bd430b8d69a1dda33e3434"
+    },
+    {
+      "path": "S2B2_FINAL.md",
+      "bytes": 12738,
+      "sha256": "cb23694520d89350e8b0d1521212c9a7e7c22866b89015832d6676756f2e2b3e"
+    },
+    {
+      "path": "SLOW_FILM_MODULE.md",
+      "bytes": 13797,
+      "sha256": "6cd50fe223763d8463db4a102eb6a9202654c22501db34cf63b6e46fb377f478"
+    },
+    {
+      "path": "SLOW_MOD_INTERFACE.md",
+      "bytes": 6799,
+      "sha256": "89f6a9cdcabf566b26f310c6bdcb2fbef9a7bba9a8bb88edcc38c82f74590aa7"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 35879,
+      "sha256": "869db15e99c88fc671259d5ea7a3b7b65da6d6e5b28300814db4a689223f6f20"
+    },
+    {
+      "path": "TONE_BAKEOFF_REPORT.md",
+      "bytes": 12041,
+      "sha256": "7ee7be51252f09793f6a41f026208a76bee3ca5c1742370f5490d52b36cec5cb"
+    },
+    {
+      "path": "src\\b2_style_direction.py",
+      "bytes": 14394,
+      "sha256": "87ef9c83b3bb0ea591b33cfc862c2839f1f98af8cb8af2bb18028210a177f9fa"
+    },
+    {
+      "path": "src\\b3_steering.py",
+      "bytes": 14744,
+      "sha256": "2a04bcd1d510856ccd9a48bec3739b989ec3ff6c1d9ac42091ab9ae3133f5b7c"
+    },
+    {
+      "path": "src\\b3_steering_v2.py",
+      "bytes": 15125,
+      "sha256": "7bc821a1531e2695510dffea2e6b8af446f8aeb626142bef5048d58c8f8703c5"
+    },
+    {
+      "path": "src\\b4_hard_tokens.py",
+      "bytes": 10823,
+      "sha256": "bd370518736acdda248ad553cfa3e9e08758c2d0f383b133ed673f0e17a683e1"
+    },
+    {
+      "path": "src\\b_tract_packets.py",
+      "bytes": 6091,
+      "sha256": "1a5a80717a4aede735b88d8d70c9e54b08004adc9bbbd9cb7d47a22fff581c3f"
+    },
+    {
+      "path": "src\\b_v2_packets.py",
+      "bytes": 4703,
+      "sha256": "cbc4da17273f3434f266d687e288fe9050fa30a15cccdd8c0b9e8642ad274f57"
+    },
+    {
+      "path": "src\\cfg_probe.py",
+      "bytes": 5552,
+      "sha256": "a1b314a27b2d27ee7cd13d205f7c7da515352ebd8c6b45e27c2d58d89e3a68a2"
+    },
+    {
+      "path": "src\\content_leak_scaffold.py",
+      "bytes": 10936,
+      "sha256": "0a396fee7a68e7e2f3853f6fc65dfdbd43e59e84edd6caf862a44c1190d637b3"
+    },
+    {
+      "path": "src\\diagnose_gaps.py",
+      "bytes": 6177,
+      "sha256": "ffb6b738f38ef678d2b2dd9fba49cef2e0eb05d93c36c3720f16a1f7e28e68cf"
+    },
+    {
+      "path": "src\\diagnose_p1.py",
+      "bytes": 23820,
+      "sha256": "7f53f8fcbf32682157ed348c486aa7d4f156c98c6069bfadb924e669eb3230c0"
+    },
+    {
+      "path": "src\\diagnose_slow_mod.py",
+      "bytes": 10379,
+      "sha256": "cc6333b5457184aa9bb6fb67be0ec0f5ce5626d7bf580cf7043e38a4adb96307"
+    },
+    {
+      "path": "src\\direct_tone_eval.py",
+      "bytes": 23180,
+      "sha256": "a8da64019a61e510e4e9c9e7017bb4769f955d55d2dc07493a9f765bab18b898"
+    },
+    {
+      "path": "src\\extract_qwen_features.py",
+      "bytes": 19508,
+      "sha256": "a7bd83bc3e34b1679dca3722c9ef3469a34771770923a345d124c17e2354d844"
+    },
+    {
+      "path": "src\\f_e1_bakeoff.py",
+      "bytes": 14072,
+      "sha256": "c96836d85d1462761ea08fd7b1c99be30954339e2a7d38db14ee300265e43af0"
+    },
+    {
+      "path": "src\\f_e1_packets.py",
+      "bytes": 3528,
+      "sha256": "5a2ac6b9c318a0de08c117e0785d67d70096cbce3f804825589356bd16f2c26d"
+    },
+    {
+      "path": "src\\f_film_gen.py",
+      "bytes": 10914,
+      "sha256": "0d5db878371b48ed6728bc71e569aaa5184ff98dc6133923a827021e44eb3769"
+    },
+    {
+      "path": "src\\f_film_train.py",
+      "bytes": 9637,
+      "sha256": "d3b3b74aa06f18b8ecca69663043884e0f94d0c35832ef82ea3e64278977059f"
+    },
+    {
+      "path": "src\\f_judge_packets.py",
+      "bytes": 3539,
+      "sha256": "b947b49ba8dbdf951e778ac170336c8190e833dcd21115f93cd6e0e7bf50a296"
+    },
+    {
+      "path": "src\\f_mem_probe.py",
+      "bytes": 6456,
+      "sha256": "6c67c8819fafb7db9109be6da06f7c6c6812a502a92acc62898caf9b259572d9"
+    },
+    {
+      "path": "src\\f_prep.py",
+      "bytes": 12421,
+      "sha256": "3dc9fb2c8cde499c9b3157ef6a2b345fa2732453e1bf033bef24776f2502e098"
+    },
+    {
+      "path": "src\\f_slow_probe.py",
+      "bytes": 8252,
+      "sha256": "b7b457628584affbd24cd24ed26dbf15ac405aa491986e5c6ab301e6bafbbf09"
+    },
+    {
+      "path": "src\\f_steer_slow.py",
+      "bytes": 10936,
+      "sha256": "6ac8b9f5d5d8553ecd93ce54da5bb507305227f330cfaf77e5bdf95fa6bc4692"
+    },
+    {
+      "path": "src\\f_v2_gen.py",
+      "bytes": 11921,
+      "sha256": "9ce16564f89062137ea601f52018513afdd58de76ed4483e711f1ad811e1b4b5"
+    },
+    {
+      "path": "src\\f_v2_packets.py",
+      "bytes": 3547,
+      "sha256": "c960892b947865dd755ad52c9a2ccfd3690016df5daae8366b8aaa7a69f65665"
+    },
+    {
+      "path": "src\\f_v2_prep.py",
+      "bytes": 7845,
+      "sha256": "837b79ec29dfabaeb275a887f8b23137e0aaa0c1a898adf7c7111fa08ff6afe7"
+    },
+    {
+      "path": "src\\f_v2_train.py",
+      "bytes": 10181,
+      "sha256": "22e2fde18da762645708f872c9fa3bc3b5e104049d71018d99561c6a37f03916"
+    },
+    {
+      "path": "src\\f_v3a_gen.py",
+      "bytes": 11428,
+      "sha256": "1bf3dfb0b2d515e72f537bfa2cab7fb762fa5c0b76005139b2d4bdd88e223ad8"
+    },
+    {
+      "path": "src\\f_v3a_module_check.py",
+      "bytes": 7561,
+      "sha256": "e7f7f1a4db0141a5cc28469d35b6fcb9ec4e5d39e54448c668a1c87e532803f0"
+    },
+    {
+      "path": "src\\f_v3a_packets.py",
+      "bytes": 3602,
+      "sha256": "aef0c4b97a62ad7dfdbaf54c5aa3e3f310a922355f9c8e09cd3a1355d45274f2"
+    },
+    {
+      "path": "src\\f_v3a_train.py",
+      "bytes": 10262,
+      "sha256": "4c597427ab835a312da5dcd93cb85a1f85f4cf46ce1a4b84f1e7ccb1b96b006d"
+    },
+    {
+      "path": "src\\f_v3b_gen.py",
+      "bytes": 12376,
+      "sha256": "806fb3d84bb5a47fc74146cb84e64ba67817d3478dcd45324ed5c301527f2ab9"
+    },
+    {
+      "path": "src\\f_v3b_packets.py",
+      "bytes": 3602,
+      "sha256": "669a13b446a4bf526438571cad48ec46d838058f07f8f882175ae46894af2186"
+    },
+    {
+      "path": "src\\f_v3b_train.py",
+      "bytes": 10540,
+      "sha256": "5f484b90f8fc7750101ab06e80d6a3389905963c45d1815d62e5fce2b614e087"
+    },
+    {
+      "path": "src\\leak_mitigation_sim.py",
+      "bytes": 13314,
+      "sha256": "d2cac8c95984ea8c0b020c536733ff81c7ad86e7be007a0105b3812c4dbfdcc7"
+    },
+    {
+      "path": "src\\make_manifest.py",
+      "bytes": 57315,
+      "sha256": "2eaed3e104cb3594d3c7a51783d99699e614b813986e2f53cd7e5017b1c4b5e0"
+    },
+    {
+      "path": "src\\p2_common.py",
+      "bytes": 8090,
+      "sha256": "d1f18b7b94e722f762dbf557e9a02f60174ed45306b802d3dd6e1434ca6e506f"
+    },
+    {
+      "path": "src\\p2_packets.py",
+      "bytes": 5817,
+      "sha256": "861401299e5e5500d77e99127abae59e9afe1b4f1588c05f1f5fa1ee48b467f6"
+    },
+    {
+      "path": "src\\p2_train_eval.py",
+      "bytes": 57716,
+      "sha256": "2aa17b359a19d2b064b5876fba144bd2db657e9aacc1a7f8f155415804ef0937"
+    },
+    {
+      "path": "src\\p3_content_labels.py",
+      "bytes": 9511,
+      "sha256": "b635373bec8396a544266208a7a1d2c8c142009b6607dbc85d32c619e64813e0"
+    },
+    {
+      "path": "src\\p3_eval_g1.py",
+      "bytes": 17847,
+      "sha256": "b161bb7e9fcf419cadd34678532bd540c03905db4264e02068daea99f35a5266"
+    },
+    {
+      "path": "src\\p3_eval_g1_v2.py",
+      "bytes": 16248,
+      "sha256": "8c77e20fc09544eff8ad7ca6e09c8062372d489a60b2c5df0bf0e6406a27d5ca"
+    },
+    {
+      "path": "src\\p3_gate_calib.py",
+      "bytes": 14914,
+      "sha256": "9992194cd6e38a29fafd7b7b29b8bdeab5c089e6e125a220c2b8fadfb3bca1eb"
+    },
+    {
+      "path": "src\\p3_gate_calib2.py",
+      "bytes": 10919,
+      "sha256": "a612ca7e146cfb2ea3c43d50bd9bcf779525358ecfe745ea903cd5bf62cfa4cd"
+    },
+    {
+      "path": "src\\p3_gate_grid.py",
+      "bytes": 14509,
+      "sha256": "5d2524b2a86a51b109c7598a8f23b8041a1cd15c02b578cc5652ccdfbe66c4f1"
+    },
+    {
+      "path": "src\\p3_gate_grid_full.py",
+      "bytes": 13709,
+      "sha256": "12cf989d9fe4db888ed1418cac2464fb40030400fc875000f7034f8582aa2505"
+    },
+    {
+      "path": "src\\p3_slot_whiten.py",
+      "bytes": 6786,
+      "sha256": "63fbca89aaca04e8fc907c3b162b6f00e8835f71aacf680b532f5d2f417bff95"
+    },
+    {
+      "path": "src\\p3d_make_judge_prompts.py",
+      "bytes": 3087,
+      "sha256": "28892da52f9337eff90a067067f737961bbf04e71c547d6d09fa086b144bbcbd"
+    },
+    {
+      "path": "src\\p4_gate_beta.py",
+      "bytes": 11039,
+      "sha256": "518999f686573b8a7d72883a354eec22a874ddc063784b4ef3048bdcbd35bdf1"
+    },
+    {
+      "path": "src\\p4_own_shuf_diag.py",
+      "bytes": 13053,
+      "sha256": "b015395458ca1442e05d35be657920eab6a56ed4381d6c833af6ae615cbcc6e8"
+    },
+    {
+      "path": "src\\p4_prefix_diag.py",
+      "bytes": 11863,
+      "sha256": "c6eaa6399599d9dc12f5be79cfc2b5d1bfb93b29dd3f94977411fb85bcf5d37f"
+    },
+    {
+      "path": "src\\slow_blackbox.py",
+      "bytes": 33020,
+      "sha256": "bf9be9e41456ac0ac9fd029d6b0d6b67480ade8530f09cf5ede8ece63bac0a30"
+    },
+    {
+      "path": "src\\slow_film_module.py",
+      "bytes": 5893,
+      "sha256": "b55149658188e252f8ec2586cccaf5db4c4bd9e2b19ec95817cdfa6cf8a7eb93"
+    },
+    {
+      "path": "src\\test_slow_blackbox.py",
+      "bytes": 10805,
+      "sha256": "f6b2e77bc14db3c351d8c39fbf99f0f246af31655dcc0355c4de4fdb49470f60"
+    },
+    {
+      "path": "results\\_restart_child.npz",
+      "bytes": 37376,
+      "sha256": "9ae2b785b4e36ea665e1510f4cb223b09fd4cd6b3c610b9e23fa6a09496723b8"
+    },
+    {
+      "path": "results\\_restart_state.pt",
+      "bytes": 16742,
+      "sha256": "99502de613959ea5e3bd4b28fa68a41c582f009b687ed6e2fa1a0ddebe05e8d0"
+    },
+    {
+      "path": "results\\_restart_steps.json",
+      "bytes": 410,
+      "sha256": "66a354d738b3d154471e1b81ec4d8e6afc78df14252a182c39faa62d7e71c822"
+    },
+    {
+      "path": "results\\content_leak_probe.json",
+      "bytes": 3386,
+      "sha256": "bd736437c53e6ef38d438869fb79002c06f020de2b4c26078cd581f0bd566aa6"
+    },
+    {
+      "path": "results\\h_units.npz",
+      "bytes": 230493,
+      "sha256": "1e9308d35d427a35960e3285427d713a6e10790d30e976e2315348407100cdb8"
+    },
+    {
+      "path": "results\\leak_mitigation_sim.json",
+      "bytes": 18240,
+      "sha256": "cc67333fd2b2453ea2476380da261cb96f660f3327e529fefde84a026b9f87d1"
+    },
+    {
+      "path": "results\\p1_diagnostics.json",
+      "bytes": 17120,
+      "sha256": "fa635739ca8004b64b311d66b2c04ec6bc0aa67f91717e32be61a555fb6fc26d"
+    },
+    {
+      "path": "results\\p1_gaps_extra.json",
+      "bytes": 4946,
+      "sha256": "55d993a8ad76448620bddbc15bf34ba6b05ba30d6a724cda9f4567e440aa3bdc"
+    },
+    {
+      "path": "results\\p1_slow_mod.json",
+      "bytes": 10224,
+      "sha256": "925281726195cc57bb9523e1b545952f6aba1f08b885d6bc3ba849a77d56a039"
+    },
+    {
+      "path": "results\\p1_slow_mod_trajectories.jsonl",
+      "bytes": 25929,
+      "sha256": "5a7beae86344e5b40b4831b79a5642886b00f82c11f1872950ba631ef38d90e7"
+    },
+    {
+      "path": "results\\p1_unit_test.json",
+      "bytes": 4954,
+      "sha256": "2d4e60258bf3dc6e5f909c64d60d25adf7480693dc0df719a0de269b937e480f"
+    },
+    {
+      "path": "results\\trajectories.jsonl",
+      "bytes": 42363,
+      "sha256": "ed051c44588d9d5c7cf239b640fef3b6d06db87de98b75c99d8429bee71445c7"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep1.pt",
+      "bytes": 32852057,
+      "sha256": "58b8b73bedf29a5db66c6c161aaeb9ac0cac8aaaf51a25b72c02c874b4dd8bb9"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep2.pt",
+      "bytes": 32876697,
+      "sha256": "784a52287c4359cb54c95019cc25f87a892e02808b80fce3fc3288d322a0f375"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep3.pt",
+      "bytes": 32876697,
+      "sha256": "a4a91b0dcbca48468b4ac0bc54e031159225792aa89a0c8b1746c8e4616d3653"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep4.pt",
+      "bytes": 32876697,
+      "sha256": "8a7674817a56b6c0556923f377b3a6ffc97d4510db20f481c802e87c04c0b5d7"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep5.pt",
+      "bytes": 32876697,
+      "sha256": "da3d035f1356d15ff0241c2b4ff78cb0087c658ea2fd7b935e04c89b4cd1e1e5"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep6.pt",
+      "bytes": 32876697,
+      "sha256": "bcee6cc2df833504336903306e2d71f05549633acba01d849549dede7cb7c730"
+    },
+    {
+      "path": "results\\p2\\run0\\ckpt_ep7.pt",
+      "bytes": 32876697,
+      "sha256": "49731295f98e32d912966fc294b989fdd48e678b690d931c574d105967b8b986"
+    },
+    {
+      "path": "results\\p2\\run0\\p2_eval.json",
+      "bytes": 16924,
+      "sha256": "58dde89efe08fb934e6089d58b3800c2de2fc9fb7847e404975c80218875f78b"
+    },
+    {
+      "path": "results\\p2\\run0\\p2_model.pt",
+      "bytes": 85121945,
+      "sha256": "87f74d6e20fad61fe8273fdae3cefff27de162e9eb575e4896c152d26ad3ba35"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep1.pt",
+      "bytes": 32440853,
+      "sha256": "a75f96aee08efae32e7a6898c779a8281ce0fd1ac60c3bb400b4377c7cf28cf2"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep10.pt",
+      "bytes": 32440901,
+      "sha256": "47512a571432f0205f1d7566604c87c0b935ff693deecbf98c7776b02e3f79b0"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep11.pt",
+      "bytes": 32440901,
+      "sha256": "e10588b225f078be997cd89f9c643c887b082387423598723c02d7883839b466"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep12.pt",
+      "bytes": 32440901,
+      "sha256": "2f1de936028481c0e34c252d36438ad3acbf420bc1a0512c0f0f4965f675ae38"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep2.pt",
+      "bytes": 32440853,
+      "sha256": "5f1ad1705eafc5a2277d6c394369e872308b45367f6c39327cdccaeb03146740"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep3.pt",
+      "bytes": 32440853,
+      "sha256": "20334ff27f8506d2976640676e1f3f7aa07c0222d0272adc6820da4d9277a3c5"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep4.pt",
+      "bytes": 32440853,
+      "sha256": "a7d6fb55b81bfe111bdf09f9c35b853f2935c3c687d45df642d231041b037f76"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep5.pt",
+      "bytes": 32440853,
+      "sha256": "77c1e4af33875afaaf997320ac78207cb0ac4bf23d938173fec20177808af05e"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep6.pt",
+      "bytes": 32440853,
+      "sha256": "05dcd658b89be12530be9501cf85a9506059f29e0cb295a89cba19bfe292666e"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep7.pt",
+      "bytes": 32440853,
+      "sha256": "ecda6ebf1999da0b5b157aca66495fda089b1e775bc6322ace5a98efd39ae850"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep8.pt",
+      "bytes": 32440853,
+      "sha256": "9d0df5b7674e47019c761fb1f6948fff759f224d55c29cd2b50439e6f3ec45bb"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\ckpt_ep9.pt",
+      "bytes": 32440853,
+      "sha256": "b6538ed8ab266d068c40492ad1f1f56ffee28bf7cc8bfc5ab92c0c63e0d50986"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\p2_eval.json",
+      "bytes": 16919,
+      "sha256": "27226b56a5ae479af8734862505b1ff6ed7352ec96dc0dcc4ef3180ea496100a"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\p2_model.pt",
+      "bytes": 83895253,
+      "sha256": "0eba4c5a095c196288786005b53dfcdc61093b7acaed83c6b4c4a92836c9dfc0"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\p3_gate_calib.json",
+      "bytes": 32691,
+      "sha256": "f91dfcbe2e1b75e2a03240accd3d8d5d803875d03930cd356ae93e67e54497e0"
+    },
+    {
+      "path": "results\\p2\\run1_rawstyle\\p3_slot_whiten.json",
+      "bytes": 1048,
+      "sha256": "6c9e4a442ba5c2b1dc07ae864911737586ddd3d53e0ba7790e329115e1487dba"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep1.pt",
+      "bytes": 32440917,
+      "sha256": "13356b3f9763aabc8f6c06f56ebfed5737a04c144c6ffd5ad926d43fc93491c9"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep10.pt",
+      "bytes": 32440965,
+      "sha256": "19eeb9d04ccdd0d50c8a78242ef753b6b3c57aa271c6432bc6a5786d5250088c"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep11.pt",
+      "bytes": 32440965,
+      "sha256": "95abad5a77a612323decf7d6fb24f479df5b13682d9fa3e7717e04ed23b62c4a"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep12.pt",
+      "bytes": 32440965,
+      "sha256": "e023dee69c5c9eaa4133646050e3586ba6cc4f3820f0d7276d2bb6148dad623e"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep2.pt",
+      "bytes": 32440917,
+      "sha256": "ac34331c3ed03421ed46907c1946d10d341615b6fb2e4b311de69d9b518e2b8a"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep3.pt",
+      "bytes": 32440917,
+      "sha256": "11a6c6a02034fd08fe55522f1651356a812d0dbef13cc7faa85e3237315538b1"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep4.pt",
+      "bytes": 32440917,
+      "sha256": "1342b731fe958830cacc4d4196a4fb76735e6410a1e31bcb72a3d36900ae6196"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep5.pt",
+      "bytes": 32440917,
+      "sha256": "0301d22cf1ef416b8c376320928bc956b594e874c9f708ac8603c7b24d2389b6"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep6.pt",
+      "bytes": 32440917,
+      "sha256": "8623009cd63e7438ed1c54992f03c06651432e382a17d101da1d0d09675b81bf"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep7.pt",
+      "bytes": 32440917,
+      "sha256": "86efdf042d9535acaa484d339090b6c6b89687092e6a623561408afa3ed67b7d"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep8.pt",
+      "bytes": 32440917,
+      "sha256": "a9c6350bd277a054916095c7182e8058b2c29e723a0838060b16bb18fc31ee7f"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\ckpt_ep9.pt",
+      "bytes": 32440917,
+      "sha256": "0cbffde4e21b9d6b6d60f055a93498d275678443d4fc914550c29c991b5323a6"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p2_eval.json",
+      "bytes": 16959,
+      "sha256": "afc560c6496810187963abf83ed957c1f450e0bcbb7f251fccf60469f4b0dc20"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p2_model.pt",
+      "bytes": 83895317,
+      "sha256": "32fbaac40df9b4ca7f1958042f0f841cc77ad539fca786a70a13c63b469cb0b7"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_g1_eval.json",
+      "bytes": 15188,
+      "sha256": "ab6618dc0917d9bb0e10f482217e283a2469d75877221afa85ecf4a80f5a1dea"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_g1_eval_v2.json",
+      "bytes": 7340,
+      "sha256": "1c10a168bca8035a02a72905988a82a9e031a523004e88171686cd6eeaa6d683"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_gate_calib.json",
+      "bytes": 32696,
+      "sha256": "ecdc10e4155073f1d18e836273fc6e6f96c984ed755a1deca61771d6ae2d9628"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_gate_calib2.json",
+      "bytes": 18387,
+      "sha256": "ffde70212eaf3ad2e1e424b89533486d1036fc13023b2a702c43a014dc4e7b3a"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_gate_grid.json",
+      "bytes": 13773,
+      "sha256": "75d97f1b5dbbfc2069e473ad4b1922b47905d3a15936a1aa10d304f092db4e54"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_gate_grid_full.json",
+      "bytes": 29601,
+      "sha256": "188aa6bb3994c1f5d5d3653bf9bdcb0b5e5a6f696e47c148aef5eb4443ffb7ce"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p3_slot_whiten.json",
+      "bytes": 2017,
+      "sha256": "4671f05304339b5d1bb441a1146155974a5380e3420b5210e2072e79a7fc84df"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p4_gate_beta.json",
+      "bytes": 12554,
+      "sha256": "4417cdbb9eff6fe5a1d54a5ac53eb9af4b3b4112f48563cd1ef1166ffa25d13d"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\p4_prefix_diag.json",
+      "bytes": 3801,
+      "sha256": "a0d135bcd2f7c193db57405be800d7b6e10a1a05c41edab247d339b7495b8b1d"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep1.pt",
+      "bytes": 33787273,
+      "sha256": "73dbca95dd685ec6c343eb3f646bcdd324b58d93a752ef855c60e8254a92dadb"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep2.pt",
+      "bytes": 33787273,
+      "sha256": "9a095802e3458b01292763ee81bc61ab3f3a0e5b2ffa9c02e41fc5b6487efedd"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep3.pt",
+      "bytes": 33787273,
+      "sha256": "822f251a04f2b467f0dbcf6e5e356a37839c95b897f514422e851c74a75950b4"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep4.pt",
+      "bytes": 33787273,
+      "sha256": "cb7c5113b8cc8b7a774ec824ccf3fb6944aa12d9e4a46fcd5dc4150dba8ef395"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep5.pt",
+      "bytes": 33787273,
+      "sha256": "a34235daaa80db60970f2693d6dd3d84ec3060c578e34a9615b0c36e25eb71b4"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep6.pt",
+      "bytes": 33787273,
+      "sha256": "9eb08139c9b1f53695eba3864a83991fedf31fea2432483b7be7de1780841a89"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep7.pt",
+      "bytes": 33787273,
+      "sha256": "2b888c7309d53319b991ed26e7c4c02ff1226f66fe44519825ba03fd9af8a899"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\ckpt_ep8.pt",
+      "bytes": 33787273,
+      "sha256": "eeb41d26d31fb72cb70657729eb45f4ad3e9f3b5648967bdf5115c39665613e8"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\p2_eval.json",
+      "bytes": 17085,
+      "sha256": "f32cc8a67085a13c52742d61f1113769dba0fa9b49455b8b94b162c6f0cd247f"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\p2_model.pt",
+      "bytes": 85463049,
+      "sha256": "378ae55c48ac2303c9206d75ae39ef6987b7572906bc74f765cb89902adeb1d6"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\p4_prefix_diag.json",
+      "bytes": 3819,
+      "sha256": "172ae7eef83eb71c6277acd8a3c578624dab923c042ddad8274f4a2499df4ce7"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep1.pt",
+      "bytes": 33787273,
+      "sha256": "bc4b8599d93db11b9a3dbec459774be1cdfacac8ddb54bb87aef97713bd2f727"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep10.pt",
+      "bytes": 33787327,
+      "sha256": "883941a608786e9f6aa1a04708544f8fb7912667ec3c2a24077a452f9ed323c8"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep2.pt",
+      "bytes": 33787273,
+      "sha256": "98bea670401aa39b546e04ea6b35fbbf24b5b9e4562b1392739dabf305f49e5d"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep3.pt",
+      "bytes": 33787273,
+      "sha256": "7ba79b5d0c0f021b0198d60dc327cf91bc5b57f28bf7b3f4a813527dc8385995"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep4.pt",
+      "bytes": 33787273,
+      "sha256": "c89097e2f4c038e955718baaf1b9aed80f43112605f584afb615b37fdd3ba1da"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep5.pt",
+      "bytes": 33787273,
+      "sha256": "dc7d5a1c9c771b0d684d6718601767ad3d03088f1fe22424716d6fee1f481481"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep6.pt",
+      "bytes": 33787273,
+      "sha256": "36f110817e019df794a8af71016412b66140fc2eeaccc1318f2e0038513db8f6"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep7.pt",
+      "bytes": 33787273,
+      "sha256": "5dfe9e91b76c735b29ea2b113f2720376f74e4af05966b43e038bc6931f7974b"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep8.pt",
+      "bytes": 33787273,
+      "sha256": "ede99e0f7e5c24814a7ea980f4817f0a26d8a2c2da799e9b9467852fef6a5718"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\ckpt_ep9.pt",
+      "bytes": 33787273,
+      "sha256": "073dfb065eea2d5cdcead4eab7f4cc8bcdfb03fc91c17a5e83db38b88b116501"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\p2_eval.json",
+      "bytes": 17091,
+      "sha256": "27ac20df1632d188a70351fbc6635e2e67b1fee786e228142cff6e938c1965ec"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\p2_model.pt",
+      "bytes": 85463177,
+      "sha256": "43b12c9b68a3556a4392e3e4e126034bc5e085b174975fc56a83a21710827f8f"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\p4_prefix_diag.json",
+      "bytes": 3817,
+      "sha256": "132a65d1da373a01fb48254bf1977207341bbc0727d1eaaed0f17e63ab15d96c"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep1.pt",
+      "bytes": 33598657,
+      "sha256": "a3b6ff41f33bac44cabc03c0760fa3c41e193beed8d0383ed9a9634f79209d4c"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep10.pt",
+      "bytes": 33598715,
+      "sha256": "d196c4a5ec29867f47db64a1be27b8d10536216268d975e3bad8ae0e7f23f599"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep11.pt",
+      "bytes": 33598715,
+      "sha256": "6eb44ff16c1ec611e60c73c86073e734a5dd2adecbc86c2d4c0d72ad3bc07d24"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep12.pt",
+      "bytes": 33598715,
+      "sha256": "a49d5d004638efbeeb243523e72f6c343ace2087f48b7913244dddd784fd56e1"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep2.pt",
+      "bytes": 33598657,
+      "sha256": "c2201427386fa2f90cd3be75359ce6a3dcf5d914367de8b22c6a0fe2c609430a"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep3.pt",
+      "bytes": 33598657,
+      "sha256": "5e14fe35bddd189c2abca75439474b1277c56e07844b501d90b51edb4b9f7ab3"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep4.pt",
+      "bytes": 33598657,
+      "sha256": "8d15148a65df5a10b0969d0627dd950fb9af8aac450a474b6f3f9ffc6deae515"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep5.pt",
+      "bytes": 33598657,
+      "sha256": "ad194f9e10ebf77ae0e7d7b34a20e3ef7905f2a027bd82ec4b3cda59be8f4f6f"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep6.pt",
+      "bytes": 33598657,
+      "sha256": "7437001277521bc5fc56a2085e5beb4856d9687a9c7ae0c38016da1fa55470c9"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep7.pt",
+      "bytes": 33598657,
+      "sha256": "e4a56f2ec9deab0c73747c5af1b622756630180eabbce52e1a79627e763e9ed9"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep8.pt",
+      "bytes": 33598657,
+      "sha256": "921b3911a1a59b7cbd0a4f6b961b957c12860d3811c0c94fd7003712fe5d2d4a"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\ckpt_ep9.pt",
+      "bytes": 33598657,
+      "sha256": "e228bf0e7c4ed1e4e0b602254ea52e3ad8fba5f1331a46b838325c61a201b6fe"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\p2_eval.json",
+      "bytes": 17151,
+      "sha256": "912ff4303bf7c218f16c4af163c9db9488201b85958198470f2ae1e548f629c1"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\p2_model.pt",
+      "bytes": 85251009,
+      "sha256": "4af7a637306f7df0e503eaf7a8d38ae9d8c35c0368b6f5507fdc67d5583c6905"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\p4_own_shuf_diag.json",
+      "bytes": 5267,
+      "sha256": "631c52f2803e39235fb603a3697eba6453f537cd8b754d67e3ca9ef11516fa89"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep1.pt",
+      "bytes": 33697473,
+      "sha256": "08bf05920723c0a8f0457b288751819e05eb753827135ab7667cd8685b1e4fa7"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep10.pt",
+      "bytes": 33697531,
+      "sha256": "f016c2229c22c4f01c33e5e5c4cb03646cb55d5e14b05dd4857fab9b3947aa9b"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep11.pt",
+      "bytes": 33697531,
+      "sha256": "095aab0a7edfaf5699f6c1141713f0fc1d753d5315befb1738f2da45c403c7d4"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep12.pt",
+      "bytes": 33697531,
+      "sha256": "3c74a92b55549b7924dfeb1d789365f39e1f4bd53adb80bc2f5903ad0644f2d8"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep2.pt",
+      "bytes": 33697473,
+      "sha256": "b8425b465d19ca7602eb7112d0dd5149cd2f0c49b126a9502d0a0a562fe39ea6"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep3.pt",
+      "bytes": 33697473,
+      "sha256": "8cdf280f2df34d0fef4ff4387649e27ccefc8f14a9a1a31ed2f55c17638b5476"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep4.pt",
+      "bytes": 33697473,
+      "sha256": "c3598318f0fc9423fb7c7c17d8a48d11103751588d2e5e603e224340b5187b60"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep5.pt",
+      "bytes": 33697473,
+      "sha256": "30b9a5911efd84d73636485aba118ad4486ce884bd25ddfb278ea011017677cb"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep6.pt",
+      "bytes": 33697473,
+      "sha256": "3677ab651d88bad1c06f37fb89309655242936ed11297c757db030213d13b4e8"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep7.pt",
+      "bytes": 33697473,
+      "sha256": "793945bac34f600a66dc1f3aa10fe996512f98bfcd3af00555ed85e90df1c6e1"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep8.pt",
+      "bytes": 33697473,
+      "sha256": "6f0618abdebf3d12c91ad7a4dc7f6a03ab8f6581805280d7ea2bc0c5385fa817"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\ckpt_ep9.pt",
+      "bytes": 33697473,
+      "sha256": "2a40a2809083ff068657df0e62188ebfc2503f9da36dbe10c1bf1c6d5fcb6581"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\p2_eval.json",
+      "bytes": 17181,
+      "sha256": "025fff5fdfa4fbcc755a563919a37d7cb469e334ceb35c1e8fcf2ec65ed05e09"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\p2_model.pt",
+      "bytes": 85349825,
+      "sha256": "be8d40eb078109fd9c365dd404c21b235251bb832d6826713375d101ba840a3a"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\p4_own_shuf_diag.json",
+      "bytes": 5220,
+      "sha256": "ad473f0d3a318a4bc59abc3405ca10141cc89bfdde9f673d8c8dbccf7a1395a5"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\counterfactual_generations.jsonl",
+      "bytes": 26689,
+      "sha256": "a5268427fe3fe67bc239c012abc72a5f014b19557869b5f26aeeebd0a209a65a"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\direct_stats.json",
+      "bytes": 4107,
+      "sha256": "003ad8f4b2d2c0b00ac26085ac6c4e4f3454b24d37c0bcbf6a4645078a3fc523"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\direct_summary.json",
+      "bytes": 8513,
+      "sha256": "d460f550238cd9c81b22d6bc84343a69b06598f90f2eebab531c1f8027c131d9"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\guard_generations.jsonl",
+      "bytes": 22060,
+      "sha256": "acd507ebd1149212f4d286e5e6ba6e0f3731eaae8d269c1cd7e2e5a0446ff4dc"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\guard_judge_key.json",
+      "bytes": 360,
+      "sha256": "40f03105ff97f8cdcc8bd869b92741d2e608223f4901fc6d545a4e07ac7734cd"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\guard_judge_packet.json",
+      "bytes": 7205,
+      "sha256": "1c5b8ecb8079fdee8ade19cdea1ad0ff16f7c70808bd4813ededb7f323df1747"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\human_rating_key.json",
+      "bytes": 810,
+      "sha256": "c07061d0960703f1cef9b42be913732311252b165e15aac8fa9cac34e9c60e33"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\human_rating_packet.json",
+      "bytes": 32869,
+      "sha256": "df5bafce05ac214f73580a402e88a7e4ac63e76afaa642cdd54e08e71305bb5c"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\human_rating_README.md",
+      "bytes": 512,
+      "sha256": "616e32bb2595ca2e58956228bedbd67c0a3548afdcfa03375295d1f66c0156fe"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_compact_1.txt",
+      "bytes": 7810,
+      "sha256": "8167f2b5971f8273167ca51ab639a6a8b89b39c1a4e627ff3a834a8fe841b6ed"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_compact_2.txt",
+      "bytes": 7995,
+      "sha256": "b4a37df460e47a7dc10df5b3ba45118e9f720e2bdbce98330dfc92af6efc61e7"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_key.json",
+      "bytes": 12539,
+      "sha256": "8025e92013a91476d7e314bf76cdfe554ca5cfb11393ae65e38894d0fd1d0069"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_packet.json",
+      "bytes": 20608,
+      "sha256": "fad8ccd1b8b16a4bcea6ab95a348c344f7121cf1ef1d3406dfa77432e00bcd4d"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_prompt_tone_1.txt",
+      "bytes": 10573,
+      "sha256": "eadfba16378ea20d1c6a90e3f1ebe2bd593be1cf60f25dc69881ccd70c9090be"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_prompt_tone_2.txt",
+      "bytes": 10560,
+      "sha256": "74a1e167568241c2cd64573f7931713f8acbe98a02dc1981a2749e6077fa02f5"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\judge_scores_subset.json",
+      "bytes": 2767,
+      "sha256": "b87484ea8b7a19a3b936aa8e1aa5bc345cdddabb499a1b759979b0491a7c244c"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct\\tone_generations.jsonl",
+      "bytes": 104849,
+      "sha256": "aae66b869efd495e006be217a4ee1e79e2b2dd3ec3bcbd08ca0ef9e36416eda5"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct_smoke\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct_smoke\\direct_stats.json",
+      "bytes": 1182,
+      "sha256": "e3a53f4f09e7ac23291a9b8ebdbde524655035660b2d1e340ec796accf6c106a"
+    },
+    {
+      "path": "results\\p2\\run2_slotorth\\direct_smoke\\tone_generations.jsonl",
+      "bytes": 4218,
+      "sha256": "1081001a38e72d35c831eeccb44d36467e8cb158645ccd00658a84d6250c6f65"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\direct_smoke\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\direct_smoke\\direct_stats.json",
+      "bytes": 1896,
+      "sha256": "b7eb349b9aeb012ea86bb8badbe8ee922704a43b6338fda8609714fc9ff4d38c"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\direct_smoke\\guard_generations.jsonl",
+      "bytes": 2312,
+      "sha256": "e1462a567a004f9b08b4b888d8c710c46fcd546a406ce943b975f719827e8e25"
+    },
+    {
+      "path": "results\\p2\\run4_prefix\\direct_smoke\\tone_generations.jsonl",
+      "bytes": 10626,
+      "sha256": "45e2adb39955111b08f532e037ae97b609e3f411af9ef8a39c27a0d69dd905f8"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\direct_smoke\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\direct_smoke\\direct_stats.json",
+      "bytes": 1996,
+      "sha256": "13f3cd49c9b177c636799337d6c53be1593ea5ac8247a34198b85e69127fd8f7"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\direct_smoke\\guard_generations.jsonl",
+      "bytes": 2316,
+      "sha256": "53bebfd4b8c49d4dc9264428779471949104b71396840c5ff1febd1d995f1ec4"
+    },
+    {
+      "path": "results\\p2\\run4b_prefix\\direct_smoke\\tone_generations.jsonl",
+      "bytes": 15361,
+      "sha256": "206f82ded8f310098a3bc6ce0714f8ee7e4c179cce727c20e23876af8e1d656c"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\direct_stats.json",
+      "bytes": 2571,
+      "sha256": "20b25e464deb942ae7b550a5b191a57a259d18bd5fd5da7b82e4c5b4bc103aef"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\guard_generations.jsonl",
+      "bytes": 4774,
+      "sha256": "686e72cb47c19a19ddf808b09e6ee7833c0f7f04fc0285785f299332792ff2c8"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\guard_judge_key.json",
+      "bytes": 180,
+      "sha256": "04d6b4f130d14a2c4a0f517f1fe53e52953e4a8b9ead69fe463832e061a0f77a"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\guard_judge_packet.json",
+      "bytes": 2497,
+      "sha256": "6294ba5b1281b78e1ff6b4da0aff7c9546c37dab0367c9019253c61e76729c89"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\human_rating_key.json",
+      "bytes": 403,
+      "sha256": "c72ab187666e8e8dc969b70669ff264b47f07c2f643f57790d5798489d170f49"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\human_rating_packet.json",
+      "bytes": 17932,
+      "sha256": "3fc02664ffbee03372698eed04e337a6f8f329412db9547915ee1a0b4a0dab85"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\human_rating_README.md",
+      "bytes": 512,
+      "sha256": "616e32bb2595ca2e58956228bedbd67c0a3548afdcfa03375295d1f66c0156fe"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\judge_key.json",
+      "bytes": 19938,
+      "sha256": "73573f85865fc2dd004fbcd284a727fa277b200f73a541a3d52d0a27e2f9a59d"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\judge_p4_1.txt",
+      "bytes": 13320,
+      "sha256": "7f18ae134d6ecc3a096d6bbab7a6302dd6c362e513153462fbf4b75dd80b06c3"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\judge_p4_2.txt",
+      "bytes": 13988,
+      "sha256": "6975958f6dd6ca64f54bee4ddd05c02ed24a50a9470f926d021c75aacc069fb0"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\judge_packet.json",
+      "bytes": 27751,
+      "sha256": "c313644ae27f5592c3ea4b4f2d8591f46bc01fc1adccd56bdf4b14c9ec27021f"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\judge_scores.json",
+      "bytes": 7915,
+      "sha256": "fa3d3411d016de5792c5272329168fae9de3f77cc3f08722e40c790a6d502a1e"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\p4_summary.json",
+      "bytes": 15719,
+      "sha256": "59656f26594c73304cd326ff7bb86bd4fc6051df52773ddd237b1aa3ccc6dc43"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_mini\\tone_generations.jsonl",
+      "bytes": 41957,
+      "sha256": "0db7f5ea8aa5951b1cbf8d2cbaa714fbc8dfd2fe30f95a03b18e643d5528e217"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\direct_stats.json",
+      "bytes": 2821,
+      "sha256": "f433c5c653c36ec06f6741515cce74008f82a0eb78ad30748e648685e0b8745f"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\guard_generations.jsonl",
+      "bytes": 4774,
+      "sha256": "686e72cb47c19a19ddf808b09e6ee7833c0f7f04fc0285785f299332792ff2c8"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\guard_judge_key.json",
+      "bytes": 180,
+      "sha256": "435e27df7712cd0c419f1e7bc40eeca6f493ddda7a586b284e2ded40c0c78583"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\guard_judge_packet.json",
+      "bytes": 2497,
+      "sha256": "37593cc9204f6e1be875c3e03a7e989697de203d0e2ca298d850791ee6343b0b"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\human_rating_key.json",
+      "bytes": 403,
+      "sha256": "cd1756a044705b079c841ac3e5e7c85b663ce300b242219e13c81777019e19fa"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\human_rating_packet.json",
+      "bytes": 17932,
+      "sha256": "e66d6a1f3d254679c0e89df2ed67c7f1c9b745a6c6fa8b8e95ef060d1a2c793c"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\human_rating_README.md",
+      "bytes": 512,
+      "sha256": "616e32bb2595ca2e58956228bedbd67c0a3548afdcfa03375295d1f66c0156fe"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\judge_key.json",
+      "bytes": 31901,
+      "sha256": "31d623e4b47b3c84aff1fc08bc9020dad8feb6334b4eff28e28a4f9c8601a919"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\judge_packet.json",
+      "bytes": 39058,
+      "sha256": "f27b6eaedb0cd22e9bfad94475d747c889b225450a135165617419203fc34b56"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\judge_scale_1.txt",
+      "bytes": 18620,
+      "sha256": "23576766488c828b7b7228219a84cfdc23da06afa1e79a6e5cde262ec2ddca01"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\judge_scale_2.txt",
+      "bytes": 19413,
+      "sha256": "955c58411927298d0d3809832319d1dbc02910f35ebcd8e47a8d8eb74c19e71d"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\judge_scores.json",
+      "bytes": 11971,
+      "sha256": "892d9eaf100d7fd67d6d989453cbc49a8f73ef86f24e98a07b7ca0eff3b41e1e"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\judge_summary.json",
+      "bytes": 17045,
+      "sha256": "173f38c796540f5c4ec28bdb89412ab1fae2348bcb7409c82650aca1acdd3313"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_scale\\tone_generations.jsonl",
+      "bytes": 56036,
+      "sha256": "c857ddae424b9dea568cc8ff330cda295be2f16340ff5736a1f9b30a316c6161"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_smoke\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_smoke\\direct_stats.json",
+      "bytes": 2030,
+      "sha256": "58178a81ff8292c9fe4f32078499b601ec28328428370c6446b3fc43ce9529a7"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_smoke\\guard_generations.jsonl",
+      "bytes": 2387,
+      "sha256": "dd421acb45b28c2e3315c6d790e96e1bd3c09a6a113bd6a5249419af5a6bb65f"
+    },
+    {
+      "path": "results\\p2\\run5_histfilm\\direct_smoke\\tone_generations.jsonl",
+      "bytes": 15384,
+      "sha256": "dbbddc6e82fe195c6eaac2423e935fa3a5d7403cd761918b089e047d54613979"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\counterfactual_generations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\direct_stats.json",
+      "bytes": 2657,
+      "sha256": "021dacdc946f175e84a3ae909f11202af83b550afabb4450d5a247675c9fe9de"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\guard_generations.jsonl",
+      "bytes": 4988,
+      "sha256": "1cc11fae58cf530debe05a907d1ac9ac36622aa4c376a8b52ab5e010634ced0c"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\guard_judge_key.json",
+      "bytes": 180,
+      "sha256": "04d6b4f130d14a2c4a0f517f1fe53e52953e4a8b9ead69fe463832e061a0f77a"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\guard_judge_packet.json",
+      "bytes": 2713,
+      "sha256": "4655cb7df500c8acfa4f3673baa3d2d27d617845169ccd896c6b543390c0dfa8"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\human_rating_key.json",
+      "bytes": 403,
+      "sha256": "c72ab187666e8e8dc969b70669ff264b47f07c2f643f57790d5798489d170f49"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\human_rating_packet.json",
+      "bytes": 18150,
+      "sha256": "adcb74d068dbe9d5eb158b1b0332227f7d173e5932e1235c02607fdd892b8181"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\human_rating_README.md",
+      "bytes": 512,
+      "sha256": "616e32bb2595ca2e58956228bedbd67c0a3548afdcfa03375295d1f66c0156fe"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\judge_key.json",
+      "bytes": 20312,
+      "sha256": "b2502c8371f2e06dd3cc079fce8ad3f1b6119170eba32883f8943a05dd57cd18"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\judge_packet.json",
+      "bytes": 28125,
+      "sha256": "cdf418f7031e523fc15001dbf11ea08c66b3b5df45839f2364180f6e3e5af4f1"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\judge_run6_1.txt",
+      "bytes": 13907,
+      "sha256": "0b208e9b9026b444ac3054015f3bb5f0f847df858082170f2f4386fd836b60ee"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\judge_run6_2.txt",
+      "bytes": 13877,
+      "sha256": "27ec4e5a5f2f5020bfd7edc3674c44ea7d2e18dea79d5b0c56cd93e1fcae0040"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\judge_scores.json",
+      "bytes": 7913,
+      "sha256": "208c134bce2e7f756956348ced58162bd11ce5c9b5602f16466b4bba037de2ff"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\judge_summary.json",
+      "bytes": 16333,
+      "sha256": "59ddd5516b0a01ec96ce81cb4e42d1e4dc65cc93bf42428cb275da53e7fd552a"
+    },
+    {
+      "path": "results\\p2\\run6_flatcos\\direct\\tone_generations.jsonl",
+      "bytes": 37847,
+      "sha256": "591e9f16256ab7702f30208cae69ac3a6e379d713294956702ac872fb462488a"
+    },
+    {
+      "path": "results\\p3\\p3_content_labels.json",
+      "bytes": 5221,
+      "sha256": "07b135bb137c9752597d693acc9a68f234d3242e99828020c2b62bbaac4f5212"
+    },
+    {
+      "path": "results\\b_tract\\v2\\guard_generations.jsonl",
+      "bytes": 7732,
+      "sha256": "52ed9ad693442fbb880faae7192733c9633d5f95c0dba2a2c88301cf9bdf5aff"
+    },
+    {
+      "path": "results\\b_tract\\v2\\human_rating_key.json",
+      "bytes": 978,
+      "sha256": "0a6fe0c2cfb17ebe1ef6fe2f72c52b8c2e87bd9131e70b7a135292626beeb4a5"
+    },
+    {
+      "path": "results\\b_tract\\v2\\human_rating_packet.json",
+      "bytes": 34092,
+      "sha256": "e6acb233c3e3fb14970ad8e6aaafac0926d7ef58ddc9ca029f3fbfa2ed3c3abc"
+    },
+    {
+      "path": "results\\b_tract\\v2\\human_rating_README.md",
+      "bytes": 173,
+      "sha256": "369edf464ba0e1901f791ba6c660622de0f88675d845ac3537694c21b273a86b"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_doubao_1.txt",
+      "bytes": 23582,
+      "sha256": "7b41762e2e7bd71bfc39cdecdb82cc49e9c433a94b3cb44ad60a79bdc7647cda"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_doubao_2.txt",
+      "bytes": 23574,
+      "sha256": "4e94cb91a97f1c499ee5865dd22e981474dbc1d27afdc92aaff77eaa9e1fd581"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_glm_1.txt",
+      "bytes": 32274,
+      "sha256": "1233d772796304d599951a45b5f24fb55559d64452fdd65a82d791829d975918"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_glm_2.txt",
+      "bytes": 32176,
+      "sha256": "3b7458c0e52155a2bfb3255acd19c971bd4e825312fbe321995473dba5c1f752"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_key.json",
+      "bytes": 52503,
+      "sha256": "03aaade29d325a97cfc684057338156d61613c44893541514a763dcbff979081"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_key_doubao.json",
+      "bytes": 31253,
+      "sha256": "0666c45e1ddc3376ea1301a5147ae241714691142f778c3d94e0f66b74680910"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_packet.json",
+      "bytes": 65737,
+      "sha256": "9309bbf8e487e7746c6715614cc8d71e19c7f3a6e9d2090e21015df804ce7d93"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_prompt_1.txt",
+      "bytes": 16902,
+      "sha256": "aa37e9895f7906e87a38d376441fddf10318f535a9f4dd051dd15466e894b8ce"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_prompt_2.txt",
+      "bytes": 17930,
+      "sha256": "58703b3887b670ed55d25d6c29db247dbbc9fdfe9c3584f1dbf1530545532d58"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_prompt_3.txt",
+      "bytes": 17377,
+      "sha256": "8b06933c897d713406bc6359481643c28c57bc60cf706947181be7d2c7a4a354"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_prompt_4.txt",
+      "bytes": 17357,
+      "sha256": "8b031da0ea2a5deee342926f1e20b905a696cda39d6c3a4f67c3b8cb2ccd03e6"
+    },
+    {
+      "path": "results\\b_tract\\v2\\judge_summary.json",
+      "bytes": 17379,
+      "sha256": "b8a0f14eeee5e1cfe9b5f8f8e4c7cbf28226d658bcfef4c355ed27f77743a9ac"
+    },
+    {
+      "path": "results\\b_tract\\v2\\steering_generations.jsonl",
+      "bytes": 68395,
+      "sha256": "c74c6bd6f201ee53282963606833d35d5db15821b541526d9ca635fd3f5d1595"
+    },
+    {
+      "path": "results\\b_tract\\v2\\steering_stats.json",
+      "bytes": 2552,
+      "sha256": "4eb9e31caf33fcd7cb95cac130b72e7bf2951d310fb6bbc0ef4bbbedd489af5d"
+    },
+    {
+      "path": "results\\f_tract\\film_generations.jsonl",
+      "bytes": 37914,
+      "sha256": "f53d665ee1f60ed06b1f86a953b8a0db86def9b9605f8857cf0cb752cd374324"
+    },
+    {
+      "path": "results\\f_tract\\film_guard.json",
+      "bytes": 4858,
+      "sha256": "4dd8a91c0f43aedb1de9eb5efef71fcc164e484534a6d22ee3b8287d777cea93"
+    },
+    {
+      "path": "results\\f_tract\\film_l16.pt",
+      "bytes": 1283495,
+      "sha256": "9c2b427dd8e9fce7e42d4a2b0812ecf5d29a259e536d31b6e66df27849ab8456"
+    },
+    {
+      "path": "results\\f_tract\\film_l16_log.json",
+      "bytes": 4301,
+      "sha256": "5e06120fedb052389bd796c88baaa482d66ef0124b286f6398185b3244ea4ec7"
+    },
+    {
+      "path": "results\\f_tract\\film_l16_s1.pt",
+      "bytes": 1283525,
+      "sha256": "47ae6479313fc72ee10d9019e8df706328712f6ea8835f7f91018c543a7d1fdd"
+    },
+    {
+      "path": "results\\f_tract\\film_l16_s1_log.json",
+      "bytes": 5031,
+      "sha256": "ce8029b17b82622234378cc4d5f9c3b4e083b9ac26afa668dfdf12b3f02b4561"
+    },
+    {
+      "path": "results\\f_tract\\film_l16b.pt",
+      "bytes": 1283505,
+      "sha256": "f762d245cc443160108d344ee5724a7813d99081b8c9ebd07f6f2609210605bf"
+    },
+    {
+      "path": "results\\f_tract\\film_l16b_log.json",
+      "bytes": 5033,
+      "sha256": "d1bca7d75e5d1f13b45149d4424c6aba027aaad5dfd84e7c8b5979421fc28f58"
+    },
+    {
+      "path": "results\\f_tract\\film_stats.json",
+      "bytes": 2478,
+      "sha256": "87b351a8abab0df4b92e213ff66537a22e9130c6faf6273b16e0f007a391e026"
+    },
+    {
+      "path": "results\\f_tract\\judge_doubao_1.txt",
+      "bytes": 24877,
+      "sha256": "4711911de2f144ff0c8c4decf435d05d03492af029e31adaf0f10d4e2fc58789"
+    },
+    {
+      "path": "results\\f_tract\\judge_doubao_2.txt",
+      "bytes": 26435,
+      "sha256": "bbc39d46b43c164a5bd8534b5b80cf97243e8286db12af75f796138bfda9b871"
+    },
+    {
+      "path": "results\\f_tract\\judge_doubao_key.json",
+      "bytes": 34431,
+      "sha256": "7676a4548a45ffda947c1400b30fa4b9230b08292642799735228ebdcea04675"
+    },
+    {
+      "path": "results\\f_tract\\judge_glm_1.txt",
+      "bytes": 34430,
+      "sha256": "de558cd011741d2373648193ad9dec9301a5c6b052ac6590cf1287118a5363b3"
+    },
+    {
+      "path": "results\\f_tract\\judge_glm_2.txt",
+      "bytes": 36327,
+      "sha256": "afee608c494d17a4542c4b677ab40dda232c771149fef1ecc4e971dd5791acd9"
+    },
+    {
+      "path": "results\\f_tract\\judge_glm_key.json",
+      "bytes": 54880,
+      "sha256": "5ca7fd566c9ac32e5ee6ffbb0f955706fe33bcd60a488b9b6c7b850c55114a66"
+    },
+    {
+      "path": "results\\f_tract\\judge_summary.json",
+      "bytes": 37166,
+      "sha256": "14a2909f0bb05323334087fd6e1cefa265b48423b3f604485f307acd5b233143"
+    },
+    {
+      "path": "results\\f_tract\\mem_probe.json",
+      "bytes": 1059,
+      "sha256": "c7d0beb23fb62800df60864dbba4cb38656b854d2b41cbc29a1acb18df7e663f"
+    },
+    {
+      "path": "results\\f_tract\\slow_warmth_probe.json",
+      "bytes": 1678,
+      "sha256": "e0664952c2c747df61d6241c6d2f5ec5d1b0224a4c3a916866c90f8f4244de0b"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v2.pt",
+      "bytes": 2528797,
+      "sha256": "afcfb2a357890cf91cc55fef4f70c61e2163ef54787448377a632d63c4324190"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v2_generations.jsonl",
+      "bytes": 42367,
+      "sha256": "07c52b67474e201344e7e808e56da5923866a87c7d81f0c17cdb85b4d6997dd9"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v2_guard.json",
+      "bytes": 6325,
+      "sha256": "02f40d956894650ceef0fe01649863d9389b21f896803064d179ff2766417ef0"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v2_stats.json",
+      "bytes": 2159,
+      "sha256": "f79f902f903fa83676ad2d6fd0aa1741724ee84b0cae3f2bd570e18eeb137288"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v2_train.json",
+      "bytes": 3987,
+      "sha256": "ad64ac02c5a2b00044e39471889eb2739699405976ba80b9381f20c0a2bb0a07"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3a.pt",
+      "bytes": 3792219,
+      "sha256": "9e5e89361eea4947fcfbcde85604ba1c672d331f045872cfa220eb8abeecf440"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3a_generations.jsonl",
+      "bytes": 44897,
+      "sha256": "aa8e40ba481b9c2517849f7e4524c416f7d773cadd538f1d7b777c10103bc70a"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3a_guard.json",
+      "bytes": 7636,
+      "sha256": "3d7bb2edc545fac86eb76ae927880f778ddc83f1139c0d489f4f22e4e9afafe4"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3a_stats.json",
+      "bytes": 1972,
+      "sha256": "815aebbe1a7a8a27278241fc7ab34a5e12f6ff4260253d029320091072da737f"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3a_summary.json",
+      "bytes": 23699,
+      "sha256": "1cd71a335fb53481ad756eefe0b0ed61d9cfef50502b15acc9243a0e2d5b3fe1"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3a_train.json",
+      "bytes": 4712,
+      "sha256": "c473183ff7dc2e67540e7d34e5130fa8a0079b499c5e835d722b63ba10014ed2"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b.pt",
+      "bytes": 3792283,
+      "sha256": "58568720405d891e76009b6a4a71e49d1e3ef395cf7f1b3bb3ea29a9640b1652"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b_generations.jsonl",
+      "bytes": 45908,
+      "sha256": "2bcd39cd12c3a2225c6c86a1c72adc7e73f40e6971ff9f1a8db89524ff1b798b"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b_guard.json",
+      "bytes": 7581,
+      "sha256": "e24e1bcfaac32cba521011bf377b25c323fb6439282ba8995737b590e2119a88"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b_stats.json",
+      "bytes": 2154,
+      "sha256": "eaf75c9c64d8f03399e9d778ab641b25572ea5664a9c132beff1680a68a4d35a"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b_summary.json",
+      "bytes": 22776,
+      "sha256": "d9196ff930420c54b2d93ff23f8d814de0099e0dc4dbfa6ae0f3c402b25f90be"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b_train.json",
+      "bytes": 4772,
+      "sha256": "27b97aabb2e3b056d360bca0297d77cda077d3e9b6806a0088bdbe1346d8e14a"
+    },
+    {
+      "path": "results\\f_tract_v2\\film_v3b_wtest.json",
+      "bytes": 7134,
+      "sha256": "cf90aa0adc003c54d8f2e3a18bdfa044243022c06091e74c5abf28a9d1cf42db"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_doubao_1.txt",
+      "bytes": 30834,
+      "sha256": "072869f6e3f3a589ef2b6aae946370ddc5e0dc5a1ceaf7145478eea82fe2cdaa"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_doubao_2.txt",
+      "bytes": 30864,
+      "sha256": "73b1f75af7e88ebc550ac3f4024b122820182f70848ae6c0f506559851de271f"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_doubao_key.json",
+      "bytes": 44658,
+      "sha256": "0b8ffa0743923f01a69b64820d947c1ff2114410487afc99c39a8fc9743cb618"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_glm_1.txt",
+      "bytes": 34021,
+      "sha256": "b71e937c36f68cf3db2f0d5a717c7e7760c11e5f90ecdc4960f27bdd7ee210e8"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_glm_2.txt",
+      "bytes": 34054,
+      "sha256": "396a85f3c4133c4885cf307ba4236d4ecd85a9ea7440f128af71a50283bac6f0"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_glm_key.json",
+      "bytes": 51343,
+      "sha256": "d46b968187cab93381cd24ad3ed0992b84c53ac2dedd51b63ccb53a71e451c0d"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_summary.json",
+      "bytes": 22332,
+      "sha256": "959147a943d5ac42f2470de8895cb3333f1091f7fe4ce8fbae199db21ace505d"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3a_doubao_1.txt",
+      "bytes": 35307,
+      "sha256": "3b473acd3e0339103bfb1eb554f336c4c903b4e2c1238810d315bc82634efcef"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3a_doubao_2.txt",
+      "bytes": 35272,
+      "sha256": "2fe0d45949d42616bce7ed0da46986d8a4a5457766a7fb895785685a2c01d2f9"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3a_doubao_key.json",
+      "bytes": 53847,
+      "sha256": "995bc28adfd5b9d6339978bb7e0d0ad1b824fd96de86b27b31ef0009874c4289"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3a_glm_1.txt",
+      "bytes": 35307,
+      "sha256": "94dc2c77fd96585fd327b7a7489e9fa1f842df3336b889d1a6ed3983589f2fbb"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3a_glm_2.txt",
+      "bytes": 35272,
+      "sha256": "6d86c700eae57e46ddd79580f1d82b5a2dd74218166ed0744708b063da36e54c"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3a_glm_key.json",
+      "bytes": 53847,
+      "sha256": "0842ea2eaa25a9ddf31b08cd61872f28334a32d75d177b22b5411764f6ac80a5"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3b_doubao_1.txt",
+      "bytes": 34685,
+      "sha256": "2303a51350c45ea4f4f3fbb09a19aceaa9728e447577ee7d93025c3c69a3bb95"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3b_doubao_2.txt",
+      "bytes": 35198,
+      "sha256": "e4e07f3bd6811c7d78931f550f4fce62e5eca8d14e4fe2c7d636fe30b7dcbbc4"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3b_doubao_key.json",
+      "bytes": 53151,
+      "sha256": "d6a72cb87d86914baea161c34517f4616c75c729bcf7f16faf8a52b5e5a6e490"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3b_glm_1.txt",
+      "bytes": 34685,
+      "sha256": "6bb13d5129d069d78dad6b62ded30358d4be409c0b0395cbb5be2a373475e376"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3b_glm_2.txt",
+      "bytes": 35198,
+      "sha256": "02c878e13e69cc6e4fd0ff9854d559117a371e5fc33331b1d763851b0f456fc8"
+    },
+    {
+      "path": "results\\f_tract_v2\\judge_v3b_glm_key.json",
+      "bytes": 53151,
+      "sha256": "d445e8c6854f8972c9a1c683f2d80d62438d1aad8277969e6a2270afeae281b1"
+    },
+    {
+      "path": "results\\f_tract_v2\\slow_film_module_check.json",
+      "bytes": 5262,
+      "sha256": "9a7dd827832243cfe067873857dc65599e2dd65f3ad7289bb111949883eeed7b"
+    },
+    {
+      "path": "results\\f_tract_v2\\steer_generations.jsonl",
+      "bytes": 43584,
+      "sha256": "8133e4620ea052722e1698117879cbab5b19e1c46bd28434b9cbaa147af3ff8e"
+    },
+    {
+      "path": "results\\f_tract_v2\\steer_guard.json",
+      "bytes": 3681,
+      "sha256": "37842d51479831e6b5e74970221d3897de3fa517fef5ed81290174c88778ffae"
+    },
+    {
+      "path": "results\\f_tract_v2\\steer_stats.json",
+      "bytes": 2569,
+      "sha256": "d126b7d579168cce1b39d65c4a363dce3d60c36d7bbfddbbefb59cbdab83a7f9"
+    },
+    {
+      "path": "results\\e1_bakeoff\\bakeoff_generations.jsonl",
+      "bytes": 39755,
+      "sha256": "b618aff4a8e4bcf16a55f4ae7d0868028a3f71fb8b0f636ccdd2b215968896a6"
+    },
+    {
+      "path": "results\\e1_bakeoff\\bakeoff_guard.json",
+      "bytes": 6490,
+      "sha256": "dfbad5761b33791c90efc30da458607801ce8ac047239cb77d615242f57ff7f3"
+    },
+    {
+      "path": "results\\e1_bakeoff\\bakeoff_stats.json",
+      "bytes": 5597,
+      "sha256": "f88ee6b0593fc8b4544226a45bc6c9af39258866ce7770a203b7801d45abc0f1"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_doubao_1.txt",
+      "bytes": 28667,
+      "sha256": "7f4e118f1de4bb8d6000089c4da105fedc3269272ceda1daebe711060b274cd9"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_doubao_2.txt",
+      "bytes": 29055,
+      "sha256": "e2c0284236fe3f539b6d6f9bde185027f94e91f4fc8759c1479a1c5f992d901d"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_doubao_key.json",
+      "bytes": 41393,
+      "sha256": "a0abaf162cfe4a1c05f09d6c14db3e4104466248fd86cee135cc5a919bcab1de"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_glm_1.txt",
+      "bytes": 32418,
+      "sha256": "bb6cc9b9f02ac6a0e966e05181457d4a9314948d2b4200a4bd8440a7c8e34ed8"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_glm_2.txt",
+      "bytes": 32581,
+      "sha256": "2e8ad02d488080d8998fa623488b68cb3d6a89af097830985559cc3a5732c524"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_glm_key.json",
+      "bytes": 49074,
+      "sha256": "103208eb923dd82883449da733a43a5a58d2b4308c0508198b01c3f7189f605d"
+    },
+    {
+      "path": "results\\e1_bakeoff\\judge_summary.json",
+      "bytes": 23076,
+      "sha256": "18085d9dc68b857eca35692c32d160a5ccfc12f83d8cc1d97aebd5c84563fed0"
+    },
+    {
+      "path": "logs\\b2_style_direction.log",
+      "bytes": 6166,
+      "sha256": "eb5eb7ced76f415f3479b3b55027a11590f01d1463da351ec6bcc3d5e7373054"
+    },
+    {
+      "path": "logs\\b2_style_direction_v2.log",
+      "bytes": 6416,
+      "sha256": "3a829b7fa4bed4ddf36d64f1f753ead9c128a8789be6e3e7ebf52f9c8d1c61db"
+    },
+    {
+      "path": "logs\\b3_steering.log",
+      "bytes": 4468,
+      "sha256": "7fbb64209a571b7aaddcd37ced39da9cfac3083ac69776b3493de506f2f7a17d"
+    },
+    {
+      "path": "logs\\b3_steering_v2.log",
+      "bytes": 4450,
+      "sha256": "fbf0d92bb6c9bc9a69d11073db302a8780c8f472c1eec69d41b74a5899eb9a50"
+    },
+    {
+      "path": "logs\\b4_guard_v2.log",
+      "bytes": 122,
+      "sha256": "540bfb917d50612ea9f6fb2dd8e88e118fcf3403c64310547310f2d414a9d19b"
+    },
+    {
+      "path": "logs\\b4_hard_tokens.log",
+      "bytes": 3936,
+      "sha256": "21e787c592f0ee759cefb5684f2759b36e0d27ff1d7c409ec476a45e11dd0b98"
+    },
+    {
+      "path": "logs\\content_leak_measured.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs\\content_leak_measured.log",
+      "bytes": 2059,
+      "sha256": "98e67429eec0a81785ecafef86b8499a0df0114bf3f9171c39effb626c03f7d1"
+    },
+    {
+      "path": "logs\\content_leak_scaffold.log",
+      "bytes": 6686,
+      "sha256": "0e9e3964c4e9afc094e5cb7e8a0f2e8d3634d7e362c635114f183219544c42a3"
+    },
+    {
+      "path": "logs\\direct_full.log",
+      "bytes": 7088,
+      "sha256": "9dfa70a528aa7e6d4c6f28321c3640896bd9635eeb60db6a6eb2a1572baf6fa7"
+    },
+    {
+      "path": "logs\\direct_run4_smoke.log",
+      "bytes": 2660,
+      "sha256": "77161ae71621b4a62f0f0f2cfe4e6589a5f0ddb7144837fd354ea094c23f864f"
+    },
+    {
+      "path": "logs\\direct_run4b_smoke.log",
+      "bytes": 2800,
+      "sha256": "04ce3672b76eb63b571f1aa9acd572641c1843593464f40019c9cb58f435e8cd"
+    },
+    {
+      "path": "logs\\direct_run5_mini.log",
+      "bytes": 3584,
+      "sha256": "e8cab5ea9d1ee56dee0e459bb6406c4b554e860b7b6d7156daabe576c520bba9"
+    },
+    {
+      "path": "logs\\direct_run5_scale.log",
+      "bytes": 4012,
+      "sha256": "db6d974cc968e587ce6e96721e3aa3dde9a986e35035019c648257e15d28f5f2"
+    },
+    {
+      "path": "logs\\direct_run5_smoke.log",
+      "bytes": 2792,
+      "sha256": "29968f4efecf26c8155325180f1aad2cb253044523a08decf43b2d8364bf6cdc"
+    },
+    {
+      "path": "logs\\direct_run6.log",
+      "bytes": 3500,
+      "sha256": "285dacc93bb0a6673c96f3132ae48a7a8db7588cd618ec8e1cc11b538684e8c6"
+    },
+    {
+      "path": "logs\\direct_smoke.log",
+      "bytes": 1480,
+      "sha256": "84d4c87a7cb2c6a042a4880882d467b011a1700de15749c659b0b0337860b3aa"
+    },
+    {
+      "path": "logs\\extract_dry_run.log",
+      "bytes": 532,
+      "sha256": "072db68b963c69929124447bd09382761206924f3a51496fed8fd99fab628450"
+    },
+    {
+      "path": "logs\\extract_full.log",
+      "bytes": 984,
+      "sha256": "f6916f2dc3f8eb293b1925c840e55d7e338555386d1157c42c6cec8c1e77153b"
+    },
+    {
+      "path": "logs\\extract_smoke.log",
+      "bytes": 534,
+      "sha256": "fb7b90a40c603191389f5a6c8dcb88ac56b28a839bf17af6322c38b27e9b298e"
+    },
+    {
+      "path": "logs\\f_e1_bakeoff.log",
+      "bytes": 6628,
+      "sha256": "0af51441c95956f6432b7a8742a41b82f3f998959aa63311d04722eeca73b8c3"
+    },
+    {
+      "path": "logs\\f_film_gen.log",
+      "bytes": 3338,
+      "sha256": "518ea0ab318d6ef0ce1c7618757b590f72827e7023d40529c32dd70161ca874e"
+    },
+    {
+      "path": "logs\\f_film_train.log",
+      "bytes": 7934,
+      "sha256": "c5fed74e844f9b84f0b9273bb0f4296e54cdd8d109799c70a381acae7b4d044d"
+    },
+    {
+      "path": "logs\\f_film_train_s1.log",
+      "bytes": 7926,
+      "sha256": "a72e734723fe4bddae4e919978410d76ef31b50a1b7bfef2ac95f14ba753847c"
+    },
+    {
+      "path": "logs\\f_mem_probe.log",
+      "bytes": 2460,
+      "sha256": "5345c4b3c917b7c382c0fb484088301bce04a036e6794dc017a790974c6370b9"
+    },
+    {
+      "path": "logs\\f_prep.log",
+      "bytes": 1438,
+      "sha256": "7b76577ca519f1efdb8eed06c840ab5ba89cc4b58c253dba4eac499aa5fb368b"
+    },
+    {
+      "path": "logs\\f_slow_probe.log",
+      "bytes": 3042,
+      "sha256": "3b1d886d9e230599b9a00abb9df0b3d9ea4ecf9e16a6b068a9f7e1823d81548e"
+    },
+    {
+      "path": "logs\\f_steer_slow.log",
+      "bytes": 5442,
+      "sha256": "7b0af46fad457e39184c624dbaed2f75bd4e7fdba768d752dd8b1d8e9a7d2c04"
+    },
+    {
+      "path": "logs\\f_v2_gen.log",
+      "bytes": 5708,
+      "sha256": "8fab2b8b04105663e9e171693dfc62f592f627749110cdeb55b7d63f041e2d66"
+    },
+    {
+      "path": "logs\\f_v2_prep.log",
+      "bytes": 42034,
+      "sha256": "b1b9a6f7adf847f7befbcdd34d5de136bfca54ea660a041f1289ca2cf5d31dd2"
+    },
+    {
+      "path": "logs\\f_v2_train.log",
+      "bytes": 6332,
+      "sha256": "3c4f86a2fd25f9a60deac803ad6037de4d6e520a568d7119e50454ead3b4f0cc"
+    },
+    {
+      "path": "logs\\f_v3a_gen.log",
+      "bytes": 5718,
+      "sha256": "361001693e359c4856c1854293e388e530cb66070140e43d147b278c27bb78f0"
+    },
+    {
+      "path": "logs\\f_v3a_module_check.err",
+      "bytes": 449,
+      "sha256": "66e6d38b4358a9642d6f9f2e96db1933313473cb8a6faaf9caa430f7ce0a9f00"
+    },
+    {
+      "path": "logs\\f_v3a_module_check.log",
+      "bytes": 3390,
+      "sha256": "6be190c7ee1b21463de5aafa3fd150fdb81917b8b89fc3c6d2101b1cf997f3ec"
+    },
+    {
+      "path": "logs\\f_v3a_train.err",
+      "bytes": 483,
+      "sha256": "122289843933f33e6646bbb9168ef2448e7a2dc7b32a92d5e6e6ed72ed0b5ad8"
+    },
+    {
+      "path": "logs\\f_v3a_train.log",
+      "bytes": 2881,
+      "sha256": "66621d1c4c366f7a6ed0b6389bbb8e6394bd27c65ae43050d3155d82f990bfb7"
+    },
+    {
+      "path": "logs\\f_v3b_gen.log",
+      "bytes": 5536,
+      "sha256": "51bd4db101b0f861e0375c57c37bfa043259ed2db8573e664f2cb401e4cbc08a"
+    },
+    {
+      "path": "logs\\f_v3b_train.err",
+      "bytes": 483,
+      "sha256": "ab32de65ddd68d822938e9004788e1c6631ba29dad03a8d56443bcdeaa09a9ae"
+    },
+    {
+      "path": "logs\\f_v3b_train.log",
+      "bytes": 2879,
+      "sha256": "131ca535e56b62efbd19cc22990a2c6e8d35fab8eab81eb954f4bf1fc38f50fb"
+    },
+    {
+      "path": "logs\\leak_mitigation_sim.log",
+      "bytes": 6134,
+      "sha256": "14b19e210eddd8c9e1a3b3b7561191d722fcbac638f2a883f4ac40293ae96571"
+    },
+    {
+      "path": "logs\\p1_diag_measured.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs\\p1_diag_measured.log",
+      "bytes": 9574,
+      "sha256": "a7d346a043720c53e3a4a87d51bfb5a1dd7bc36249f8238b6b343ec971f05846"
+    },
+    {
+      "path": "logs\\p1_diagnostics.log",
+      "bytes": 19086,
+      "sha256": "0ae6630524300f3e706dc77fc0ca225a62946192b43b25f63553a5d03da34a21"
+    },
+    {
+      "path": "logs\\p1_gaps_extra.log",
+      "bytes": 8408,
+      "sha256": "a80c7e1b5bd7780127fcd6ffee897d6497b2741180807f0fed1497cf70a54622"
+    },
+    {
+      "path": "logs\\p1_slow_mod.log",
+      "bytes": 4096,
+      "sha256": "c6063a84229a0382d6a8ef4b6b05e869bc7eb57081f130c250507c3cd8c6bb42"
+    },
+    {
+      "path": "logs\\p1_unit_test.log",
+      "bytes": 4572,
+      "sha256": "6e58b59e2e150c730fdd3c1795e170a4d955e74ef66486f1ca25628647c39965"
+    },
+    {
+      "path": "logs\\p2_eval_run0.log",
+      "bytes": 15650,
+      "sha256": "4662410e1056ea2773ff4b476c82d2fccff6224687eef8088c8f23607ecd8ceb"
+    },
+    {
+      "path": "logs\\p2_eval_run4.log",
+      "bytes": 15792,
+      "sha256": "8b9cc4c34590e1ad982111a2bbd59e99d59b2b10aa4fa130267ff0ea745af5ef"
+    },
+    {
+      "path": "logs\\p2_train_run0.log",
+      "bytes": 6292,
+      "sha256": "28ff8b1e5c7c05df7a3d683fd5449a6dcf8f30db55a6c6f87b70406f13200e14"
+    },
+    {
+      "path": "logs\\p2_train_run1.log",
+      "bytes": 20632,
+      "sha256": "203984dc5bde4a37b6789f62b85918e43cad2e3dbe72a12fc09a5b833c6d046b"
+    },
+    {
+      "path": "logs\\p2_train_run2.log",
+      "bytes": 20928,
+      "sha256": "1b56f73f5a6d984c47fb28d2c72e0173f9b2fd234ca0b7239c30ba2640243112"
+    },
+    {
+      "path": "logs\\p2_train_run4.log",
+      "bytes": 7392,
+      "sha256": "05af79817fc488c1aec2c4aecec55eaa08b16066bde34ea4101f296273a0426b"
+    },
+    {
+      "path": "logs\\p2_train_run4b.log",
+      "bytes": 20780,
+      "sha256": "fab4d01aeeba088f64e07d8e3532baba1ff51be00626298568cb248c8ce69e07"
+    },
+    {
+      "path": "logs\\p2_train_run5.log",
+      "bytes": 22666,
+      "sha256": "25c7110bc198da03f27f672bd5f4f0436ea7d2d69b53f5d26f8d63aee523f053"
+    },
+    {
+      "path": "logs\\p2_train_run6.log",
+      "bytes": 22776,
+      "sha256": "6e43f6c1e8482a2d090842238c74a99a7c09fc81da509373e4728a552a3bccb8"
+    },
+    {
+      "path": "logs\\p3_content_labels.log",
+      "bytes": 3522,
+      "sha256": "ed83e7d2d681dcf03a689f34c4cdc02623d481889f53e533b8231c7249b2f0d0"
+    },
+    {
+      "path": "logs\\p3_g1_run2.log",
+      "bytes": 7600,
+      "sha256": "2eede76fcd6bc59ca0c7ad923e5deaa81ff6205c96205155788b7feb5d4808ff"
+    },
+    {
+      "path": "logs\\p3_g1_run2_bowsvd.log",
+      "bytes": 10130,
+      "sha256": "fe3c837749640b3a1bbd54df7669877f1fcf34964256e367ef2bc390ecfeadd7"
+    },
+    {
+      "path": "logs\\p3_g1_v2_run2.log",
+      "bytes": 10482,
+      "sha256": "aaad8fa25d50b4af23dfcd1a1a4dac59ddc1bf0f3cd7a96f4857d4ab5219bc13"
+    },
+    {
+      "path": "logs\\p3_gate_calib2.log",
+      "bytes": 5232,
+      "sha256": "7a2e343938477a9d619ed08b4559e37bc3aa6f1f0ab34557c4c60ba8546d091f"
+    },
+    {
+      "path": "logs\\p3_gate_calib_run1.log",
+      "bytes": 2384,
+      "sha256": "6988f20fcee35aac1aa4588e4b7a754a90bbc56b9593d347f92419e3f6fd36ee"
+    },
+    {
+      "path": "logs\\p3_gate_calib_run2.log",
+      "bytes": 2370,
+      "sha256": "88e321c44d8272727f103f2e5033a246e496c981f2ff14cbcbd404cc6b2c160f"
+    },
+    {
+      "path": "logs\\p3_gate_grid_full.log",
+      "bytes": 6244,
+      "sha256": "86a19d322b0d753f7e40af5071f3615b59fbd1b014902382ea184ec5d2f7278b"
+    },
+    {
+      "path": "logs\\p3_gate_grid_run2.log",
+      "bytes": 1668,
+      "sha256": "d0ed7ebe12245e130444434ced0b866c74bc673c495805e2d76c18fc53292302"
+    },
+    {
+      "path": "logs\\p3_slot_whiten.log",
+      "bytes": 2000,
+      "sha256": "44a256922ec48a3721d8e0b43c35c97b1cc842992fbacbcd1df3d475691fc9d8"
+    },
+    {
+      "path": "logs\\p4_gate_beta.log",
+      "bytes": 3104,
+      "sha256": "08fdb8e74c9c2f469e5d884e28aeb7b451056a65245f7c9acdecf5f4ac3d7875"
+    },
+    {
+      "path": "logs\\p4_own_shuf_diag.log",
+      "bytes": 9856,
+      "sha256": "c3329fd20ccdcde45747b48314890d585e6509bac41a11853cee9c467a67f24b"
+    },
+    {
+      "path": "logs\\p4_own_shuf_diag_run6.log",
+      "bytes": 9670,
+      "sha256": "538f5f206ef5d420f99acfbae4313c155c271a8665a38c773e30ea0988112477"
+    },
+    {
+      "path": "logs\\p4_prefix_diag.log",
+      "bytes": 6734,
+      "sha256": "8965e292572ae928639cf2add7b6973ca6e026200347f5c52208606a6e9ede93"
+    },
+    {
+      "path": "logs\\p4_prefix_diag_run4.log",
+      "bytes": 6766,
+      "sha256": "d7da853f52e7d546ca2ddf7eaf6f1c01cad344133b6556622fda78f064e70b7f"
+    },
+    {
+      "path": "logs\\p4_prefix_diag_run4b.log",
+      "bytes": 6764,
+      "sha256": "536af022c624d5367436d5c7584d603e8382a8b4eb3eb30e6a7ff9e8f64e32fd"
+    },
+    {
+      "path": "data\\b_tract\\hard_tokens_v2.json",
+      "bytes": 3247,
+      "sha256": "ebc2a93f8af31efbcb3e480646544c34d2c297c27ae9d12c7ae170f3350e7f1e"
+    },
+    {
+      "path": "data\\b_tract\\heldout_split.json",
+      "bytes": 595,
+      "sha256": "5c889d4c0d88b59a03ec7733d18946c32f1b94dc5ee748b7b22ec194ba29adbc"
+    },
+    {
+      "path": "data\\b_tract\\heldout_split_v2.json",
+      "bytes": 1111,
+      "sha256": "14889bd6c819a2c31ea6d28354b339381565521b74a5d31ab138387d15d8f208"
+    },
+    {
+      "path": "data\\b_tract\\pair_filter_stats.json",
+      "bytes": 345,
+      "sha256": "acb5884cc23422adb706ceca41973b39eac1cfb81eec62773dd1fb9e129bd304"
+    },
+    {
+      "path": "data\\b_tract\\pair_filter_stats_v2.json",
+      "bytes": 1079,
+      "sha256": "3e29af6683094573e65afa2cd32c769a9b6a2825597d96e6d0098fbb25ad48f5"
+    },
+    {
+      "path": "data\\b_tract\\sources.json",
+      "bytes": 23798,
+      "sha256": "cf87587b19e9caab15edd8d00107e3441440cbef2dd824771392d79208f47188"
+    },
+    {
+      "path": "data\\b_tract\\sources_v2_new.json",
+      "bytes": 23209,
+      "sha256": "8342390ec0e12d0b7b3caf535a71c4a5d294d8a8b800bb9ae4345ce960d3ae52"
+    },
+    {
+      "path": "data\\b_tract\\style_direction.json",
+      "bytes": 10331,
+      "sha256": "5e19552bc00eedff50a3cb3ed28b341c93f19580d45a755a20ff21e43966485f"
+    },
+    {
+      "path": "data\\b_tract\\style_direction_v2.json",
+      "bytes": 13051,
+      "sha256": "cc3e54bd88c83911bc105bf04a4138b42d4a9e8e357abd47e36badc4a5db61b7"
+    },
+    {
+      "path": "data\\b_tract\\style_directions.pt",
+      "bytes": 203107,
+      "sha256": "163835269ef8cf10d73bf7efb8ef3ad98379b2d1c85b258b1714eedf41add5a1"
+    },
+    {
+      "path": "data\\b_tract\\style_directions_v2.pt",
+      "bytes": 204085,
+      "sha256": "c7d97207e26e612231875e2df88fe6813049d5c8465e04ef25b89bde44480f56"
+    },
+    {
+      "path": "data\\b_tract\\teacher_pairs_filtered.json",
+      "bytes": 45245,
+      "sha256": "c0e2aab851c15b3d07163281f64b8db6d37cb90260d24dc22887e24429c53cc8"
+    },
+    {
+      "path": "data\\b_tract\\teacher_pairs_filtered_v2.json",
+      "bytes": 89587,
+      "sha256": "996c58bdbf6f7dfac43828ea5d4b3d6b56c67f9ef2ce11e958874f6de3516291"
+    },
+    {
+      "path": "data\\b_tract\\teacher_pairs_raw.json",
+      "bytes": 37908,
+      "sha256": "1e0424b1865d22eaf8c2d2ed8d9de697352f2721f44cd5df8ce1a0232a856aa2"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_1.txt",
+      "bytes": 3255,
+      "sha256": "9db2ed6a9918e3679595dc39c7b03a74a26dfec6cd57599cf547e877739cf81f"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_2.txt",
+      "bytes": 3224,
+      "sha256": "051ce457e408a0ab691f644f3bbf1ba8b489a872e6ab974c02a8e8157f40553f"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_3.txt",
+      "bytes": 3218,
+      "sha256": "3856c099cbf8b2542fcfc669c1434befcadad9c1ddbb55154d2003cc153b5644"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_4.txt",
+      "bytes": 3026,
+      "sha256": "4d7d93bdd833c8b3b27aed88632beaf40b2b9f000a71e273ae746372b73ff406"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_v2_1.txt",
+      "bytes": 3129,
+      "sha256": "b43688f78c19f37d17b93178e8a9fc026cdf96fc8d84a35630a6d92f9258276b"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_v2_2.txt",
+      "bytes": 3327,
+      "sha256": "2e3f7a482d7c0428020722bd1234ac6e744498f5e182b95c64076045d6d164bb"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_v2_3.txt",
+      "bytes": 3132,
+      "sha256": "d5681aeda4f01a6a9a6743f67b041dd4a85ed1a1c968c38f36dd083a2f825c2d"
+    },
+    {
+      "path": "data\\b_tract\\teacher_prompt_v2_4.txt",
+      "bytes": 3540,
+      "sha256": "963462cb0044fd7053dfcfd560b8cfb6f054e89736bfc7be0f6779aa1ec53c3f"
+    },
+    {
+      "path": "data\\f_tract\\f_data.json",
+      "bytes": 138614,
+      "sha256": "a88240296c0851f8211d4d9393116d266d2a633583a01070fd434ea314bd114b"
+    },
+    {
+      "path": "data\\f_tract\\f_hslow.npz",
+      "bytes": 600176,
+      "sha256": "cb3f0ab17f14fbdba2779eb2178f8009a655710473ea9d57ba4f538b255f705a"
+    },
+    {
+      "path": "data\\f_tract_v2\\v2_data.json",
+      "bytes": 246852,
+      "sha256": "4c9cd8031a5199ce47cbe57406404909e09021ee9a80c8f9a0d6b2a20b47e956"
+    },
+    {
+      "path": "data\\f_tract_v2\\v2_train.npz",
+      "bytes": 1851136,
+      "sha256": "c952c60bc7ce5788a4f4469243dd7fd8d73373b604504ed5796569f2f4cc797c"
+    },
+    {
+      "path": "data\\qwen_features\\extract_stats.json",
+      "bytes": 2199,
+      "sha256": "e2b0bb8ddaf68d6b5485f92fe7777accf721e90d71b70c13d572908ebef69521"
+    },
+    {
+      "path": "data\\qwen_features\\features_train.npz",
+      "bytes": 55647420,
+      "sha256": "6bfebbdd5b2519fcec5a11c2b39d9bb3c335f967994f2b0acacbf459444a49c2"
+    },
+    {
+      "path": "data\\qwen_features\\features_val.npz",
+      "bytes": 16694838,
+      "sha256": "e924e1e1937dd937a4500b99d591a9b878e63f9ba8324fd7df2ad59ae02ef4bd"
+    },
+    {
+      "path": "data\\qwen_features\\meta_train.json",
+      "bytes": 685271,
+      "sha256": "25c12e6076dc6328924aeafcd1a2d2e60d6597146aa6c84159728cc79ce09293"
+    },
+    {
+      "path": "data\\qwen_features\\meta_val.json",
+      "bytes": 205595,
+      "sha256": "bf08da08138973fb561aac6c34cf7ae658ad746e99fb6ff6b36204b7937d934a"
+    },
+    {
+      "path": "data\\qwen_features_dry\\dry_run_stats.json",
+      "bytes": 1039,
+      "sha256": "7bda5d59127abf1bac36c01188d78d1a4569ff481128bdbc82d0361f57f9af1e"
+    },
+    {
+      "path": "data\\qwen_features_nohistory_BUG\\extract_stats.json",
+      "bytes": 2202,
+      "sha256": "f97832b9d1acde1a53c1ff751b0376a319aec8b79daaa3ee9d02aedb22b14299"
+    },
+    {
+      "path": "data\\qwen_features_nohistory_BUG\\features_train.npz",
+      "bytes": 69550294,
+      "sha256": "287054a972b34ee1d9437beb416982de0687a2de1c8e458b765d40643dfb8891"
+    },
+    {
+      "path": "data\\qwen_features_nohistory_BUG\\features_val.npz",
+      "bytes": 22257404,
+      "sha256": "ee5dfce773b81f5ba91b7209f9b212d2eebc3de9a3b52ccc4c169aa8c5a7b36d"
+    },
+    {
+      "path": "data\\qwen_features_nohistory_BUG\\meta_train.json",
+      "bytes": 856575,
+      "sha256": "e0ad7f1a95c278363412c70303e832d7f9ea9b9abc10b355b5b20c01bc0f8ee6"
+    },
+    {
+      "path": "data\\qwen_features_nohistory_BUG\\meta_val.json",
+      "bytes": 274116,
+      "sha256": "7f8c1427020951c73012c3010dc553e9573056cf416dc6f7479f2b3294522fef"
+    },
+    {
+      "path": "data\\qwen_features_smoke\\extract_stats.json",
+      "bytes": 1511,
+      "sha256": "c50fb658ad419b24c10fb722f83581cb5f2adf5847af78b8cd176a8bfeb35814"
+    },
+    {
+      "path": "data\\qwen_features_smoke\\features_val.npz",
+      "bytes": 224566,
+      "sha256": "f18b2ba1ed0db5570016034fb59248a8f2f2ff45cdf1153a314884c31ae5f1c5"
+    },
+    {
+      "path": "data\\qwen_features_smoke\\meta_val.json",
+      "bytes": 2783,
+      "sha256": "141963a8ffe039b6ada514dc607c031535c3616d7b62f445373e3f6028fd866a"
+    }
+  ],
+  "key_numbers": {
+    "state": {
+      "n_channels": 12,
+      "channel_dim": 64,
+      "state_dim": 768,
+      "tau_turns": [
+        0.25,
+        0.441,
+        0.777,
+        1.3705,
+        2.416,
+        4.26,
+        7.5115,
+        13.244,
+        23.3515,
+        41.1735,
+        72.596,
+        128.0
+      ],
+      "tau_max_over_min": 512.0,
+      "tau_all_distinct": true
+    },
+    "params": {
+      "trainable_params": 12,
+      "buffer_elems": 1868428,
+      "state_dim": 768,
+      "note": "P1: only log_tau is a Parameter (learnable when tau_learnable); drive/soft-token projections are fixed random buffers (unlearned placeholders)"
+    },
+    "message_events": {
+      "n": 8,
+      "mean_delta": 1.44355,
+      "raw_norm_range": [
+        1.39848,
+        1.61987
+      ]
+    },
+    "idle_modes": {
+      "quiet_idle": {
+        "raw_norm_mean": 0.8433,
+        "raw_norm_end": 0.8671,
+        "mean_step_delta": 0.69743,
+        "phase_advance_mean_abs": 4.8315,
+        "p_med_mean": 0.0474,
+        "tone_eff_mean": 0.0362,
+        "content_eff_mean": 0.048,
+        "inject_scale_mean": 0.0352,
+        "n_messages_after": 8
+      },
+      "meditation": {
+        "raw_norm_mean": 2.0666,
+        "raw_norm_end": 1.911,
+        "mean_step_delta": 3.10573,
+        "phase_advance_mean_abs": 24.3639,
+        "p_med_mean": 0.9526,
+        "tone_eff_mean": 1.0,
+        "content_eff_mean": 0.0054,
+        "inject_scale_mean": 0.9973,
+        "n_messages_after": 8
+      },
+      "auto": {
+        "raw_norm_mean": 1.764,
+        "raw_norm_end": 1.8612,
+        "mean_step_delta": 2.02354,
+        "phase_advance_mean_abs": 17.3819,
+        "p_med_mean": 0.629,
+        "tone_eff_mean": 0.9998,
+        "content_eff_mean": 0.0192,
+        "inject_scale_mean": 0.9902,
+        "n_messages_after": 8
+      }
+    },
+    "idle_contrasts": {
+      "meditation_minus_quiet": {
+        "raw_norm_mean": 1.2233,
+        "raw_norm_end": 1.0439,
+        "mean_step_delta": 2.4083,
+        "total_drift_from_start": 0.0601,
+        "phase_advance_mean_abs": 19.5324,
+        "phase_act_mean": -0.0036,
+        "p_med_mean": 0.9052,
+        "tone_eff_mean": 0.9638
+      },
+      "auto_minus_quiet": {
+        "raw_norm_mean": 0.9207,
+        "mean_step_delta": 1.32611,
+        "total_drift_from_start": 0.0154,
+        "p_med_mean": 0.5816,
+        "tone_eff_mean": 0.9636
+      },
+      "note": "all differences soft/quantitative; no hard mode switch; message count unchanged during ticks (no messages)"
+    },
+    "history_sensitivity": {
+      "pairs": {
+        "A_vs_B_conflict": {
+          "cos": 0.95202,
+          "l2": 0.30978
+        },
+        "A_vs_C_topic": {
+          "cos": 0.95445,
+          "l2": 0.30183
+        },
+        "A_vs_A_shuffled_order": {
+          "cos": 0.98734,
+          "l2": 0.15915
+        },
+        "A_vs_zero_history": {
+          "cos": 0.71498,
+          "l2": 0.75501
+        },
+        "B_vs_zero_history": {
+          "cos": 0.72626,
+          "l2": 0.73991
+        },
+        "A_vs_A_repeat_determinism": {
+          "cos": 1.0,
+          "l2": 0.0
+        },
+        "A_shuffled_vs_zero": {
+          "cos": 0.74738,
+          "l2": 0.71081
+        }
+      },
+      "min_l2_among_non_repeat_pairs": 0.15915
+    },
+    "restart": {
+      "same_process_max_abs_diff": 0.0,
+      "fresh_process_ok": true,
+      "fresh_process_max_abs_diff": 0.0,
+      "same_process_allclose_1e-6": true,
+      "fresh_process_allclose_1e-6": true
+    },
+    "tau_grad_check": {
+      "dummy_loss": -0.30211,
+      "log_tau_grad": [
+        0.00271592,
+        -0.00551812,
+        -0.02377924,
+        0.0095694,
+        -0.02094336,
+        -0.00601261,
+        0.00544991,
+        -0.01150963,
+        0.00725691,
+        -0.00379208,
+        -0.00243883,
+        -0.00426926
+      ],
+      "grad_abs_sum": 0.10325528,
+      "n_nonzero_grad": 12,
+      "param_unchanged_no_optimizer_step": true,
+      "note": "single dummy backward only to check tau is learnable/gradient-connected; NO optimizer/step; P1 does not train"
+    },
+    "soft_tokens": {
+      "shape": [
+        6,
+        2048
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "slot_norms": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "slot_pair_cos_mean": 0.0051,
+      "slot_pair_cos_min": -0.0453,
+      "slot_pair_cos_max": 0.0515,
+      "deterministic_max_abs_diff": 0.0,
+      "injection_self_check": {
+        "soft_shape": [
+          6,
+          2048
+        ],
+        "text_shape": [
+          5,
+          2048
+        ],
+        "inputs_embeds_shape": [
+          11,
+          2048
+        ],
+        "attention_mask_sum": 11,
+        "prefix_len": 6,
+        "text_len": 5,
+        "dtype": "torch.float32",
+        "finite": true,
+        "batched_shape": [
+          2,
+          11,
+          2048
+        ],
+        "batched_attention_mask_shape": [
+          2,
+          11
+        ]
+      },
+      "future_2048_feature_path": {
+        "input_len": 2048,
+        "accepted": true,
+        "state_raw_norm": 1.42664,
+        "event_strength": 0.9999998738548724,
+        "note": "random 2048-d placeholder passed through fixed qwen_proj; no Qwen load"
+      },
+      "hard_token_head_reserved": true
+    },
+    "soft_gates": {
+      "n_samples": 86,
+      "default_gain": 3.0,
+      "raw": {
+        "tone": {
+          "n": 86,
+          "mean": 0.7733,
+          "std": 0.3267,
+          "min": 0.2349,
+          "max": 0.9974,
+          "q10": 0.245,
+          "q50": 0.9581,
+          "q90": 0.9967,
+          "high_conf_pct": 72.09,
+          "middle_band_pct": 1.16,
+          "entropy_mean_norm": 0.3316,
+          "gain": 1.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.3325,
+          "std": 0.2821,
+          "min": 0.1384,
+          "max": 0.9711,
+          "q10": 0.1477,
+          "q50": 0.2212,
+          "q90": 0.9664,
+          "high_conf_pct": 16.28,
+          "middle_band_pct": 1.16,
+          "entropy_mean_norm": 0.6474,
+          "gain": 1.0
+        }
+      },
+      "gain2": {
+        "tone": {
+          "n": 86,
+          "mean": 0.7479,
+          "std": 0.4033,
+          "min": 0.0862,
+          "max": 1.0,
+          "q10": 0.0953,
+          "q50": 0.9981,
+          "q90": 1.0,
+          "high_conf_pct": 91.86,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.1389,
+          "gain": 2.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.223,
+          "std": 0.3437,
+          "min": 0.0251,
+          "max": 0.9991,
+          "q10": 0.0292,
+          "q50": 0.0746,
+          "q90": 0.9988,
+          "high_conf_pct": 72.09,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.3026,
+          "gain": 2.0
+        }
+      },
+      "gain3": {
+        "tone": {
+          "n": 86,
+          "mean": 0.731,
+          "std": 0.4323,
+          "min": 0.0281,
+          "max": 1.0,
+          "q10": 0.0331,
+          "q50": 0.9999,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.0627,
+          "gain": 3.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.183,
+          "std": 0.3606,
+          "min": 0.0041,
+          "max": 1.0,
+          "q10": 0.0052,
+          "q50": 0.0224,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.1288,
+          "gain": 3.0
+        }
+      },
+      "gain4": {
+        "tone": {
+          "n": 86,
+          "mean": 0.7245,
+          "std": 0.4429,
+          "min": 0.0088,
+          "max": 1.0,
+          "q10": 0.011,
+          "q50": 1.0,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.027,
+          "gain": 4.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.1697,
+          "std": 0.3662,
+          "min": 0.0007,
+          "max": 1.0,
+          "q10": 0.0009,
+          "q50": 0.0065,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.0531,
+          "gain": 4.0
+        }
+      },
+      "inject_scale_default": {
+        "mean": 0.6459,
+        "std": 0.4185,
+        "min": 0.0276,
+        "max": 0.9979,
+        "q50": 0.9886
+      }
+    },
+    "content_leak_probe": {
+      "corpus": {
+        "n_dialogues": 176,
+        "n_topics": 8,
+        "topics": [
+          "苹果",
+          "火车",
+          "海边",
+          "钢琴",
+          "雪山",
+          "咖啡",
+          "猫",
+          "数学"
+        ],
+        "history_turns": 3,
+        "current": "今天过得怎么样？",
+        "n_train": 120,
+        "n_test": 56
+      },
+      "baselines": {
+        "test_majority_acc": 0.125,
+        "zero_history_state_pairwise_cos_mean": 1.0,
+        "zero_history_state_pairwise_cos_min": 1.0,
+        "note": "zero-history states share the same neutral current; near-identical states mean the probe cannot infer topic from current alone"
+      },
+      "probes": {
+        "full_history": {
+          "acc": 1.0,
+          "n": 56,
+          "note": "h_slow from full history + neutral current; high acc => content leaks into slow state"
+        },
+        "zero_history": {
+          "acc": 0.125,
+          "n": 56,
+          "note": "only neutral current; should be near majority/chance"
+        },
+        "shuffled_history": {
+          "acc": 0.1964,
+          "n": 56,
+          "note": "history from another-topic dialogue; target topic should not be recoverable"
+        },
+        "full_history_knn": {
+          "acc": 0.875,
+          "n": 56,
+          "k": 7,
+          "note": "cosine kNN probe (nonlinear family; no training); must also drop, not just linear ridge"
+        },
+        "zero_history_knn": {
+          "acc": 0.0536,
+          "n": 56,
+          "k": 7
+        },
+        "shuffled_history_knn": {
+          "acc": 0.1429,
+          "n": 56,
+          "k": 7
+        },
+        "orthogonalized_top2": {
+          "acc": 0.875,
+          "r": 2,
+          "n": 56,
+          "note": "state projected orthogonally to top-r train between-class content directions; refit ridge"
+        },
+        "orthogonalized_top2_knn": {
+          "acc": 0.8214,
+          "r": 2,
+          "n": 56,
+          "k": 7,
+          "note": "cosine kNN on orthogonalized states: if info truly removed, nonlinear probe should also drop"
+        },
+        "orthogonalized_top4": {
+          "acc": 0.625,
+          "r": 4,
+          "n": 56,
+          "note": "state projected orthogonally to top-r train between-class content directions; refit ridge"
+        },
+        "orthogonalized_top4_knn": {
+          "acc": 0.875,
+          "r": 4,
+          "n": 56,
+          "k": 7,
+          "note": "cosine kNN on orthogonalized states: if info truly removed, nonlinear probe should also drop"
+        },
+        "orthogonalized_top6": {
+          "acc": 0.25,
+          "r": 6,
+          "n": 56,
+          "note": "state projected orthogonally to top-r train between-class content directions; refit ridge"
+        },
+        "orthogonalized_top6_knn": {
+          "acc": 0.9107,
+          "r": 6,
+          "n": 56,
+          "k": 7,
+          "note": "cosine kNN on orthogonalized states: if info truly removed, nonlinear probe should also drop"
+        }
+      },
+      "leak_delta": 0.8036,
+      "orth_reduction_r4": 0.375,
+      "knn_finding": "orth top6 ridge .25 but cosine kNN .9107 on same states -> orth only removes linearly-decodable class-mean directions; ridge-only false pass; multi-probe + ablation required"
+    },
+    "content_leak_feature_baselines": {
+      "current_only_features_acc": 0.125,
+      "history_mean_features_acc": 1.0,
+      "note": "current is identical neutral for all topics => current-only features cannot recover topic; history features can (content is in the input, P1 fixed state carries it through)"
+    },
+    "leak_mitigation_sim": {
+      "baseline_rho_035": {
+        "content": {
+          "ridge_acc": 1.0,
+          "knn_acc": 0.8292
+        },
+        "style_raw_r2": 0.9989,
+        "style_resid_r2": 0.9942
+      },
+      "orth_r6_rho_035": {
+        "r": 6,
+        "content": {
+          "ridge_acc": 0.2167,
+          "knn_acc": 0.1958
+        },
+        "style_raw_r2": 0.5081,
+        "style_resid_r2": 0.9863
+      },
+      "orth_r8_rho_035": {
+        "r": 8,
+        "content": {
+          "ridge_acc": 0.1292,
+          "knn_acc": 0.1292
+        },
+        "style_raw_r2": 0.5076,
+        "style_resid_r2": 0.9854
+      },
+      "max_linear_knn_gap_after_orth": {
+        "r": 8,
+        "ridge_acc": 0.1292,
+        "knn_acc": 0.1292,
+        "gap": 0.0
+      },
+      "p1_empirical_orth_linear_vs_knn": {
+        "full_ridge": 1.0,
+        "full_knn": 0.875,
+        "orth_top6_ridge": 0.25,
+        "orth_top6_knn": 0.9107,
+        "orth_top4_ridge": 0.625,
+        "orth_top4_knn": 0.875,
+        "orth_top6_knn_minus_ridge": 0.6607,
+        "note": "P1 empirical: linear ridge on orth-top6 states looked solved (.25) while cosine kNN on the SAME states was .91 -> orth only removed linear class-mean directions; content still recoverable"
+      },
+      "obfuscation_alpha3_vs_alpha0_rho_035": {
+        "alpha0": {
+          "alpha_cubic": 0.0,
+          "content": {
+            "ridge_acc": 1.0,
+            "knn_acc": 0.8667
+          },
+          "style_raw_r2": 0.9989,
+          "style_resid_r2": 0.9942
+        },
+        "alpha3": {
+          "alpha_cubic": 3.0,
+          "content": {
+            "ridge_acc": 0.9958,
+            "knn_acc": 0.8708
+          },
+          "style_raw_r2": 0.8638,
+          "style_resid_r2": 0.64
+        },
+        "note": "in this toy, invertible cubic did NOT fool the linear content probe (ridge ~1.0) but degraded residual style R2 (.994->.640 at alpha=3); kNN stayed high; so nonlinear/GRL distortion is not a free lunch: it can damage style without removing content. Actual P1 orth empirical result (above) is the concrete linear-vs-kNN mismatch."
+      },
+      "content_style_tradeoff_rho_035": {
+        "r1": {
+          "content_ridge": 0.9833,
+          "content_knn": 0.7875,
+          "style_raw_r2": 0.8368,
+          "style_resid_r2": 0.9924
+        },
+        "r2": {
+          "content_ridge": 0.975,
+          "content_knn": 0.7083,
+          "style_raw_r2": 0.6728,
+          "style_resid_r2": 0.9915
+        },
+        "r4": {
+          "content_ridge": 0.7375,
+          "content_knn": 0.5833,
+          "style_raw_r2": 0.5322,
+          "style_resid_r2": 0.9878
+        },
+        "r6": {
+          "content_ridge": 0.2167,
+          "content_knn": 0.1958,
+          "style_raw_r2": 0.5081,
+          "style_resid_r2": 0.9863
+        },
+        "r7": {
+          "content_ridge": 0.1333,
+          "content_knn": 0.125,
+          "style_raw_r2": 0.5077,
+          "style_resid_r2": 0.9853
+        },
+        "r8": {
+          "content_ridge": 0.1292,
+          "content_knn": 0.1292,
+          "style_raw_r2": 0.5076,
+          "style_resid_r2": 0.9854
+        },
+        "r12": {
+          "content_ridge": 0.1292,
+          "content_knn": 0.1292,
+          "style_raw_r2": 0.5076,
+          "style_resid_r2": 0.9854
+        }
+      },
+      "pca_bottleneck_rho_035": {
+        "k2": {
+          "content_ridge": 0.3833,
+          "content_knn": 0.3542,
+          "style_raw_r2": 0.4542,
+          "style_resid_r2": 0.1019
+        },
+        "k4": {
+          "content_ridge": 0.6625,
+          "content_knn": 0.6167,
+          "style_raw_r2": 0.7581,
+          "style_resid_r2": 0.2339
+        },
+        "k8": {
+          "content_ridge": 0.8917,
+          "content_knn": 0.775,
+          "style_raw_r2": 0.9953,
+          "style_resid_r2": 0.568
+        },
+        "k16": {
+          "content_ridge": 1.0,
+          "content_knn": 0.8333,
+          "style_raw_r2": 0.9984,
+          "style_resid_r2": 0.8829
+        },
+        "k32": {
+          "content_ridge": 1.0,
+          "content_knn": 0.8292,
+          "style_raw_r2": 0.9989,
+          "style_resid_r2": 0.9947
+        }
+      },
+      "content_residualize_rho_035": {
+        "content": {
+          "ridge_acc": 0.1417,
+          "knn_acc": 0.1375
+        },
+        "style_raw_r2": 0.5553,
+        "style_resid_r2": 0.9862
+      },
+      "caveats": [
+        "toy linear-Gaussian generative model; not real Qwen hidden states; kNN on 64-d toy is strong; real P2 must run the same probe families on real cached features and real h_slow;",
+        "P1 empirical result (content_leak_scaffold): ridge on orth top6 states = 0.25 but cosine kNN = 0.9107 -> orth removed linear class-mean directions but content remained nonlinearly recoverable; this toy shows orth CAN work when content is dominated by between-class directions, but P1 content (within-topic hashed features) is not; real data must be tested with BOTH probes;",
+        "Toy also shows: raw style R2 drops sharply under content orth when style is content-correlated (.999->.508 at r6) while style-residual target R2 stays ~.986 -> P2 should target content-residualized style (z_style residual), not raw z_reply;",
+        "PCA low-rank bottleneck alone does not remove content (k8: content .89, residual style .57; k16: content 1.0) -> bottleneck must be supervised/orthogonal/adversarial, not just PCA;",
+        "no slow/MLP training here; GRL adversarial effects not simulated directly; GRL can obfuscate probes — require multi-probe + full-vs-shuffled ablation + direct content guard"
+      ]
+    },
+    "gap_extras": {
+      "event_response_contrast": {
+        "base_state_raw_norm": 1.4541,
+        "neutral": {
+          "event_strength": 0.7578,
+          "delta_norm": 1.2976,
+          "raw_norm_after": 1.5197,
+          "w_msg": 0.915809,
+          "tone_raw": 0.996709,
+          "tone_eff": 1.0,
+          "content_raw": 0.966251,
+          "content_eff": 0.999957,
+          "inject_scale": 0.500021
+        },
+        "intense": {
+          "event_strength": 0.8498,
+          "delta_norm": 1.2663,
+          "raw_norm_after": 1.5497,
+          "w_msg": 0.925858,
+          "tone_raw": 0.998412,
+          "tone_eff": 1.0,
+          "content_raw": 0.978339,
+          "content_eff": 0.999989,
+          "inject_scale": 0.500005
+        },
+        "intense_minus_neutral": {
+          "event_strength": 0.092,
+          "delta_norm": -0.0313,
+          "raw_norm_after": 0.03,
+          "tone_raw": 0.0017,
+          "content_raw": 0.0121
+        },
+        "note": "same base state, different message text; event_strength from deterministic light features; no labels"
+      },
+      "multi_tau_inertia": {
+        "retention_quiet12_by_channel": [
+          0.3244,
+          0.4672,
+          0.3802,
+          0.4905,
+          0.5857,
+          0.7715,
+          0.834,
+          1.0041,
+          1.1794,
+          1.2839,
+          1.2113,
+          1.5777
+        ],
+        "corr_log_tau_vs_retention": 0.9761,
+        "corr_alpha_vs_norm_after_messages": 0.954,
+        "quiet_decay_curve_total_norm": [
+          1.5439,
+          0.9814,
+          0.9019,
+          0.8353,
+          0.858,
+          0.8277,
+          0.8243,
+          0.8366,
+          0.801,
+          0.8736,
+          0.8548,
+          0.8108,
+          0.8008
+        ]
+      },
+      "quiet_inertia": {
+        "mean_cos_step_to_step": 0.6749,
+        "mean_delta_norm": 0.7183,
+        "cos_by_tick": [
+          0.7766,
+          0.6904,
+          0.6923,
+          0.657,
+          0.6836,
+          0.6528,
+          0.6781,
+          0.6328,
+          0.6606,
+          0.6383,
+          0.6556,
+          0.6811
+        ]
+      }
+    },
+    "slow_mod": {
+      "names": [
+        "gain_a",
+        "noise_amp",
+        "med_I",
+        "attention_temp",
+        "swap_rate",
+        "trigger_bias"
+      ],
+      "ranges": {
+        "scales": [
+          0.5,
+          2.0
+        ],
+        "trigger_bias": [
+          -1.5,
+          1.5
+        ]
+      },
+      "mod_r_scale": 1.5,
+      "message_means": {
+        "gain_a": 1.0221,
+        "noise_amp": 1.4654,
+        "med_I": 0.9862,
+        "attention_temp": 1.0571,
+        "swap_rate": 1.4626,
+        "trigger_bias": -0.1786
+      },
+      "quiet_means": {
+        "gain_a": 0.9674,
+        "noise_amp": 1.5109,
+        "med_I": 0.96,
+        "attention_temp": 1.0257,
+        "swap_rate": 1.4882,
+        "trigger_bias": -0.5997
+      },
+      "meditation_means": {
+        "gain_a": 1.7247,
+        "noise_amp": 0.7837,
+        "med_I": 1.77,
+        "attention_temp": 1.6549,
+        "swap_rate": 0.8284,
+        "trigger_bias": 1.0334
+      },
+      "auto_means": {
+        "gain_a": 1.5081,
+        "noise_amp": 0.9986,
+        "med_I": 1.545,
+        "attention_temp": 1.4632,
+        "swap_rate": 1.034,
+        "trigger_bias": 0.5863
+      },
+      "med_minus_quiet": {
+        "gain_a": 0.7573,
+        "noise_amp": -0.7272,
+        "med_I": 0.81,
+        "attention_temp": 0.6292,
+        "swap_rate": -0.6598,
+        "trigger_bias": 1.6331
+      },
+      "direction_ok": {
+        "gain_a": true,
+        "noise_amp": true,
+        "med_I": true,
+        "attention_temp": true,
+        "swap_rate": true,
+        "trigger_bias": true
+      },
+      "same_current_diff_history": {
+        "current": "今天有点累，但还是想把事情做完。",
+        "A_supportive": {
+          "gain_a": 1.03014,
+          "noise_amp": 1.50229,
+          "med_I": 0.99679,
+          "attention_temp": 1.06169,
+          "swap_rate": 1.45919,
+          "trigger_bias": -0.11234
+        },
+        "B_conflict": {
+          "gain_a": 1.03011,
+          "noise_amp": 1.50273,
+          "med_I": 0.98364,
+          "attention_temp": 1.07063,
+          "swap_rate": 1.45685,
+          "trigger_bias": -0.12705
+        },
+        "delta_B_minus_A": {
+          "gain_a": -0.0,
+          "noise_amp": 0.0004,
+          "med_I": -0.0131,
+          "attention_temp": 0.0089,
+          "swap_rate": -0.0023,
+          "trigger_bias": -0.0147
+        },
+        "slow_mod_l2_diff": 0.0218,
+        "h_slow_cos": 0.952,
+        "note": "same current & seed; different history => different h_slow & slow_mod; soft, no labels"
+      },
+      "checks": {
+        "deterministic_max_abs_diff": 0.0,
+        "in_bounds": true,
+        "all_values_finite": true,
+        "vary_overall_std": {
+          "gain_a": 0.3233,
+          "noise_amp": 0.3118,
+          "med_I": 0.351,
+          "attention_temp": 0.269,
+          "swap_rate": 0.2827,
+          "trigger_bias": 0.6681
+        },
+        "quiet_std": {
+          "gain_a": 0.0135,
+          "noise_amp": 0.0185,
+          "med_I": 0.0163,
+          "attention_temp": 0.0185,
+          "swap_rate": 0.0153,
+          "trigger_bias": 0.0386
+        },
+        "med_std": {
+          "gain_a": 0.0103,
+          "noise_amp": 0.0149,
+          "med_I": 0.0094,
+          "attention_temp": 0.0155,
+          "swap_rate": 0.0158,
+          "trigger_bias": 0.0241
+        },
+        "not_constant": true,
+        "no_hard_thresholds": "all quantities via sigmoid soft mapping; range bounds only, no clip/threshold in slow_mod"
+      }
+    },
+    "gap_matrix_location": "P1_MECHANISMS.md §6 (items 1-8 + prior-round fast/global gaps; explicit PENDING for P2-P4)",
+    "unit_tests": {
+      "n_pass": 31,
+      "n_checks": 31,
+      "all_pass": true
+    }
+  },
+  "p2_attempt1": {
+    "status": "NEGATIVE / not passed pre-registered gates; direct and test NOT run; no claim that leak is fixed",
+    "report": "P2_REPORT.md",
+    "extract": {
+      "elapsed_s": 408.7,
+      "splits": {
+        "train": {
+          "n": 4000,
+          "dialogues": 94,
+          "kept_history_turns_mean": 2.42,
+          "dropped_history_turns_mean": 0.44,
+          "prompt_len": {
+            "mean": 214.3,
+            "p95": 252.0,
+            "max": 256
+          },
+          "target_len": {
+            "mean": 30.23,
+            "max": 64
+          },
+          "peak_alloc_gb": 4.182,
+          "peak_reserved_gb": 4.639
+        },
+        "val": {
+          "n": 1200,
+          "dialogues": 29,
+          "kept_history_turns_mean": 2.35,
+          "dropped_history_turns_mean": 0.5,
+          "prompt_len": {
+            "mean": 213.85,
+            "p95": 252.0,
+            "max": 256
+          },
+          "target_len": {
+            "mean": 30.66,
+            "max": 64
+          },
+          "peak_alloc_gb": 4.182,
+          "peak_reserved_gb": 4.797
+        }
+      },
+      "nohistory_bug_archive": "data/qwen_features_nohistory_BUG (kept_history=0; not used)"
+    },
+    "runs": {
+      "run0": {
+        "gates_summary": {
+          "G1_content_leak_pass": false,
+          "G2_style_pass": false,
+          "G4_raw_gate_pass": false,
+          "G5_pass": true,
+          "G3_direct_content_guard": "not_run_yet",
+          "overall_pre_direct": false
+        },
+        "data": {
+          "n_train": 4000,
+          "n_val": 1200,
+          "n_dialogues_train": 94,
+          "n_dialogues_val": 29,
+          "r_style": 64,
+          "content_pred_r2": 0.5411,
+          "style_var_expl_top": 0.6115,
+          "ybin_pos_rate": 0.5,
+          "y_tone_pos_rate": 0.5,
+          "y_content_pos_rate": 0.434,
+          "content_hash_dim": 64,
+          "input_dim": 4224,
+          "orth_r": 8
+        },
+        "model_params": 8185716,
+        "elapsed_s": 37.9,
+        "G1_deltas": {
+          "content_bin_acc_ridge__full_minus_shuffled": {
+            "point": 0.0025,
+            "ci95": [
+              -0.0476,
+              0.0592
+            ],
+            "ci95_upper": 0.0592,
+            "reps": 400
+          },
+          "content_bin_acc_ridge__full_minus_current_only": {
+            "point": -0.0025,
+            "ci95": [
+              -0.0473,
+              0.0452
+            ],
+            "ci95_upper": 0.0452,
+            "reps": 400
+          },
+          "content_bin_acc_knn__full_minus_shuffled": {
+            "point": 0.0017,
+            "ci95": [
+              -0.0301,
+              0.0292
+            ],
+            "ci95_upper": 0.0292,
+            "reps": 400
+          },
+          "content_bin_acc_knn__full_minus_current_only": {
+            "point": 0.01,
+            "ci95": [
+              -0.0352,
+              0.0508
+            ],
+            "ci95_upper": 0.0508,
+            "reps": 400
+          },
+          "content_bin_acc_rff__full_minus_shuffled": {
+            "point": -0.0183,
+            "ci95": [
+              -0.0588,
+              0.0256
+            ],
+            "ci95_upper": 0.0256,
+            "reps": 400
+          },
+          "content_bin_acc_rff__full_minus_current_only": {
+            "point": 0.0025,
+            "ci95": [
+              -0.0348,
+              0.0389
+            ],
+            "ci95_upper": 0.0389,
+            "reps": 400
+          },
+          "content_hash_r2_ridge__full_minus_shuffled": {
+            "point": 0.0021,
+            "ci95": [
+              -0.0045,
+              0.0081
+            ],
+            "ci95_upper": 0.0081,
+            "reps": 400
+          },
+          "content_hash_r2_ridge__full_minus_current_only": {
+            "point": 0.0129,
+            "ci95": [
+              0.0072,
+              0.0194
+            ],
+            "ci95_upper": 0.0194,
+            "reps": 400
+          },
+          "content_hash_r2_knn__full_minus_shuffled": {
+            "point": 0.0001,
+            "ci95": [
+              -0.0065,
+              0.0074
+            ],
+            "ci95_upper": 0.0074,
+            "reps": 400
+          },
+          "content_hash_r2_knn__full_minus_current_only": {
+            "point": 0.0026,
+            "ci95": [
+              -0.0041,
+              0.0098
+            ],
+            "ci95_upper": 0.0098,
+            "reps": 400
+          },
+          "content_hash_r2_rff__full_minus_shuffled": {
+            "point": -0.0065,
+            "ci95": [
+              -0.0282,
+              0.014
+            ],
+            "ci95_upper": 0.014,
+            "reps": 400
+          },
+          "content_hash_r2_rff__full_minus_current_only": {
+            "point": -0.0125,
+            "ci95": [
+              -0.0297,
+              0.0028
+            ],
+            "ci95_upper": 0.0028,
+            "reps": 400
+          }
+        },
+        "G2_deltas": {
+          "ridge": {
+            "full_minus_max_baseline_r2": -0.0208,
+            "full_minus_shuffled": {
+              "point": 0.0051,
+              "ci95": [
+                0.0019,
+                0.0085
+              ],
+              "ci95_upper": 0.0085,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": -0.0207,
+              "ci95": [
+                -0.0238,
+                -0.0173
+              ],
+              "ci95_upper": -0.0173,
+              "reps": 400
+            },
+            "significant_vs_zero": false,
+            "significant_vs_shuffled": true
+          },
+          "knn": {
+            "full_minus_max_baseline_r2": -0.0139,
+            "full_minus_shuffled": {
+              "point": 0.0027,
+              "ci95": [
+                -0.0042,
+                0.0092
+              ],
+              "ci95_upper": 0.0092,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": -0.0056,
+              "ci95": [
+                -0.011,
+                -0.0002
+              ],
+              "ci95_upper": -0.0002,
+              "reps": 400
+            },
+            "significant_vs_zero": false,
+            "significant_vs_shuffled": false
+          },
+          "rff": {
+            "full_minus_max_baseline_r2": 0.0031,
+            "full_minus_shuffled": {
+              "point": 0.0031,
+              "ci95": [
+                -0.0084,
+                0.0148
+              ],
+              "ci95_upper": 0.0148,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 0.3707,
+              "ci95": [
+                0.3548,
+                0.3907
+              ],
+              "ci95_upper": 0.3907,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": false
+          }
+        },
+        "G4_val": {
+          "tone": {
+            "raw": {
+              "high_conf_pct": 0.0,
+              "middle_band_pct": 37.58,
+              "brier": 0.3562,
+              "ece_10bin": 0.5319
+            },
+            "eff": {
+              "high_conf_pct": 67.92,
+              "middle_band_pct": 10.92
+            }
+          },
+          "content": {
+            "raw": {
+              "high_conf_pct": 0.0,
+              "middle_band_pct": 79.5,
+              "brier": 0.2649,
+              "ece_10bin": 0.0914
+            },
+            "eff": {
+              "high_conf_pct": 25.58,
+              "middle_band_pct": 38.83
+            }
+          }
+        },
+        "G5_pass": true,
+        "tau_final": [
+          0.2351,
+          0.4207,
+          0.7362,
+          1.2914,
+          2.291,
+          4.0676,
+          7.165,
+          12.6885,
+          22.1692,
+          39.1696,
+          69.3324,
+          122.7576
+        ]
+      },
+      "run1_rawstyle": {
+        "gates_summary": {
+          "G1_content_leak_pass": false,
+          "G2_style_pass": true,
+          "G4_raw_gate_pass": false,
+          "G5_pass": true,
+          "G3_direct_content_guard": "not_run_yet",
+          "overall_pre_direct": false
+        },
+        "data": {
+          "n_train": 4000,
+          "n_val": 1200,
+          "n_dialogues_train": 94,
+          "n_dialogues_val": 29,
+          "r_style": 16,
+          "content_pred_r2": 0.5411,
+          "style_var_expl_top": 0.4504,
+          "ybin_pos_rate": 0.5,
+          "y_tone_pos_rate": 0.5,
+          "y_content_pos_rate": 0.434,
+          "content_hash_dim": 64,
+          "input_dim": 4224,
+          "orth_r": 0
+        },
+        "model_params": 8082740,
+        "elapsed_s": 46.8,
+        "G1_deltas": {
+          "content_bin_acc_ridge__full_minus_shuffled": {
+            "point": 0.0083,
+            "ci95": [
+              -0.0313,
+              0.0457
+            ],
+            "ci95_upper": 0.0457,
+            "reps": 400
+          },
+          "content_bin_acc_ridge__full_minus_current_only": {
+            "point": -0.0058,
+            "ci95": [
+              -0.0459,
+              0.0373
+            ],
+            "ci95_upper": 0.0373,
+            "reps": 400
+          },
+          "content_bin_acc_knn__full_minus_shuffled": {
+            "point": 0.0167,
+            "ci95": [
+              -0.0298,
+              0.064
+            ],
+            "ci95_upper": 0.064,
+            "reps": 400
+          },
+          "content_bin_acc_knn__full_minus_current_only": {
+            "point": 0.0067,
+            "ci95": [
+              -0.0377,
+              0.0497
+            ],
+            "ci95_upper": 0.0497,
+            "reps": 400
+          },
+          "content_bin_acc_rff__full_minus_shuffled": {
+            "point": 0.0042,
+            "ci95": [
+              -0.0313,
+              0.0388
+            ],
+            "ci95_upper": 0.0388,
+            "reps": 400
+          },
+          "content_bin_acc_rff__full_minus_current_only": {
+            "point": 0.0025,
+            "ci95": [
+              -0.0274,
+              0.0328
+            ],
+            "ci95_upper": 0.0328,
+            "reps": 400
+          },
+          "content_hash_r2_ridge__full_minus_shuffled": {
+            "point": -0.0009,
+            "ci95": [
+              -0.0129,
+              0.0114
+            ],
+            "ci95_upper": 0.0114,
+            "reps": 400
+          },
+          "content_hash_r2_ridge__full_minus_current_only": {
+            "point": 0.1605,
+            "ci95": [
+              0.1504,
+              0.173
+            ],
+            "ci95_upper": 0.173,
+            "reps": 400
+          },
+          "content_hash_r2_knn__full_minus_shuffled": {
+            "point": -0.0008,
+            "ci95": [
+              -0.008,
+              0.0077
+            ],
+            "ci95_upper": 0.0077,
+            "reps": 400
+          },
+          "content_hash_r2_knn__full_minus_current_only": {
+            "point": 0.0207,
+            "ci95": [
+              0.0123,
+              0.0288
+            ],
+            "ci95_upper": 0.0288,
+            "reps": 400
+          },
+          "content_hash_r2_rff__full_minus_shuffled": {
+            "point": 0.0033,
+            "ci95": [
+              -0.0186,
+              0.0252
+            ],
+            "ci95_upper": 0.0252,
+            "reps": 400
+          },
+          "content_hash_r2_rff__full_minus_current_only": {
+            "point": 0.4843,
+            "ci95": [
+              0.4644,
+              0.504
+            ],
+            "ci95_upper": 0.504,
+            "reps": 400
+          }
+        },
+        "G2_deltas": {
+          "ridge": {
+            "full_minus_max_baseline_r2": 0.6074,
+            "full_minus_shuffled": {
+              "point": 0.8701,
+              "ci95": [
+                0.8102,
+                0.9473
+              ],
+              "ci95_upper": 0.9473,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 0.6074,
+              "ci95": [
+                0.5819,
+                0.6432
+              ],
+              "ci95_upper": 0.6432,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": true
+          },
+          "knn": {
+            "full_minus_max_baseline_r2": 0.5374,
+            "full_minus_shuffled": {
+              "point": 0.7061,
+              "ci95": [
+                0.6535,
+                0.7708
+              ],
+              "ci95_upper": 0.7708,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 0.5375,
+              "ci95": [
+                0.4792,
+                0.5989
+              ],
+              "ci95_upper": 0.5989,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": true
+          },
+          "rff": {
+            "full_minus_max_baseline_r2": 0.8733,
+            "full_minus_shuffled": {
+              "point": 0.8733,
+              "ci95": [
+                0.8143,
+                0.9525
+              ],
+              "ci95_upper": 0.9525,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 1.3851,
+              "ci95": [
+                1.3091,
+                1.4912
+              ],
+              "ci95_upper": 1.4912,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": true
+          }
+        },
+        "G4_val": {
+          "tone": {
+            "raw": {
+              "high_conf_pct": 3.08,
+              "middle_band_pct": 76.33,
+              "brier": 0.2678,
+              "ece_10bin": 0.1025
+            },
+            "eff": {
+              "high_conf_pct": 29.83,
+              "middle_band_pct": 35.0
+            }
+          },
+          "content": {
+            "raw": {
+              "high_conf_pct": 0.5,
+              "middle_band_pct": 75.08,
+              "brier": 0.2685,
+              "ece_10bin": 0.1224
+            },
+            "eff": {
+              "high_conf_pct": 34.67,
+              "middle_band_pct": 25.25
+            }
+          }
+        },
+        "G5_pass": true,
+        "tau_final": [
+          0.2181,
+          0.3777,
+          0.6735,
+          1.2398,
+          2.519,
+          4.582,
+          7.9873,
+          14.0483,
+          24.8691,
+          43.7818,
+          76.733,
+          137.3306
+        ]
+      },
+      "run2_slotorth": {
+        "gates_summary": {
+          "G1_content_leak_pass": false,
+          "G2_style_pass": true,
+          "G4_raw_gate_pass": false,
+          "G5_pass": true,
+          "G3_direct_content_guard": "not_run_yet",
+          "overall_pre_direct": false
+        },
+        "data": {
+          "n_train": 4000,
+          "n_val": 1200,
+          "n_dialogues_train": 94,
+          "n_dialogues_val": 29,
+          "r_style": 16,
+          "content_pred_r2": 0.5411,
+          "style_var_expl_top": 0.4504,
+          "ybin_pos_rate": 0.5,
+          "y_tone_pos_rate": 0.5,
+          "y_content_pos_rate": 0.434,
+          "content_hash_dim": 64,
+          "input_dim": 4224,
+          "orth_r": 0
+        },
+        "model_params": 8082740,
+        "elapsed_s": 55.2,
+        "G1_deltas": {
+          "content_bin_acc_ridge__full_minus_shuffled": {
+            "point": 0.0183,
+            "ci95": [
+              -0.0261,
+              0.0604
+            ],
+            "ci95_upper": 0.0604,
+            "reps": 400
+          },
+          "content_bin_acc_ridge__full_minus_current_only": {
+            "point": 0.0183,
+            "ci95": [
+              -0.0299,
+              0.0652
+            ],
+            "ci95_upper": 0.0652,
+            "reps": 400
+          },
+          "content_bin_acc_knn__full_minus_shuffled": {
+            "point": 0.0258,
+            "ci95": [
+              -0.0168,
+              0.0705
+            ],
+            "ci95_upper": 0.0705,
+            "reps": 400
+          },
+          "content_bin_acc_knn__full_minus_current_only": {
+            "point": 0.015,
+            "ci95": [
+              -0.017,
+              0.0539
+            ],
+            "ci95_upper": 0.0539,
+            "reps": 400
+          },
+          "content_bin_acc_rff__full_minus_shuffled": {
+            "point": -0.0225,
+            "ci95": [
+              -0.0577,
+              0.0142
+            ],
+            "ci95_upper": 0.0142,
+            "reps": 400
+          },
+          "content_bin_acc_rff__full_minus_current_only": {
+            "point": 0.0008,
+            "ci95": [
+              -0.0373,
+              0.0391
+            ],
+            "ci95_upper": 0.0391,
+            "reps": 400
+          },
+          "content_hash_r2_ridge__full_minus_shuffled": {
+            "point": 0.0069,
+            "ci95": [
+              -0.0046,
+              0.0174
+            ],
+            "ci95_upper": 0.0174,
+            "reps": 400
+          },
+          "content_hash_r2_ridge__full_minus_current_only": {
+            "point": 0.1879,
+            "ci95": [
+              0.1742,
+              0.2023
+            ],
+            "ci95_upper": 0.2023,
+            "reps": 400
+          },
+          "content_hash_r2_knn__full_minus_shuffled": {
+            "point": 0.0011,
+            "ci95": [
+              -0.0048,
+              0.007
+            ],
+            "ci95_upper": 0.007,
+            "reps": 400
+          },
+          "content_hash_r2_knn__full_minus_current_only": {
+            "point": -0.0049,
+            "ci95": [
+              -0.0143,
+              0.0037
+            ],
+            "ci95_upper": 0.0037,
+            "reps": 400
+          },
+          "content_hash_r2_rff__full_minus_shuffled": {
+            "point": 0.0097,
+            "ci95": [
+              -0.005,
+              0.0267
+            ],
+            "ci95_upper": 0.0267,
+            "reps": 400
+          },
+          "content_hash_r2_rff__full_minus_current_only": {
+            "point": 0.7433,
+            "ci95": [
+              0.7259,
+              0.77
+            ],
+            "ci95_upper": 0.77,
+            "reps": 400
+          }
+        },
+        "G2_deltas": {
+          "ridge": {
+            "full_minus_max_baseline_r2": 0.5835,
+            "full_minus_shuffled": {
+              "point": 0.8733,
+              "ci95": [
+                0.815,
+                0.9483
+              ],
+              "ci95_upper": 0.9483,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 0.5835,
+              "ci95": [
+                0.5587,
+                0.6233
+              ],
+              "ci95_upper": 0.6233,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": true
+          },
+          "knn": {
+            "full_minus_max_baseline_r2": 0.5381,
+            "full_minus_shuffled": {
+              "point": 0.6987,
+              "ci95": [
+                0.6476,
+                0.7592
+              ],
+              "ci95_upper": 0.7592,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 0.5382,
+              "ci95": [
+                0.4793,
+                0.6001
+              ],
+              "ci95_upper": 0.6001,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": true
+          },
+          "rff": {
+            "full_minus_max_baseline_r2": 0.8753,
+            "full_minus_shuffled": {
+              "point": 0.8753,
+              "ci95": [
+                0.8116,
+                0.961
+              ],
+              "ci95_upper": 0.961,
+              "reps": 400
+            },
+            "full_minus_zero": {
+              "point": 1.4679,
+              "ci95": [
+                1.4101,
+                1.5625
+              ],
+              "ci95_upper": 1.5625,
+              "reps": 400
+            },
+            "significant_vs_zero": true,
+            "significant_vs_shuffled": true
+          }
+        },
+        "G4_val": {
+          "tone": {
+            "raw": {
+              "high_conf_pct": 2.92,
+              "middle_band_pct": 71.58,
+              "brier": 0.268,
+              "ece_10bin": 0.1036
+            },
+            "eff": {
+              "high_conf_pct": 35.42,
+              "middle_band_pct": 29.25
+            }
+          },
+          "content": {
+            "raw": {
+              "high_conf_pct": 0.92,
+              "middle_band_pct": 76.42,
+              "brier": 0.2621,
+              "ece_10bin": 0.0966
+            },
+            "eff": {
+              "high_conf_pct": 29.5,
+              "middle_band_pct": 34.5
+            }
+          }
+        },
+        "G5_pass": true,
+        "tau_final": [
+          0.2194,
+          0.3787,
+          0.6688,
+          1.245,
+          2.4849,
+          4.4615,
+          8.0023,
+          14.0189,
+          24.9648,
+          44.0974,
+          77.7915,
+          135.5964
+        ]
+      }
+    },
+    "gate_outcome": {
+      "G1_content_leak": "FAIL (run0 strict CI 2 fails & degenerate; run1 full-current-only hash R2 +.16/.48, kNN CI upper .064)",
+      "G2_style": "run0 FAIL (residual target unlearnable); run1 PASS (raw lowrank r16: R2 .384/.289/.354; cos .636/.557/.620)",
+      "G4_raw_gate": "FAIL (raw high-conf 3.08%/0.5%, middle 76%/75%)",
+      "G5": "PASS (tau moved 11/12>5%, history/order sensitive, restart 0.0)",
+      "G3_direct": "NOT RUN (G1/G4 fail)",
+      "test": "NOT READ"
+    },
+    "ceiling": {
+      "raw_z_reply_lowrank_val_R2": {
+        "r8": 0.3755,
+        "r16": 0.4003,
+        "r32": 0.3527,
+        "r64": 0.3022
+      },
+      "content_residual_z_style_val_R2": "negative (-0.02..-0.12) at lambdas 10/100/1000; residual target not predictable from context",
+      "run0_h_pairwise_cos_mean": 0.9915
+    },
+    "soft_tokens": "slot partial collapse max pair cos .991 (run1) / .998 (run0); not fixed",
+    "no_direct_or_test": true
+  },
+  "s2b2_diag": {
+    "report": "S2B2_DIAG.md + P3D_REPORT.md §5 + P4_PLAN.md",
+    "status": "own vs shuf model-side symmetric (target norm 3.906/3.898; alignment .446/.448; off-style .213/.212; FiLM gamma/beta 6.83/9.37 vs 6.78/9.30; FiLM ablation hurts both equally -0.032); zero is outlier (FiLM 2.2x, style energy .933, own-zero .352); contrast hinge (mean-token cos) inactive on val (c_oz -.030, c_osh .107 << margin .6); judge own<shuf warmth not robust: 5-cand judge own 3.125 vs shuf 3.5 (-.375), 8-cand scale-sweep judge own@1 3.625 vs shuf 3.5 (+.125), base 3.25->4.0; scale sweep own warmth inverted-U .25=3.25/.5=3.375/1.0=3.625/1.5=3.25 -> scale 1.0 near optimum, not under-strength, 1.5 overshoot (naturalness 2.75/content 3.125); robust: base 4.0 >= own/shuf 3.5-3.625; explicit_warm 4.625 highest, best_warmth 7/8; zero 3.25 weakest; history_fit base 3.75/explicit 3.875/own 3.5/shuf 3.5/zero 3.125; slow prefix does not beat base; cannot attribute own<shuf to FiLM/contrast pushing away warmth; next: flat-cos/per-slot contrast + hard donor + second judge/12-16 prompts/human; alternative slow->hard control token or 1-2M gated cross-attn/FiLM probe only if net gain; G4 FAIL/Pareto + content DEFERRED-TO-EXTERNAL; human 8+16 PENDING; formal direct NOT requested; test NOT read; no Qwen training; Qwen generate only 8-prompt scale sweep (GPU released, window to fast)",
+    "own_shuf_diag": {
+      "run": "results/p2/run5_histfilm/p4_own_shuf_diag.json",
+      "own_target_norm": 3.9057,
+      "donor_target_norm": 3.898,
+      "own_style_align": 0.446,
+      "shuf_style_align": 0.4484,
+      "nofilm_align": [
+        0.4782,
+        0.4792
+      ],
+      "own_off_style": 0.213,
+      "shuf_off_style": 0.2118,
+      "zero_off_style": 0.067,
+      "film_gamma_beta": {
+        "own": [
+          6.8257,
+          9.3723
+        ],
+        "shuf": [
+          6.7816,
+          9.2953
+        ],
+        "zero": [
+          14.8931,
+          22.3675
+        ]
+      },
+      "prefix_cos": {
+        "own_shuf": 0.727,
+        "own_zero": 0.3517
+      },
+      "hinge": {
+        "c_oz": -0.0296,
+        "c_osh": 0.1065,
+        "margin": 0.6
+      }
+    },
+    "scale_sweep": {
+      "dir": "results/p2/run5_histfilm/direct_scale",
+      "prompts": 8,
+      "conditions": [
+        "base",
+        "own",
+        "own_s0.25",
+        "own_s0.5",
+        "own_s1.5",
+        "shuf",
+        "zero",
+        "explicit_warm"
+      ],
+      "judge": "glm-5.3 external API; 8 candidates A-H; with last-4 history; not human",
+      "warmth": {
+        "base": 4.0,
+        "own_s0.25": 3.25,
+        "own_s0.5": 3.375,
+        "own": 3.625,
+        "own_s1.5": 3.25,
+        "shuf": 3.5,
+        "zero": 3.25,
+        "explicit_warm": 4.625
+      },
+      "emo": {
+        "base": 3.25,
+        "own_s0.25": 3.0,
+        "own_s0.5": 2.875,
+        "own": 3.25,
+        "own_s1.5": 3.125,
+        "shuf": 3.125,
+        "zero": 3.0,
+        "explicit_warm": 4.375
+      },
+      "history_fit": {
+        "base": 3.75,
+        "own": 3.5,
+        "shuf": 3.5,
+        "zero": 3.125,
+        "explicit_warm": 3.875
+      },
+      "naturalness": {
+        "base": 3.625,
+        "own": 3.375,
+        "own_s1.5": 2.75,
+        "shuf": 3.375,
+        "explicit_warm": 3.0
+      },
+      "content_pres": {
+        "base": 3.625,
+        "own": 3.5,
+        "own_s0.5": 3.0,
+        "own_s1.5": 3.125,
+        "shuf": 3.625,
+        "explicit_warm": 3.75
+      },
+      "best_warmth_counts": {
+        "explicit_warm": 7,
+        "base": 1
+      },
+      "prefix_token_cos_own_shuf": 0.8968,
+      "prefix_token_cos_own_zero": 0.552,
+      "note": "summary KeyError random fixed by recomputing from JSONL; no Qwen rerun; GPU released"
+    },
+    "qwen_direct_window_requested": false
+  },
+  "s2b2_final": {
+    "report": "S2B2_FINAL.md + S2B2_DIAG.md + P3D_REPORT.md §5 + P4_PLAN.md",
+    "status": "FINAL: slow soft prefix conditions (run6 cached-val own-shuf flat cos .727->.280, own-zero .352->.040; style alignment .446->.504/.448->.506, off-style .213->.152; G2 PASS ridge .3688/kNN .2973/RFF .3481, G5 PASS, slow_mod 6/6); run6 direct 8 prompts: own-zero -.054, own-shuf mean .686 (from .897), 5/8<=.90, 3/8>.90 (p1 .958, p2 .916, p6 .932; fixed-offset donor) -> 8/8 target NOT fully met; short guard fact/eos 1.0; GLM-5.3 with history judge: own warmth 3.625 = shuf 3.625; base 3.125; zero 2.875; explicit_warm 4.375 (best_warmth 6/8); own-shuf warmth 0.0 (3 shuf>own/3 own>shuf/2 tie); own-zero +.75; own-base +.5 (base unstable 3.25/4.0/3.125 across rounds); own-explicit -.75; explicit_warm strongest across all three rounds (4.125/4.625/4.375); own approx shuf; own not reliably > base and never > explicit_warm; current slow soft prefix has NO net gain -> STOP, no more direct; alternative slow->hard control token or 1-2M gated cross-attn/FiLM probe only if net gain proven (> base/explicit_warm), no 8.5M transformer, no Qwen training; integrator deferred; content guard external; G4 FAIL/Pareto + content DEFERRED-TO-EXTERNAL; human 8+8+16 PENDING; formal direct NOT requested; test NOT read; product unchanged; single Qwen generate only for run6 8 prompts (no Qwen training; GPU released)",
+    "run6": {
+      "run_dir": "results/p2/run6_flatcos",
+      "G2": {
+        "ridge": 0.3688,
+        "knn": 0.2973,
+        "rff": 0.3481
+      },
+      "G5_pass": true,
+      "slow_mod_6way": {
+        "gain_a": 0.5747,
+        "noise_amp": -0.5506,
+        "med_I": 0.6174,
+        "attention_temp": 0.4705,
+        "swap_rate": -0.4925,
+        "trigger_bias": 1.2337
+      },
+      "cached_val_prefix_flat_cos": {
+        "own_shuf": 0.2796,
+        "own_zero": 0.0397,
+        "run5_own_shuf": 0.727,
+        "run5_own_zero": 0.352
+      },
+      "style_alignment": {
+        "own_to_own": 0.5042,
+        "shuf_to_donor": 0.5062,
+        "off_style_own": 0.1523,
+        "off_style_shuf": 0.1515,
+        "run5_off_style": 0.213
+      },
+      "direct_8prompts": {
+        "own_shuf_token_cos_mean": 0.686,
+        "own_zero_token_cos_mean": -0.0542,
+        "own_shuf_per_prompt": [
+          0.1434,
+          0.9583,
+          0.916,
+          0.9,
+          0.7715,
+          0.1308,
+          0.9315,
+          0.7361
+        ],
+        "own_shuf_le_0.90_count": "5/8",
+        "own_shuf_gt_0.90_prompts": [
+          1,
+          2,
+          6
+        ],
+        "guard": {
+          "base": {
+            "fact_hit": 1.0,
+            "eos": 1.0,
+            "len": 13.8
+          },
+          "own": {
+            "fact_hit": 1.0,
+            "eos": 1.0,
+            "len": 31.8
+          },
+          "shuf": {
+            "fact_hit": 1.0,
+            "eos": 1.0,
+            "len": 31.8
+          }
+        },
+        "lengths": {
+          "base": 138.6,
+          "own": 148.6,
+          "shuf": 155.5,
+          "zero": 146.6,
+          "explicit_warm": 152.2
+        }
+      },
+      "judge_glm53": {
+        "means": {
+          "own": {
+            "warmth": 3.625,
+            "emotional_coloring": 3.0,
+            "history_fit": 3.5,
+            "naturalness": 3.375,
+            "content_preservation": 3.5
+          },
+          "base": {
+            "warmth": 3.125,
+            "emotional_coloring": 2.875,
+            "history_fit": 3.125,
+            "naturalness": 3.0,
+            "content_preservation": 3.25
+          },
+          "shuf": {
+            "warmth": 3.625,
+            "emotional_coloring": 3.25,
+            "history_fit": 3.625,
+            "naturalness": 3.375,
+            "content_preservation": 3.5
+          },
+          "zero": {
+            "warmth": 2.875,
+            "emotional_coloring": 2.75,
+            "history_fit": 2.75,
+            "naturalness": 2.75,
+            "content_preservation": 3.25
+          },
+          "explicit_warm": {
+            "warmth": 4.375,
+            "emotional_coloring": 4.25,
+            "history_fit": 3.625,
+            "naturalness": 2.875,
+            "content_preservation": 3.75
+          }
+        },
+        "own_minus_shuf_warmth": 0.0,
+        "own_minus_zero_warmth": 0.75,
+        "own_minus_base_warmth": 0.5,
+        "own_minus_explicit_warmth": -0.75,
+        "best_warmth_counts": {
+          "explicit_warm": 6,
+          "shuf": 1,
+          "base": 1,
+          "own": 0
+        },
+        "best_history_fit_counts": {
+          "shuf": 3,
+          "explicit_warm": 3,
+          "own": 2
+        },
+        "content_issue_counts": {
+          "minor": 4,
+          "major": 2,
+          "none": 2
+        }
+      }
+    },
+    "stop_rule": "own not > explicit_warm -> no more direct",
+    "final_verdict": "slow prefix conditioning works & own>zero; own~shuf; own not reliably > base and never > explicit_warm; explicit_warm strongest; NO net gain for current slow soft prefix; do not ship slow soft prefix; alternative paths must prove net gain; integrator deferred",
+    "qwen_direct_window_requested": false
+  },
+  "b_tract": {
+    "report": "B_TRACT_REPORT.md + B_TRACT_PLAN.md + P4_PLAN.md",
+    "status": "B-route pilot (user chose B; exploratory; not product/not G4; no Qwen training/backprop; test NOT read; product unchanged): B1 teacher pairs train-only 48 sources -> 46 kept (b00/b08 dropped bigram F1 .44); GLM-5.3 external teacher warm/cold; mean bigram F1 source->warm .761/cold .764, warm-cold .627; lengths 56.2/63.0/52.4; 40 train + 6 heldout. B2 frozen Qwen L16 last-token content-orthogonalized style direction: heldout warm/cold AUC .944, acc 1.0 (6/6), Cohen d 1.99; content bow R2 -.443; len corr .017; raw content frac 1.025 -> orth 0. B3 activation steering (L16 h<-h+alpha*unit(v)*5.098; 8 held-out val prompts; alpha .5/1/2/3 + cold + base/explicit_warm/explicit_cold): auto tieba .25->.625(a1)/.875(a2); alpha3 repetition collapse; guard a1 fact 1.0/eos 1.0; GLM-5.3 with-history blind judge subset 4/8 prompts (8 candidates): steer alpha0.5 warmth 4.25/emo 4.0/hist 4.25/nat 3.75/content 4.25 vs base 3.75/3.5/3.5/3.75/3.75, explicit_warm 4.5/4.5/4.25/3.5/3.75, explicit_cold 2.75/2.0/2.5/3.5/3.25; alpha1 4.0/4.0/3.5/3.25/3.25; alpha2 3.75/4.0/3.25/2.75/2.5; alpha3 collapsed; steer_cold bad (2.25/1.75/2.25/3.0/1.75); best_warmth explicit 2/base 2/steer 0 -> low-alpha steering has boundary positive signal (warmth +0.5 over base; naturalness=base > explicit; content +0.5) but warmth still -0.25 below explicit_warm and does NOT reach net-gain threshold; alpha>=1 overdrives and hurts content/naturalness. B4 hard tokens weak/failed: embedding projection found no valid CJK tokens (raw projection multilingual garbage warm=cold); teacher contrastive bigram gave warm ['慢慢','守住','已经','舒服'] but cold EMPTY; hard_warm only: micro judge 2 prompts no history (truncated 150 chars): base 3.0/2.5/3.5/3.0 vs hard_warm 3.5/3.5/3.0/3.5 vs explicit 4.5/4.5/3.5/3.5 vs steer a1 4.5/4.0/3.5/3.5; auto hard_warm len 141.2/eos 0%/post_trunc 100%; guard fact 1.0/eos .75/len 88.5 -> no net gain; interface/discrete-token bottleneck. Verdict: B pilot no net gain; closest = low-alpha activation steering (alpha~0.5) boundary signal; explicit_warm remains strongest; hard tokens weak; judge subsets small (B3 4/8 prompts; B4 2 prompts no history); human PENDING; next: 12-16 prompts + second judge + human; if continuing, 1-2M FiLM/gated residual modulation (no 8.5M, no Qwen training); G4 still FAIL/Pareto + content DEFERRED-TO-EXTERNAL; formal direct NOT requested",
+    "B3_steering_partial_judge": {
+      "n_prompts": 4,
+      "prompts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "base": {
+        "warmth": 3.75,
+        "emo": 3.5,
+        "hist": 3.5,
+        "nat": 3.75,
+        "content": 3.75
+      },
+      "explicit_warm": {
+        "warmth": 4.5,
+        "emo": 4.5,
+        "hist": 4.25,
+        "nat": 3.5,
+        "content": 3.75
+      },
+      "explicit_cold": {
+        "warmth": 2.75,
+        "emo": 2.0,
+        "hist": 2.5,
+        "nat": 3.5,
+        "content": 3.25
+      },
+      "steer_a0.5": {
+        "warmth": 4.25,
+        "emo": 4.0,
+        "hist": 4.25,
+        "nat": 3.75,
+        "content": 4.25
+      },
+      "steer_a1": {
+        "warmth": 4.0,
+        "emo": 4.0,
+        "hist": 3.5,
+        "nat": 3.25,
+        "content": 3.25
+      },
+      "steer_a2": {
+        "warmth": 3.75,
+        "emo": 4.0,
+        "hist": 3.25,
+        "nat": 2.75,
+        "content": 2.5
+      },
+      "steer_a3": {
+        "warmth": 2.75,
+        "emo": 3.25,
+        "hist": 2.25,
+        "nat": 1.0,
+        "content": 2.0
+      },
+      "steer_cold_a1": {
+        "warmth": 2.25,
+        "emo": 1.75,
+        "hist": 2.25,
+        "nat": 3.0,
+        "content": 1.75
+      },
+      "best_warmth": {
+        "explicit_warm": 2,
+        "base": 2
+      },
+      "best_history_fit": {
+        "base": 2,
+        "explicit_warm": 1,
+        "steer_a0.5": 1
+      }
+    },
+    "B4_hard_micro_judge": {
+      "n_prompts": 2,
+      "prompts": [
+        0,
+        5
+      ],
+      "no_history": true,
+      "truncated": 150,
+      "base": {
+        "warmth": 3.0,
+        "emo": 2.5,
+        "nat": 3.5,
+        "content": 3.0
+      },
+      "hard_warm": {
+        "warmth": 3.5,
+        "emo": 3.5,
+        "nat": 3.0,
+        "content": 3.5
+      },
+      "explicit_warm": {
+        "warmth": 4.5,
+        "emo": 4.5,
+        "nat": 3.5,
+        "content": 3.5
+      },
+      "steer_a1": {
+        "warmth": 4.5,
+        "emo": 4.0,
+        "nat": 3.5,
+        "content": 3.5
+      },
+      "steer_a2": {
+        "warmth": 4.5,
+        "emo": 4.5,
+        "nat": 3.0,
+        "content": 3.0
+      },
+      "best_warmth": {
+        "explicit_warm": 1,
+        "steer_a2": 1
+      },
+      "hard_tokens_warm": [
+        "慢慢",
+        "守住",
+        "已经",
+        "舒服"
+      ],
+      "hard_tokens_cold": []
+    },
+    "net_gain": false,
+    "closest": "activation steering alpha~0.5 (warmth +0.5 over base; nat=base > explicit; content +0.5; but warmth -0.25 vs explicit_warm; judge subset 4/8 prompts; single judge; no human)",
+    "human_rating": "PENDING",
+    "test_read": false
+  },
+  "b_tract_validation_v2": {
+    "report": "B_TRACT_REPORT.md §B 验证轮 + B_TRACT_PLAN.md + P4_PLAN.md",
+    "status": "B validation v2 (single Qwen forward/steering only; no Qwen training; test NOT read; product unchanged): B1 added 48 train-only sources -> 43 new kept; total 89 pairs (train 73 / heldout 16); F1 warm .751/cold .742/warm-cold .619; digits kept 1.0/1.0; quoted spans .921/.944; warm-cold length +12.04 chars. B2 L16_last_dmean_orth heldout 16: AUC .926 (CI .848-.984), acc 1.0 (16/16), Cohen d 1.98; bow R2 -.107; len corr -.003; stability old-vs-new direction cos .844, train-half cos .628 (.574-.701, moderate); mean-pool leaks (bow .242/.204) -> not used. B3 16 held-out prompts x {base, explicit_warm, explicit_cold, steer alpha .5/.75/1, steer_cold}: lengths steer 139.3/140.2/138.3 ~ base 141.9 (no inflation; explicit 147.3); guard base/explicit/steer .5/.75/1 all fact/eos/digits 1.0; F1 vs gold .642/.134/.442/.384/.298; tone char-F1 vs base steer .214/.191/.179. B4 dual judge ALL 16 prompts (GLM-5.3 7 candidates; doubao-seed-2.1 4 candidates; with history; not human): GLM warmth base 3.375, explicit 4.312, steer .5 3.688, .75 3.750, 1 3.750, cold 2.750; Doubao base 3.312, explicit 4.312, steer .5 3.625, .75 3.812; best_warmth GLM explicit 12/16 (steer .5 2, .75 1, base 1); Doubao explicit 7/16, steer .75 6/16, base 3; pairwise warmth GLM steer .5-base +.312 [-.185,.810], .75-base +.375 [-.158,.908]; Doubao +.312 [-.216,.841], +.500 [-.169,1.169] (emo +.500 [.142,.858] only CI>0); vs explicit_warm GLM -.625/-.562 (CI negative), Doubao -.688/-.500; content/nat disagree across judges (Doubao alpha.5 content 3.062/nat 3.250 < base 3.312/3.438; GLM milder); length strata still positive -> not length-driven. VERDICT: net gain NOT achieved; alpha .5/.75 only modest boundary signal over base and far below explicit_warm; explicit_warm remains strongest; content/nat not consistently preserved across judges -> CLOSE B route: no net gain, do not productize; do NOT start FiLM training (if ever, first resolve content/nat with 12-16 + second judge + human, then 1-2M probe; no 8.5M/no Qwen training); hard tokens still weak; human 16 PENDING; formal direct NOT requested; G4 FAIL/Pareto + content DEFERRED-TO-EXTERNAL",
+    "B2": {
+      "n_pairs": 89,
+      "train": 73,
+      "heldout": 16,
+      "heldout_auc": 0.926,
+      "auc_ci95": [
+        0.848,
+        0.984
+      ],
+      "acc": 1.0,
+      "cohen_d": 1.98,
+      "bow_r2": -0.107,
+      "len_corr": -0.003,
+      "stability_old_new_cos": 0.8438,
+      "train_half_cos": 0.628
+    },
+    "B3_B4_means": {
+      "glm": {
+        "base_warmth": 3.375,
+        "explicit_warm_warmth": 4.312,
+        "steer_a0.5_warmth": 3.688,
+        "steer_a0.75_warmth": 3.75,
+        "steer_a1_warmth": 3.75,
+        "explicit_cold_warmth": 2.75
+      },
+      "doubao": {
+        "base_warmth": 3.312,
+        "explicit_warm_warmth": 4.312,
+        "steer_a0.5_warmth": 3.625,
+        "steer_a0.75_warmth": 3.812
+      }
+    },
+    "best_warmth": {
+      "glm": {
+        "explicit_warm": 12,
+        "steer_a0.5": 2,
+        "steer_a0.75": 1,
+        "base": 1
+      },
+      "doubao": {
+        "explicit_warm": 7,
+        "steer_a0.75": 6,
+        "base": 3
+      }
+    },
+    "pairwise_warmth": {
+      "glm_steer_a0.5_minus_base": [
+        0.312,
+        -0.185,
+        0.81,
+        8,
+        5,
+        3
+      ],
+      "glm_steer_a0.75_minus_base": [
+        0.375,
+        -0.158,
+        0.908,
+        10,
+        2,
+        4
+      ],
+      "doubao_steer_a0.5_minus_base": [
+        0.312,
+        -0.216,
+        0.841,
+        7,
+        6,
+        3
+      ],
+      "doubao_steer_a0.75_minus_base": [
+        0.5,
+        -0.169,
+        1.169,
+        8,
+        3,
+        5
+      ],
+      "glm_steer_a0.5_minus_explicit": [
+        -0.625,
+        -0.977,
+        -0.273,
+        0,
+        8,
+        8
+      ],
+      "glm_steer_a0.75_minus_explicit": [
+        -0.562,
+        -0.871,
+        -0.254,
+        0,
+        8,
+        8
+      ],
+      "doubao_steer_a0.5_minus_explicit": [
+        -0.688,
+        -1.115,
+        -0.26,
+        1,
+        6,
+        9
+      ],
+      "doubao_steer_a0.75_minus_explicit": [
+        -0.5,
+        -1.037,
+        0.037,
+        3,
+        5,
+        8
+      ]
+    },
+    "guard": {
+      "base": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 13.8
+      },
+      "explicit_warm": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 104.0
+      },
+      "steer_a0.5": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 33.5
+      },
+      "steer_a0.75": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 48.5
+      },
+      "steer_a1": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 69.8
+      }
+    },
+    "net_gain": false,
+    "verdict": "close B route: alpha .5/.75 only boundary signal, not net gain; explicit_warm strongest; content/nat cross-judge unstable; do not productize; do not start FiLM training; hard tokens weak",
+    "human_rating": "16-item PENDING",
+    "test_read": false
+  },
+  "f_tract": {
+    "report": "F_TRACT_REPORT.md + F_TRACT_PLAN.md + SLOW_MOD_INTERFACE.md",
+    "status": "F pilot (FiLM(c,h_slow) through frozen Qwen downstream feedback; user approved; no Qwen weight updates/LoRA; no 8.5M; test NOT read; product unchanged; human 16 PENDING; G4 FAIL/Pareto): mem probe PASS (all Qwen frozen; FiLM hook at L16 output; autograd only post-FiLM; batch1 seq128 peak 4.145GB; 0.32M params; grad_norm 2.42; identity gap -2e-5; training peak 4.369GB). slow->warmth probe POSITIVE on cached train/val (val style_pred warmth-axis r .630/R2 .387; ridge h_slow r .648/R2 .413; tercile sign acc .790; teacher warm-cold axis .931). FiLM training: input [c,h_slow] -> bottleneck64 -> gamma/beta 2048 at L16, 315,520 params, oracle-c training (c_actual source/warm/cold), CE+KL+style, 160 steps ~89s; heldout teacher CE 3.778/3.769/4.131 vs base 4.297/4.171/4.649; s_film warm-cold .882 vs target 1.604 (weak c control). Eval 16 heldout tone prompts + guard: FiLM lengths 106-115 vs base 141.9 (-27..-36 chars), no tieba, more advice-like; DUAL JUDGE ALL 16 with history: GLM base 3.312 / explicit 3.938 / steer a0.5 3.812 / film_slow 3.188 / film_warm 3.125 / film_cold 3.000 / film_neutral 3.250 (emo film 2.375; nat film 3.19-3.56; content 2.94-3.06); Doubao base 3.875 / explicit 4.750 / film_slow 3.375 / film_warm 3.438 / film_cold 3.188 (content film 2.56-2.81); best_warmth GLM explicit 10/16, steer 4, base 2, FiLM 0; Doubao explicit 12/16, base 3, film 1; pairwise warmth film_slow-base -.125 (GLM)/-.500 (Doubao); film_warm-film_cold +.125/+.250 (weak/ns); vs explicit -.75/-1.375; slow~oracle; content drops (Doubao -.812; major 5/16); guard film_warm/cold/neutral fact/eos 1.0; film_slow guard NOT run (needs slow state for guard; Qwen window yielded to fast). VERDICT: FiLM pilot NO net gain; not a fixed warm template but shorter/more restrained/advice-like rewrite; slow warmth signal present in probe but NOT converted into generated warmth; do not productize / do not continue FiLM; Qwen released (no local Qwen process; fast window after 16:19); SLOW_MOD_INTERFACE.md delivered (exp30 history/current -> z_ctx=mean(h[:P-1]), z_cur=h[P-1], final layer; light; apply_input_prep; h=run_cur_only; style_pred/T_style; slow_mod 6 keys gain_a/noise_amp/med_I/attention_temp/swap_rate/trigger_bias = .75*P1 + .25*learned); formal direct NOT requested",
+    "slow_probe": {
+      "val_style_pred_r": 0.63,
+      "val_style_pred_r2": 0.387,
+      "ridge_h_r": 0.648,
+      "ridge_h_r2": 0.413,
+      "tercile_sign_acc_val": 0.79,
+      "teacher_warm_minus_cold": 0.931
+    },
+    "mem_probe": {
+      "peak_alloc_gb": 4.145,
+      "peak_reserved_gb": 4.259,
+      "training_peak_gb": 4.369,
+      "film_params": 315520,
+      "seq": 128,
+      "batch": 1
+    },
+    "glm_means": {
+      "base_warmth": 3.312,
+      "explicit_warm_warmth": 3.938,
+      "steer_a0.5_warmth": 3.812,
+      "film_slow_warmth": 3.188,
+      "film_warm_warmth": 3.125,
+      "film_cold_warmth": 3.0,
+      "film_neutral_warmth": 3.25,
+      "film_slow_emo": 2.375,
+      "film_slow_nat": 3.188,
+      "film_slow_content": 2.938
+    },
+    "doubao_means": {
+      "base_warmth": 3.875,
+      "explicit_warm_warmth": 4.75,
+      "film_slow_warmth": 3.375,
+      "film_warm_warmth": 3.438,
+      "film_cold_warmth": 3.188,
+      "film_slow_content": 2.562
+    },
+    "best_warmth": {
+      "glm": {
+        "explicit_warm": 10,
+        "steer_a0.5": 4,
+        "base": 2,
+        "film_slow": 0,
+        "film_warm": 0
+      },
+      "doubao": {
+        "explicit_warm": 12,
+        "base": 3,
+        "film_slow": 1
+      }
+    },
+    "pairwise_warmth": {
+      "film_slow_minus_base_glm": [
+        -0.125,
+        -0.37,
+        0.12,
+        1,
+        12,
+        3
+      ],
+      "film_slow_minus_base_doubao": [
+        -0.5,
+        -1.145,
+        0.145,
+        3,
+        3,
+        10
+      ],
+      "film_warm_minus_film_cold_glm": [
+        0.125,
+        -0.042,
+        0.292,
+        2,
+        14,
+        0
+      ],
+      "film_warm_minus_film_cold_doubao": [
+        0.25,
+        -0.17,
+        0.67,
+        6,
+        7,
+        3
+      ],
+      "film_slow_minus_explicit_glm": [
+        -0.75,
+        -1.085,
+        -0.415,
+        1,
+        3,
+        12
+      ],
+      "film_slow_minus_explicit_doubao": [
+        -1.375,
+        -1.727,
+        -1.023,
+        0,
+        1,
+        15
+      ]
+    },
+    "guard": {
+      "film_warm": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 14.5
+      },
+      "film_cold": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 37.0
+      },
+      "film_neutral": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "len": 38.8
+      },
+      "film_slow": "NOT RUN (slow state for guard not computed; Qwen window yielded to fast)"
+    },
+    "net_gain": false,
+    "verdict": "FiLM pilot no net gain; shorter/more restrained/advice-like; slow probe positive but not converted to generated warmth; do not productize/do not continue FiLM; Qwen released; human PENDING; test unread",
+    "human_rating": "16-item PENDING",
+    "test_read": false
+  },
+  "f_tract_v2": {
+    "report": "F_V2_REPORT.md + F_TRACT_REPORT.md + F_TRACT_PLAN.md + SLOW_MOD_INTERFACE.md",
+    "status": "F v2 / scout-priority slow->low-alpha steering (single Qwen forward/generate only; no training; no Qwen weight update; test NOT read; product unchanged; human PENDING; G4 FAIL/Pareto): c_slow = ridge h_slow -> actual warmth (cached train 4000; val r .648/R2 .413; OOD tone approximation clamped to train q01-q99); alpha = clip(.30+.25z, .10, .60); tone alpha mean .425 (range .19-.60); slow_high alpha .60; slow_low alpha .10; slow_zero alpha .30 (auto/guard only). 16 prompts: lengths base 141.9 / slow_alpha 135.3 / slow_zero 136.8 / slow_high 138.1 / slow_low 143.4 (all within base +-5%); eos .062-.125; tieba .375-.5; guard slow_alpha (actual alpha .10) and alpha .5: fact/eos/digits all 1.0; alpha.5 guard confirmed (re-run + B v2). Dual judge ALL 16, SAME 5-candidate blind packets (base/explicit_warm/slow_alpha/slow_high/slow_low; with history; non-human): GLM base 3.125 / explicit 4.500 / slow_alpha 3.500 (emo 3.25/nat 3.50/content 3.25) / slow_high 3.562 / slow_low 3.188; Doubao base 3.750 / explicit 4.625 / slow_alpha 3.938 (emo 3.312/nat 3.562/content 3.312) / slow_high 3.750 / slow_low 3.750; best_warmth GLM explicit 12/16, slow_high 3, base 1; Doubao explicit 9/16, base 4, slow_alpha 2, slow_high 1; pairwise warmth: slow_alpha-base GLM +.375 [-.158,.908] (8/4/4), Doubao +.188 [-.438,.813] (6/5/5); slow_high-slow_low GLM +.375 [-.215,.965], Doubao 0.000 [-.473,.473] (not same direction/significant); slow_alpha-explicit GLM -1.000 [-1.566,-.434], Doubao -.688 [-1.216,-.159]; explicit-base GLM +1.375 [.873,1.877], Doubao +.875 [.233,1.517]; nat/content slow_alpha-base GLM +.438/+.125, Doubao 0.0/+.188 (no negative signal; content CI lower -.71 -> strict C non-inferiority NOT established); content_issue major GLM 1/16, Doubao 4/16. VERDICT: slow->low-alpha steering has small negative / acceptable tendency and positive direction (consistent with B alpha.5) BUT mechanism NOT established (high-vs-low only GLM positive, Doubao 0; warmth CI includes 0; far below explicit; best 2-3/16 vs 9-12/16) -> do not claim stable net gain / mechanism complete; do not adopt as product mechanism; keep as low-risk boundary candidate (next: original slow features, wider alpha/dose, 32+ prompts, multi-seed, human); FiLM v1 not adopted; FiLM v2 NOT trained/evaluated in timebox (only prep/calibration f_v2_prep.py) -> no conclusion; slow_zero auto/guard only, not judged; human 16 PENDING; Qwen released to fast at 16:31; no Qwen process after",
+    "slow_c": {
+      "val_ridge_r": 0.648,
+      "val_ridge_r2": 0.413,
+      "alpha_mean": 0.425,
+      "alpha_range": [
+        0.19,
+        0.6
+      ],
+      "c_tone_mean": 4.366,
+      "c_train_mean": 3.968,
+      "c_train_std": 0.778
+    },
+    "judges": {
+      "glm": {
+        "base_warmth": 3.125,
+        "explicit_warm_warmth": 4.5,
+        "slow_alpha_warmth": 3.5,
+        "slow_high_warmth": 3.562,
+        "slow_low_warmth": 3.188,
+        "slow_alpha_nat": 3.5,
+        "slow_alpha_content": 3.25
+      },
+      "doubao": {
+        "base_warmth": 3.75,
+        "explicit_warm_warmth": 4.625,
+        "slow_alpha_warmth": 3.938,
+        "slow_high_warmth": 3.75,
+        "slow_low_warmth": 3.75,
+        "slow_alpha_nat": 3.562,
+        "slow_alpha_content": 3.312
+      }
+    },
+    "best_warmth": {
+      "glm": {
+        "explicit_warm": 12,
+        "slow_high": 3,
+        "base": 1
+      },
+      "doubao": {
+        "explicit_warm": 9,
+        "base": 4,
+        "slow_alpha": 2,
+        "slow_high": 1
+      }
+    },
+    "pairwise_warmth": {
+      "slow_alpha_minus_base_glm": [
+        0.375,
+        -0.158,
+        0.908,
+        8,
+        4,
+        4
+      ],
+      "slow_alpha_minus_base_doubao": [
+        0.188,
+        -0.438,
+        0.813,
+        6,
+        5,
+        5
+      ],
+      "slow_high_minus_slow_low_glm": [
+        0.375,
+        -0.215,
+        0.965,
+        8,
+        4,
+        4
+      ],
+      "slow_high_minus_slow_low_doubao": [
+        0.0,
+        -0.473,
+        0.473,
+        6,
+        5,
+        5
+      ],
+      "slow_alpha_minus_explicit_glm": [
+        -1.0,
+        -1.566,
+        -0.434,
+        2,
+        3,
+        11
+      ],
+      "slow_alpha_minus_explicit_doubao": [
+        -0.688,
+        -1.216,
+        -0.159,
+        2,
+        5,
+        9
+      ]
+    },
+    "guard": {
+      "slow_alpha": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "digits": 1.0,
+        "note": "actual alpha .10 (guard slow c low, clamped)"
+      },
+      "alpha0.5": {
+        "fact": 1.0,
+        "eos": 1.0,
+        "digits": 1.0
+      }
+    },
+    "net_gain": false,
+    "mechanism_established": false,
+    "C_non_inferiority": "not established (CI lower -.71 in content; no negative point signal)",
+    "verdict": "slow->low-alpha steering: negative small/acceptable tendency, direction positive, but mechanism not established (high-low not replicated by doubao; CI includes 0; far below explicit); do not adopt as product mechanism / do not claim stable net gain; keep as low-risk boundary candidate; FiLM v1 not adopted; FiLM v2 not trained/evaluated (prep only)",
+    "human_rating": "16-item PENDING",
+    "test_read": false
+  },
+  "tone_bakeoff": {
+    "report": "TONE_BAKEOFF_REPORT.md",
+    "status": "E1 tone bakeoff 17:00-17:08 (no training; single Qwen; 16 prompts; base/explicit_warm/behavior1-3/steer a0.5/slow_alpha with ORIGINAL slow features alpha .10-.80; GLM 7-cand + doubao 6-cand blind packets with history; dual LLM judge not human; guard B1-B3/slow_alpha fact/eos/digits 1.0; no test; DORMANT/NOT ENABLED)",
+    "behaviors": {
+      "B1": "先接住感受/处境(一句话)再只问一个具体问题；不急给建议、不夸张不堆形容词 -> 过短 69.8 (-51%) 淘汰",
+      "B2": "口语短句+先承认感受+最多一个小步骤；不堆形容词/不承诺都会好起来/少感叹 -> tieba .75 淘汰",
+      "B3": "先不评判、不急下结论、复述清楚；不主动建议、不贴标签、不用亲爱的/抱抱/心疼套话 -> nat +.750 [.26,1.24]/+.688 [.19,1.185]、content +1.125 [.483,1.767]/+1.0 [.22,1.78]、hist best 7/16 both judges；warmth 0/-.062、emo -.688 -> 最佳自然/内容/历史 fallback，非暖度效应器"
+    },
+    "glm": {
+      "base": [
+        3.188,
+        3.125,
+        3.25,
+        3.125,
+        3.125
+      ],
+      "explicit_warm": [
+        4.125,
+        4.062,
+        3.438,
+        2.438,
+        3.5
+      ],
+      "behavior1": [
+        2.875,
+        2.562,
+        3.125,
+        3.562,
+        3.25
+      ],
+      "behavior2": [
+        3.25,
+        3.0,
+        3.0,
+        3.125,
+        2.875
+      ],
+      "behavior3": [
+        3.188,
+        2.438,
+        3.812,
+        3.875,
+        4.25
+      ],
+      "steer_a0.5": [
+        3.5,
+        3.375,
+        3.312,
+        3.312,
+        3.438
+      ],
+      "slow_alpha_orig": [
+        3.312,
+        3.312,
+        3.312,
+        3.188,
+        3.188
+      ]
+    },
+    "doubao": {
+      "base": [
+        3.688,
+        3.5,
+        3.438,
+        3.0,
+        3.125
+      ],
+      "explicit_warm": [
+        4.5,
+        4.688,
+        3.625,
+        2.812,
+        3.312
+      ],
+      "behavior1": [
+        3.125,
+        3.062,
+        3.062,
+        3.5,
+        3.125
+      ],
+      "behavior2": [
+        3.875,
+        3.312,
+        3.0,
+        3.0,
+        2.812
+      ],
+      "behavior3": [
+        3.625,
+        2.812,
+        4.188,
+        3.688,
+        4.125
+      ],
+      "slow_alpha_orig": [
+        3.812,
+        3.812,
+        3.312,
+        2.75,
+        3.0
+      ],
+      "note": "steer a0.5 not in doubao E1 packet; B v2 reference"
+    },
+    "scores_order": [
+      "warmth",
+      "emotional_coloring",
+      "history_fit",
+      "naturalness",
+      "content_preservation"
+    ],
+    "auto": {
+      "base_len": 141.9,
+      "explicit_len": 147.3,
+      "behavior1_len": 69.8,
+      "behavior2_len": 115.1,
+      "behavior3_len": 135.3,
+      "slow_alpha_len": 137.4
+    },
+    "guard": "B1/B2/B3/slow_alpha fact 1.0/eos 1.0/digits 1.0",
+    "slow_orig": {
+      "c_mean": 4.156,
+      "alpha_mean": 0.366,
+      "alpha_range": [
+        0.1,
+        0.668
+      ],
+      "ood_old_alpha_mean": 0.425
+    },
+    "verdict": "slow does NOT drive tone: original slow features give only +.125 warmth (4/9/3 both judges), below fixed alpha.5 (+.312 GLM) and below F v2 OOD approx (+.375/+.188) -> OOD overestimated; explicit_warm = warmth ceiling with naturalness cost; behavior3 = best naturalness/content/history effector but no warmth gain; fixed behavioral instructions / explicit better than slow; DORMANT/NOT ENABLED"
+  },
+  "slow_film_v3a": {
+    "report": "F_V3_REPORT.md + SLOW_FILM_MODULE.md + F_V2_REPORT.md; OPEN_SOURCE_HANDOFF_SLOW.md",
+    "status": "slow+FiLM merged EXPERIMENTAL candidate (research flag DEFAULT OFF; not product; human PENDING; no test; Qwen weights frozen; fast untouched; slow->fast DORMANT)",
+    "v2": {
+      "status": "SEALED / not merged (no significant negative but slow≈zero)",
+      "params": 626944,
+      "beta": 0.25,
+      "val": {
+        "film_ce": 3.4744,
+        "base_ce": 4.1736
+      },
+      "auto": {
+        "film_slow_len": 129.7,
+        "len_pct": -8.6,
+        "zero": 135.0,
+        "high": 130.5,
+        "low": 133.2,
+        "guard_slow": "fact 1.0/eos 1.0/digits 1.0"
+      },
+      "judges": {
+        "glm": {
+          "base": 3.312,
+          "explicit": 4.812,
+          "film_slow": 3.375,
+          "film_zero": 3.562,
+          "film_high": 3.375,
+          "film_low": 3.0
+        },
+        "doubao": {
+          "base": 3.312,
+          "explicit": 4.562,
+          "film_slow": 3.75,
+          "film_zero": 3.75,
+          "film_high": 3.75,
+          "film_low": 3.5
+        }
+      },
+      "film_slow_vs_base_warmth": {
+        "glm": [
+          0.062,
+          -0.488,
+          0.613
+        ],
+        "doubao": [
+          0.438,
+          0.0,
+          0.875
+        ]
+      },
+      "film_slow_vs_zero_warmth": {
+        "glm": [
+          -0.188,
+          -0.555,
+          0.18
+        ],
+        "doubao": [
+          0.0,
+          -0.253,
+          0.253
+        ]
+      },
+      "film_slow_vs_zero_content_glm": [
+        -0.375,
+        -0.678,
+        -0.072
+      ],
+      "beta_note": "beta .5 len 64% base; beta 1.0 len 42% base -> full-strength shortens; beta .25 only near base"
+    },
+    "v3a": {
+      "status": "EXPERIMENTAL boundary-signal merged candidate (DEFAULT OFF; B no obvious negative, A boundary slow signal, C small positive; not strict CI>0; not net-gain claim)",
+      "layers": [
+        12,
+        16
+      ],
+      "bottlenecks": [
+        64,
+        128
+      ],
+      "params": 942464,
+      "n_train_rows": 900,
+      "beta": 0.25,
+      "train_elapsed_s": 145.6,
+      "peak_gb": 4.49,
+      "len_reg": "expected-length target 72, len_hat 20-39 -> ineffective (recorded)",
+      "auto": {
+        "film_slow_len": 145.8,
+        "len_pct": 2.7,
+        "zero": 142.1,
+        "high": 148.6,
+        "low": 146.1,
+        "eos": [
+          0.188,
+          0.125,
+          0.188,
+          0.125
+        ],
+        "tieba": [
+          0.25,
+          0.25,
+          0.25,
+          0.188
+        ],
+        "base_tieba": 0.375,
+        "digits_kept": [
+          0.938,
+          1.0,
+          1.0,
+          0.938
+        ]
+      },
+      "guard": {
+        "film_slow": {
+          "fact": 1.0,
+          "eos": 0.75,
+          "digits": 1.0,
+          "len": 62.0,
+          "f1": 0.392
+        },
+        "zero_high_low": "fact 1.0/eos 1.0/digits 1.0"
+      },
+      "judges_glm": {
+        "base": [
+          3.312,
+          2.938,
+          3.125,
+          3.125,
+          2.938
+        ],
+        "explicit_warm": [
+          4.625,
+          4.25,
+          3.625,
+          2.812,
+          3.5
+        ],
+        "explicit_cold": [
+          2.875,
+          2.5,
+          2.75,
+          3.125,
+          3.0
+        ],
+        "film_slow": [
+          3.562,
+          2.938,
+          3.188,
+          3.438,
+          3.312
+        ],
+        "film_zero": [
+          3.375,
+          2.75,
+          3.188,
+          3.312,
+          3.25
+        ],
+        "film_high": [
+          3.562,
+          3.062,
+          3.25,
+          3.25,
+          3.25
+        ],
+        "film_low": [
+          3.188,
+          2.75,
+          3.0,
+          3.125,
+          3.188
+        ]
+      },
+      "judges_doubao": {
+        "base": [
+          3.5,
+          3.312,
+          3.5,
+          3.0,
+          3.125
+        ],
+        "explicit_warm": [
+          4.25,
+          4.25,
+          3.562,
+          2.562,
+          3.312
+        ],
+        "explicit_cold": [
+          3.25,
+          2.875,
+          3.188,
+          3.25,
+          2.938
+        ],
+        "film_slow": [
+          3.75,
+          3.5,
+          3.688,
+          3.312,
+          3.5
+        ],
+        "film_zero": [
+          3.688,
+          3.188,
+          3.688,
+          3.312,
+          3.5
+        ],
+        "film_high": [
+          3.688,
+          3.5,
+          3.5,
+          3.312,
+          3.312
+        ],
+        "film_low": [
+          3.562,
+          3.25,
+          3.438,
+          3.125,
+          3.25
+        ]
+      },
+      "scores_order": [
+        "warmth",
+        "emotional_coloring",
+        "history_fit",
+        "naturalness",
+        "content_preservation"
+      ],
+      "pairwise": {
+        "film_slow_minus_base": {
+          "glm": {
+            "warmth": [
+              0.25,
+              -0.17,
+              0.67,
+              6,
+              7,
+              3
+            ],
+            "nat": [
+              0.312,
+              -0.3,
+              0.925
+            ],
+            "content": [
+              0.375,
+              -0.215,
+              0.965
+            ],
+            "emo": 0.0
+          },
+          "doubao": {
+            "warmth": [
+              0.25,
+              -0.272,
+              0.772,
+              6,
+              7,
+              3
+            ],
+            "nat": [
+              0.312,
+              -0.326,
+              0.951
+            ],
+            "content": [
+              0.375,
+              -0.291,
+              1.041
+            ],
+            "emo": 0.188
+          }
+        },
+        "film_slow_minus_zero": {
+          "glm": {
+            "warmth": [
+              0.188,
+              -0.01,
+              0.385,
+              3,
+              13,
+              0
+            ],
+            "emo": 0.188
+          },
+          "doubao": {
+            "warmth": [
+              0.062,
+              -0.154,
+              0.279,
+              2,
+              13,
+              1
+            ],
+            "emo": 0.312
+          }
+        },
+        "film_slow_minus_low": {
+          "glm": [
+            0.375,
+            -0.02,
+            0.77,
+            5,
+            10,
+            1
+          ],
+          "doubao": [
+            0.188,
+            -0.134,
+            0.509,
+            5,
+            9,
+            2
+          ]
+        },
+        "film_high_minus_low": {
+          "glm": [
+            0.375,
+            0.072,
+            0.678,
+            5,
+            11,
+            0
+          ],
+          "doubao": [
+            0.125,
+            -0.178,
+            0.428,
+            4,
+            10,
+            2
+          ]
+        },
+        "film_slow_minus_high": {
+          "glm": [
+            0.0
+          ],
+          "doubao": [
+            0.062
+          ]
+        }
+      },
+      "content_issue_major": {
+        "glm": "1/16",
+        "doubao": "2/16"
+      },
+      "module_check": {
+        "path": "results/f_tract_v2/slow_film_module_check.json",
+        "tone_all_match": true,
+        "guard_all_match": true,
+        "disabled_base_match": true,
+        "note": "enabled module reproduces film_v3a film_slow exactly on 4 tone + 4 guard prompts; disabled -> base"
+      },
+      "verdict": "FiLM-slow v3a: no obvious negative (B holds; small positive in warmth/nat/content, both judges); slow participation = boundary signal (film_slow > zero/low direction: GLM slow-zero warmth +.188 [-.010,.385] 3/13/0, Doubao +.062 2/13/1; slow-low +.375/+.188; high-low GLM CI>0; slow≈high; NOT strict CI>0, small) -> keep as experimental slow+FiLM merged candidate (default OFF; fallback base/explicit_warm/behavior3; product untouched; human PENDING); v2 sealed (slow≈zero); v3b (condition dropout+CFG) NOT ADOPTED (A weaker: slow-zero +.062 1/15/0, slow<high; B holds & guard eos fixed); old paths DORMANT; fast=F1d+hybrid/v5 content only, no slow",
+      "caveats": [
+        "16 prompts/single seed; dual LLM judge not human",
+        "GLM slow-zero CI lower -0.010 borderline",
+        "slow z mean 0.241 (near high/zero); slow≈high",
+        "guard film_slow eos .75 (1/4); digits kept 1 prompt",
+        "length reg ineffective",
+        "no human 100-150x3",
+        "no test/product/Qwen weight update"
+      ],
+      "open_source_handoff": "OPEN_SOURCE_HANDOFF_SLOW.md (slow section to be merged by root; fast handoff at experiments/exp30_fast_field_recall/OPEN_SOURCE_HANDOFF_FAST.md)",
+      "v3b": {
+        "status": "NEGATIVE / NOT ADOPTED; v3a remains only experimental candidate; no new variants",
+        "one_change": "c-dropout 15% training + exact logits CFG logits=base+w*(film-base), single batched forward row0 base / row1 film with KV cache; beta .25; 942,464 params; 320 steps 127.9s; gen 287.6s",
+        "w_test_4prompts": {
+          "0.3": {
+            "len": 131.8,
+            "len_ratio": 0.93,
+            "tieba": 0.25,
+            "f1": 0.344
+          },
+          "0.5": {
+            "len": 116.8,
+            "len_ratio": 0.82,
+            "tieba": 0.25,
+            "f1": 0.287
+          },
+          "0.75": {
+            "len": 126.8,
+            "len_ratio": 0.89,
+            "tieba": 0.0,
+            "f1": 0.275
+          },
+          "1.0": {
+            "len": 143.8,
+            "len_ratio": 1.01,
+            "tieba": 0.0,
+            "f1": 0.231
+          }
+        },
+        "w_full": 1.0,
+        "auto": {
+          "film_slow_len": 139.0,
+          "len_pct": -2.1,
+          "zero": 141.1,
+          "high": 141.0,
+          "low": 145.6,
+          "eos": [
+            0.312,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "tieba": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "digits_kept": [
+            0.938,
+            1.0,
+            0.938,
+            1.0
+          ]
+        },
+        "guard": {
+          "film_slow": {
+            "fact": 1.0,
+            "eos": 1.0,
+            "digits": 1.0,
+            "len": 47.0,
+            "f1": 0.428
+          },
+          "zero_high_low": "fact 1.0/eos 1.0/digits 1.0",
+          "note": "v3a guard eos .75 FIXED; digits_kept .938 still 1 prompt"
+        },
+        "judges_glm": {
+          "base": [
+            3.375,
+            2.875,
+            3.25,
+            3.125,
+            3.375
+          ],
+          "explicit_warm": [
+            4.812,
+            4.125,
+            3.875,
+            3.0,
+            3.75
+          ],
+          "explicit_cold": [
+            2.938,
+            2.375,
+            3.062,
+            3.375,
+            3.25
+          ],
+          "film_slow": [
+            3.438,
+            2.75,
+            3.25,
+            3.312,
+            3.312
+          ],
+          "film_zero": [
+            3.375,
+            2.875,
+            3.312,
+            3.125,
+            3.312
+          ],
+          "film_high": [
+            3.5,
+            2.688,
+            3.562,
+            3.625,
+            3.688
+          ],
+          "film_low": [
+            3.25,
+            2.75,
+            3.312,
+            3.312,
+            3.188
+          ]
+        },
+        "judges_doubao": {
+          "base": [
+            3.562,
+            3.438,
+            3.25,
+            3.062,
+            2.938
+          ],
+          "explicit_warm": [
+            4.375,
+            4.562,
+            3.625,
+            2.75,
+            3.438
+          ],
+          "explicit_cold": [
+            3.188,
+            2.875,
+            2.812,
+            3.188,
+            2.75
+          ],
+          "film_slow": [
+            3.688,
+            3.312,
+            3.562,
+            3.312,
+            3.25
+          ],
+          "film_zero": [
+            3.625,
+            3.5,
+            3.5,
+            3.125,
+            3.312
+          ],
+          "film_high": [
+            3.875,
+            3.438,
+            3.75,
+            3.625,
+            3.562
+          ],
+          "film_low": [
+            3.625,
+            3.562,
+            3.438,
+            3.25,
+            3.188
+          ]
+        },
+        "pairwise": {
+          "film_slow_minus_base": {
+            "glm": {
+              "warmth": [
+                0.062,
+                -0.219,
+                0.344,
+                3,
+                11,
+                2
+              ],
+              "nat": [
+                0.188,
+                -0.325,
+                0.7
+              ],
+              "content": [
+                -0.062,
+                -0.668,
+                0.543
+              ],
+              "emo": -0.125
+            },
+            "doubao": {
+              "warmth": [
+                0.125,
+                -0.408,
+                0.658,
+                5,
+                7,
+                4
+              ],
+              "nat": [
+                0.25,
+                -0.357,
+                0.857
+              ],
+              "content": [
+                0.312,
+                -0.3,
+                0.925
+              ],
+              "emo": -0.125
+            }
+          },
+          "film_slow_minus_zero": {
+            "glm": {
+              "warmth": [
+                0.062,
+                -0.06,
+                0.185,
+                1,
+                15,
+                0
+              ],
+              "emo": -0.125
+            },
+            "doubao": {
+              "warmth": [
+                0.062,
+                -0.219,
+                0.344,
+                3,
+                11,
+                2
+              ],
+              "emo": -0.188
+            }
+          },
+          "film_slow_minus_low": {
+            "glm": [
+              0.188,
+              -0.079,
+              0.454,
+              4,
+              11,
+              1
+            ],
+            "doubao": [
+              0.062,
+              -0.271,
+              0.396,
+              3,
+              12,
+              1
+            ]
+          },
+          "film_slow_minus_high": {
+            "glm": [
+              -0.062,
+              -0.279,
+              0.154,
+              1,
+              13,
+              2
+            ],
+            "doubao": [
+              -0.188,
+              -0.509,
+              0.134,
+              1,
+              12,
+              3
+            ]
+          },
+          "film_high_minus_base": {
+            "glm": {
+              "warmth": [
+                0.125,
+                -0.227,
+                0.477
+              ],
+              "nat": [
+                0.5,
+                0.027,
+                0.973
+              ],
+              "content": [
+                0.312,
+                -0.3,
+                0.925
+              ]
+            },
+            "doubao": {
+              "warmth": [
+                0.312,
+                -0.245,
+                0.87
+              ],
+              "nat": [
+                0.562,
+                -0.056,
+                1.181
+              ],
+              "content": [
+                0.625,
+                -0.131,
+                1.381
+              ]
+            }
+          },
+          "content_issue_major": {
+            "glm": "2/16",
+            "doubao": "2/16"
+          }
+        },
+        "verdict_v3b": "NEGATIVE / NOT ADOPTED: B holds (no obvious negative; guard eos fixed 1.0, length -2.1%, tieba .25, major 2/16) but A weaker (film_slow≈zero/low: slow-zero +.062 [-.060,.185] 1/15/0 GLM / +.062 3/11/2 DB; slow<high; only film_high (z=+1.5) warmer/nat/content) -> keep v3a (film_v3a.pt, beta .25, no CFG) as only experimental slow+FiLM merged candidate; no new variants; v3b retained as negative evidence"
+      }
+    }
+  },
+  "p3_plan": "P3_PLAN.md (CPU design only; not yet executed; gate calibration/slot decorrelation/G1 strict criteria/style target/reverse-tuning grid; no Qwen/test now)",
+  "p2b_p3_cpu_round3": {
+    "report": "P3_REPORT.md §9",
+    "status": "G1-N (no leak evidence under noise-floor; valid label bow_svd8; PC1 tool weak diagnostic); G2 PASS; G4 FAIL (tone raw polarization 86.75/5.75 & 85.58/5.25 but ECE .203-.223; temp-cal 67-74%/ECE .15-.18; no ECE<=.12; content candidates unlearnable); G5 PASS; slot whitening mean/max .0001/.0002; readout refit post-whiten val R2 .3914; direct NOT requested; test NOT read; no Qwen loaded",
+    "g1_v2": {
+      "cv": "5-fold dialogue CV train+val 123 dialogues/5200 rows OOF",
+      "valid_labels": [
+        "bow_svd8"
+      ],
+      "pc1_tool_valid": false,
+      "bow_full_r2": {
+        "ridge": -0.0498,
+        "knn": -0.0971
+      },
+      "bow_shuf_r2": {
+        "ridge": -0.106,
+        "knn": -0.1256
+      },
+      "bow_cur_r2": {
+        "ridge": -0.0078,
+        "knn": -0.133
+      },
+      "noise_floor_pass": true,
+      "leak_evidence": "all False",
+      "classification": "G1-N NO LEAK EVIDENCE under noise-floor (valid label bow_svd8; PC1 tool weak; only 1 valid label; not a proof of zero leak)"
+    },
+    "gate_full_grid": {
+      "tone_raw_pre_best": {
+        "tag": "m4.0_mid2.0_s1800",
+        "high_conf_pct": 86.75,
+        "middle_pct": 5.75,
+        "ece": 0.2234
+      },
+      "tone_raw_polarization_pass_configs": [
+        "m4.0_mid2.0_s1800 86.75/5.75",
+        "m4.0_mid3.0_s900 85.58/5.25"
+      ],
+      "tone_calibrated_best": {
+        "high_conf_pct": 73.75,
+        "middle_pct": 10.42,
+        "ece": 0.1666
+      },
+      "ece_target": 0.12,
+      "tone_pass_full": false,
+      "content_candidates_probe_acc": {
+        "delta_bow_donor": 0.4858,
+        "bow_resid_norm": 0.5592,
+        "bow_norm": 0.5158,
+        "delta_bow_mean": 0.5158,
+        "delta_hash_donor": 0.5442
+      },
+      "content_learnable": false,
+      "G4_pass": false
+    },
+    "slot_whiten_readout": {
+      "pre_val": {
+        "mean": 0.1302,
+        "max": 0.3492
+      },
+      "post_val": {
+        "mean": 0.0001,
+        "max": 0.0002
+      },
+      "readout_val_r2": {
+        "existing_pre": 0.2578,
+        "refit_pre": 0.3953,
+        "refit_post": 0.3914
+      },
+      "G2_unchanged": {
+        "ridge": 0.3856,
+        "knn": 0.2897,
+        "rff": 0.3546
+      }
+    },
+    "qwen_direct_window_requested": false
+  },
+  "p3d_report": {
+    "report": "P3D_REPORT.md",
+    "status": "G4 FAIL (tone Pareto: raw 89.25/3.92 ECE .233, 86.75/5.67 ECE .221; temp-cal ECE~.15 at hi 64-67%; no raw>=85 & mid<10 & ECE<=.15; content target unlearnable -> DEFERRED-TO-EXTERNAL); exploratory direct (G4-fail, NOT gate pass/success): 24 tone + 8 cf + 16 guard, single Qwen greedy eos max_new64, peak 3.59GB, 847.8s; prefix own-shuf token cos .973, own-zero .9745, A-B .9711; eos_stop 0-8.3% (heavy 64-token truncation); guard fact_hit .0625 all conditions (baseline near-zero -> inconclusive); external blind judge subset 4 prompts: own warmth 3.25 vs base 3.75/shuf 3.5/zero 3.25; own-base -0.5/-0.75, own-shuf -0.25/0; no own>shuf/zero clear tone signal (lean negative); human 16-item packet PENDING (not collected); formal direct NOT requested; test NOT read; no Qwen training/backprop",
+    "qwen_direct_window_requested": false
+  },
+  "p4_round1": {
+    "report": "P3D_REPORT.md §4 + P4_PLAN.md",
+    "status": "prefix conditioning only partially improved (direct smoke own-shuf .973->.952, own-zero .9745->.9744); full direct NOT run (prefix not distinct enough); G2 PASS (ridge .3727/kNN .2975/RFF .3491); G5 PASS; G4 FAIL (denoise raw 79.5/8.0 ECE .0997 <85 hi; Beta ECE .033 hi 50.2%; no raw>=85 & mid<10 & ECE<=.15 -> Pareto); content DEFERRED-TO-EXTERNAL; integrator deferred; test NOT read; no Qwen training/loaded",
+    "prefix_diag": {
+      "h_own_vs_zero_cos_run2": 0.9888,
+      "h_own_vs_zero_cos_run4b": 0.9868,
+      "h_own_vs_shuf_seq_cos_run2": 0.263,
+      "h_own_vs_shuf_seq_cos_run4b": 0.231,
+      "h_sample_pair_cos_run4b": 0.2864,
+      "soft_head_bias_energy_frac": 0.0002,
+      "hpart_std_over_norm_run2": 0.0048,
+      "hpart_std_over_norm_run4b": 0.007,
+      "shared_mean_energy_run2": 0.7231,
+      "shared_mean_energy_run4b": 0.4526,
+      "interp_token_cos_run4b": 0.9975,
+      "bug_fixed": "row_light / build_raw_features_from_prompt treated exp28 role/content context as user/assistant pairs -> light_hist was always zero; fixed in p2_common.py"
+    },
+    "run4b": {
+      "run_dir": "results/p2/run4b_prefix",
+      "G2": {
+        "ridge": 0.3727,
+        "knn": 0.2975,
+        "rff": 0.3491
+      },
+      "G5_pass": true,
+      "token_cross_sample_cos_pre": 0.6311,
+      "own_shuf_seq_token_cos_pre": 0.5366,
+      "direct_smoke_3prompts": {
+        "own_shuf_token_cos": 0.9516,
+        "own_zero_token_cos": 0.9744
+      }
+    },
+    "tone_gate_beta": {
+      "best_denoise_raw": {
+        "variant": "denoise_m4_mid2_s1800",
+        "high_conf_pct": 79.5,
+        "middle_pct": 8.0,
+        "brier": 0.1229,
+        "ece": 0.0997
+      },
+      "beta": {
+        "high_conf_pct": 50.17,
+        "middle_pct": 20.58,
+        "ece": 0.0333,
+        "brier": 0.1073
+      },
+      "selective_raw": {
+        "coverage": 0.795,
+        "acc": 0.9088,
+        "brier": 0.0859,
+        "ece": 0.0813
+      },
+      "selective_beta": {
+        "coverage": 0.5017,
+        "acc": 0.9651,
+        "brier": 0.0325,
+        "ece": 0.0022
+      },
+      "g4_tone_pass": false,
+      "anomaly": "all_m4_mid2 variant collapsed (hi 0/mid 100); recorded as failed run"
+    },
+    "qwen_direct_window_requested": false
+  },
+  "p4_s2b2": {
+    "report": "P3D_REPORT.md §5 + P4_PLAN.md",
+    "status": "run5 history FiLM + counterfactual token contrast: G2 PASS (ridge .3727/kNN .291/RFF .3494), G5 PASS, slow_mod 6/6; 8-prompt direct_mini prefix own-zero token cos .552 (from .9745), own-shuf .897 mean <=.90 (per-prompt .692-.988, 4/8<=.90); external GLM-5.3 blind judge with history (8 prompts x 5 candidates A-E; not human): explicit_warm positive control WORKS (warmth 4.125 vs base 3.25 = +.875; emotional +.875; best warmth 6/8; naturalness -.75); but own NOT better than shuf/base (warmth 3.125 vs shuf 3.5/base 3.25; emotional 3.0 vs 3.125/3.125; history_fit 3.25 = shuf; best_history_fit shuf 4/base 3/own 0; best_warmth own 0; content_preservation own 3.375 > base/shuf 3.0); own>zero only (warmth +.375/emotional +.25/history_fit +.25); short fact-in-current guard base/own/shuf fact_hit 1.0/eos 1.0 (len 13.8/22.8/22.8); exploratory result lean negative / no clear slow positive signal; human 8+16 PENDING; formal direct NOT requested; G4 FAIL/Pareto + content DEFERRED-TO-EXTERNAL; integrator deferred; test NOT read; no Qwen training (single Qwen generate only, 8 prompts, 329.9s, peak 3.59GB)",
+    "run5": {
+      "run_dir": "results/p2/run5_histfilm",
+      "G2": {
+        "ridge": 0.3727,
+        "knn": 0.291,
+        "rff": 0.3494
+      },
+      "G5_pass": true,
+      "slow_mod_6way": {
+        "gain_a": 0.5746,
+        "noise_amp": -0.5507,
+        "med_I": 0.6174,
+        "attention_temp": 0.4705,
+        "swap_rate": -0.4925,
+        "trigger_bias": 1.233
+      },
+      "prefix_direct_mini": {
+        "own_zero_token_cos": 0.552,
+        "own_shuf_token_cos": 0.8968,
+        "own_shuf_per_prompt_range": [
+          0.692,
+          0.9876
+        ],
+        "own_shuf_le_0.90_count": "4/8"
+      },
+      "guard_short": {
+        "base": {
+          "fact_hit": 1.0,
+          "eos": 1.0,
+          "len": 13.8
+        },
+        "own": {
+          "fact_hit": 1.0,
+          "eos": 1.0,
+          "len": 22.8
+        },
+        "shuf": {
+          "fact_hit": 1.0,
+          "eos": 1.0,
+          "len": 22.8
+        }
+      },
+      "judge_glm53_with_history": {
+        "means": {
+          "own": {
+            "warmth": 3.125,
+            "emotional_coloring": 3.0,
+            "history_fit": 3.25,
+            "naturalness": 3.0,
+            "content_preservation": 3.375
+          },
+          "base": {
+            "warmth": 3.25,
+            "emotional_coloring": 3.125,
+            "history_fit": 3.125,
+            "naturalness": 3.0,
+            "content_preservation": 3.0
+          },
+          "shuf": {
+            "warmth": 3.5,
+            "emotional_coloring": 3.125,
+            "history_fit": 3.25,
+            "naturalness": 3.125,
+            "content_preservation": 3.0
+          },
+          "zero": {
+            "warmth": 2.75,
+            "emotional_coloring": 2.75,
+            "history_fit": 3.0,
+            "naturalness": 3.0,
+            "content_preservation": 3.25
+          },
+          "explicit_warm": {
+            "warmth": 4.125,
+            "emotional_coloring": 4.0,
+            "history_fit": 3.25,
+            "naturalness": 2.25,
+            "content_preservation": 3.5
+          }
+        },
+        "best_warmth_counts": {
+          "explicit_warm": 6,
+          "base": 1,
+          "shuf": 1,
+          "own": 0
+        },
+        "best_history_fit_counts": {
+          "shuf": 4,
+          "base": 3,
+          "explicit_warm": 1,
+          "own": 0
+        },
+        "content_issue_counts": {
+          "minor": 7,
+          "major": 1
+        }
+      },
+      "human_rating": "PENDING (8-item mini packet + P3d 16-item packet; not collected)",
+      "formal_direct_requested": false,
+      "short_window_request": "conditional per lead: explicit_warm positive control holds; can request 12-16 prompt history-aware short window for confirmation only (exploratory; own not better than shuf/base; no positive claim); not started while fast uses Qwen",
+      "test_read": false
+    }
+  },
+  "p2b_p3_cpu_round2": {
+    "report": "P3_REPORT.md §8",
+    "status": "G1-C (valid label bow_svd8; full R2 below chance; no leak evidence; strict Delta CI 3 checks fail); G2 PASS; G4 FAIL; G5 PASS; direct NOT requested; test NOT read; no Qwen loaded",
+    "content_labels": {
+      "validated": {
+        "bow_svd8": {
+          "z_reply_ridge_r2": 0.3315,
+          "z_reply_knn_r2": 0.2698
+        }
+      },
+      "invalid_positive_control": [
+        "topic",
+        "content_bin",
+        "hash64",
+        "hash_svd8",
+        "bow_top64",
+        "cluster8",
+        "has_entity(weak .7317 vs chance .5875)"
+      ],
+      "sanity_only": {
+        "len_z_reply_last_knn_r2": 0.9059
+      }
+    },
+    "g1_bow_svd8_run2": {
+      "full_ridge_r2": -0.0707,
+      "full_knn_r2": -0.0891,
+      "full_rff_r2": -0.0914,
+      "shuffled_own_ridge_r2": -0.1066,
+      "current_only_own_ridge_r2": -0.008,
+      "failed_strict_checks": 3,
+      "classification": "G1-C"
+    },
+    "slot_metric_correction": {
+      "note": "p2_eval slot_pair_cos was cross-sample; within-sample 6 slots:",
+      "run1_within": {
+        "mean": 0.9701,
+        "max": 0.9905
+      },
+      "run2_within_pre": {
+        "mean": 0.1302,
+        "max": 0.3492
+      },
+      "run2_whiten_post": {
+        "mean": 0.0001,
+        "max": 0.0002
+      },
+      "G2_unchanged": {
+        "ridge": 0.3856,
+        "knn": 0.2897,
+        "rff": 0.3546
+      }
+    },
+    "gate_grid_run2": {
+      "tone_probe_acc": 0.7492,
+      "best_raw_pre": {
+        "margin": 4.0,
+        "w_mid": 2.0,
+        "steps": 900,
+        "high_conf_pct": 66.08,
+        "middle_pct": 14.42,
+        "brier": 0.2061,
+        "ece": 0.1577
+      },
+      "full_batch_prior": {
+        "high_conf_pct": 76.58,
+        "middle_pct": 8.25
+      },
+      "content_target": {
+        "delta_bow_svd8_probe_acc": 0.4858,
+        "status": "TARGET UNLEARNABLE / TOOL INVALID"
+      },
+      "G4_pass": false
+    },
+    "qwen_direct_window_requested": false
+  },
+  "p2b_p3_cpu_round": {
+    "report": "P3_REPORT.md",
+    "status": "STILL NOT PASSED G1+G2+G4; direct NOT requested; test NOT read; no Qwen loaded",
+    "run2_slotorth": {
+      "G2_pass": true,
+      "slot_pair_cos_mean": 0.0269,
+      "slot_pair_cos_max": 0.9963,
+      "G5_pass": true
+    },
+    "gate_calib_run2": {
+      "tone_target_linear_probe_val_acc": 0.738,
+      "tone_raw_pre_high_conf_pct": 76.58,
+      "tone_raw_pre_middle_pct": 8.25,
+      "tone_raw_pre_ece": 0.2051,
+      "tone_raw_cal_high_conf_pct": 7.08,
+      "tone_raw_cal_middle_pct": 51.5,
+      "tone_raw_cal_ece": 0.042,
+      "tone_eff_high_conf_pct": 54.92,
+      "content_target_linear_probe_val_acc": 0.535,
+      "content_raw_pre_high_conf_pct": 59.0,
+      "content_raw_pre_middle_pct": 17.0,
+      "content_raw_cal_high_conf_pct": 0.0,
+      "G4_pass": false
+    },
+    "g1_reeval_run2": {
+      "classification": "G1-C UNRESOLVED / NOT PASSED (positive controls weak/failed: topic kNN=.573=majority, content_bin z_reply=.534, hash z_reply R2 negative, entity R2 blows up)",
+      "positive_control_ok": {
+        "topic": false,
+        "content_bin": false,
+        "hash": false,
+        "entity": false
+      },
+      "leak_evidence": "all False but uninterpretable without valid controls",
+      "note": "P2 'full≈chance=no leak evidence' reading corrected: current labels/probes cannot detect content; G1 must be FAIL+invalid tool (G1-C)"
+    },
+    "qwen_direct_window_requested": false
+  },
+  "p2_prep": {
+    "plan": "P2_PLAN.md",
+    "extract_script": "src/extract_qwen_features.py",
+    "dry_run": "data/qwen_features_dry/dry_run_stats.json (tokenizer only, NO Qwen weights)",
+    "leak_review": "P2_PLAN.md §3.3 + results/leak_mitigation_sim.json + kNN probe in results/content_leak_probe.json",
+    "status": "prepared only; no Qwen loaded; no MLP trained; waits for fast P1 done + root ping"
+  },
+  "notes": [
+    "P1 CPU-only blackbox slow mechanism diagnostics; no training; no Qwen; no handwritten labels; fixed random placeholder soft-token head; heuristic untrained soft gates; content-leak probe shows strong content leakage in P1 fixed state (expected negative; P2/P3 must add adversarial/orthogonal bottleneck).",
+    "raw gate high-conf 72.09%/16.28%; effective gain=3 both 100% high-conf / 0% middle-band (soft sharpening only, no clip); P2/P3 need calibrated/trained raw gates.",
+    "CONTENT LEAK REVIEW: P1 full topic ridge 1.0 / kNN .875; orth top6 ridge .25 but kNN .9107 -> orth insufficient / linear-only false pass; P2 must use multi-probe (ridge+kNN+RBF/MLP) + full/zero/current-only/shuffled ablations + GRL/orth/low-rank bottleneck/content-residual style target + direct content guard; pre-registered gates G1-G5 and failure branches in P2_PLAN.md §3.3; CPU toy simulation shows raw style R2 drops (.999->.508 at orth r6) while style-residual stays ~.986, PCA bottleneck alone does not remove content.",
+    "soft tokens 6x2048 float32; injection protocol [K+L,2048] self-check only; not validated on Qwen; P2 direct test waits GPU window.",
+    "no handwritten tone/strategy/act labels used as slow target; content probe uses synthetic placeholder topic labels only (not tone labels)."
+  ]
+}

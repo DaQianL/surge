@@ -1,0 +1,42 @@
+{
+  "schema": "exp31_f_mem_probe_v2",
+  "qwen": {
+    "load_s": 6.4,
+    "n_layers": 24,
+    "hidden": 2048
+  },
+  "seq": 128,
+  "prompt_len": 74,
+  "reply_len": 54,
+  "film_layer": 16,
+  "film_params": 135232,
+  "backprop": "all Qwen weights requires_grad=False; FiLM hook at L16 output with trainable params; autograd graph only from FiLM onward (upper layers + lm_head); lower layers before FiLM are not in graph",
+  "steps": [
+    {
+      "step": 0,
+      "ce": 3.5781,
+      "grad_norm": 2.79163,
+      "peak_alloc_gb": 4.136,
+      "peak_reserved_gb": 4.257,
+      "step_s": 0.65
+    },
+    {
+      "step": 1,
+      "ce": 3.1094,
+      "grad_norm": 2.41729,
+      "peak_alloc_gb": 4.145,
+      "peak_reserved_gb": 4.259,
+      "step_s": 0.11
+    }
+  ],
+  "base_ce": 3.5781,
+  "ce_identity_gap": -2e-05,
+  "nvidia_smi": "5566 MiB, 8188 MiB",
+  "system_mem": {
+    "avail_phys_gb": 6.47,
+    "avail_pagefile_gb": 11.57,
+    "avail_virtual_gb": 140687.01
+  },
+  "peak_alloc_gb": 4.145,
+  "peak_reserved_gb": 4.259
+}

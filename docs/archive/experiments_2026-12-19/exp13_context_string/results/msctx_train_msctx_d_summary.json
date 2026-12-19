@@ -1,0 +1,61 @@
+{
+  "best": {
+    "val_nll": 0.03792795834702729,
+    "val_fact_nll": 0.09303658567151639,
+    "score": 0.09303658567151639,
+    "score_kind": "val_fact_nll",
+    "step": 700,
+    "epoch": 0,
+    "attention": {
+      "fact_mass_max": 0.6001588295400143,
+      "fact_mass_sum": 0.9009869323670864,
+      "fact_top1_hit": 0.6290000008046627,
+      "entropy": 1.7385062474012374
+    }
+  },
+  "step": 700,
+  "params": 659512,
+  "config": {
+    "hidden_size": 2048,
+    "d_attn": 32,
+    "n_scales": 6,
+    "tau_init": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "summary_dim": 32,
+    "use_summary": true,
+    "use_attn": true,
+    "max_mem_tokens": 192
+  },
+  "args": {
+    "train": "data\\train_synthetic.jsonl",
+    "val": "data\\val_synthetic.jsonl",
+    "out": "checkpoints\\msctx_d.pt",
+    "n_scales": 6,
+    "d_attn": 32,
+    "summary_dim": 32,
+    "no_summary": false,
+    "tau_init": "0.5,1,2,4,8,16",
+    "batch": 4,
+    "grad_accum": 1,
+    "epochs": 1,
+    "max_steps": 700,
+    "lr": 0.0015,
+    "wd": 0.01,
+    "aux_attn_weight": 0.15,
+    "eval_every": 100,
+    "val_n": 200,
+    "max_mem": 192,
+    "seed": 20261218,
+    "patience": 2,
+    "resume": ""
+  },
+  "train_rows": 16000,
+  "val_rows": 600,
+  "epochs_completed": 0
+}

@@ -1,0 +1,160 @@
+{
+  "loaded_at": "2026-12-18T14:13:45+08:00",
+  "model": "D:\\models\\qwen3.5-2b-official",
+  "load_s": 6.52,
+  "vram_free_gb": 3.42,
+  "vram_total_gb": 8.0,
+  "vram_used_gb": 4.58,
+  "k": 8,
+  "max_new_tokens": 32,
+  "note": "real-token field top-k token embeddings used directly as soft prefix; NO training, NO gradient, no projector fit",
+  "results": [
+    {
+      "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+      "field_time_s": 0.058,
+      "matched_tokens": [
+        "\"",
+        "L",
+        "c",
+        ",",
+        "n",
+        "e",
+        "i"
+      ],
+      "top_tokens": [
+        {
+          "token": "让你",
+          "id": 99990,
+          "amp": 1.0336
+        },
+        {
+          "token": "我的",
+          "id": 96933,
+          "amp": 0.9529
+        },
+        {
+          "token": "感到",
+          "id": 99502,
+          "amp": 0.95
+        },
+        {
+          "token": "寻求",
+          "id": 104443,
+          "amp": 0.9003
+        },
+        {
+          "token": "他",
+          "id": 95948,
+          "amp": 0.8887
+        },
+        {
+          "token": "让我",
+          "id": 101600,
+          "amp": 0.8728
+        },
+        {
+          "token": "觉得",
+          "id": 97799,
+          "amp": 0.8683
+        },
+        {
+          "token": "心理",
+          "id": 97716,
+          "amp": 0.8624
+        }
+      ],
+      "conditions": {
+        "none": {
+          "text": "很焦虑，晚上也睡不好，不知道该怎么办。\n助手",
+          "gen_tokens": 13,
+          "gen_s": 1.969,
+          "tok_per_s": 6.6
+        },
+        "field_top": {
+          "text": "。\n我最近总是",
+          "gen_tokens": 5,
+          "gen_s": 1.417,
+          "tok_per_s": 3.53
+        },
+        "shuffled_top": {
+          "text": "团队，我们是一个团队",
+          "gen_tokens": 5,
+          "gen_s": 1.49,
+          "tok_per_s": 3.35
+        }
+      },
+      "vram_used_gb_after": 4.65
+    },
+    {
+      "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+      "field_time_s": 0.07,
+      "matched_tokens": [
+        "K"
+      ],
+      "top_tokens": [
+        {
+          "token": "这个",
+          "id": 96488,
+          "amp": 0.59
+        },
+        {
+          "token": "更加",
+          "id": 97797,
+          "amp": 0.5767
+        },
+        {
+          "token": "你们",
+          "id": 98614,
+          "amp": 0.5648
+        },
+        {
+          "token": "也可以",
+          "id": 98297,
+          "amp": 0.5594
+        },
+        {
+          "token": "你需要",
+          "id": 111083,
+          "amp": 0.548
+        },
+        {
+          "token": "同时",
+          "id": 97423,
+          "amp": 0.5355
+        },
+        {
+          "token": "情绪",
+          "id": 100607,
+          "amp": 0.5354
+        },
+        {
+          "token": "鼓励",
+          "id": 99995,
+          "amp": 0.5289
+        }
+      ],
+      "conditions": {
+        "none": {
+          "text": "用户：他对我很好，我该怎么处理？\n助手：\n用户：他",
+          "gen_tokens": 17,
+          "gen_s": 1.81,
+          "tok_per_s": 9.39
+        },
+        "field_top": {
+          "text": "：\n他：\n他：\n他",
+          "gen_tokens": 9,
+          "gen_s": 1.521,
+          "tok_per_s": 5.92
+        },
+        "shuffled_top": {
+          "text": "你们鼓励你需要同时更加这个也可以用户：",
+          "gen_tokens": 9,
+          "gen_s": 1.402,
+          "tok_per_s": 6.42
+        }
+      },
+      "vram_used_gb_after": 4.65
+    }
+  ],
+  "peak_vram_note": "see vram_used_gb_after per prompt; free/total sampled after generation"
+}

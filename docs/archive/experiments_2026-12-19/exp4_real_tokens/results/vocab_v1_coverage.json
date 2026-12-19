@@ -1,0 +1,2645 @@
+{
+  "generated_at": "2026-12-18T15:07:26+08:00",
+  "vocab": {
+    "npz": "data/real_tokens_v1_512.npz",
+    "json": "data/real_tokens_v1_512.json",
+    "vocab_size": 512,
+    "skeleton_size": 128,
+    "content_slots": 384
+  },
+  "method": {
+    "activation": "same as run_real_demo.prompt_activation: exact Qwen tokenizer pieces intersect vocab[:8], ext=3.0 for 20 ticks, 40 ticks total, seed=0, PRIMARY config",
+    "coverage": "v1/v0/freq-baseline matched = Qwen tokenizer pieces found verbatim in vocab; key words hand-annotated per prompt; covered_any = at least one tokenizer piece of the key word is in vocab; exact = the whole key word is a single vocab token; freq-baseline = 128 v0 skeleton + top 384 frequency-ranked eligible content tokens (no anchors)"
+  },
+  "prompts": [
+    {
+      "id": "p1",
+      "category": "焦虑/失眠（原句）",
+      "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+      "pieces": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "，",
+        "晚上",
+        "也",
+        "睡",
+        "不好",
+        "，",
+        "不知道",
+        "该怎么办",
+        "。"
+      ],
+      "v1_matched": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "晚上",
+        "睡",
+        "不知道",
+        "该怎么办"
+      ],
+      "v1_matched_unique": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "晚上",
+        "睡",
+        "不知道",
+        "该怎么办"
+      ],
+      "v1_matched_count": 9,
+      "v1_matched_unique_count": 9,
+      "v1_matched_tiers": {
+        "我": "skeleton",
+        "最近": "skeleton",
+        "总是": "skeleton",
+        "很": "skeleton",
+        "焦虑": "skeleton",
+        "晚上": "content_anchor",
+        "睡": "content_anchor",
+        "不知道": "skeleton",
+        "该怎么办": "skeleton"
+      },
+      "v0_matched": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "不知道",
+        "该怎么办"
+      ],
+      "v0_matched_unique": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "不知道",
+        "该怎么办"
+      ],
+      "v0_matched_count": 7,
+      "v0_matched_unique_count": 7,
+      "key_words": [
+        {
+          "word": "焦虑",
+          "token_pieces": [
+            "焦虑"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "焦虑"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "焦虑": "skeleton"
+          },
+          "v0_exact": true,
+          "v0_piece_hits": [
+            "焦虑"
+          ],
+          "v0_covered_any": true,
+          "v0_covered_all": true
+        },
+        {
+          "word": "晚上",
+          "token_pieces": [
+            "晚上"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "晚上"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "晚上": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "睡",
+          "token_pieces": [
+            "睡"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "睡"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "睡": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "不好",
+          "token_pieces": [
+            "不好"
+          ],
+          "v1_exact": false,
+          "v1_piece_hits": [],
+          "v1_covered_any": false,
+          "v1_covered_all": false,
+          "v1_pieces_tier": {},
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "不知道",
+          "token_pieces": [
+            "不知道"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "不知道"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "不知道": "skeleton"
+          },
+          "v0_exact": true,
+          "v0_piece_hits": [
+            "不知道"
+          ],
+          "v0_covered_any": true,
+          "v0_covered_all": true
+        }
+      ],
+      "v1_key_words_covered_any": 4,
+      "v1_key_words_exact": 4,
+      "v1_key_words_total": 5,
+      "v1_uncovered_key_words": [
+        "不好"
+      ],
+      "v0_key_words_covered_any": 2,
+      "v0_key_words_exact": 2,
+      "v0_key_words_total": 5,
+      "v0_uncovered_key_words": [
+        "晚上",
+        "睡",
+        "不好"
+      ],
+      "freq_baseline_matched": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "不知道",
+        "该怎么办"
+      ],
+      "freq_baseline_matched_unique": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "不知道",
+        "该怎么办"
+      ],
+      "freq_baseline_matched_count": 7,
+      "freq_baseline_key_words_covered_any": 2,
+      "freq_baseline_key_words_total": 5,
+      "freq_baseline_uncovered_key_words": [
+        "晚上",
+        "睡",
+        "不好"
+      ],
+      "activation_v1": {
+        "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+        "matched": [
+          "我",
+          "最近",
+          "总是",
+          "很",
+          "焦虑",
+          "晚上",
+          "睡",
+          "不知道"
+        ],
+        "matched_count": 8,
+        "n_vocab": 512,
+        "top": [
+          {
+            "token": "暗恋",
+            "id": 134698,
+            "amp": 1.112,
+            "speak_p": 0.644
+          },
+          {
+            "token": "老师",
+            "id": 97621,
+            "amp": 1.098,
+            "speak_p": 0.47
+          },
+          {
+            "token": "男生",
+            "id": 109219,
+            "amp": 1.07,
+            "speak_p": 0.188
+          },
+          {
+            "token": "同学",
+            "id": 97705,
+            "amp": 1.056,
+            "speak_p": 0.108
+          },
+          {
+            "token": "呢",
+            "id": 98047,
+            "amp": 1.048,
+            "speak_p": 0.077
+          },
+          {
+            "token": "远",
+            "id": 96514,
+            "amp": 1.041,
+            "speak_p": 0.06
+          },
+          {
+            "token": "有",
+            "id": 95762,
+            "amp": 1.041,
+            "speak_p": 0.058
+          },
+          {
+            "token": "胸闷",
+            "id": 130194,
+            "amp": 1.04,
+            "speak_p": 0.056
+          }
+        ],
+        "max_amp": 1.112,
+        "speech_p": 0.644,
+        "ms_per_tick": 118.55,
+        "load_s": 0.082,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      },
+      "activation_v0": {
+        "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+        "matched": [
+          "我",
+          "最近",
+          "总是",
+          "很",
+          "焦虑",
+          "不知道",
+          "该怎么办"
+        ],
+        "matched_count": 7,
+        "n_vocab": 128,
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 1.088,
+            "speak_p": 0.363
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 1.029,
+            "speak_p": 0.037
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 1.021,
+            "speak_p": 0.029
+          },
+          {
+            "token": "了",
+            "id": 95759,
+            "amp": 1.014,
+            "speak_p": 0.023
+          },
+          {
+            "token": "无法",
+            "id": 97996,
+            "amp": 0.968,
+            "speak_p": 0.011
+          },
+          {
+            "token": "我们",
+            "id": 96091,
+            "amp": 0.966,
+            "speak_p": 0.011
+          },
+          {
+            "token": "没有",
+            "id": 96487,
+            "amp": 0.966,
+            "speak_p": 0.011
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.961,
+            "speak_p": 0.011
+          }
+        ],
+        "max_amp": 1.088,
+        "speech_p": 0.363,
+        "ms_per_tick": 3.66,
+        "load_s": 0.013,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      }
+    },
+    {
+      "id": "p2",
+      "category": "吵架/后悔/开口（原句）",
+      "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+      "pieces": [
+        "和他",
+        "吵架",
+        "之后",
+        "我很",
+        "后悔",
+        "，",
+        "但又",
+        "不知道怎么",
+        "开口",
+        "。"
+      ],
+      "v1_matched": [
+        "吵架",
+        "我很",
+        "后悔",
+        "开口"
+      ],
+      "v1_matched_unique": [
+        "吵架",
+        "我很",
+        "后悔",
+        "开口"
+      ],
+      "v1_matched_count": 4,
+      "v1_matched_unique_count": 4,
+      "v1_matched_tiers": {
+        "吵架": "content_anchor",
+        "我很": "skeleton",
+        "后悔": "content_anchor",
+        "开口": "content_anchor"
+      },
+      "v0_matched": [
+        "我很"
+      ],
+      "v0_matched_unique": [
+        "我很"
+      ],
+      "v0_matched_count": 1,
+      "v0_matched_unique_count": 1,
+      "key_words": [
+        {
+          "word": "吵架",
+          "token_pieces": [
+            "吵架"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "吵架"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "吵架": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "后悔",
+          "token_pieces": [
+            "后悔"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "后悔"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "后悔": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "开口",
+          "token_pieces": [
+            "开口"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "开口"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "开口": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "不知道",
+          "token_pieces": [
+            "不知道"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "不知道"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "不知道": "skeleton"
+          },
+          "v0_exact": true,
+          "v0_piece_hits": [
+            "不知道"
+          ],
+          "v0_covered_any": true,
+          "v0_covered_all": true
+        }
+      ],
+      "v1_key_words_covered_any": 4,
+      "v1_key_words_exact": 4,
+      "v1_key_words_total": 4,
+      "v1_uncovered_key_words": [],
+      "v0_key_words_covered_any": 1,
+      "v0_key_words_exact": 1,
+      "v0_key_words_total": 4,
+      "v0_uncovered_key_words": [
+        "吵架",
+        "后悔",
+        "开口"
+      ],
+      "freq_baseline_matched": [
+        "吵架",
+        "我很",
+        "后悔"
+      ],
+      "freq_baseline_matched_unique": [
+        "吵架",
+        "我很",
+        "后悔"
+      ],
+      "freq_baseline_matched_count": 3,
+      "freq_baseline_key_words_covered_any": 3,
+      "freq_baseline_key_words_total": 4,
+      "freq_baseline_uncovered_key_words": [
+        "开口"
+      ],
+      "activation_v1": {
+        "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+        "matched": [
+          "吵架",
+          "我很",
+          "后悔",
+          "开口"
+        ],
+        "matched_count": 4,
+        "n_vocab": 512,
+        "top": [
+          {
+            "token": "疏",
+            "id": 98762,
+            "amp": 1.143,
+            "speak_p": 0.888
+          },
+          {
+            "token": "远",
+            "id": 96514,
+            "amp": 1.142,
+            "speak_p": 0.883
+          },
+          {
+            "token": "冷战",
+            "id": 137078,
+            "amp": 1.002,
+            "speak_p": 0.017
+          },
+          {
+            "token": "吵架",
+            "id": 117125,
+            "amp": 0.99,
+            "speak_p": 0.014
+          },
+          {
+            "token": "同学",
+            "id": 97705,
+            "amp": 0.987,
+            "speak_p": 0.013
+          },
+          {
+            "token": "走",
+            "id": 96355,
+            "amp": 0.983,
+            "speak_p": 0.013
+          },
+          {
+            "token": "暗恋",
+            "id": 134698,
+            "amp": 0.963,
+            "speak_p": 0.011
+          },
+          {
+            "token": "老师",
+            "id": 97621,
+            "amp": 0.961,
+            "speak_p": 0.011
+          }
+        ],
+        "max_amp": 1.143,
+        "speech_p": 0.888,
+        "ms_per_tick": 114.22,
+        "load_s": 0.056,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      },
+      "activation_v0": {
+        "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+        "matched": [
+          "我很"
+        ],
+        "matched_count": 1,
+        "n_vocab": 128,
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 0.999,
+            "speak_p": 0.016
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 0.918,
+            "speak_p": 0.01
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.883,
+            "speak_p": 0.01
+          },
+          {
+            "token": "心理",
+            "id": 97716,
+            "amp": 0.844,
+            "speak_p": 0.01
+          },
+          {
+            "token": "帮助",
+            "id": 96791,
+            "amp": 0.776,
+            "speak_p": 0.01
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 0.754,
+            "speak_p": 0.01
+          },
+          {
+            "token": "不",
+            "id": 95753,
+            "amp": 0.743,
+            "speak_p": 0.01
+          },
+          {
+            "token": "了",
+            "id": 95759,
+            "amp": 0.739,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 0.999,
+        "speech_p": 0.016,
+        "ms_per_tick": 4.16,
+        "load_s": 0.011,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      }
+    },
+    {
+      "id": "p3",
+      "category": "分手/孤独",
+      "prompt": "分手之后我总是一个人，觉得很孤独。",
+      "pieces": [
+        "分手",
+        "之后",
+        "我",
+        "总",
+        "是一个人",
+        "，",
+        "觉得很",
+        "孤独",
+        "。"
+      ],
+      "v1_matched": [
+        "分手",
+        "我",
+        "孤独"
+      ],
+      "v1_matched_unique": [
+        "分手",
+        "我",
+        "孤独"
+      ],
+      "v1_matched_count": 3,
+      "v1_matched_unique_count": 3,
+      "v1_matched_tiers": {
+        "分手": "content_anchor",
+        "我": "skeleton",
+        "孤独": "content_anchor"
+      },
+      "v0_matched": [
+        "我"
+      ],
+      "v0_matched_unique": [
+        "我"
+      ],
+      "v0_matched_count": 1,
+      "v0_matched_unique_count": 1,
+      "key_words": [
+        {
+          "word": "分手",
+          "token_pieces": [
+            "分手"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "分手"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "分手": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "一个人",
+          "token_pieces": [
+            "一个人"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "一个人"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "一个人": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "孤独",
+          "token_pieces": [
+            "孤独"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "孤独"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "孤独": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        }
+      ],
+      "v1_key_words_covered_any": 3,
+      "v1_key_words_exact": 3,
+      "v1_key_words_total": 3,
+      "v1_uncovered_key_words": [],
+      "v0_key_words_covered_any": 0,
+      "v0_key_words_exact": 0,
+      "v0_key_words_total": 3,
+      "v0_uncovered_key_words": [
+        "分手",
+        "一个人",
+        "孤独"
+      ],
+      "freq_baseline_matched": [
+        "分手",
+        "我",
+        "孤独"
+      ],
+      "freq_baseline_matched_unique": [
+        "分手",
+        "我",
+        "孤独"
+      ],
+      "freq_baseline_matched_count": 3,
+      "freq_baseline_key_words_covered_any": 3,
+      "freq_baseline_key_words_total": 3,
+      "freq_baseline_uncovered_key_words": []
+    },
+    {
+      "id": "p4",
+      "category": "工作压力",
+      "prompt": "工作压力好大，每天都在加班，快撑不住了。",
+      "pieces": [
+        "工作压力",
+        "好",
+        "大",
+        "，",
+        "每天都在",
+        "加班",
+        "，",
+        "快",
+        "撑",
+        "不住了",
+        "。"
+      ],
+      "v1_matched": [
+        "工作压力",
+        "好",
+        "加班",
+        "撑"
+      ],
+      "v1_matched_unique": [
+        "工作压力",
+        "好",
+        "加班",
+        "撑"
+      ],
+      "v1_matched_count": 4,
+      "v1_matched_unique_count": 4,
+      "v1_matched_tiers": {
+        "工作压力": "content_anchor",
+        "好": "skeleton",
+        "加班": "content_anchor",
+        "撑": "content_anchor"
+      },
+      "v0_matched": [
+        "好"
+      ],
+      "v0_matched_unique": [
+        "好"
+      ],
+      "v0_matched_count": 1,
+      "v0_matched_unique_count": 1,
+      "key_words": [
+        {
+          "word": "工作压力",
+          "token_pieces": [
+            "工作压力"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "工作压力"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "工作压力": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "加班",
+          "token_pieces": [
+            "加班"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "加班"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "加班": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "撑",
+          "token_pieces": [
+            "撑"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "撑"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "撑": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "不住",
+          "token_pieces": [
+            "不住"
+          ],
+          "v1_exact": false,
+          "v1_piece_hits": [],
+          "v1_covered_any": false,
+          "v1_covered_all": false,
+          "v1_pieces_tier": {},
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        }
+      ],
+      "v1_key_words_covered_any": 3,
+      "v1_key_words_exact": 3,
+      "v1_key_words_total": 4,
+      "v1_uncovered_key_words": [
+        "不住"
+      ],
+      "v0_key_words_covered_any": 0,
+      "v0_key_words_exact": 0,
+      "v0_key_words_total": 4,
+      "v0_uncovered_key_words": [
+        "工作压力",
+        "加班",
+        "撑",
+        "不住"
+      ],
+      "freq_baseline_matched": [
+        "好"
+      ],
+      "freq_baseline_matched_unique": [
+        "好"
+      ],
+      "freq_baseline_matched_count": 1,
+      "freq_baseline_key_words_covered_any": 0,
+      "freq_baseline_key_words_total": 4,
+      "freq_baseline_uncovered_key_words": [
+        "工作压力",
+        "加班",
+        "撑",
+        "不住"
+      ],
+      "activation_v1": {
+        "prompt": "工作压力好大，每天都在加班，快撑不住了。",
+        "matched": [
+          "工作压力",
+          "好",
+          "加班",
+          "撑"
+        ],
+        "matched_count": 4,
+        "n_vocab": 512,
+        "top": [
+          {
+            "token": "疏",
+            "id": 98762,
+            "amp": 1.083,
+            "speak_p": 0.301
+          },
+          {
+            "token": "远",
+            "id": 96514,
+            "amp": 1.052,
+            "speak_p": 0.091
+          },
+          {
+            "token": "暗恋",
+            "id": 134698,
+            "amp": 1.029,
+            "speak_p": 0.038
+          },
+          {
+            "token": "老师",
+            "id": 97621,
+            "amp": 1.019,
+            "speak_p": 0.027
+          },
+          {
+            "token": "同学",
+            "id": 97705,
+            "amp": 0.986,
+            "speak_p": 0.013
+          },
+          {
+            "token": "加班",
+            "id": 104699,
+            "amp": 0.961,
+            "speak_p": 0.011
+          },
+          {
+            "token": "男生",
+            "id": 109219,
+            "amp": 0.933,
+            "speak_p": 0.01
+          },
+          {
+            "token": "走",
+            "id": 96355,
+            "amp": 0.894,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 1.083,
+        "speech_p": 0.301,
+        "ms_per_tick": 118.91,
+        "load_s": 0.05,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      },
+      "activation_v0": {
+        "prompt": "工作压力好大，每天都在加班，快撑不住了。",
+        "matched": [
+          "好"
+        ],
+        "matched_count": 1,
+        "n_vocab": 128,
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 1.0,
+            "speak_p": 0.016
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 0.919,
+            "speak_p": 0.01
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 0.89,
+            "speak_p": 0.01
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.879,
+            "speak_p": 0.01
+          },
+          {
+            "token": "感觉",
+            "id": 98414,
+            "amp": 0.87,
+            "speak_p": 0.01
+          },
+          {
+            "token": "心理",
+            "id": 97716,
+            "amp": 0.842,
+            "speak_p": 0.01
+          },
+          {
+            "token": "没有",
+            "id": 96487,
+            "amp": 0.827,
+            "speak_p": 0.01
+          },
+          {
+            "token": "好",
+            "id": 95887,
+            "amp": 0.823,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 1.0,
+        "speech_p": 0.016,
+        "ms_per_tick": 4.32,
+        "load_s": 0.012,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      }
+    },
+    {
+      "id": "p5",
+      "category": "被误解/委屈",
+      "prompt": "我觉得被误解了，心里很委屈，没人听我解释。",
+      "pieces": [
+        "我觉得",
+        "被",
+        "误解",
+        "了",
+        "，",
+        "心里",
+        "很",
+        "委屈",
+        "，",
+        "没人",
+        "听",
+        "我",
+        "解释",
+        "。"
+      ],
+      "v1_matched": [
+        "我觉得",
+        "误解",
+        "了",
+        "心里",
+        "很",
+        "委屈",
+        "听",
+        "我",
+        "解释"
+      ],
+      "v1_matched_unique": [
+        "我觉得",
+        "误解",
+        "了",
+        "心里",
+        "很",
+        "委屈",
+        "听",
+        "我",
+        "解释"
+      ],
+      "v1_matched_count": 9,
+      "v1_matched_unique_count": 9,
+      "v1_matched_tiers": {
+        "我觉得": "skeleton",
+        "误解": "content_anchor",
+        "了": "skeleton",
+        "心里": "content_anchor",
+        "很": "skeleton",
+        "委屈": "content_anchor",
+        "听": "content_anchor",
+        "我": "skeleton",
+        "解释": "content_anchor"
+      },
+      "v0_matched": [
+        "我觉得",
+        "了",
+        "很",
+        "我"
+      ],
+      "v0_matched_unique": [
+        "我觉得",
+        "了",
+        "很",
+        "我"
+      ],
+      "v0_matched_count": 4,
+      "v0_matched_unique_count": 4,
+      "key_words": [
+        {
+          "word": "误解",
+          "token_pieces": [
+            "误解"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "误解"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "误解": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "心里",
+          "token_pieces": [
+            "心里"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "心里"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "心里": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "委屈",
+          "token_pieces": [
+            "委屈"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "委屈"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "委屈": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "听",
+          "token_pieces": [
+            "听"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "听"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "听": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "解释",
+          "token_pieces": [
+            "解释"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "解释"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "解释": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        }
+      ],
+      "v1_key_words_covered_any": 5,
+      "v1_key_words_exact": 5,
+      "v1_key_words_total": 5,
+      "v1_uncovered_key_words": [],
+      "v0_key_words_covered_any": 0,
+      "v0_key_words_exact": 0,
+      "v0_key_words_total": 5,
+      "v0_uncovered_key_words": [
+        "误解",
+        "心里",
+        "委屈",
+        "听",
+        "解释"
+      ],
+      "freq_baseline_matched": [
+        "我觉得",
+        "了",
+        "心里",
+        "很",
+        "听",
+        "我"
+      ],
+      "freq_baseline_matched_unique": [
+        "我觉得",
+        "了",
+        "心里",
+        "很",
+        "听",
+        "我"
+      ],
+      "freq_baseline_matched_count": 6,
+      "freq_baseline_key_words_covered_any": 2,
+      "freq_baseline_key_words_total": 5,
+      "freq_baseline_uncovered_key_words": [
+        "误解",
+        "委屈",
+        "解释"
+      ]
+    },
+    {
+      "id": "p6",
+      "category": "亲人/生病",
+      "prompt": "妈妈生病住院了，我很担心她，可又帮不上忙。",
+      "pieces": [
+        "妈妈",
+        "生病",
+        "住院",
+        "了",
+        "，",
+        "我很",
+        "担心",
+        "她",
+        "，",
+        "可",
+        "又",
+        "帮",
+        "不上",
+        "忙",
+        "。"
+      ],
+      "v1_matched": [
+        "妈妈",
+        "生病",
+        "住院",
+        "了",
+        "我很",
+        "担心",
+        "她",
+        "帮",
+        "忙"
+      ],
+      "v1_matched_unique": [
+        "妈妈",
+        "生病",
+        "住院",
+        "了",
+        "我很",
+        "担心",
+        "她",
+        "帮",
+        "忙"
+      ],
+      "v1_matched_count": 9,
+      "v1_matched_unique_count": 9,
+      "v1_matched_tiers": {
+        "妈妈": "content_anchor",
+        "生病": "content_anchor",
+        "住院": "content_anchor",
+        "了": "skeleton",
+        "我很": "skeleton",
+        "担心": "skeleton",
+        "她": "skeleton",
+        "帮": "content_anchor",
+        "忙": "content_anchor"
+      },
+      "v0_matched": [
+        "了",
+        "我很",
+        "担心",
+        "她"
+      ],
+      "v0_matched_unique": [
+        "了",
+        "我很",
+        "担心",
+        "她"
+      ],
+      "v0_matched_count": 4,
+      "v0_matched_unique_count": 4,
+      "key_words": [
+        {
+          "word": "妈妈",
+          "token_pieces": [
+            "妈妈"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "妈妈"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "妈妈": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "生病",
+          "token_pieces": [
+            "生病"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "生病"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "生病": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "住院",
+          "token_pieces": [
+            "住院"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "住院"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "住院": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "担心",
+          "token_pieces": [
+            "担心"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "担心"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "担心": "skeleton"
+          },
+          "v0_exact": true,
+          "v0_piece_hits": [
+            "担心"
+          ],
+          "v0_covered_any": true,
+          "v0_covered_all": true
+        },
+        {
+          "word": "帮",
+          "token_pieces": [
+            "帮"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "帮"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "帮": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "忙",
+          "token_pieces": [
+            "忙"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "忙"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "忙": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        }
+      ],
+      "v1_key_words_covered_any": 6,
+      "v1_key_words_exact": 6,
+      "v1_key_words_total": 6,
+      "v1_uncovered_key_words": [],
+      "v0_key_words_covered_any": 1,
+      "v0_key_words_exact": 1,
+      "v0_key_words_total": 6,
+      "v0_uncovered_key_words": [
+        "妈妈",
+        "生病",
+        "住院",
+        "帮",
+        "忙"
+      ],
+      "freq_baseline_matched": [
+        "妈妈",
+        "了",
+        "我很",
+        "担心",
+        "她",
+        "帮"
+      ],
+      "freq_baseline_matched_unique": [
+        "妈妈",
+        "了",
+        "我很",
+        "担心",
+        "她",
+        "帮"
+      ],
+      "freq_baseline_matched_count": 6,
+      "freq_baseline_key_words_covered_any": 3,
+      "freq_baseline_key_words_total": 6,
+      "freq_baseline_uncovered_key_words": [
+        "生病",
+        "住院",
+        "忙"
+      ]
+    },
+    {
+      "id": "p7",
+      "category": "朋友/疏远",
+      "prompt": "朋友最近疏远我了，我不知道是不是自己做错了什么。",
+      "pieces": [
+        "朋友",
+        "最近",
+        "疏",
+        "远",
+        "我了",
+        "，",
+        "我不知道",
+        "是不是",
+        "自己做",
+        "错了",
+        "什么",
+        "。"
+      ],
+      "v1_matched": [
+        "朋友",
+        "最近",
+        "疏",
+        "远"
+      ],
+      "v1_matched_unique": [
+        "朋友",
+        "最近",
+        "疏",
+        "远"
+      ],
+      "v1_matched_count": 4,
+      "v1_matched_unique_count": 4,
+      "v1_matched_tiers": {
+        "朋友": "skeleton",
+        "最近": "skeleton",
+        "疏": "content_anchor",
+        "远": "content_anchor"
+      },
+      "v0_matched": [
+        "朋友",
+        "最近"
+      ],
+      "v0_matched_unique": [
+        "朋友",
+        "最近"
+      ],
+      "v0_matched_count": 2,
+      "v0_matched_unique_count": 2,
+      "key_words": [
+        {
+          "word": "朋友",
+          "token_pieces": [
+            "朋友"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "朋友"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "朋友": "skeleton"
+          },
+          "v0_exact": true,
+          "v0_piece_hits": [
+            "朋友"
+          ],
+          "v0_covered_any": true,
+          "v0_covered_all": true
+        },
+        {
+          "word": "疏远",
+          "token_pieces": [
+            "疏",
+            "远"
+          ],
+          "v1_exact": false,
+          "v1_piece_hits": [
+            "疏",
+            "远"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "疏": "content_anchor",
+            "远": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "做错",
+          "token_pieces": [
+            "做错"
+          ],
+          "v1_exact": false,
+          "v1_piece_hits": [],
+          "v1_covered_any": false,
+          "v1_covered_all": false,
+          "v1_pieces_tier": {},
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        }
+      ],
+      "v1_key_words_covered_any": 2,
+      "v1_key_words_exact": 1,
+      "v1_key_words_total": 3,
+      "v1_uncovered_key_words": [
+        "做错"
+      ],
+      "v0_key_words_covered_any": 1,
+      "v0_key_words_exact": 1,
+      "v0_key_words_total": 3,
+      "v0_uncovered_key_words": [
+        "疏远",
+        "做错"
+      ],
+      "freq_baseline_matched": [
+        "朋友",
+        "最近"
+      ],
+      "freq_baseline_matched_unique": [
+        "朋友",
+        "最近"
+      ],
+      "freq_baseline_matched_count": 2,
+      "freq_baseline_key_words_covered_any": 1,
+      "freq_baseline_key_words_total": 3,
+      "freq_baseline_uncovered_key_words": [
+        "疏远",
+        "做错"
+      ]
+    },
+    {
+      "id": "p8",
+      "category": "学习压力/失眠/家人",
+      "prompt": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+      "pieces": [
+        "快",
+        "考试",
+        "了",
+        "，",
+        "我每天",
+        "都很",
+        "紧张",
+        "，",
+        "晚上",
+        "还",
+        "失眠",
+        "，",
+        "怕",
+        "考",
+        "不好",
+        "让",
+        "爸妈",
+        "失望",
+        "。"
+      ],
+      "v1_matched": [
+        "考试",
+        "了",
+        "紧张",
+        "晚上",
+        "失眠",
+        "怕",
+        "考",
+        "爸妈",
+        "失望"
+      ],
+      "v1_matched_unique": [
+        "考试",
+        "了",
+        "紧张",
+        "晚上",
+        "失眠",
+        "怕",
+        "考",
+        "爸妈",
+        "失望"
+      ],
+      "v1_matched_count": 9,
+      "v1_matched_unique_count": 9,
+      "v1_matched_tiers": {
+        "考试": "content_anchor",
+        "了": "skeleton",
+        "紧张": "content_anchor",
+        "晚上": "content_anchor",
+        "失眠": "content_anchor",
+        "怕": "content_anchor",
+        "考": "content_anchor",
+        "爸妈": "content_anchor",
+        "失望": "content_anchor"
+      },
+      "v0_matched": [
+        "了"
+      ],
+      "v0_matched_unique": [
+        "了"
+      ],
+      "v0_matched_count": 1,
+      "v0_matched_unique_count": 1,
+      "key_words": [
+        {
+          "word": "考试",
+          "token_pieces": [
+            "考试"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "考试"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "考试": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "紧张",
+          "token_pieces": [
+            "紧张"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "紧张"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "紧张": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "晚上",
+          "token_pieces": [
+            "晚上"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "晚上"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "晚上": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "失眠",
+          "token_pieces": [
+            "失眠"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "失眠"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "失眠": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "怕",
+          "token_pieces": [
+            "怕"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "怕"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "怕": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "考",
+          "token_pieces": [
+            "考"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "考"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "考": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "爸妈",
+          "token_pieces": [
+            "爸妈"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "爸妈"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "爸妈": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        },
+        {
+          "word": "失望",
+          "token_pieces": [
+            "失望"
+          ],
+          "v1_exact": true,
+          "v1_piece_hits": [
+            "失望"
+          ],
+          "v1_covered_any": true,
+          "v1_covered_all": true,
+          "v1_pieces_tier": {
+            "失望": "content_anchor"
+          },
+          "v0_exact": false,
+          "v0_piece_hits": [],
+          "v0_covered_any": false,
+          "v0_covered_all": false
+        }
+      ],
+      "v1_key_words_covered_any": 8,
+      "v1_key_words_exact": 8,
+      "v1_key_words_total": 8,
+      "v1_uncovered_key_words": [],
+      "v0_key_words_covered_any": 0,
+      "v0_key_words_exact": 0,
+      "v0_key_words_total": 8,
+      "v0_uncovered_key_words": [
+        "考试",
+        "紧张",
+        "晚上",
+        "失眠",
+        "怕",
+        "考",
+        "爸妈",
+        "失望"
+      ],
+      "freq_baseline_matched": [
+        "考试",
+        "了",
+        "紧张",
+        "失眠",
+        "怕",
+        "考",
+        "失望"
+      ],
+      "freq_baseline_matched_unique": [
+        "考试",
+        "了",
+        "紧张",
+        "失眠",
+        "怕",
+        "考",
+        "失望"
+      ],
+      "freq_baseline_matched_count": 7,
+      "freq_baseline_key_words_covered_any": 6,
+      "freq_baseline_key_words_total": 8,
+      "freq_baseline_uncovered_key_words": [
+        "晚上",
+        "爸妈"
+      ],
+      "activation_v1": {
+        "prompt": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+        "matched": [
+          "考试",
+          "了",
+          "紧张",
+          "晚上",
+          "失眠",
+          "怕",
+          "考",
+          "爸妈"
+        ],
+        "matched_count": 8,
+        "n_vocab": 512,
+        "top": [
+          {
+            "token": "疏",
+            "id": 98762,
+            "amp": 1.089,
+            "speak_p": 0.366
+          },
+          {
+            "token": "暗恋",
+            "id": 134698,
+            "amp": 1.075,
+            "speak_p": 0.224
+          },
+          {
+            "token": "老师",
+            "id": 97621,
+            "amp": 1.063,
+            "speak_p": 0.144
+          },
+          {
+            "token": "远",
+            "id": 96514,
+            "amp": 1.059,
+            "speak_p": 0.12
+          },
+          {
+            "token": "同学",
+            "id": 97705,
+            "amp": 1.034,
+            "speak_p": 0.044
+          },
+          {
+            "token": "吵架",
+            "id": 117125,
+            "amp": 1.021,
+            "speak_p": 0.029
+          },
+          {
+            "token": "睡不着",
+            "id": 126827,
+            "amp": 0.991,
+            "speak_p": 0.014
+          },
+          {
+            "token": "男生",
+            "id": 109219,
+            "amp": 0.987,
+            "speak_p": 0.013
+          }
+        ],
+        "max_amp": 1.089,
+        "speech_p": 0.366,
+        "ms_per_tick": 118.21,
+        "load_s": 0.053,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      },
+      "activation_v0": {
+        "prompt": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+        "matched": [
+          "了"
+        ],
+        "matched_count": 1,
+        "n_vocab": 128,
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 1.003,
+            "speak_p": 0.017
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 0.923,
+            "speak_p": 0.01
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.879,
+            "speak_p": 0.01
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 0.849,
+            "speak_p": 0.01
+          },
+          {
+            "token": "心理",
+            "id": 97716,
+            "amp": 0.843,
+            "speak_p": 0.01
+          },
+          {
+            "token": "了",
+            "id": 95759,
+            "amp": 0.815,
+            "speak_p": 0.01
+          },
+          {
+            "token": "帮助",
+            "id": 96791,
+            "amp": 0.771,
+            "speak_p": 0.01
+          },
+          {
+            "token": "我们",
+            "id": 96091,
+            "amp": 0.768,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 1.003,
+        "speech_p": 0.017,
+        "ms_per_tick": 4.37,
+        "load_s": 0.011,
+        "n_ticks": 40,
+        "drive_ticks": 20,
+        "drive": 3.0,
+        "seed": 0
+      }
+    }
+  ],
+  "summary": {
+    "v0": {
+      "token_hits_total": 21,
+      "token_hits_unique_total": 21,
+      "key_words_covered_any": 5,
+      "key_words_exact": 5,
+      "key_words_total": 38,
+      "prompts_with_zero_content_hits": null,
+      "key_word_any_rate": 0.132,
+      "avg_hits_per_prompt": 2.62
+    },
+    "v1": {
+      "token_hits_total": 51,
+      "token_hits_unique_total": 51,
+      "key_words_covered_any": 35,
+      "key_words_exact": 34,
+      "key_words_total": 38,
+      "prompts_with_zero_content_hits": null,
+      "key_word_any_rate": 0.921,
+      "avg_hits_per_prompt": 6.38
+    },
+    "freq_baseline": {
+      "token_hits_total": 35,
+      "key_words_covered_any": 20,
+      "key_words_total": 38,
+      "key_word_any_rate": 0.526,
+      "avg_hits_per_prompt": 4.38
+    },
+    "token_hit_gain": 30,
+    "key_word_any_gain": 30
+  },
+  "activation": [
+    {
+      "id": "p1",
+      "category": "焦虑/失眠（原句）",
+      "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+      "matched": [
+        "我",
+        "最近",
+        "总是",
+        "很",
+        "焦虑",
+        "晚上",
+        "睡",
+        "不知道"
+      ],
+      "matched_content": [
+        "晚上",
+        "睡"
+      ],
+      "top": [
+        {
+          "token": "暗恋",
+          "id": 134698,
+          "amp": 1.112,
+          "speak_p": 0.644
+        },
+        {
+          "token": "老师",
+          "id": 97621,
+          "amp": 1.098,
+          "speak_p": 0.47
+        },
+        {
+          "token": "男生",
+          "id": 109219,
+          "amp": 1.07,
+          "speak_p": 0.188
+        },
+        {
+          "token": "同学",
+          "id": 97705,
+          "amp": 1.056,
+          "speak_p": 0.108
+        },
+        {
+          "token": "呢",
+          "id": 98047,
+          "amp": 1.048,
+          "speak_p": 0.077
+        },
+        {
+          "token": "远",
+          "id": 96514,
+          "amp": 1.041,
+          "speak_p": 0.06
+        },
+        {
+          "token": "有",
+          "id": 95762,
+          "amp": 1.041,
+          "speak_p": 0.058
+        },
+        {
+          "token": "胸闷",
+          "id": 130194,
+          "amp": 1.04,
+          "speak_p": 0.056
+        }
+      ],
+      "max_amp": 1.112,
+      "speech_p": 0.644,
+      "ms_per_tick": 118.55,
+      "load_s": 0.082,
+      "top_overlap_with_matched": [],
+      "top_content_count": 6,
+      "v0": {
+        "matched": [
+          "我",
+          "最近",
+          "总是",
+          "很",
+          "焦虑",
+          "不知道",
+          "该怎么办"
+        ],
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 1.088,
+            "speak_p": 0.363
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 1.029,
+            "speak_p": 0.037
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 1.021,
+            "speak_p": 0.029
+          },
+          {
+            "token": "了",
+            "id": 95759,
+            "amp": 1.014,
+            "speak_p": 0.023
+          },
+          {
+            "token": "无法",
+            "id": 97996,
+            "amp": 0.968,
+            "speak_p": 0.011
+          },
+          {
+            "token": "我们",
+            "id": 96091,
+            "amp": 0.966,
+            "speak_p": 0.011
+          },
+          {
+            "token": "没有",
+            "id": 96487,
+            "amp": 0.966,
+            "speak_p": 0.011
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.961,
+            "speak_p": 0.011
+          }
+        ],
+        "max_amp": 1.088,
+        "speech_p": 0.363,
+        "ms_per_tick": 3.66
+      }
+    },
+    {
+      "id": "p2",
+      "category": "吵架/后悔/开口（原句）",
+      "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+      "matched": [
+        "吵架",
+        "我很",
+        "后悔",
+        "开口"
+      ],
+      "matched_content": [
+        "吵架",
+        "后悔",
+        "开口"
+      ],
+      "top": [
+        {
+          "token": "疏",
+          "id": 98762,
+          "amp": 1.143,
+          "speak_p": 0.888
+        },
+        {
+          "token": "远",
+          "id": 96514,
+          "amp": 1.142,
+          "speak_p": 0.883
+        },
+        {
+          "token": "冷战",
+          "id": 137078,
+          "amp": 1.002,
+          "speak_p": 0.017
+        },
+        {
+          "token": "吵架",
+          "id": 117125,
+          "amp": 0.99,
+          "speak_p": 0.014
+        },
+        {
+          "token": "同学",
+          "id": 97705,
+          "amp": 0.987,
+          "speak_p": 0.013
+        },
+        {
+          "token": "走",
+          "id": 96355,
+          "amp": 0.983,
+          "speak_p": 0.013
+        },
+        {
+          "token": "暗恋",
+          "id": 134698,
+          "amp": 0.963,
+          "speak_p": 0.011
+        },
+        {
+          "token": "老师",
+          "id": 97621,
+          "amp": 0.961,
+          "speak_p": 0.011
+        }
+      ],
+      "max_amp": 1.143,
+      "speech_p": 0.888,
+      "ms_per_tick": 114.22,
+      "load_s": 0.056,
+      "top_overlap_with_matched": [
+        "吵架"
+      ],
+      "top_content_count": 8,
+      "v0": {
+        "matched": [
+          "我很"
+        ],
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 0.999,
+            "speak_p": 0.016
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 0.918,
+            "speak_p": 0.01
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.883,
+            "speak_p": 0.01
+          },
+          {
+            "token": "心理",
+            "id": 97716,
+            "amp": 0.844,
+            "speak_p": 0.01
+          },
+          {
+            "token": "帮助",
+            "id": 96791,
+            "amp": 0.776,
+            "speak_p": 0.01
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 0.754,
+            "speak_p": 0.01
+          },
+          {
+            "token": "不",
+            "id": 95753,
+            "amp": 0.743,
+            "speak_p": 0.01
+          },
+          {
+            "token": "了",
+            "id": 95759,
+            "amp": 0.739,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 0.999,
+        "speech_p": 0.016,
+        "ms_per_tick": 4.16
+      }
+    },
+    {
+      "id": "p4",
+      "category": "工作压力",
+      "prompt": "工作压力好大，每天都在加班，快撑不住了。",
+      "matched": [
+        "工作压力",
+        "好",
+        "加班",
+        "撑"
+      ],
+      "matched_content": [
+        "工作压力",
+        "加班",
+        "撑"
+      ],
+      "top": [
+        {
+          "token": "疏",
+          "id": 98762,
+          "amp": 1.083,
+          "speak_p": 0.301
+        },
+        {
+          "token": "远",
+          "id": 96514,
+          "amp": 1.052,
+          "speak_p": 0.091
+        },
+        {
+          "token": "暗恋",
+          "id": 134698,
+          "amp": 1.029,
+          "speak_p": 0.038
+        },
+        {
+          "token": "老师",
+          "id": 97621,
+          "amp": 1.019,
+          "speak_p": 0.027
+        },
+        {
+          "token": "同学",
+          "id": 97705,
+          "amp": 0.986,
+          "speak_p": 0.013
+        },
+        {
+          "token": "加班",
+          "id": 104699,
+          "amp": 0.961,
+          "speak_p": 0.011
+        },
+        {
+          "token": "男生",
+          "id": 109219,
+          "amp": 0.933,
+          "speak_p": 0.01
+        },
+        {
+          "token": "走",
+          "id": 96355,
+          "amp": 0.894,
+          "speak_p": 0.01
+        }
+      ],
+      "max_amp": 1.083,
+      "speech_p": 0.301,
+      "ms_per_tick": 118.91,
+      "load_s": 0.05,
+      "top_overlap_with_matched": [
+        "加班"
+      ],
+      "top_content_count": 8,
+      "v0": {
+        "matched": [
+          "好"
+        ],
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 1.0,
+            "speak_p": 0.016
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 0.919,
+            "speak_p": 0.01
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 0.89,
+            "speak_p": 0.01
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.879,
+            "speak_p": 0.01
+          },
+          {
+            "token": "感觉",
+            "id": 98414,
+            "amp": 0.87,
+            "speak_p": 0.01
+          },
+          {
+            "token": "心理",
+            "id": 97716,
+            "amp": 0.842,
+            "speak_p": 0.01
+          },
+          {
+            "token": "没有",
+            "id": 96487,
+            "amp": 0.827,
+            "speak_p": 0.01
+          },
+          {
+            "token": "好",
+            "id": 95887,
+            "amp": 0.823,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 1.0,
+        "speech_p": 0.016,
+        "ms_per_tick": 4.32
+      }
+    },
+    {
+      "id": "p8",
+      "category": "学习压力/失眠/家人",
+      "prompt": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+      "matched": [
+        "考试",
+        "了",
+        "紧张",
+        "晚上",
+        "失眠",
+        "怕",
+        "考",
+        "爸妈"
+      ],
+      "matched_content": [
+        "考试",
+        "紧张",
+        "晚上",
+        "失眠",
+        "怕",
+        "考",
+        "爸妈"
+      ],
+      "top": [
+        {
+          "token": "疏",
+          "id": 98762,
+          "amp": 1.089,
+          "speak_p": 0.366
+        },
+        {
+          "token": "暗恋",
+          "id": 134698,
+          "amp": 1.075,
+          "speak_p": 0.224
+        },
+        {
+          "token": "老师",
+          "id": 97621,
+          "amp": 1.063,
+          "speak_p": 0.144
+        },
+        {
+          "token": "远",
+          "id": 96514,
+          "amp": 1.059,
+          "speak_p": 0.12
+        },
+        {
+          "token": "同学",
+          "id": 97705,
+          "amp": 1.034,
+          "speak_p": 0.044
+        },
+        {
+          "token": "吵架",
+          "id": 117125,
+          "amp": 1.021,
+          "speak_p": 0.029
+        },
+        {
+          "token": "睡不着",
+          "id": 126827,
+          "amp": 0.991,
+          "speak_p": 0.014
+        },
+        {
+          "token": "男生",
+          "id": 109219,
+          "amp": 0.987,
+          "speak_p": 0.013
+        }
+      ],
+      "max_amp": 1.089,
+      "speech_p": 0.366,
+      "ms_per_tick": 118.21,
+      "load_s": 0.053,
+      "top_overlap_with_matched": [],
+      "top_content_count": 8,
+      "v0": {
+        "matched": [
+          "了"
+        ],
+        "top": [
+          {
+            "token": "我们可以",
+            "id": 103988,
+            "amp": 1.003,
+            "speak_p": 0.017
+          },
+          {
+            "token": "一起",
+            "id": 97321,
+            "amp": 0.923,
+            "speak_p": 0.01
+          },
+          {
+            "token": "寻求",
+            "id": 104443,
+            "amp": 0.879,
+            "speak_p": 0.01
+          },
+          {
+            "token": "现在",
+            "id": 96846,
+            "amp": 0.849,
+            "speak_p": 0.01
+          },
+          {
+            "token": "心理",
+            "id": 97716,
+            "amp": 0.843,
+            "speak_p": 0.01
+          },
+          {
+            "token": "了",
+            "id": 95759,
+            "amp": 0.815,
+            "speak_p": 0.01
+          },
+          {
+            "token": "帮助",
+            "id": 96791,
+            "amp": 0.771,
+            "speak_p": 0.01
+          },
+          {
+            "token": "我们",
+            "id": 96091,
+            "amp": 0.768,
+            "speak_p": 0.01
+          }
+        ],
+        "max_amp": 1.003,
+        "speech_p": 0.017,
+        "ms_per_tick": 4.37
+      }
+    }
+  ],
+  "top_common_across_activation_prompts": [
+    "同学",
+    "暗恋",
+    "老师",
+    "远"
+  ],
+  "idle_100ticks": {
+    "ticks": 100,
+    "mean_speak_p": 0.593,
+    "p90_speak_p": 0.96,
+    "max_speak_p": 0.971,
+    "frac_p_gt_0.9": 0.35,
+    "load_s": 0.065,
+    "ms_per_tick": 123.63
+  },
+  "idle_100ticks_v0": {
+    "ticks": 100,
+    "mean_speak_p": 0.231,
+    "p90_speak_p": 0.66,
+    "max_speak_p": 0.86,
+    "frac_p_gt_0.9": 0.0,
+    "load_s": 0.012,
+    "ms_per_tick": 3.76
+  },
+  "elapsed_s": 32.6
+}

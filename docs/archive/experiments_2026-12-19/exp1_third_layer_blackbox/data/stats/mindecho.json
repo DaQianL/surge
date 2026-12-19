@@ -1,0 +1,90 @@
+{
+  "dialogues": 663,
+  "messages_including_system": 4634,
+  "messages_by_role": {
+    "system": 663,
+    "user": 1985,
+    "assistant": 1986
+  },
+  "chars_by_role": {
+    "system": 277155,
+    "user": 108162,
+    "assistant": 160665
+  },
+  "total_chars_including_system": 545982,
+  "total_chars_excluding_system": 268827,
+  "empty_messages": 0,
+  "user_turns_per_dialogue": {
+    "mean": 2.9939668174962293,
+    "median": 3.0,
+    "p90": 3.0,
+    "p99": 3.0,
+    "max": 3,
+    "multi_turn_ge2_fraction": 1.0
+  },
+  "message_chars_by_role": {
+    "user": {
+      "mean": 54.489672544080605,
+      "median": 55.0,
+      "p90": 69.0,
+      "p99": 83.0,
+      "max": 91,
+      "count": 1985
+    },
+    "assistant": {
+      "mean": 80.8987915407855,
+      "median": 80.0,
+      "p90": 100.0,
+      "p99": 118.15000000000009,
+      "max": 133,
+      "count": 1986
+    }
+  },
+  "dialogue_chars": {
+    "mean": 405.47058823529414,
+    "median": 404.0,
+    "p90": 467.0,
+    "p99": 513.0,
+    "max": 575
+  },
+  "unique_chars": 2191,
+  "char_unigram_entropy_bits": 8.438826827496287,
+  "exact_duplicate_dialogues": 0,
+  "exact_duplicate_fraction": 0.0,
+  "top_chars": {
+    ".": 22282,
+    "，": 14423,
+    "的": 13450,
+    " ": 10309,
+    "我": 8075,
+    "\n": 7862,
+    "。": 7260,
+    "你": 5816,
+    "不": 5411,
+    "-": 5324,
+    "是": 5092,
+    "对": 4438,
+    "了": 4404,
+    "这": 4148,
+    "、": 4054,
+    ":": 3980,
+    "心": 3844,
+    "用": 3827,
+    "温": 3658,
+    "在": 3640,
+    "小": 3625,
+    "？": 3579,
+    "时": 3449,
+    "到": 3445,
+    "户": 3319,
+    "一": 3301,
+    "学": 3177,
+    "关": 3144,
+    "说": 3143,
+    "同": 3020
+  },
+  "topics": {},
+  "labels": {},
+  "dataset_sha256": "586014ed6f0d73bc335058cd61a89ab3c91f4338d74fd8a78e7b5e253721298e",
+  "file": "data/raw/mindecho/mindecho_chat.json"
+}

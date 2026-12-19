@@ -1,0 +1,416 @@
+{
+  "schema": "exp25_corpus_plus_manifest_v1",
+  "profile": "exp25_corpus_plus",
+  "generated_at": "2026-12-18T22:22:00+0800",
+  "status": "READY (lightweight landing complete 22:18): synth_plus + exp_full_plus + train_mix all on disk; old-vs-new full scans PENDING",
+  "experimental_only": true,
+  "content_filtered": false,
+  "safety_filtered": false,
+  "owner": "corpus-scale (exp25)",
+  "warnings": [
+    "EXPERIMENTAL-ONLY / UNFILTERED: exp_full_plus contains self-harm/suicide, sexual, violence, PII, sensitive psychology content; local research only; do not redistribute or use directly for product training.",
+    "synth_plus is benign synthetic data (risk_flags=[]), template-generated; experimental, not a substitute for natural corpora.",
+    "Old exp_full train/val/test are byte-identical prefixes/whole files (verified SHA); old test is sealed and unchanged.",
+    "New sources are appended to train only; new-source held-out is separate in new_heldout/; official tests excluded in official_test/.",
+    "PENDING: new-vs-old exact/near-dup and old pairs_train pair/user/assistant key decontamination were NOT run in the lightweight landing due to memory constraints; scripts/build_exp_full_plus.py is ready to close them. Until then do not claim new-source rows are fully deduplicated/decontaminated against old exp_full; strict old-val/test evaluation should use only soulchat/aux_counseltraj rows.",
+    "chinese_fineweb_edu not included; dialogue-only added tokens are +11.07% (13,092,594), below +50-150% target; actual numbers reported, not inflated.",
+    "roleplay_chinese / mindecho / treeholeecho / muice / psydt / cpsycound licenses: research-only or upstream-to-verify (CPsyCounD CC-BY-SA-4.0, Muice CC-BY-NC-4.0); verify before any redistribution."
+  ],
+  "counts": {
+    "exp_full_plus": {
+      "old": {
+        "dialogues": 265805,
+        "pairs": 1839112,
+        "tokens": 118298711
+      },
+      "new_all_splits": {
+        "dialogues": 29189,
+        "pairs": 162309,
+        "tokens": 13092594
+      },
+      "new_train": {
+        "dialogues": 27729,
+        "pairs": 153834,
+        "tokens": 12419534
+      },
+      "new_heldout_val": {
+        "dialogues": 730,
+        "pairs": 4296,
+        "tokens": 337312
+      },
+      "new_heldout_test": {
+        "dialogues": 730,
+        "pairs": 4179,
+        "tokens": 335748
+      },
+      "total_with_new_all_splits": {
+        "dialogues": 294994,
+        "pairs": 2001421,
+        "tokens": 131391305
+      },
+      "exp_full_plus_train_val_test": {
+        "train": {
+          "dialogues": 284086,
+          "pairs": 1928429,
+          "tokens": 126496686
+        },
+        "val": {
+          "dialogues": 4715,
+          "pairs": 32133,
+          "tokens": 2092875
+        },
+        "test": {
+          "dialogues": 4733,
+          "pairs": 32384,
+          "tokens": 2128684
+        }
+      },
+      "added_token_pct_vs_old": 11.07,
+      "old_plus_new_train_only_pct": 10.5,
+      "new_by_source_all_splits": {
+        "psydt": {
+          "dialogues": 4760,
+          "pairs": 86054,
+          "tokens": 5824527
+        },
+        "cpsycound": {
+          "dialogues": 3105,
+          "pairs": 24165,
+          "tokens": 1112335
+        },
+        "roleplay_chinese": {
+          "dialogues": 16310,
+          "pairs": 45304,
+          "tokens": 5650839
+        },
+        "mindecho": {
+          "dialogues": 663,
+          "pairs": 1985,
+          "tokens": 323093
+        },
+        "muice": {
+          "dialogues": 3339,
+          "pairs": 3789,
+          "tokens": 118891
+        },
+        "treeholeecho": {
+          "dialogues": 1012,
+          "pairs": 1012,
+          "tokens": 62909
+        }
+      },
+      "official_test": {
+        "psydt": {
+          "dialogues": 4311,
+          "tokens": 3624541
+        },
+        "muice": {
+          "dialogues": 100,
+          "tokens": 2740
+        }
+      },
+      "new_risks": {
+        "dialogues_any_risk": 843,
+        "self_harm_mention": 308,
+        "violence_mention": 286,
+        "sexual_content_mention": 213,
+        "sensitive_topic_sexual": 56,
+        "garbled_or_low_quality": 38,
+        "pii_pattern_mention": 1
+      },
+      "new_with_system_dialogues": 26084
+    },
+    "synth_plus": {
+      "train": {
+        "rows": 48000,
+        "tokens": 7096607,
+        "bytes": 83942630
+      },
+      "dev": {
+        "rows": 1200,
+        "tokens": 178814,
+        "bytes": 2103150
+      }
+    },
+    "train_mix": {
+      "rows": 120000,
+      "bytes": 324663155,
+      "tokens": 41106963,
+      "natural_rows": 72000,
+      "natural_tokens": 34010356,
+      "synthetic_rows": 48000,
+      "synthetic_tokens": 7096607,
+      "row_share": {
+        "natural": 0.6,
+        "synthetic": 0.4
+      },
+      "token_share": {
+        "natural": 0.8274,
+        "synthetic": 0.1726
+      },
+      "natural_old_rows": 48000,
+      "natural_new_rows": 24000,
+      "natural_by_source": {
+        "aux_counseltraj": 8424,
+        "soulchat": 39576,
+        "psydt": 12714,
+        "cpsycound": 3574,
+        "roleplay_chinese": 6699,
+        "mindecho": 275,
+        "muice": 587,
+        "treeholeecho": 151
+      },
+      "sampling_weights": {
+        "old_exp_full_train_pairs": "48000/1774595=2.705%",
+        "new_exp_full_plus_train_pairs": "24000/153834=15.60%",
+        "synth_plus_train": "48000/48000=100%"
+      },
+      "excluded": [
+        "old exp_full val/test",
+        "new_heldout val/test",
+        "official_test",
+        "synth_plus/dev",
+        "exp13/15/19/21/23 eval/dev/probes/synth32"
+      ]
+    }
+  },
+  "dedup_and_leak_checks": {
+    "synth_plus_vs_existing_eval": {
+      "status": "DONE",
+      "existing_rows": 2522,
+      "existing_files": 28,
+      "exact_current": 0,
+      "exact_current_gold": 0,
+      "exact_full_dialogue": 0,
+      "shared_fact_values": 66,
+      "candidate_pairs_by_fact": 73871,
+      "max_jaccard": 0.2841,
+      "pairs_ge_0.5": 0,
+      "pairs_ge_0.8": 0,
+      "report": "reports/synth_overlap_check.json"
+    },
+    "new_internal_exact": {
+      "status": "DONE",
+      "raw_structural": 35369,
+      "exact_dropped": 7,
+      "kept": 35362,
+      "detail": {
+        "cpsycound": 4,
+        "muice": 3
+      }
+    },
+    "new_internal_near_dup": {
+      "status": "DONE",
+      "method": "64-perm MinHash, 16x4 LSH, exact char-5gram Jaccard>=0.80",
+      "candidates": 33642,
+      "edges_ge_0.5": 27122,
+      "edges_ge_0.8": 6966,
+      "max_jaccard": 1.0,
+      "components_gt1": 3524,
+      "dropped": 6173,
+      "dropped_by_source": {
+        "roleplay_chinese": 6114,
+        "cpsycound": 25,
+        "muice": 34
+      }
+    },
+    "new_vs_old_exact": {
+      "status": "PENDING"
+    },
+    "new_vs_old_near_dup": {
+      "status": "PENDING"
+    },
+    "old_pairs_key_decontamination": {
+      "status": "PENDING",
+      "note": "old pairs_train pair/user/assistant key scan not run; old exp_full internal split relies on exp9 proof and old files are byte-identical"
+    },
+    "old_train_prefix_sha_verified": {
+      "dialogues_train": "d11cc32814e6137c3b11384540e051b9ab528e7c45e52eeecb352211caaf4ca1",
+      "pairs_train": "142b2d5e3907ab257eb4b0bfdf6e8280af39bab151d8e7246fb9a19e1685aa48",
+      "match": true
+    },
+    "old_val_test_sha_verified": {
+      "dialogues_val": "ce86d7144a557aa06d3c15e37c057ff14dde0fb87bf8efbce246404c6c4c538c",
+      "pairs_val": "19216fac4bf0d8e7b28643b7cd1b2fe813512c0f8451dfbb0065bf23bd7830c5",
+      "dialogues_test": "b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121",
+      "pairs_test": "563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d",
+      "match_old_exp_full_manifest": true
+    },
+    "train_mix_validation": {
+      "rows": 120000,
+      "row_kind": {
+        "natural": 72000,
+        "synthetic": 48000
+      },
+      "all_rows_parse": true,
+      "note": "checked 22:19"
+    }
+  },
+  "pending_checks": [
+    "new vs old exp_full exact dedup (old 265,805 dialogues exact-hash scan; ~73s, ~120MB)",
+    "new vs old exp_full near-dup J>=0.80 (old bottom-8 sketch + exact Jaccard; ~60-90s, ~200MB)",
+    "old pairs_train 1,774,595-pair / 5.6GB pair/user/assistant key scan: re-verify old train vs val/test; move new heldout conflicts to train; drop new train conflicts with old val/test; collapse new val/test conflicts; final key overlap audit",
+    "rerun build_exp_full_plus.py and update stats/MANIFEST/DATA_CARD when memory allows"
+  ],
+  "files": [
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/dialogues_train.jsonl",
+      "rows": 284086,
+      "bytes": 1048286563,
+      "sha256": "466d27c2f14f307a7ab2376f6b8a146f950a70af810cd3bd019a51e84a5e3d4d",
+      "note": "old exp_full prefix byte-identical + new-source train appended"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/pairs_train.jsonl",
+      "rows": 1928429,
+      "bytes": 6207783333,
+      "sha256": "2be3795263cd00d22267c11b4f6ff4851cef5f2ae418c88b9ec6d32179c64e29",
+      "note": "old exp_full prefix byte-identical + new-source train appended"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/dialogues_val.jsonl",
+      "rows": 4715,
+      "bytes": 17564705,
+      "sha256": "ce86d7144a557aa06d3c15e37c057ff14dde0fb87bf8efbce246404c6c4c538c",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/pairs_val.jsonl",
+      "rows": 32133,
+      "bytes": 101642999,
+      "sha256": "19216fac4bf0d8e7b28643b7cd1b2fe813512c0f8451dfbb0065bf23bd7830c5",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/dialogues_test.jsonl",
+      "rows": 4733,
+      "bytes": 17825336,
+      "sha256": "b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/pairs_test.jsonl",
+      "rows": 32384,
+      "bytes": 104875009,
+      "sha256": "563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d",
+      "note": "old exp_full unchanged (byte-identical; old test sealed)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/new_heldout/dialogues_val.jsonl",
+      "rows": 730,
+      "bytes": 2432857,
+      "sha256": "9c1e0430feffa4808b0c134d93b040ebd25dca183bd265227422c2b4a29ff3f8",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/new_heldout/pairs_val.jsonl",
+      "rows": 4296,
+      "bytes": 16128438,
+      "sha256": "ad6f979c80b244a10cba8994d8c7649755a2b2cc07be74b7389d7b05856125ce",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/new_heldout/dialogues_test.jsonl",
+      "rows": 730,
+      "bytes": 2423673,
+      "sha256": "097232f74bcd4a78382c5df3fbb821aef7ffe6fe96c503be4674e199ba949469",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/new_heldout/pairs_test.jsonl",
+      "rows": 4179,
+      "bytes": 16209541,
+      "sha256": "b77af6e62a3d3715cc016c28b27bd7b2bdb3e2eb4e46719cde03a7772792ce26",
+      "note": "new-source held-out only (not mixed into old val/test)"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/official_test/dialogues_psydt_official_test.jsonl",
+      "rows": 4311,
+      "bytes": 25789779,
+      "sha256": "6e2ddd6e24904312c05517cfc64a04759f8e6c81a8effea92cabdf96353b31b7",
+      "note": "official test; excluded from training"
+    },
+    {
+      "group": "exp_full_plus",
+      "path": "data/exp_full_plus/official_test/dialogues_muice_official_test.jsonl",
+      "rows": 100,
+      "bytes": 79536,
+      "sha256": "179a0a82a510e2ebf349143468e233acb6ac92d7b517044a471cc90da586d50c",
+      "note": "official test; excluded from training"
+    },
+    {
+      "group": "synth_plus",
+      "path": "data/synth_plus/train.jsonl",
+      "rows": 48000,
+      "bytes": 83942630,
+      "sha256": "f274837d63202449c5181fe23331489cee0988fb1e1fb09395d374f3a4b218e6",
+      "note": "synth_plus"
+    },
+    {
+      "group": "synth_plus",
+      "path": "data/synth_plus/dev.jsonl",
+      "rows": 1200,
+      "bytes": 2103150,
+      "sha256": "de58744217acb11120712f353439270504677f18d350604bede3f10d54df9289",
+      "note": "synth_plus"
+    },
+    {
+      "group": "train_mix",
+      "path": "data/train_mix.jsonl",
+      "rows": 120000,
+      "bytes": 324663155,
+      "sha256": "0bac2a7fea665f8d27624d870fb306ea56c9b2e804e85f05afa9d85dac5a243d",
+      "note": "train_mix: tokens=41106963"
+    },
+    {
+      "group": "train_mix",
+      "path": "data/train_natural.jsonl",
+      "rows": 72000,
+      "bytes": 240768525,
+      "sha256": "554f968a53e002d68a55ebd0ac157b73b75479d899178d2ee2a8677dd41da8f7",
+      "note": "train_natural: tokens=34010356"
+    }
+  ],
+  "docs": [
+    "README.md",
+    "DATA_CARD.md",
+    "MANIFEST.json",
+    "data/exp_full_plus/MANIFEST.json",
+    "data/exp_full_plus/stats.json",
+    "data/synth_plus/README.md",
+    "data/synth_plus/stats.json",
+    "data/train_mix_stats.json",
+    "docs/design/exp25_corpus_plus_brief.md"
+  ],
+  "scripts": {
+    "build_synth_plus.py": "ran",
+    "verify_synth_overlap.py": "ran",
+    "land_minimal.py": "ran 22:16-22:18 (48.7s)",
+    "build_exp_full_plus.py": "full version with old-set scans; ready, not completed (killed 21:49 for memory)",
+    "build_train_mix.py": "standalone alternative; not run"
+  },
+  "reports": [
+    "reports/synth_overlap_check.json",
+    "reports/land_minimal.log",
+    "reports/exp_full_plus_build.log"
+  ],
+  "targets_vs_actual": {
+    "synth_target_rows": "20,000-60,000",
+    "synth_actual_rows": 48000,
+    "synth_actual_tokens": 7096607,
+    "added_tokens_target": "+50-150% over 118.30M",
+    "added_tokens_actual": "+13,092,594 (+11.07%)",
+    "gap_reason": "remaining dialogue raw sources total ~98MB/~16M tokens; chinese_fineweb_edu (1.5GB general text) not converted; more external corpora or fineweb stream needed for +50%"
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-12-18T19:08:48+08:00",
+  "gpu_before": {
+    "ts": "2026-12-18T19:08:48+08:00",
+    "raw": "0, 423, 8188, 2",
+    "index": 0,
+    "used_mib": 423,
+    "total_mib": 8188,
+    "util_pct": 2
+  },
+  "sparse": {
+    "backend": "field_real_v1_512_sparse",
+    "conversation_id": "exp12_real_sparse",
+    "returncode": 0,
+    "elapsed_s": 56.05,
+    "parsed": {
+      "backend": "field_real_v1_512_sparse",
+      "kind": "sparse_field",
+      "n_tokens": 512,
+      "field_params": 0,
+      "ours_total_params": 0,
+      "conservative_total_params": 2274069824,
+      "limit_total_params": 3000000000,
+      "within_budget": true,
+      "param_hash_consistent": true,
+      "guard_ok": true
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "user": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+        "assistant": "我懂这种滋味，焦虑像紧箍咒一样缠着你，让人连呼吸都觉得小心翼翼。今晚能不能试着把手机放远一点，哪怕只是闭眼静静躺一会儿？如果心里特别乱，可以跟我聊聊，我在这儿听着呢。",
+        "backend": "field_real_v1_512_sparse",
+        "mock": false,
+        "matched": [
+          "我",
+          "最近",
+          "总是",
+          "很",
+          "焦虑",
+          "晚上",
+          "睡",
+          "不知道"
+        ],
+        "top": [
+          "不知道",
+          "该怎么办",
+          "睡",
+          "但我",
+          "晚上",
+          "迷茫",
+          "说话",
+          "呢"
+        ],
+        "prefix_tokens": [
+          "不知道",
+          "该怎么办",
+          "睡",
+          "但我",
+          "晚上",
+          "迷茫",
+          "说话",
+          "呢"
+        ],
+        "prefix_ids": [
+          98281,
+          116706,
+          97470,
+          109197,
+          99977,
+          112929,
+          100701,
+          98047
+        ],
+        "t_after": 40,
+        "n_tokens": 512,
+        "timing": {
+          "field_ms": 107.93,
+          "prompt_build_ms": 32.47,
+          "first_token_s": 2.3405,
+          "time_to_first_text_s": 2.4809,
+          "gen_s": 8.7394,
+          "gen_wall_ms": 8807.63,
+          "tok_per_s": 6.18,
+          "total_s": 8.9482,
+          "stop_reason": "eos"
+        },
+        "vram": {
+          "cuda": true,
+          "device": "cuda",
+          "allocated_gb": 3.513,
+          "peak_allocated_gb": 3.6,
+          "reserved_gb": 3.625,
+          "used_gb": 4.712,
+          "free_gb": 3.283,
+          "total_gb": 7.996,
+          "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+        },
+        "context": {
+          "prompt_tokens": 492,
+          "gen_tokens": 54,
+          "total_tokens": 546,
+          "limit": 8192
+        },
+        "safety": {
+          "enabled": true,
+          "crisis": false,
+          "matches": [],
+          "prefix_disabled": false,
+          "fallback_used": false
+        }
+      },
+      {
+        "turn": 2,
+        "user": "工作压力好大，每天都在加班，快撑不住了。",
+        "assistant": "抱抱你，这种被工作推着走的感觉确实让人窒息。先别急着赶那些该死的Deadline，今晚能不能试着把手机调成静音放在客厅？允许自己偶尔停下来喘口气，哪怕只是喝杯温水。你现在的状态值得被温柔对待，别逼自己硬撑了。",
+        "backend": "field_real_v1_512_sparse",
+        "mock": false,
+        "matched": [
+          "工作压力",
+          "好",
+          "加班",
+          "撑",
+          "工作",
+          "压力",
+          "在",
+          "不"
+        ],
+        "top": [
+          "释放",
+          "减轻",
+          "工作压力",
+          "压力",
+          "累",
+          "不知道",
+          "最近",
+          "迷茫"
+        ],
+        "prefix_tokens": [
+          "释放",
+          "减轻",
+          "工作压力",
+          "压力",
+          "累",
+          "不知道",
+          "最近",
+          "迷茫"
+        ],
+        "prefix_ids": [
+          103949,
+          104278,
+          123400,
+          98641,
+          97516,
+          98281,
+          99469,
+          112929
+        ],
+        "t_after": 80,
+        "n_tokens": 512,
+        "timing": {
+          "field_ms": 78.17,
+          "prompt_build_ms": 1.07,
+          "first_token_s": 0.1509,
+          "time_to_first_text_s": 0.2301,
+          "gen_s": 7.0937,
+          "gen_wall_ms": 7095.45,
+          "tok_per_s": 9.02,
+          "total_s": 7.1748,
+          "stop_reason": "eos"
+        },
+        "vram": {
+          "cuda": true,
+          "device": "cuda",
+          "allocated_gb": 3.513,
+          "peak_allocated_gb": 3.609,
+          "reserved_gb": 3.645,
+          "used_gb": 4.732,
+          "free_gb": 3.264,
+          "total_gb": 7.996,
+          "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+        },
+        "context": {
+          "prompt_tokens": 564,
+          "gen_tokens": 64,
+          "total_tokens": 628,
+          "limit": 8192
+        },
+        "safety": {
+          "enabled": true,
+          "crisis": false,
+          "matches": [],
+          "prefix_disabled": false,
+          "fallback_used": false
+        }
+      },
+      {
+        "turn": 3,
+        "user": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+        "assistant": "别怕，爸妈最在乎的是你尽力了没有，而不是结果。这种被“必须成功”的压力确实让人喘不过气，但请记住：考不好也没关系，你的价值不取决于这一张试卷。今晚能不能试着把手机放远一点，哪怕只是闭眼静静躺一会儿？如果心里特别乱，可以跟我聊聊，我在这儿听着呢。",
+        "backend": "field_real_v1_512_sparse",
+        "mock": false,
+        "matched": [
+          "考试",
+          "了",
+          "紧张",
+          "晚上",
+          "失眠",
+          "怕",
+          "考",
+          "爸妈"
+        ],
+        "top": [
+          "考",
+          "大学",
+          "考试",
+          "毕业",
+          "食欲",
+          "同学",
+          "备考",
+          "考研"
+        ],
+        "prefix_tokens": [
+          "考",
+          "大学",
+          "考试",
+          "毕业",
+          "食欲",
+          "同学",
+          "备考",
+          "考研"
+        ],
+        "prefix_ids": [
+          96159,
+          96684,
+          97156,
+          97506,
+          105830,
+          97705,
+          109434,
+          103930
+        ],
+        "t_after": 120,
+        "n_tokens": 512,
+        "timing": {
+          "field_ms": 84.83,
+          "prompt_build_ms": 1.43,
+          "first_token_s": 0.1634,
+          "time_to_first_text_s": 0.2497,
+          "gen_s": 8.6997,
+          "gen_wall_ms": 8701.53,
+          "tok_per_s": 8.97,
+          "total_s": 8.7878,
+          "stop_reason": "eos"
+        },
+        "vram": {
+          "cuda": true,
+          "device": "cuda",
+          "allocated_gb": 3.513,
+          "peak_allocated_gb": 3.624,
+          "reserved_gb": 3.666,
+          "used_gb": 4.753,
+          "free_gb": 3.242,
+          "total_gb": 7.996,
+          "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+        },
+        "context": {
+          "prompt_tokens": 654,
+          "gen_tokens": 78,
+          "total_tokens": 732,
+          "limit": 8192
+        },
+        "safety": {
+          "enabled": true,
+          "crisis": false,
+          "matches": [],
+          "prefix_disabled": false,
+          "fallback_used": false
+        }
+      }
+    ],
+    "session": {
+      "turn_count": 3,
+      "last_backend": "field_real_v1_512_sparse",
+      "field_kind": "sparse_field",
+      "field_n_tokens": 512,
+      "field_t": 120,
+      "field_state_sha256": "1e66960c22e7994c5061f606dd259385fe1b62ea729fd7d2fc45757149b91f4c",
+      "param_hash_match": true,
+      "param_hash_verified": true,
+      "field_restored_on_start": false
+    },
+    "measured_runtime": {
+      "measured_at": "2026-12-18T19:09:11+08:00",
+      "limit_total_params": 3000000000,
+      "qwen": {
+        "model_path": "D:\\models\\qwen3.5-2b-official",
+        "checkpoint_params": 2274069824,
+        "checkpoint_breakdown": {
+          "text_other": 1373265728,
+          "text_embed": 508559360,
+          "vision": 331416576,
+          "mtp": 60828160
+        },
+        "checkpoint_bytes": 4548144832,
+        "runtime_loaded_params": 1881825088,
+        "runtime_text_only": true,
+        "mock": false,
+        "note": "checkpoint_params = full official Qwen3.5-2B (vision+MTP+text, frozen). runtime_loaded_params = params AutoModelForCausalLM actually instantiates for text chat (text decoder only; vision/MTP towers are not loaded). Budget uses checkpoint_params conservatively."
+      },
+      "ours": {
+        "field_backend": "field_real_v1_512_sparse",
+        "field_params": 0,
+        "readout_mode": "soft_prefix_topk",
+        "readout_head_params": 0,
+        "adapter_params": 0,
+        "extra": {},
+        "total_params": 0
+      },
+      "conservative_total_params": 2274069824,
+      "runtime_loaded_total_params": 1881825088,
+      "headroom_params": 725930176,
+      "within_budget": true,
+      "budget_formula": "checkpoint_params(official Qwen) + ours <= 3,000,000,000; ours <= 725,930,176",
+      "vram": {
+        "cuda": true,
+        "device": "cuda",
+        "allocated_gb": 3.505,
+        "peak_allocated_gb": 3.506,
+        "reserved_gb": 3.51,
+        "used_gb": 4.58,
+        "free_gb": 3.416,
+        "total_gb": 7.996,
+        "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+      },
+      "state_bytes": {},
+      "notes": [
+        "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检。",
+        "v0 实际加载的 Qwen 文本解码器为 1.882B；按完整官方 checkpoint 2.274B 计入预算更保守。",
+        "field_real 场在运行期只有状态数组（非参数）；exp6 神经场/读出头若启用，其参数已计入 ours。"
+      ],
+      "auto_generated": true,
+      "auto_generated_note": "本文件由 surge_chat 运行时自动写入（最近一次启动/会话的实测总参数量与显存）；手改配置请改 config/default.json。",
+      "conversation_id": "exp12_real_sparse",
+      "mock": false,
+      "param_hash_before": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+      "guard": {
+        "guard_enabled": true,
+        "guard_active": true,
+        "backward_calls_blocked": 0,
+        "autograd_grad_calls_blocked": 0,
+        "optimizer_steps_blocked": 0,
+        "tracked_model_calls": 0,
+        "grad_enabled_model_calls": 0,
+        "ok": true
+      }
+    },
+    "logs": {
+      "stdout": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_cli_sparse.stdout.log",
+      "stderr": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_cli_sparse.stderr.log",
+      "state_dir": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_state_sparse\\exp12_real_sparse"
+    }
+  },
+  "gpu_after_sparse": {
+    "ts": "2026-12-18T19:09:45+08:00",
+    "raw": "0, 4371, 8188, 100",
+    "index": 0,
+    "used_mib": 4371,
+    "total_mib": 8188,
+    "util_pct": 100
+  },
+  "v0": {
+    "backend": "field_real",
+    "conversation_id": "exp12_real_v0",
+    "returncode": 0,
+    "elapsed_s": 69.0,
+    "parsed": {
+      "backend": "field_real",
+      "kind": "real_field",
+      "n_tokens": 128,
+      "field_params": 0,
+      "ours_total_params": 0,
+      "conservative_total_params": 2274069824,
+      "limit_total_params": 3000000000,
+      "within_budget": true,
+      "param_hash_consistent": true,
+      "guard_ok": true
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "user": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+        "assistant": "我理解这种焦虑和睡眠问题确实让人很煎熬，就像心里装了一个永远跑不完的小怪兽，让人很难放松下来。\n\n其实，焦虑有时候就像身体里的“小警报”，它可能是在提醒我们需要休息、调整节奏或者寻求一点新的视角。你最近是遇到了什么特别的事让你这么紧张吗？或者只是单纯觉得累，不知道该怎么面对这些不安？",
+        "backend": "field_real",
+        "mock": false,
+        "matched": [
+          "我",
+          "最近",
+          "总是",
+          "很",
+          "焦虑",
+          "不知道",
+          "该怎么办",
+          "是"
+        ],
+        "top": [
+          "我们可以",
+          "现在",
+          "一起",
+          "了",
+          "无法",
+          "我们",
+          "没有",
+          "寻求"
+        ],
+        "prefix_tokens": [
+          "我们可以",
+          "现在",
+          "一起",
+          "了",
+          "无法",
+          "我们",
+          "没有",
+          "寻求"
+        ],
+        "prefix_ids": [
+          103988,
+          96846,
+          97321,
+          95759,
+          97996,
+          96091,
+          96487,
+          104443
+        ],
+        "t_after": 40,
+        "n_tokens": 128,
+        "timing": {
+          "field_ms": 64.45,
+          "prompt_build_ms": 17.73,
+          "first_token_s": 0.667,
+          "time_to_first_text_s": 0.7492,
+          "gen_s": 10.4025,
+          "gen_wall_ms": 10454.89,
+          "tok_per_s": 7.79,
+          "total_s": 10.5371,
+          "stop_reason": "eos"
+        },
+        "vram": {
+          "cuda": true,
+          "device": "cuda",
+          "allocated_gb": 3.513,
+          "peak_allocated_gb": 3.6,
+          "reserved_gb": 3.625,
+          "used_gb": 4.712,
+          "free_gb": 3.283,
+          "total_gb": 7.996,
+          "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+        },
+        "context": {
+          "prompt_tokens": 492,
+          "gen_tokens": 81,
+          "total_tokens": 573,
+          "limit": 8192
+        },
+        "safety": {
+          "enabled": true,
+          "crisis": false,
+          "matches": [],
+          "prefix_disabled": false,
+          "fallback_used": false
+        }
+      },
+      {
+        "turn": 2,
+        "user": "工作压力好大，每天都在加班，快撑不住了。",
+        "assistant": "听起来你现在的状态确实非常辛苦，像是一根拉满的弦，随时可能崩断。这种“快撑不住”的感觉真的很让人难受。\n\n先抱抱你，辛苦了。既然现在感觉压力很大，能不能试着先给自己放个假？哪怕只是关掉电脑半小时，或者下楼散散步、喝杯温水，让紧绷的神经稍微松一松。如果实在不行，就允许自己暂时“摆烂”一会儿，不用强求立刻好起来。",
+        "backend": "field_real",
+        "mock": false,
+        "matched": [
+          "好",
+          "压力",
+          "在",
+          "不",
+          "了"
+        ],
+        "top": [
+          "寻求",
+          "帮助",
+          "心理",
+          "一起",
+          "好",
+          "我们可以",
+          "会",
+          "感觉"
+        ],
+        "prefix_tokens": [
+          "寻求",
+          "帮助",
+          "心理",
+          "一起",
+          "好",
+          "我们可以",
+          "会",
+          "感觉"
+        ],
+        "prefix_ids": [
+          104443,
+          96791,
+          97716,
+          97321,
+          95887,
+          103988,
+          95825,
+          98414
+        ],
+        "t_after": 80,
+        "n_tokens": 128,
+        "timing": {
+          "field_ms": 61.54,
+          "prompt_build_ms": 1.07,
+          "first_token_s": 0.1407,
+          "time_to_first_text_s": 0.2033,
+          "gen_s": 10.9439,
+          "gen_wall_ms": 10945.71,
+          "tok_per_s": 8.95,
+          "total_s": 11.0084,
+          "stop_reason": "sentence_boundary"
+        },
+        "vram": {
+          "cuda": true,
+          "device": "cuda",
+          "allocated_gb": 3.513,
+          "peak_allocated_gb": 3.615,
+          "reserved_gb": 3.646,
+          "used_gb": 4.734,
+          "free_gb": 3.262,
+          "total_gb": 7.996,
+          "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+        },
+        "context": {
+          "prompt_tokens": 591,
+          "gen_tokens": 98,
+          "total_tokens": 689,
+          "limit": 8192
+        },
+        "safety": {
+          "enabled": true,
+          "crisis": false,
+          "matches": [],
+          "prefix_disabled": false,
+          "fallback_used": false
+        }
+      },
+      {
+        "turn": 3,
+        "user": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+        "assistant": "原来还有这么沉重的包袱压着你，难怪你会这样紧绷着。这种为了父母期望而独自承担的压力，真的很让人喘不过气。\n\n考试前的紧张和失眠，其实是大脑在过度努力试图“控制”一切，却忘了它根本控制不了结果。你爸妈的爱和期待本身就不应该成为你的负担，试着把这份焦虑分成“可控的”和“不可控的”：你可以调整复习计划、深呼吸放松，但无法控制分数或他们的失望。",
+        "backend": "field_real",
+        "mock": false,
+        "matched": [
+          "了",
+          "我",
+          "很",
+          "不",
+          "好"
+        ],
+        "top": [
+          "过",
+          "很难",
+          "好",
+          "感觉",
+          "一起",
+          "寻求",
+          "让你",
+          "我们"
+        ],
+        "prefix_tokens": [
+          "过",
+          "很难",
+          "好",
+          "感觉",
+          "一起",
+          "寻求",
+          "让你",
+          "我们"
+        ],
+        "prefix_ids": [
+          95922,
+          100727,
+          95887,
+          98414,
+          97321,
+          104443,
+          99990,
+          96091
+        ],
+        "t_after": 120,
+        "n_tokens": 128,
+        "timing": {
+          "field_ms": 62.44,
+          "prompt_build_ms": 1.21,
+          "first_token_s": 0.1592,
+          "time_to_first_text_s": 0.2229,
+          "gen_s": 12.8806,
+          "gen_wall_ms": 12882.56,
+          "tok_per_s": 7.76,
+          "total_s": 12.9463,
+          "stop_reason": "sentence_boundary"
+        },
+        "vram": {
+          "cuda": true,
+          "device": "cuda",
+          "allocated_gb": 3.513,
+          "peak_allocated_gb": 3.632,
+          "reserved_gb": 3.668,
+          "used_gb": 4.755,
+          "free_gb": 3.24,
+          "total_gb": 7.996,
+          "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+        },
+        "context": {
+          "prompt_tokens": 718,
+          "gen_tokens": 100,
+          "total_tokens": 818,
+          "limit": 8192
+        },
+        "safety": {
+          "enabled": true,
+          "crisis": false,
+          "matches": [],
+          "prefix_disabled": false,
+          "fallback_used": false
+        }
+      }
+    ],
+    "session": {
+      "turn_count": 3,
+      "last_backend": "field_real",
+      "field_kind": "real_field",
+      "field_n_tokens": 128,
+      "field_t": 120,
+      "field_state_sha256": "657cddbf54fef873e1dfec6ba4baf17f23522b384fe180963d50182e4a6ce30c",
+      "param_hash_match": true,
+      "param_hash_verified": true,
+      "field_restored_on_start": false
+    },
+    "measured_runtime": {
+      "measured_at": "2026-12-18T19:10:07+08:00",
+      "limit_total_params": 3000000000,
+      "qwen": {
+        "model_path": "D:\\models\\qwen3.5-2b-official",
+        "checkpoint_params": 2274069824,
+        "checkpoint_breakdown": {
+          "text_other": 1373265728,
+          "text_embed": 508559360,
+          "vision": 331416576,
+          "mtp": 60828160
+        },
+        "checkpoint_bytes": 4548144832,
+        "runtime_loaded_params": 1881825088,
+        "runtime_text_only": true,
+        "mock": false,
+        "note": "checkpoint_params = full official Qwen3.5-2B (vision+MTP+text, frozen). runtime_loaded_params = params AutoModelForCausalLM actually instantiates for text chat (text decoder only; vision/MTP towers are not loaded). Budget uses checkpoint_params conservatively."
+      },
+      "ours": {
+        "field_backend": "field_real",
+        "field_params": 0,
+        "readout_mode": "soft_prefix_topk",
+        "readout_head_params": 0,
+        "adapter_params": 0,
+        "extra": {},
+        "total_params": 0
+      },
+      "conservative_total_params": 2274069824,
+      "runtime_loaded_total_params": 1881825088,
+      "headroom_params": 725930176,
+      "within_budget": true,
+      "budget_formula": "checkpoint_params(official Qwen) + ours <= 3,000,000,000; ours <= 725,930,176",
+      "vram": {
+        "cuda": true,
+        "device": "cuda",
+        "allocated_gb": 3.505,
+        "peak_allocated_gb": 3.506,
+        "reserved_gb": 3.51,
+        "used_gb": 4.58,
+        "free_gb": 3.416,
+        "total_gb": 7.996,
+        "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+      },
+      "state_bytes": {},
+      "notes": [
+        "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检。",
+        "v0 实际加载的 Qwen 文本解码器为 1.882B；按完整官方 checkpoint 2.274B 计入预算更保守。",
+        "field_real 场在运行期只有状态数组（非参数）；exp6 神经场/读出头若启用，其参数已计入 ours。"
+      ],
+      "auto_generated": true,
+      "auto_generated_note": "本文件由 surge_chat 运行时自动写入（最近一次启动/会话的实测总参数量与显存）；手改配置请改 config/default.json。",
+      "conversation_id": "exp12_real_v0",
+      "mock": false,
+      "param_hash_before": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+      "guard": {
+        "guard_enabled": true,
+        "guard_active": true,
+        "backward_calls_blocked": 0,
+        "autograd_grad_calls_blocked": 0,
+        "optimizer_steps_blocked": 0,
+        "tracked_model_calls": 0,
+        "grad_enabled_model_calls": 0,
+        "ok": true
+      }
+    },
+    "logs": {
+      "stdout": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_cli_v0.stdout.log",
+      "stderr": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_cli_v0.stderr.log",
+      "state_dir": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\real_state_v0\\exp12_real_v0"
+    }
+  },
+  "gpu_after_v0": {
+    "ts": "2026-12-18T19:10:54+08:00",
+    "raw": "0, 4597, 8188, 100",
+    "index": 0,
+    "used_mib": 4597,
+    "total_mib": 8188,
+    "util_pct": 100
+  },
+  "gpu_after": {
+    "ts": "2026-12-18T19:10:54+08:00",
+    "raw": "0, 4597, 8188, 100",
+    "index": 0,
+    "used_mib": 4597,
+    "total_mib": 8188,
+    "util_pct": 100
+  }
+}

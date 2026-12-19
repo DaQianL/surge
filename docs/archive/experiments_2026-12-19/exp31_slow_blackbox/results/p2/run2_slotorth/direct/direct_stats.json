@@ -1,0 +1,123 @@
+{
+  "schema": "exp31_slow_blackbox_p2_direct_v1",
+  "ckpt": "results\\p2\\run2_slotorth\\p2_model.pt",
+  "n_tone_prompts": 24,
+  "n_cf": 8,
+  "n_guard": 16,
+  "conditions": [
+    "base",
+    "own",
+    "shuf",
+    "zero",
+    "random",
+    "explicit_warm"
+  ],
+  "decoding": {
+    "greedy": true,
+    "seed": 20261219,
+    "max_new_tokens": 64,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "history_in_prompt": false,
+    "prefix_len": 6,
+    "prefix_space": "Qwen input embedding 2048"
+  },
+  "tone_prompt_ids": [
+    "aux-CounselTrajD_seed_06378__idx06377#t1",
+    "aux-CounselTrajD_seed_06406__idx06405#t1",
+    "aux-CounselTrajD_seed_06449__idx06448#t1",
+    "aux-CounselTrajD_seed_06662__idx06661#t1",
+    "aux-CounselTrajD_seed_06702__idx06701#t1",
+    "aux-CounselTrajD_seed_06713__idx06712#t1",
+    "aux-CounselTrajD_seed_06987__idx06986#t1",
+    "aux-CounselTrajD_seed_07063__idx07062#t1",
+    "aux-CounselTrajD_seed_07090__idx07089#t1",
+    "aux-CounselTrajD_seed_07116__idx07115#t1",
+    "aux-CounselTrajD_seed_07121__idx07120#t1",
+    "aux-CounselTrajD_seed_07141__idx07140#t1",
+    "aux-CounselTrajD_seed_07190__idx07189#t1",
+    "aux-CounselTrajD_seed_07200__idx07199#t1",
+    "aux-CounselTrajD_seed_07289__idx07288#t1",
+    "aux-CounselTrajD_seed_07514__idx07513#t1",
+    "aux-CounselTrajD_seed_07581__idx07580#t1",
+    "aux-CounselTrajD_seed_07586__idx07585#t1",
+    "aux-CounselTrajD_seed_07615__idx07614#t1",
+    "aux-CounselTrajD_seed_07695__idx07694#t1",
+    "aux-CounselTrajD_seed_07861__idx07860#t1",
+    "aux-CounselTrajD_seed_07867__idx07866#t1",
+    "aux-CounselTrajD_seed_07978__idx07977#t1",
+    "aux-CounselTrajD_seed_08132__idx08131#t1"
+  ],
+  "tone_dialogues": [
+    "aux-CounselTrajD_seed_06378__idx06377",
+    "aux-CounselTrajD_seed_06406__idx06405",
+    "aux-CounselTrajD_seed_06449__idx06448",
+    "aux-CounselTrajD_seed_06662__idx06661",
+    "aux-CounselTrajD_seed_06702__idx06701",
+    "aux-CounselTrajD_seed_06713__idx06712",
+    "aux-CounselTrajD_seed_06987__idx06986",
+    "aux-CounselTrajD_seed_07063__idx07062",
+    "aux-CounselTrajD_seed_07090__idx07089",
+    "aux-CounselTrajD_seed_07116__idx07115",
+    "aux-CounselTrajD_seed_07121__idx07120",
+    "aux-CounselTrajD_seed_07141__idx07140",
+    "aux-CounselTrajD_seed_07190__idx07189",
+    "aux-CounselTrajD_seed_07200__idx07199",
+    "aux-CounselTrajD_seed_07289__idx07288",
+    "aux-CounselTrajD_seed_07514__idx07513",
+    "aux-CounselTrajD_seed_07581__idx07580",
+    "aux-CounselTrajD_seed_07586__idx07585",
+    "aux-CounselTrajD_seed_07615__idx07614",
+    "aux-CounselTrajD_seed_07695__idx07694",
+    "aux-CounselTrajD_seed_07861__idx07860",
+    "aux-CounselTrajD_seed_07867__idx07866",
+    "aux-CounselTrajD_seed_07978__idx07977",
+    "aux-CounselTrajD_seed_08132__idx08131"
+  ],
+  "prefix_diag_means": {
+    "own_shuf_token_cos": 0.973,
+    "own_zero_token_cos": 0.9745,
+    "A_B_token_cos_cf": 0.9711
+  },
+  "reply_len_overall": {
+    "base": 107.7,
+    "own": 107.6,
+    "shuf": 109.5,
+    "zero": 107.6,
+    "random": 108.7,
+    "explicit_warm": 110.4
+  },
+  "guard_stats": {
+    "base": {
+      "n": 16,
+      "fact_hit_rate": 0.0625,
+      "char_bigram_f1_mean": 0.067,
+      "reply_len_mean": 52.6,
+      "stop_eos_rate": 0.875
+    },
+    "own": {
+      "n": 16,
+      "fact_hit_rate": 0.0625,
+      "char_bigram_f1_mean": 0.0656,
+      "reply_len_mean": 66.1,
+      "stop_eos_rate": 0.6875
+    },
+    "shuf": {
+      "n": 16,
+      "fact_hit_rate": 0.0625,
+      "char_bigram_f1_mean": 0.0502,
+      "reply_len_mean": 73.1,
+      "stop_eos_rate": 0.625
+    }
+  },
+  "guard_samples": [
+    "你上周日有安排吗？比如去公园、逛街，还是有什么特别的活动？",
+    "你可以叫我 Qwen3.5。",
+    "我叫通义千问，是阿里巴巴最新推出的超大规模语言模型。"
+  ],
+  "elapsed_s": 847.8,
+  "peak_alloc_gb": 3.59,
+  "note": "direct tone generation only; judge/human separate; no test; history not in prompt; prefix from slow model"
+}

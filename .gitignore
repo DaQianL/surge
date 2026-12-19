@@ -1,0 +1,17 @@
+.venv/
+.venv_cpu/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+app/SurgeChat/data/
+app/SurgeChat/logs/
+app/SurgeChat/*.lnk
+product/surge_chat_v0/state/
+product/surge_chat_v0/logs/
+docs/literature/pdf/
+docs/literature/**/pdf/
+Thumbs.db
+.DS_Store
+*.swp
+docs/literature/**/*.pdf

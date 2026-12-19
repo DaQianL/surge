@@ -1,0 +1,40 @@
+{
+  "schema": "exp21_natural_manifest_v1",
+  "built_at": "2026-12-18T20:17:09+08:00",
+  "n": 40,
+  "by_extraction": {
+    "reused_exp15_frozen_probe": 35,
+    "rule_extracted_auto": 5
+  },
+  "by_fact_type": {
+    "relative": 1,
+    "age": 16,
+    "name": 1,
+    "city": 1,
+    "activity": 2,
+    "food": 1,
+    "topic": 18
+  },
+  "by_fact_age": {
+    "0": 31,
+    "1": 9
+  },
+  "val_rows_scanned": 32133,
+  "extension_dialogues_scanned": 3959,
+  "source_policy": "exp_full/val only; no exp_full/test read; no training; excluded exp15-probe dialogues and exp13 legacy8; risk_flags==[]; crisis keywords filtered; topic crisis filtered",
+  "extension_note": "rule-extracted only (not A-verified with Qwen); manual spot-check sampled and recorded in report; expected answers are templated",
+  "field_coverage": {
+    "v0_128": {
+      "n_with_anchor": 4,
+      "n": 40,
+      "ext_only": 0
+    },
+    "v1_512": {
+      "n_with_anchor": 16,
+      "n": 40,
+      "ext_only": 0
+    }
+  },
+  "sha256": "6ba6516f140413e1695b0e1d6b785146512b343231470406e5bfd8ea2ca0dca5",
+  "redaction": "facts/history exist in local jsonl for future scoring; reports must not paste sensitive raw history; only aggregates/redacted examples"
+}

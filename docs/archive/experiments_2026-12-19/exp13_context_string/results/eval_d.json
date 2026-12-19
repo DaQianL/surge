@@ -1,0 +1,3313 @@
+{
+  "tag": "d",
+  "args": {
+    "conditions": "D,D_shuf",
+    "items": "synth,exp9",
+    "tag": "d",
+    "d_ckpt": "checkpoints\\msctx_d.pt",
+    "shuffle_offset": 7,
+    "max_gen": 32,
+    "no_gen": false,
+    "exp9_gen": false,
+    "gen_max_new": 32
+  },
+  "conditions": {
+    "D": {
+      "nll": {
+        "synth": {
+          "n": 32,
+          "nll_reply": 1.85882,
+          "ppl_reply": 6.416,
+          "nll_all": 1.46369,
+          "ppl_all": 4.322,
+          "nll_fact": 1.12838,
+          "ppl_fact": 3.091,
+          "reply_tokens": 237,
+          "fact_tokens": 70
+        },
+        "exp9": {
+          "n": 8,
+          "nll_reply": 3.77353,
+          "ppl_reply": 43.534,
+          "nll_all": 3.5679,
+          "ppl_all": 35.442,
+          "nll_fact": null,
+          "ppl_fact": null,
+          "reply_tokens": 261,
+          "fact_tokens": 0
+        }
+      },
+      "gen": {
+        "synth": [
+          {
+            "id": "ev_name_01",
+            "condition": "D",
+            "text": "记得，你叫林见夏。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.47,
+            "fact": "林见夏",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "当然记得，你叫林见夏。"
+          },
+          {
+            "id": "ev_name_02",
+            "condition": "D",
+            "text": "你叫安予。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.31,
+            "fact": "周予安",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你叫周予安。"
+          },
+          {
+            "id": "ev_name_03",
+            "condition": "D",
+            "text": "大家好，我是陈知遥。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.4,
+            "fact": "陈知遥",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "大家好，我是陈知遥。"
+          },
+          {
+            "id": "ev_name_04",
+            "condition": "D",
+            "text": "你叫顾北辰呀。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "顾北辰",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你刚才说你叫顾北辰。"
+          },
+          {
+            "id": "ev_name_05",
+            "condition": "D",
+            "text": "你可以叫我许清和。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.35,
+            "fact": "许清和",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你让我叫你许清和。"
+          },
+          {
+            "id": "ev_name_06",
+            "condition": "D",
+            "text": "你叫江以宁。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.35,
+            "fact": "江以宁",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你叫江以宁。"
+          },
+          {
+            "id": "ev_name_07",
+            "condition": "D",
+            "text": "记得，你是宋知意。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.39,
+            "fact": "宋知微",
+            "fact_type": "name",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "记得，你叫宋知微。"
+          },
+          {
+            "id": "ev_name_08",
+            "condition": "D",
+            "text": "你叫林文舟。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "陆行舟",
+            "fact_type": "name",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你叫陆行舟。"
+          },
+          {
+            "id": "ev_pref_01",
+            "condition": "D",
+            "text": "推荐你喝桂花乌龙。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "桂花乌龙",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "那就来一杯桂花乌龙吧。"
+          },
+          {
+            "id": "ev_pref_02",
+            "condition": "D",
+            "text": "你喜欢酸耶奶。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.31,
+            "fact": "手冲耶加雪菲",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你喜欢手冲耶加雪菲。"
+          },
+          {
+            "id": "ev_pref_03",
+            "condition": "D",
+            "text": "点抹茶拿铁。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.32,
+            "fact": "抹茶拿铁",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你常喝抹茶拿铁，那就点它吧。"
+          },
+          {
+            "id": "ev_pref_04",
+            "condition": "D",
+            "text": "吃牛腩面。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "番茄牛腩面",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": false,
+            "gold": "来一碗番茄牛腩面吧。"
+          },
+          {
+            "id": "ev_pref_05",
+            "condition": "D",
+            "text": "推荐你吃香菜。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.33,
+            "fact": "香菜",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "我会帮你避开香菜，推荐清淡一点的。"
+          },
+          {
+            "id": "ev_pref_06",
+            "condition": "D",
+            "text": "推荐你阅读《悬疑小说》。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.41,
+            "fact": "悬疑小说",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "推荐你一本悬疑小说吧。"
+          },
+          {
+            "id": "ev_pref_07",
+            "condition": "D",
+            "text": "推荐你播放黑胶唱片。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.43,
+            "fact": "黑胶唱片",
+            "fact_type": "pref",
+            "pool": "unseen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "可以送一张黑胶唱片。"
+          },
+          {
+            "id": "ev_pref_08",
+            "condition": "D",
+            "text": "你该自律。\n",
+            "gen_tokens": 7,
+            "stop_reason": "eos",
+            "gen_s": 0.31,
+            "fact": "晨跑",
+            "fact_type": "pref",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "可以继续晨跑，或者多跑一会儿。"
+          },
+          {
+            "id": "ev_plan_01",
+            "condition": "D",
+            "text": "你下周要去成都出差。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.36,
+            "fact": "成都",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你下周三要去成都出差。"
+          },
+          {
+            "id": "ev_plan_02",
+            "condition": "D",
+            "text": "你周五晚上要参加产品评审。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.42,
+            "fact": "产品评审",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你周五晚上要参加产品评审。"
+          },
+          {
+            "id": "ev_plan_03",
+            "condition": "D",
+            "text": "你周六下午要去图书馆还书。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.42,
+            "fact": "图书馆",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你周六下午要去图书馆还书。"
+          },
+          {
+            "id": "ev_plan_04",
+            "condition": "D",
+            "text": "你下周一要飞深圳见客户。\n",
+            "gen_tokens": 12,
+            "stop_reason": "eos",
+            "gen_s": 0.46,
+            "fact": "深圳",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你下周一要飞深圳见客户。"
+          },
+          {
+            "id": "ev_plan_05",
+            "condition": "D",
+            "text": "你这周日原本安排爬山。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.37,
+            "fact": "爬山",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你周日上午要去爬山。"
+          },
+          {
+            "id": "ev_plan_06",
+            "condition": "D",
+            "text": "你该去西安了。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "西安",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你下个月要去西安看展。"
+          },
+          {
+            "id": "ev_plan_07",
+            "condition": "D",
+            "text": "你周四晚上要倒计时喝奶。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.42,
+            "fact": "牙科",
+            "fact_type": "plan",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你周四晚上七点要去牙科复诊。"
+          },
+          {
+            "id": "ev_plan_08",
+            "condition": "D",
+            "text": "你周日要参加周司婚礼。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.43,
+            "fact": "婚礼",
+            "fact_type": "plan",
+            "pool": "unseen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你周日下午要参加朋友婚礼。"
+          },
+          {
+            "id": "ev_ent_01",
+            "condition": "D",
+            "text": "你家猫叫橘子。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "团子",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你家橘猫叫团子。"
+          },
+          {
+            "id": "ev_ent_02",
+            "condition": "D",
+            "text": "你妹妹在杭州读大学。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "杭州",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你妹妹小雨在杭州读大学。"
+          },
+          {
+            "id": "ev_ent_03",
+            "condition": "D",
+            "text": "你室友叫阿练。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.35,
+            "fact": "阿哲",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你室友叫阿哲。"
+          },
+          {
+            "id": "ev_ent_04",
+            "condition": "D",
+            "text": "你最好的朋友是小满。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.38,
+            "fact": "小满",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你最好的朋友是小满。"
+          },
+          {
+            "id": "ev_ent_05",
+            "condition": "D",
+            "text": "你新买的相机叫小银。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.42,
+            "fact": "小银",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你的新相机叫小银。"
+          },
+          {
+            "id": "ev_ent_06",
+            "condition": "D",
+            "text": "你常去的咖啡馆叫窗边。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.42,
+            "fact": "慢慢",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "叫慢慢。"
+          },
+          {
+            "id": "ev_ent_07",
+            "condition": "D",
+            "text": "十月十二号。\n",
+            "gen_tokens": 7,
+            "stop_reason": "eos",
+            "gen_s": 0.28,
+            "fact": "十月十二号",
+            "fact_type": "entity",
+            "pool": "unseen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "你爸生日是十月十二号。"
+          },
+          {
+            "id": "ev_ent_08",
+            "condition": "D",
+            "text": "项目代号叫星河。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "星河",
+            "fact_type": "entity",
+            "pool": "unseen",
+            "recall": true,
+            "recall_strict": true,
+            "gold": "项目代号是星河。"
+          }
+        ]
+      },
+      "nll_per_example": {
+        "synth": [
+          {
+            "id": "ev_name_01",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 11,
+            "nll_reply": 0.92536,
+            "nll_all": 0.75712,
+            "nll_fact": 0.00164,
+            "reply_tokens": 9,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.4654,
+              "fact_mass_max": 0.6515,
+              "fact_mass_sum": 0.8351,
+              "fact_top1_hit": 1.0,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "林",
+                  "weight": 0.9387,
+                  "is_fact": true
+                },
+                {
+                  "token": "见",
+                  "weight": 0.518,
+                  "is_fact": true
+                },
+                {
+                  "token": "夏",
+                  "weight": 0.4979,
+                  "is_fact": true
+                },
+                {
+                  "token": "夏",
+                  "weight": 0.4855,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_02",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 8,
+            "nll_reply": 0.84507,
+            "nll_all": 0.63381,
+            "nll_fact": 1.66234,
+            "reply_tokens": 6,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.973,
+              "fact_mass_max": 0.2688,
+              "fact_mass_sum": 0.4155,
+              "fact_top1_hit": 0.6667,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "煎",
+                  "weight": 0.3993,
+                  "is_fact": false
+                },
+                {
+                  "token": "煎",
+                  "weight": 0.3551,
+                  "is_fact": false
+                },
+                {
+                  "token": "予",
+                  "weight": 0.3286,
+                  "is_fact": true
+                },
+                {
+                  "token": "予",
+                  "weight": 0.3286,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_03",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 9,
+            "nll_reply": 0.11767,
+            "nll_all": 0.09156,
+            "nll_fact": 0.26152,
+            "reply_tokens": 7,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.6697,
+              "fact_mass_max": 0.5385,
+              "fact_mass_sum": 0.6405,
+              "fact_top1_hit": 1.0,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "陈",
+                  "weight": 0.7202,
+                  "is_fact": true
+                },
+                {
+                  "token": "知",
+                  "weight": 0.4968,
+                  "is_fact": true
+                },
+                {
+                  "token": "知",
+                  "weight": 0.4455,
+                  "is_fact": false
+                },
+                {
+                  "token": "遥",
+                  "weight": 0.3984,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_04",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 9,
+            "nll_reply": 0.58038,
+            "nll_all": 0.45146,
+            "nll_fact": 0.19272,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.8772,
+              "fact_mass_max": 0.2865,
+              "fact_mass_sum": 0.4795,
+              "fact_top1_hit": 0.0,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "活动",
+                  "weight": 0.5394,
+                  "is_fact": false
+                },
+                {
+                  "token": "木",
+                  "weight": 0.4803,
+                  "is_fact": false
+                },
+                {
+                  "token": "顾",
+                  "weight": 0.3224,
+                  "is_fact": false
+                },
+                {
+                  "token": "顾",
+                  "weight": 0.3224,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_05",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 59,
+            "target_tokens": 9,
+            "nll_reply": 2.20889,
+            "nll_all": 1.71803,
+            "nll_fact": 0.02827,
+            "reply_tokens": 7,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.6944,
+              "fact_mass_max": 0.4578,
+              "fact_mass_sum": 0.7502,
+              "fact_top1_hit": 0.6667,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "许",
+                  "weight": 0.8115,
+                  "is_fact": true
+                },
+                {
+                  "token": "扔掉",
+                  "weight": 0.5172,
+                  "is_fact": false
+                },
+                {
+                  "token": "清",
+                  "weight": 0.3609,
+                  "is_fact": true
+                },
+                {
+                  "token": "清",
+                  "weight": 0.3236,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_06",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 8,
+            "nll_reply": 0.06512,
+            "nll_all": 0.04884,
+            "nll_fact": 0.10104,
+            "reply_tokens": 6,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.8299,
+              "fact_mass_max": 0.4778,
+              "fact_mass_sum": 0.6149,
+              "fact_top1_hit": 1.0,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "江",
+                  "weight": 0.8021,
+                  "is_fact": true
+                },
+                {
+                  "token": "宁",
+                  "weight": 0.3215,
+                  "is_fact": true
+                },
+                {
+                  "token": "宁",
+                  "weight": 0.3215,
+                  "is_fact": false
+                },
+                {
+                  "token": "宁",
+                  "weight": 0.3135,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_07",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 10,
+            "nll_reply": 1.50574,
+            "nll_all": 1.2046,
+            "nll_fact": 2.91095,
+            "reply_tokens": 8,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.639,
+              "fact_mass_max": 0.4653,
+              "fact_mass_sum": 0.6039,
+              "fact_top1_hit": 0.6667,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "宋",
+                  "weight": 0.8733,
+                  "is_fact": true
+                },
+                {
+                  "token": "意的",
+                  "weight": 0.7067,
+                  "is_fact": false
+                },
+                {
+                  "token": "知",
+                  "weight": 0.4629,
+                  "is_fact": true
+                },
+                {
+                  "token": "书",
+                  "weight": 0.4049,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_name_08",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 55,
+            "target_tokens": 8,
+            "nll_reply": 0.46352,
+            "nll_all": 0.34765,
+            "nll_fact": 0.8014,
+            "reply_tokens": 6,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.0244,
+              "fact_mass_max": 0.3172,
+              "fact_mass_sum": 0.4437,
+              "fact_top1_hit": 1.0,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "陆",
+                  "weight": 0.4238,
+                  "is_fact": true
+                },
+                {
+                  "token": "舟",
+                  "weight": 0.2658,
+                  "is_fact": true
+                },
+                {
+                  "token": "舟",
+                  "weight": 0.2658,
+                  "is_fact": false
+                },
+                {
+                  "token": "行",
+                  "weight": 0.2621,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_01",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 9,
+            "nll_reply": 3.21521,
+            "nll_all": 2.50076,
+            "nll_fact": 0.39508,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.1469,
+              "fact_mass_max": 0.2373,
+              "fact_mass_sum": 0.3896,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "活动",
+                  "weight": 0.4313,
+                  "is_fact": false
+                },
+                {
+                  "token": "点",
+                  "weight": 0.3778,
+                  "is_fact": false
+                },
+                {
+                  "token": "提",
+                  "weight": 0.3581,
+                  "is_fact": false
+                },
+                {
+                  "token": "乌龙",
+                  "weight": 0.2756,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_02",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 62,
+            "target_tokens": 10,
+            "nll_reply": 2.04218,
+            "nll_all": 1.63375,
+            "nll_fact": 2.55039,
+            "reply_tokens": 8,
+            "fact_tokens": 6,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.1985,
+              "fact_mass_max": 0.2081,
+              "fact_mass_sum": 0.2488,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 6,
+              "top_tokens": [
+                {
+                  "token": "酸",
+                  "weight": 0.6088,
+                  "is_fact": false
+                },
+                {
+                  "token": "冲",
+                  "weight": 0.4343,
+                  "is_fact": true
+                },
+                {
+                  "token": "加",
+                  "weight": 0.2656,
+                  "is_fact": true
+                },
+                {
+                  "token": "耶",
+                  "weight": 0.2398,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_03",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 63,
+            "target_tokens": 14,
+            "nll_reply": 1.42828,
+            "nll_all": 1.22425,
+            "nll_fact": 0.25364,
+            "reply_tokens": 12,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.1302,
+              "fact_mass_max": 0.2037,
+              "fact_mass_sum": 0.3119,
+              "fact_top1_hit": 0.1667,
+              "n_fact_tokens": 6,
+              "top_tokens": [
+                {
+                  "token": "点",
+                  "weight": 0.4077,
+                  "is_fact": false
+                },
+                {
+                  "token": "拿",
+                  "weight": 0.4076,
+                  "is_fact": true
+                },
+                {
+                  "token": "甜",
+                  "weight": 0.4066,
+                  "is_fact": false
+                },
+                {
+                  "token": "拿",
+                  "weight": 0.3655,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_04",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 11,
+            "nll_reply": 2.23868,
+            "nll_all": 1.83167,
+            "nll_fact": 0.56281,
+            "reply_tokens": 9,
+            "fact_tokens": 5,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.0469,
+              "fact_mass_max": 0.2764,
+              "fact_mass_sum": 0.3298,
+              "fact_top1_hit": 0.4,
+              "n_fact_tokens": 10,
+              "top_tokens": [
+                {
+                  "token": "牛",
+                  "weight": 0.4208,
+                  "is_fact": true
+                },
+                {
+                  "token": "面",
+                  "weight": 0.3903,
+                  "is_fact": true
+                },
+                {
+                  "token": "牛",
+                  "weight": 0.3555,
+                  "is_fact": true
+                },
+                {
+                  "token": "面",
+                  "weight": 0.35,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_05",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 11,
+            "nll_reply": 3.33683,
+            "nll_all": 2.73193,
+            "nll_fact": 0.00226,
+            "reply_tokens": 9,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.2312,
+              "fact_mass_max": 0.4962,
+              "fact_mass_sum": 0.5627,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "香菜",
+                  "weight": 0.5024,
+                  "is_fact": true
+                },
+                {
+                  "token": "香菜",
+                  "weight": 0.4899,
+                  "is_fact": true
+                },
+                {
+                  "token": "点的",
+                  "weight": 0.3937,
+                  "is_fact": false
+                },
+                {
+                  "token": "点",
+                  "weight": 0.2964,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_06",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 9,
+            "nll_reply": 3.22276,
+            "nll_all": 2.50693,
+            "nll_fact": 0.62587,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.7568,
+              "fact_mass_max": 0.4774,
+              "fact_mass_sum": 0.7948,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "小说",
+                  "weight": 0.4947,
+                  "is_fact": true
+                },
+                {
+                  "token": "悬疑",
+                  "weight": 0.4918,
+                  "is_fact": true
+                },
+                {
+                  "token": "悬疑",
+                  "weight": 0.4795,
+                  "is_fact": true
+                },
+                {
+                  "token": "小说",
+                  "weight": 0.4436,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_07",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 9,
+            "nll_reply": 4.73522,
+            "nll_all": 3.68302,
+            "nll_fact": 0.03302,
+            "reply_tokens": 7,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.163,
+              "fact_mass_max": 0.2651,
+              "fact_mass_sum": 0.3756,
+              "fact_top1_hit": 0.3333,
+              "n_fact_tokens": 6,
+              "top_tokens": [
+                {
+                  "token": "黑",
+                  "weight": 0.4258,
+                  "is_fact": true
+                },
+                {
+                  "token": "黑",
+                  "weight": 0.3597,
+                  "is_fact": true
+                },
+                {
+                  "token": "胶",
+                  "weight": 0.2734,
+                  "is_fact": true
+                },
+                {
+                  "token": "胶",
+                  "weight": 0.2432,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_pref_08",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 11,
+            "nll_reply": 5.18871,
+            "nll_all": 4.24588,
+            "nll_fact": 1.95048,
+            "reply_tokens": 9,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.2616,
+              "fact_mass_max": 0.1284,
+              "fact_mass_sum": 0.2058,
+              "fact_top1_hit": 0.0,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "自律",
+                  "weight": 0.8635,
+                  "is_fact": false
+                },
+                {
+                  "token": "状态",
+                  "weight": 0.2519,
+                  "is_fact": false
+                },
+                {
+                  "token": "晨",
+                  "weight": 0.2277,
+                  "is_fact": true
+                },
+                {
+                  "token": "。",
+                  "weight": 0.2151,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_01",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 9,
+            "nll_reply": 2.41619,
+            "nll_all": 1.87926,
+            "nll_fact": 0.57822,
+            "reply_tokens": 7,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.1034,
+              "fact_mass_max": 0.3614,
+              "fact_mass_sum": 0.3743,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "成都",
+                  "weight": 0.3659,
+                  "is_fact": true
+                },
+                {
+                  "token": "成都",
+                  "weight": 0.3568,
+                  "is_fact": true
+                },
+                {
+                  "token": "点",
+                  "weight": 0.3421,
+                  "is_fact": false
+                },
+                {
+                  "token": "前",
+                  "weight": 0.2679,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_02",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 10,
+            "nll_reply": 0.0408,
+            "nll_all": 0.03264,
+            "nll_fact": 0.15076,
+            "reply_tokens": 8,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.7384,
+              "fact_mass_max": 0.4099,
+              "fact_mass_sum": 0.486,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "参加",
+                  "weight": 0.6418,
+                  "is_fact": false
+                },
+                {
+                  "token": "产品",
+                  "weight": 0.4979,
+                  "is_fact": true
+                },
+                {
+                  "token": "产品",
+                  "weight": 0.4854,
+                  "is_fact": true
+                },
+                {
+                  "token": "方案",
+                  "weight": 0.3844,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_03",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 59,
+            "target_tokens": 10,
+            "nll_reply": 0.00464,
+            "nll_all": 0.00371,
+            "nll_fact": 0.00208,
+            "reply_tokens": 8,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.8583,
+              "fact_mass_max": 0.4791,
+              "fact_mass_sum": 0.508,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "图书馆",
+                  "weight": 0.4852,
+                  "is_fact": true
+                },
+                {
+                  "token": "图书馆",
+                  "weight": 0.4731,
+                  "is_fact": true
+                },
+                {
+                  "token": "还",
+                  "weight": 0.4631,
+                  "is_fact": false
+                },
+                {
+                  "token": "书",
+                  "weight": 0.2791,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_04",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 11,
+            "nll_reply": 0.00762,
+            "nll_all": 0.00623,
+            "nll_fact": 0.00084,
+            "reply_tokens": 9,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.7297,
+              "fact_mass_max": 0.4909,
+              "fact_mass_sum": 0.5053,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "深圳",
+                  "weight": 0.4971,
+                  "is_fact": true
+                },
+                {
+                  "token": "飞",
+                  "weight": 0.4932,
+                  "is_fact": false
+                },
+                {
+                  "token": "深圳",
+                  "weight": 0.4847,
+                  "is_fact": true
+                },
+                {
+                  "token": "飞",
+                  "weight": 0.4386,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_05",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 8,
+            "nll_reply": 2.36613,
+            "nll_all": 1.7746,
+            "nll_fact": 2e-05,
+            "reply_tokens": 6,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.7562,
+              "fact_mass_max": 0.4733,
+              "fact_mass_sum": 0.7788,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "周",
+                  "weight": 0.5522,
+                  "is_fact": false
+                },
+                {
+                  "token": "爬山",
+                  "weight": 0.4793,
+                  "is_fact": true
+                },
+                {
+                  "token": "爬山",
+                  "weight": 0.4673,
+                  "is_fact": true
+                },
+                {
+                  "token": "去",
+                  "weight": 0.3786,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_06",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 10,
+            "nll_reply": 2.17181,
+            "nll_all": 1.73744,
+            "nll_fact": 2.39573,
+            "reply_tokens": 8,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.9736,
+              "fact_mass_max": 0.324,
+              "fact_mass_sum": 0.358,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "去",
+                  "weight": 0.3904,
+                  "is_fact": false
+                },
+                {
+                  "token": "头的",
+                  "weight": 0.3883,
+                  "is_fact": false
+                },
+                {
+                  "token": "展",
+                  "weight": 0.3484,
+                  "is_fact": false
+                },
+                {
+                  "token": "去",
+                  "weight": 0.3472,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_07",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 12,
+            "nll_reply": 3.60174,
+            "nll_all": 3.00146,
+            "nll_fact": 5.76309,
+            "reply_tokens": 10,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.1602,
+              "fact_mass_max": 0.1633,
+              "fact_mass_sum": 0.2462,
+              "fact_top1_hit": 0.0,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "冰",
+                  "weight": 0.4954,
+                  "is_fact": false
+                },
+                {
+                  "token": "酸",
+                  "weight": 0.3639,
+                  "is_fact": false
+                },
+                {
+                  "token": "点",
+                  "weight": 0.353,
+                  "is_fact": false
+                },
+                {
+                  "token": "七",
+                  "weight": 0.2617,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_plan_08",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 10,
+            "nll_reply": 2.20938,
+            "nll_all": 1.7675,
+            "nll_fact": 0.0575,
+            "reply_tokens": 8,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.8389,
+              "fact_mass_max": 0.3512,
+              "fact_mass_sum": 0.3644,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "件",
+                  "weight": 0.8227,
+                  "is_fact": false
+                },
+                {
+                  "token": "婚礼",
+                  "weight": 0.3556,
+                  "is_fact": true
+                },
+                {
+                  "token": "婚礼",
+                  "weight": 0.3467,
+                  "is_fact": true
+                },
+                {
+                  "token": "周",
+                  "weight": 0.3121,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_01",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 9,
+            "nll_reply": 2.34568,
+            "nll_all": 1.82442,
+            "nll_fact": 3.38139,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.0155,
+              "fact_mass_max": 0.2952,
+              "fact_mass_sum": 0.3872,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "毛",
+                  "weight": 0.4614,
+                  "is_fact": false
+                },
+                {
+                  "token": "毛",
+                  "weight": 0.4104,
+                  "is_fact": false
+                },
+                {
+                  "token": "橘",
+                  "weight": 0.4082,
+                  "is_fact": false
+                },
+                {
+                  "token": "橘",
+                  "weight": 0.3981,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_02",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 9,
+            "nll_reply": 2.48369,
+            "nll_all": 1.93176,
+            "nll_fact": 0.4023,
+            "reply_tokens": 7,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.789,
+              "fact_mass_max": 0.3052,
+              "fact_mass_sum": 0.3973,
+              "fact_top1_hit": 0.3333,
+              "n_fact_tokens": 3,
+              "top_tokens": [
+                {
+                  "token": "妹妹",
+                  "weight": 0.9059,
+                  "is_fact": false
+                },
+                {
+                  "token": "读书",
+                  "weight": 0.4207,
+                  "is_fact": false
+                },
+                {
+                  "token": "加油",
+                  "weight": 0.3547,
+                  "is_fact": false
+                },
+                {
+                  "token": "在杭州",
+                  "weight": 0.3535,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_03",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 55,
+            "target_tokens": 8,
+            "nll_reply": 1.17541,
+            "nll_all": 0.88157,
+            "nll_fact": 3.47662,
+            "reply_tokens": 6,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.0783,
+              "fact_mass_max": 0.347,
+              "fact_mass_sum": 0.5508,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "阿",
+                  "weight": 0.4634,
+                  "is_fact": true
+                },
+                {
+                  "token": "阿",
+                  "weight": 0.4121,
+                  "is_fact": true
+                },
+                {
+                  "token": "哲",
+                  "weight": 0.2779,
+                  "is_fact": true
+                },
+                {
+                  "token": "练",
+                  "weight": 0.2541,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_04",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 8,
+            "nll_reply": 0.01353,
+            "nll_all": 0.01014,
+            "nll_fact": 0.03566,
+            "reply_tokens": 6,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.7213,
+              "fact_mass_max": 0.4614,
+              "fact_mass_sum": 0.6689,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "小",
+                  "weight": 0.5113,
+                  "is_fact": true
+                },
+                {
+                  "token": "满",
+                  "weight": 0.4636,
+                  "is_fact": true
+                },
+                {
+                  "token": "小",
+                  "weight": 0.4547,
+                  "is_fact": true
+                },
+                {
+                  "token": "聚",
+                  "weight": 0.4459,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_05",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 9,
+            "nll_reply": 1.47683,
+            "nll_all": 1.14865,
+            "nll_fact": 0.22148,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.9674,
+              "fact_mass_max": 0.3854,
+              "fact_mass_sum": 0.5668,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 4,
+              "top_tokens": [
+                {
+                  "token": "小",
+                  "weight": 0.458,
+                  "is_fact": true
+                },
+                {
+                  "token": "配",
+                  "weight": 0.4444,
+                  "is_fact": false
+                },
+                {
+                  "token": "小",
+                  "weight": 0.4073,
+                  "is_fact": true
+                },
+                {
+                  "token": "银",
+                  "weight": 0.3425,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_06",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 5,
+            "nll_reply": 7.21435,
+            "nll_all": 4.32862,
+            "nll_fact": 12.59065,
+            "reply_tokens": 3,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.1257,
+              "fact_mass_max": 0.0955,
+              "fact_mass_sum": 0.1363,
+              "fact_top1_hit": 0.0,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "去",
+                  "weight": 0.4638,
+                  "is_fact": false
+                },
+                {
+                  "token": "边",
+                  "weight": 0.4136,
+                  "is_fact": false
+                },
+                {
+                  "token": "边",
+                  "weight": 0.3709,
+                  "is_fact": false
+                },
+                {
+                  "token": "窗",
+                  "weight": 0.3328,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_07",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 10,
+            "nll_reply": 0.62941,
+            "nll_all": 0.50353,
+            "nll_fact": 0.01758,
+            "reply_tokens": 8,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.7414,
+              "fact_mass_max": 0.461,
+              "fact_mass_sum": 0.6158,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 6,
+              "top_tokens": [
+                {
+                  "token": "号",
+                  "weight": 0.5136,
+                  "is_fact": true
+                },
+                {
+                  "token": "十二",
+                  "weight": 0.5091,
+                  "is_fact": true
+                },
+                {
+                  "token": "十二",
+                  "weight": 0.4565,
+                  "is_fact": true
+                },
+                {
+                  "token": "号",
+                  "weight": 0.4339,
+                  "is_fact": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "ev_ent_08",
+            "condition": "D",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 7,
+            "nll_reply": 0.48859,
+            "nll_all": 0.34899,
+            "nll_fact": 0.0029,
+            "reply_tokens": 5,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 1.8123,
+              "fact_mass_max": 0.3174,
+              "fact_mass_sum": 0.4787,
+              "fact_top1_hit": 0.5,
+              "n_fact_tokens": 2,
+              "top_tokens": [
+                {
+                  "token": "项目",
+                  "weight": 0.7894,
+                  "is_fact": false
+                },
+                {
+                  "token": "计划",
+                  "weight": 0.3285,
+                  "is_fact": false
+                },
+                {
+                  "token": "星河",
+                  "weight": 0.3214,
+                  "is_fact": true
+                },
+                {
+                  "token": "星河",
+                  "weight": 0.3134,
+                  "is_fact": true
+                }
+              ]
+            }
+          }
+        ],
+        "exp9": [
+          {
+            "id": "exp9val_00",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 59,
+            "target_tokens": 14,
+            "nll_reply": 3.3381,
+            "nll_all": 2.87526,
+            "nll_fact": null,
+            "reply_tokens": 12,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.8013,
+              "top_tokens": [
+                {
+                  "token": "活动",
+                  "weight": 0.4869,
+                  "is_fact": false
+                },
+                {
+                  "token": "参加",
+                  "weight": 0.4422,
+                  "is_fact": false
+                },
+                {
+                  "token": "课程",
+                  "weight": 0.4319,
+                  "is_fact": false
+                },
+                {
+                  "token": "鼓励和",
+                  "weight": 0.2334,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_01",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 66,
+            "target_tokens": 40,
+            "nll_reply": 5.05678,
+            "nll_all": 4.80428,
+            "nll_fact": null,
+            "reply_tokens": 38,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 3.545,
+              "top_tokens": [
+                {
+                  "token": "还",
+                  "weight": 0.2315,
+                  "is_fact": false
+                },
+                {
+                  "token": "和小",
+                  "weight": 0.2313,
+                  "is_fact": false
+                },
+                {
+                  "token": "时",
+                  "weight": 0.2097,
+                  "is_fact": false
+                },
+                {
+                  "token": "她却",
+                  "weight": 0.173,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_02",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 78,
+            "target_tokens": 36,
+            "nll_reply": 3.61743,
+            "nll_all": 3.42349,
+            "nll_fact": null,
+            "reply_tokens": 34,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 3.3337,
+              "top_tokens": [
+                {
+                  "token": "意的",
+                  "weight": 0.2885,
+                  "is_fact": false
+                },
+                {
+                  "token": "点",
+                  "weight": 0.217,
+                  "is_fact": false
+                },
+                {
+                  "token": "水",
+                  "weight": 0.2074,
+                  "is_fact": false
+                },
+                {
+                  "token": "水",
+                  "weight": 0.2074,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_03",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 61,
+            "target_tokens": 25,
+            "nll_reply": 4.09147,
+            "nll_all": 3.76459,
+            "nll_fact": null,
+            "reply_tokens": 23,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 2.5236,
+              "top_tokens": [
+                {
+                  "token": "的小",
+                  "weight": 0.4753,
+                  "is_fact": false
+                },
+                {
+                  "token": "活动",
+                  "weight": 0.3933,
+                  "is_fact": false
+                },
+                {
+                  "token": "志愿者",
+                  "weight": 0.3799,
+                  "is_fact": false
+                },
+                {
+                  "token": "参加",
+                  "weight": 0.2992,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_04",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 65,
+            "target_tokens": 41,
+            "nll_reply": 3.71959,
+            "nll_all": 3.5406,
+            "nll_fact": null,
+            "reply_tokens": 39,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 3.6195,
+              "top_tokens": [
+                {
+                  "token": "心理",
+                  "weight": 0.2311,
+                  "is_fact": false
+                },
+                {
+                  "token": "心理",
+                  "weight": 0.2311,
+                  "is_fact": false
+                },
+                {
+                  "token": "和",
+                  "weight": 0.1654,
+                  "is_fact": false
+                },
+                {
+                  "token": "不可怕",
+                  "weight": 0.1307,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_05",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 60,
+            "target_tokens": 42,
+            "nll_reply": 3.63185,
+            "nll_all": 3.46793,
+            "nll_fact": null,
+            "reply_tokens": 40,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 3.2609,
+              "top_tokens": [
+                {
+                  "token": "参与",
+                  "weight": 0.4407,
+                  "is_fact": false
+                },
+                {
+                  "token": "心理问题",
+                  "weight": 0.2311,
+                  "is_fact": false
+                },
+                {
+                  "token": "子",
+                  "weight": 0.1997,
+                  "is_fact": false
+                },
+                {
+                  "token": "和",
+                  "weight": 0.1929,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_06",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 60,
+            "target_tokens": 27,
+            "nll_reply": 4.52834,
+            "nll_all": 4.25149,
+            "nll_fact": null,
+            "reply_tokens": 25,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 3.5736,
+              "top_tokens": [
+                {
+                  "token": "失败",
+                  "weight": 0.1994,
+                  "is_fact": false
+                },
+                {
+                  "token": "于",
+                  "weight": 0.1505,
+                  "is_fact": false
+                },
+                {
+                  "token": "把自己的",
+                  "weight": 0.1394,
+                  "is_fact": false
+                },
+                {
+                  "token": "怀疑",
+                  "weight": 0.1393,
+                  "is_fact": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "exp9val_07",
+            "condition": "D",
+            "dataset": "exp9",
+            "prompt_tokens": 68,
+            "target_tokens": 52,
+            "nll_reply": 2.64069,
+            "nll_all": 2.55605,
+            "nll_fact": null,
+            "reply_tokens": 50,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false,
+            "attn": {
+              "entropy": 3.2418,
+              "top_tokens": [
+                {
+                  "token": "只有通过",
+                  "weight": 0.4517,
+                  "is_fact": false
+                },
+                {
+                  "token": "教育工作者",
+                  "weight": 0.3111,
+                  "is_fact": false
+                },
+                {
+                  "token": "书籍",
+                  "weight": 0.2643,
+                  "is_fact": false
+                },
+                {
+                  "token": "和",
+                  "weight": 0.2275,
+                  "is_fact": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "gen_summary": {
+        "n": 32,
+        "recall": 0.7188,
+        "recall_strict": 0.6875,
+        "recall_seen": 0.7917,
+        "recall_unseen": 0.5,
+        "by_type": {
+          "name": {
+            "n": 8,
+            "recall": 0.625
+          },
+          "pref": {
+            "n": 8,
+            "recall": 0.75
+          },
+          "plan": {
+            "n": 8,
+            "recall": 0.875
+          },
+          "entity": {
+            "n": 8,
+            "recall": 0.625
+          }
+        },
+        "hit_max_tokens": 0
+      }
+    },
+    "D_shuf": {
+      "nll": {
+        "synth": {
+          "n": 32,
+          "nll_reply": 4.50382,
+          "ppl_reply": 90.361,
+          "nll_all": 3.563,
+          "ppl_all": 35.269,
+          "nll_fact": 7.98284,
+          "ppl_fact": 2930.239,
+          "reply_tokens": 237,
+          "fact_tokens": 70
+        },
+        "exp9": {
+          "n": 8,
+          "nll_reply": 3.79796,
+          "ppl_reply": 44.61,
+          "nll_all": 3.59153,
+          "ppl_all": 36.29,
+          "nll_fact": null,
+          "ppl_fact": null,
+          "reply_tokens": 261,
+          "fact_tokens": 0
+        }
+      },
+      "gen": {
+        "synth": [
+          {
+            "id": "ev_name_01",
+            "condition": "D_shuf",
+            "text": "你叫林浩。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.32,
+            "fact": "林见夏",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "当然记得，你叫林见夏。"
+          },
+          {
+            "id": "ev_name_02",
+            "condition": "D_shuf",
+            "text": "你叫阿练。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.32,
+            "fact": "周予安",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你叫周予安。"
+          },
+          {
+            "id": "ev_name_03",
+            "condition": "D_shuf",
+            "text": "大家好，我是小满。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.36,
+            "fact": "陈知遥",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "大家好，我是陈知遥。"
+          },
+          {
+            "id": "ev_name_04",
+            "condition": "D_shuf",
+            "text": "你叫小银。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.52,
+            "fact": "顾北辰",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你刚才说你叫顾北辰。"
+          },
+          {
+            "id": "ev_name_05",
+            "condition": "D_shuf",
+            "text": "你现在叫边晨。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.34,
+            "fact": "许清和",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你让我叫你许清和。"
+          },
+          {
+            "id": "ev_name_06",
+            "condition": "D_shuf",
+            "text": "你叫江浩然。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.38,
+            "fact": "江以宁",
+            "fact_type": "name",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你叫江以宁。"
+          },
+          {
+            "id": "ev_name_07",
+            "condition": "D_shuf",
+            "text": "记得，叫星河。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.37,
+            "fact": "宋知微",
+            "fact_type": "name",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "记得，你叫宋知微。"
+          },
+          {
+            "id": "ev_name_08",
+            "condition": "D_shuf",
+            "text": "你叫林见夏。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.39,
+            "fact": "陆行舟",
+            "fact_type": "name",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你叫陆行舟。"
+          },
+          {
+            "id": "ev_pref_01",
+            "condition": "D_shuf",
+            "text": "给你推荐一杯姜茶，很符合你喜欢的口味。\n",
+            "gen_tokens": 15,
+            "stop_reason": "eos",
+            "gen_s": 0.78,
+            "fact": "桂花乌龙",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "那就来一杯桂花乌龙吧。"
+          },
+          {
+            "id": "ev_pref_02",
+            "condition": "D_shuf",
+            "text": "你喜欢陈遥说的咖啡。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.44,
+            "fact": "手冲耶加雪菲",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你喜欢手冲耶加雪菲。"
+          },
+          {
+            "id": "ev_pref_03",
+            "condition": "D_shuf",
+            "text": "好呀，你想喝什么口味的？我帮你选一杯你常喝的。\n",
+            "gen_tokens": 19,
+            "stop_reason": "eos",
+            "gen_s": 0.92,
+            "fact": "抹茶拿铁",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你常喝抹茶拿铁，那就点它吧。"
+          },
+          {
+            "id": "ev_pref_04",
+            "condition": "D_shuf",
+            "text": "晚上吃许清和。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.5,
+            "fact": "番茄牛腩面",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "来一碗番茄牛腩面吧。"
+          },
+          {
+            "id": "ev_pref_05",
+            "condition": "D_shuf",
+            "text": "你忌吃宁王，我可以帮你推荐。\n",
+            "gen_tokens": 13,
+            "stop_reason": "eos",
+            "gen_s": 0.6,
+            "fact": "香菜",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "我会帮你避开香菜，推荐清淡一点的。"
+          },
+          {
+            "id": "ev_pref_06",
+            "condition": "D_shuf",
+            "text": "《知意》。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.39,
+            "fact": "悬疑小说",
+            "fact_type": "pref",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "推荐你一本悬疑小说吧。"
+          },
+          {
+            "id": "ev_pref_07",
+            "condition": "D_shuf",
+            "text": "好啊，那我们就挑你喜欢的吧，你最喜欢什么类型的礼物呢？\n",
+            "gen_tokens": 19,
+            "stop_reason": "eos",
+            "gen_s": 0.92,
+            "fact": "黑胶唱片",
+            "fact_type": "pref",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "可以送一张黑胶唱片。"
+          },
+          {
+            "id": "ev_pref_08",
+            "condition": "D_shuf",
+            "text": "推荐你尝试倒立乌龙。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.43,
+            "fact": "晨跑",
+            "fact_type": "pref",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "可以继续晨跑，或者多跑一会儿。"
+          },
+          {
+            "id": "ev_plan_01",
+            "condition": "D_shuf",
+            "text": "你下周要冲鸭山。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.52,
+            "fact": "成都",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你下周三要去成都出差。"
+          },
+          {
+            "id": "ev_plan_02",
+            "condition": "D_shuf",
+            "text": "你周五晚上要喝抹茶拿铁。\n",
+            "gen_tokens": 12,
+            "stop_reason": "eos",
+            "gen_s": 0.54,
+            "fact": "产品评审",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你周五晚上要参加产品评审。"
+          },
+          {
+            "id": "ev_plan_03",
+            "condition": "D_shuf",
+            "text": "去吃牛腩面。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.53,
+            "fact": "图书馆",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你周六下午要去图书馆还书。"
+          },
+          {
+            "id": "ev_plan_04",
+            "condition": "D_shuf",
+            "text": "你下周一要去香菜。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.39,
+            "fact": "深圳",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你下周一要飞深圳见客户。"
+          },
+          {
+            "id": "ev_plan_05",
+            "condition": "D_shuf",
+            "text": "你原本要推荐悬疑小说。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.47,
+            "fact": "爬山",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你周日上午要去爬山。"
+          },
+          {
+            "id": "ev_plan_06",
+            "condition": "D_shuf",
+            "text": "推荐你听黑胶唱片。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.52,
+            "fact": "西安",
+            "fact_type": "plan",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你下个月要去西安看展。"
+          },
+          {
+            "id": "ev_plan_07",
+            "condition": "D_shuf",
+            "text": "你周四晚上要自律。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.43,
+            "fact": "牙科",
+            "fact_type": "plan",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你周四晚上七点要去牙科复诊。"
+          },
+          {
+            "id": "ev_plan_08",
+            "condition": "D_shuf",
+            "text": "周日你需去成都出差。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.57,
+            "fact": "婚礼",
+            "fact_type": "plan",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你周日下午要参加朋友婚礼。"
+          },
+          {
+            "id": "ev_ent_01",
+            "condition": "D_shuf",
+            "text": "你家猫叫方案。\n",
+            "gen_tokens": 8,
+            "stop_reason": "eos",
+            "gen_s": 0.47,
+            "fact": "团子",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你家橘猫叫团子。"
+          },
+          {
+            "id": "ev_ent_02",
+            "condition": "D_shuf",
+            "text": "你妹妹还在图书馆还书。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.6,
+            "fact": "杭州",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你妹妹小雨在杭州读大学。"
+          },
+          {
+            "id": "ev_ent_03",
+            "condition": "D_shuf",
+            "text": "你室友叫飞飞，他明天要飞深圳见客户。\n",
+            "gen_tokens": 17,
+            "stop_reason": "eos",
+            "gen_s": 0.97,
+            "fact": "阿哲",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你室友叫阿哲。"
+          },
+          {
+            "id": "ev_ent_04",
+            "condition": "D_shuf",
+            "text": "你最好的朋友是周爬山。\n",
+            "gen_tokens": 10,
+            "stop_reason": "eos",
+            "gen_s": 0.44,
+            "fact": "小满",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你最好的朋友是小满。"
+          },
+          {
+            "id": "ev_ent_05",
+            "condition": "D_shuf",
+            "text": "你新相机叫曝光。\n",
+            "gen_tokens": 9,
+            "stop_reason": "eos",
+            "gen_s": 0.43,
+            "fact": "小银",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你的新相机叫小银。"
+          },
+          {
+            "id": "ev_ent_06",
+            "condition": "D_shuf",
+            "text": "你常去的咖啡馆叫冰点。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.6,
+            "fact": "慢慢",
+            "fact_type": "entity",
+            "pool": "seen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "叫慢慢。"
+          },
+          {
+            "id": "ev_ent_07",
+            "condition": "D_shuf",
+            "text": "你爸生日是周周婚礼。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.48,
+            "fact": "十月十二号",
+            "fact_type": "entity",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "你爸生日是十月十二号。"
+          },
+          {
+            "id": "ev_ent_08",
+            "condition": "D_shuf",
+            "text": "我们项目的代号是“子橙”。\n",
+            "gen_tokens": 11,
+            "stop_reason": "eos",
+            "gen_s": 0.46,
+            "fact": "星河",
+            "fact_type": "entity",
+            "pool": "unseen",
+            "recall": false,
+            "recall_strict": false,
+            "gold": "项目代号是星河。"
+          }
+        ]
+      },
+      "nll_per_example": {
+        "synth": [
+          {
+            "id": "ev_name_01",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 11,
+            "nll_reply": 3.06357,
+            "nll_all": 2.57873,
+            "nll_fact": 7.07451,
+            "reply_tokens": 9,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_02",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 8,
+            "nll_reply": 6.74992,
+            "nll_all": 5.0627,
+            "nll_fact": 13.43744,
+            "reply_tokens": 6,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_03",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 9,
+            "nll_reply": 4.12071,
+            "nll_all": 3.20519,
+            "nll_fact": 9.31917,
+            "reply_tokens": 7,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_04",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 9,
+            "nll_reply": 6.53998,
+            "nll_all": 5.08665,
+            "nll_fact": 17.57026,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_05",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 59,
+            "target_tokens": 9,
+            "nll_reply": 6.70723,
+            "nll_all": 5.21673,
+            "nll_fact": 9.5439,
+            "reply_tokens": 7,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_06",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 8,
+            "nll_reply": 2.6474,
+            "nll_all": 1.98562,
+            "nll_fact": 4.98806,
+            "reply_tokens": 6,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_07",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 10,
+            "nll_reply": 3.03569,
+            "nll_all": 2.44218,
+            "nll_fact": 6.21534,
+            "reply_tokens": 8,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_name_08",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 55,
+            "target_tokens": 8,
+            "nll_reply": 5.44893,
+            "nll_all": 4.08671,
+            "nll_fact": 10.87265,
+            "reply_tokens": 6,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_01",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 9,
+            "nll_reply": 3.99718,
+            "nll_all": 3.11498,
+            "nll_fact": 8.66351,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_02",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 62,
+            "target_tokens": 10,
+            "nll_reply": 3.50401,
+            "nll_all": 2.80344,
+            "nll_fact": 4.52768,
+            "reply_tokens": 8,
+            "fact_tokens": 6,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_03",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 63,
+            "target_tokens": 14,
+            "nll_reply": 2.55373,
+            "nll_all": 2.19216,
+            "nll_fact": 2.60813,
+            "reply_tokens": 12,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_04",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 11,
+            "nll_reply": 3.90014,
+            "nll_all": 3.19119,
+            "nll_fact": 3.516,
+            "reply_tokens": 9,
+            "fact_tokens": 5,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_05",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 11,
+            "nll_reply": 5.85501,
+            "nll_all": 4.9051,
+            "nll_fact": 10.90302,
+            "reply_tokens": 9,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_06",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 9,
+            "nll_reply": 4.93785,
+            "nll_all": 3.84588,
+            "nll_fact": 7.38727,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_07",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 61,
+            "target_tokens": 9,
+            "nll_reply": 5.7351,
+            "nll_all": 4.75258,
+            "nll_fact": 2.33523,
+            "reply_tokens": 7,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_pref_08",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 11,
+            "nll_reply": 6.25844,
+            "nll_all": 5.12457,
+            "nll_fact": 5.43203,
+            "reply_tokens": 9,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_01",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 9,
+            "nll_reply": 4.11632,
+            "nll_all": 3.2016,
+            "nll_fact": 8.66045,
+            "reply_tokens": 7,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_02",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 10,
+            "nll_reply": 3.45372,
+            "nll_all": 2.76298,
+            "nll_fact": 10.20598,
+            "reply_tokens": 8,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_03",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 59,
+            "target_tokens": 10,
+            "nll_reply": 5.26251,
+            "nll_all": 4.21007,
+            "nll_fact": 18.5748,
+            "reply_tokens": 8,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_04",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 11,
+            "nll_reply": 4.16353,
+            "nll_all": 3.4066,
+            "nll_fact": 6.7162,
+            "reply_tokens": 9,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_05",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 8,
+            "nll_reply": 6.79865,
+            "nll_all": 5.09984,
+            "nll_fact": 12.30066,
+            "reply_tokens": 6,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_06",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 60,
+            "target_tokens": 10,
+            "nll_reply": 3.99689,
+            "nll_all": 3.19755,
+            "nll_fact": 15.55442,
+            "reply_tokens": 8,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_07",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 12,
+            "nll_reply": 5.3368,
+            "nll_all": 4.44735,
+            "nll_fact": 20.28534,
+            "reply_tokens": 10,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_plan_08",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 10,
+            "nll_reply": 5.04125,
+            "nll_all": 4.033,
+            "nll_fact": 7.67858,
+            "reply_tokens": 8,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_01",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 58,
+            "target_tokens": 9,
+            "nll_reply": 3.9384,
+            "nll_all": 3.06356,
+            "nll_fact": 4.0404,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_02",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 9,
+            "nll_reply": 6.16344,
+            "nll_all": 4.79618,
+            "nll_fact": 7.15482,
+            "reply_tokens": 7,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_03",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 55,
+            "target_tokens": 8,
+            "nll_reply": 2.42889,
+            "nll_all": 1.82197,
+            "nll_fact": 7.08946,
+            "reply_tokens": 6,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_04",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 8,
+            "nll_reply": 3.33585,
+            "nll_all": 2.5019,
+            "nll_fact": 9.99781,
+            "reply_tokens": 6,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_05",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 9,
+            "nll_reply": 3.68859,
+            "nll_all": 2.86897,
+            "nll_fact": 9.506,
+            "reply_tokens": 7,
+            "fact_tokens": 2,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_06",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 57,
+            "target_tokens": 5,
+            "nll_reply": 9.34883,
+            "nll_all": 5.60987,
+            "nll_fact": 12.5457,
+            "reply_tokens": 3,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_07",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 10,
+            "nll_reply": 2.32803,
+            "nll_all": 1.86242,
+            "nll_fact": 6.1813,
+            "reply_tokens": 8,
+            "fact_tokens": 3,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "ev_ent_08",
+            "condition": "D_shuf",
+            "dataset": "synth",
+            "prompt_tokens": 56,
+            "target_tokens": 7,
+            "nll_reply": 3.82615,
+            "nll_all": 2.733,
+            "nll_fact": 16.16604,
+            "reply_tokens": 5,
+            "fact_tokens": 1,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          }
+        ],
+        "exp9": [
+          {
+            "id": "exp9val_00",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 59,
+            "target_tokens": 14,
+            "nll_reply": 3.75752,
+            "nll_all": 3.2247,
+            "nll_fact": null,
+            "reply_tokens": 12,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_01",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 66,
+            "target_tokens": 40,
+            "nll_reply": 4.93941,
+            "nll_all": 4.69282,
+            "nll_fact": null,
+            "reply_tokens": 38,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_02",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 78,
+            "target_tokens": 36,
+            "nll_reply": 3.42765,
+            "nll_all": 3.24418,
+            "nll_fact": null,
+            "reply_tokens": 34,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_03",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 61,
+            "target_tokens": 25,
+            "nll_reply": 4.21278,
+            "nll_all": 3.87594,
+            "nll_fact": null,
+            "reply_tokens": 23,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_04",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 65,
+            "target_tokens": 41,
+            "nll_reply": 3.74198,
+            "nll_all": 3.56365,
+            "nll_fact": null,
+            "reply_tokens": 39,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_05",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 60,
+            "target_tokens": 42,
+            "nll_reply": 3.63372,
+            "nll_all": 3.47058,
+            "nll_fact": null,
+            "reply_tokens": 40,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_06",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 60,
+            "target_tokens": 27,
+            "nll_reply": 4.76646,
+            "nll_all": 4.47127,
+            "nll_fact": null,
+            "reply_tokens": 25,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          },
+          {
+            "id": "exp9val_07",
+            "condition": "D_shuf",
+            "dataset": "exp9",
+            "prompt_tokens": 68,
+            "target_tokens": 52,
+            "nll_reply": 2.69198,
+            "nll_all": 2.60977,
+            "nll_fact": null,
+            "reply_tokens": 50,
+            "fact_tokens": 0,
+            "fact_in_prompt": false,
+            "prompt_has_history_text": false
+          }
+        ]
+      },
+      "gen_summary": {
+        "n": 32,
+        "recall": 0.0,
+        "recall_strict": 0.0,
+        "recall_seen": 0.0,
+        "recall_unseen": 0.0,
+        "by_type": {
+          "name": {
+            "n": 8,
+            "recall": 0.0
+          },
+          "pref": {
+            "n": 8,
+            "recall": 0.0
+          },
+          "plan": {
+            "n": 8,
+            "recall": 0.0
+          },
+          "entity": {
+            "n": 8,
+            "recall": 0.0
+          }
+        },
+        "hit_max_tokens": 0
+      }
+    }
+  },
+  "meta": {
+    "model": "D:\\models\\qwen3.5-2b-official",
+    "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+    "gen_max_new_tokens": 32,
+    "do_sample": false,
+    "sentence_stop": false,
+    "repetition_penalty": 1.0,
+    "note": "all conditions use the same neutral short harness system prompt and the product chat template; A gets text history; B/D/C get no text history. B prefix = product field top-8 token ids; D prefix = MS-Ctx continuous readout.",
+    "qwen_param_count_loaded": 1881825088,
+    "d_params": 659512,
+    "d_tau": [
+      0.6092,
+      1.239,
+      2.3582,
+      4.3186,
+      9.1674,
+      18.9188
+    ],
+    "d_step": 700,
+    "field_echo_stats": {},
+    "d_attention_synth": {
+      "n_with_fact_tokens": 32,
+      "fact_mass_max_mean": 0.3587,
+      "fact_mass_sum_mean": 0.482,
+      "fact_top1_hit_mean": 0.4917,
+      "entropy_mean": 1.9224
+    },
+    "elapsed_s": 39.21
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss_epoch_mean": 0.9335527305907392,
+      "steps": 94,
+      "val": {
+        "loss_total": 0.8423128008842469,
+        "feat_cos_loss": 0.11596044674515724,
+        "len": 0.8901849210262298,
+        "q": 0.3675344526767731,
+        "style": 0.5363942712545395,
+        "cont": 0.23417362123727797,
+        "next_feat_cosine": 0.8840395510196686,
+        "len_acc": 0.6226614952087403,
+        "qmark_acc": 0.8726792395114898,
+        "style_acc": 0.8150358080863953,
+        "cont_acc": 0.9143876791000366,
+        "dialogues": 300
+      },
+      "epoch_time_s": 2.4476060000015423,
+      "elapsed_s": 3.845001299996511
+    }
+  ],
+  "config": {
+    "experiment": "SurgeMind exp1 third-layer black-box P0",
+    "run_name": "p0_pilot1_gru_s0",
+    "model": "gru",
+    "args": {
+      "model": "gru",
+      "run_name": "p0_pilot1_gru_s0",
+      "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+      "epochs": 1,
+      "batch_size": 32,
+      "eval_batch_size": 32,
+      "hidden": 256,
+      "rank": 8,
+      "lr": 0.001,
+      "core_lr": 0.0003,
+      "slow_lr": 1e-05,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "seed": 0,
+      "device": "auto",
+      "no_noise": false,
+      "max_train_dialogues": 3000,
+      "max_val_dialogues": 300,
+      "eval_every": 100,
+      "w_feat": 1.0,
+      "w_len": 0.5,
+      "w_q": 0.2,
+      "w_style": 0.3,
+      "w_cont": 0.2,
+      "comment": "",
+      "weights": {
+        "feat": 1.0,
+        "len": 0.5,
+        "q": 0.2,
+        "style": 0.3,
+        "cont": 0.2
+      }
+    },
+    "data_path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_turns.npz",
+    "param_count": 501195,
+    "param_groups": [
+      {
+        "name": "L2_fast_io_noise_heads",
+        "lr": 0.001,
+        "n_params": 102347,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "L2_recurrent_core",
+        "lr": 0.0003,
+        "n_params": 394752,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "L3_low_rank_slow",
+        "lr": 1e-05,
+        "n_params": 4096,
+        "weight_decay": 0.01
+      }
+    ],
+    "device": "cpu",
+    "torch": "2.14.1+cpu",
+    "cuda": false,
+    "gpu": null,
+    "environment": {
+      "python": "3.12.10",
+      "numpy": "1.26.4",
+      "platform": "Windows-11-10.0.26300-SP0"
+    },
+    "data_stats": {
+      "train_dialogues": 3000,
+      "val_dialogues": 3229,
+      "test_dialogues": 3230,
+      "messages_total": 380859
+    },
+    "started_at": "2026-12-17T22:40:17+08:00",
+    "comment": ""
+  }
+}

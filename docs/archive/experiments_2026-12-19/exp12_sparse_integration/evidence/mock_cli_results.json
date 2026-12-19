@@ -1,0 +1,853 @@
+{
+  "sparse": {
+    "backend": "field_real_v1_512_sparse",
+    "conversation_id": "exp12_cli_sparse",
+    "run1": {
+      "returncode": 0,
+      "elapsed_s": 4.29,
+      "stdout_parsed": {
+        "backend": "field_real_v1_512_sparse",
+        "kind": "sparse_field",
+        "n_tokens": 512,
+        "field_params": 0,
+        "ours_total_params": 0,
+        "conservative_total_params": 2274069824,
+        "limit_total_params": 3000000000,
+        "within_budget": true,
+        "param_hash_consistent": true,
+        "guard_ok": true,
+        "restored_line": "会话: exp12_cli_sparse  |  已恢复历史: 0 轮  |  档位: product  |  场后端: field_real_v1_512_sparse (sparse_field, 512 tokens, 0 参数)",
+        "resumed_turns": 0,
+        "field_t_restored": null,
+        "mock_notice": true
+      },
+      "history": [
+        {
+          "turn": 1,
+          "user": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+          "assistant": "[mock] 我听到你说的是「我最近总是很焦虑，晚上也睡不好，不知道该怎么办。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real_v1_512_sparse",
+          "mock": true,
+          "matched": [
+            "我",
+            "最近",
+            "总是",
+            "很",
+            "焦虑",
+            "晚上",
+            "睡",
+            "不知道"
+          ],
+          "top": [
+            "不知道",
+            "该怎么办",
+            "睡",
+            "但我",
+            "晚上",
+            "迷茫",
+            "说话",
+            "呢"
+          ],
+          "top_ids": [
+            98281,
+            116706,
+            97470,
+            109197,
+            99977,
+            112929,
+            100701,
+            98047
+          ],
+          "prefix_tokens": [
+            "不知道",
+            "该怎么办",
+            "睡",
+            "但我",
+            "晚上",
+            "迷茫",
+            "说话",
+            "呢"
+          ],
+          "prefix_ids": [
+            98281,
+            116706,
+            97470,
+            109197,
+            99977,
+            112929,
+            100701,
+            98047
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 0,
+          "t_after": 40,
+          "n_tokens": 512,
+          "state_restored_at_start": false,
+          "state_sha256": "886a63bc491660eeac6115d6d3a746a87f57dc9635e734258e72eaf866ec7993",
+          "field_ms": 85.19,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        },
+        {
+          "turn": 2,
+          "user": "工作压力好大，每天都在加班，快撑不住了。",
+          "assistant": "[mock] 我听到你说的是「工作压力好大，每天都在加班，快撑不住了。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real_v1_512_sparse",
+          "mock": true,
+          "matched": [
+            "工作压力",
+            "好",
+            "加班",
+            "撑",
+            "工作",
+            "压力",
+            "在",
+            "不"
+          ],
+          "top": [
+            "释放",
+            "减轻",
+            "工作压力",
+            "压力",
+            "累",
+            "不知道",
+            "最近",
+            "迷茫"
+          ],
+          "top_ids": [
+            103949,
+            104278,
+            123400,
+            98641,
+            97516,
+            98281,
+            99469,
+            112929
+          ],
+          "prefix_tokens": [
+            "释放",
+            "减轻",
+            "工作压力",
+            "压力",
+            "累",
+            "不知道",
+            "最近",
+            "迷茫"
+          ],
+          "prefix_ids": [
+            103949,
+            104278,
+            123400,
+            98641,
+            97516,
+            98281,
+            99469,
+            112929
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 40,
+          "t_after": 80,
+          "n_tokens": 512,
+          "state_restored_at_start": false,
+          "state_sha256": "a6ee78a7f27e98cb38797413eb0f7ce6f30c03aad79d74e0904ed6d2bf1ee252",
+          "field_ms": 89.52,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        }
+      ]
+    },
+    "run2_restart": {
+      "returncode": 0,
+      "elapsed_s": 4.29,
+      "stdout_parsed": {
+        "backend": "field_real_v1_512_sparse",
+        "kind": "sparse_field",
+        "n_tokens": 512,
+        "field_params": 0,
+        "ours_total_params": 0,
+        "conservative_total_params": 2274069824,
+        "limit_total_params": 3000000000,
+        "within_budget": true,
+        "param_hash_consistent": true,
+        "guard_ok": true,
+        "restored_line": "会话: exp12_cli_sparse  |  已恢复历史: 2 轮  |  档位: product  |  场后端: field_real_v1_512_sparse (sparse_field, 512 tokens, 0 参数)",
+        "resumed_turns": 2,
+        "field_t_restored": 80,
+        "mock_notice": true
+      },
+      "history_all": [
+        {
+          "turn": 1,
+          "user": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+          "assistant": "[mock] 我听到你说的是「我最近总是很焦虑，晚上也睡不好，不知道该怎么办。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real_v1_512_sparse",
+          "mock": true,
+          "matched": [
+            "我",
+            "最近",
+            "总是",
+            "很",
+            "焦虑",
+            "晚上",
+            "睡",
+            "不知道"
+          ],
+          "top": [
+            "不知道",
+            "该怎么办",
+            "睡",
+            "但我",
+            "晚上",
+            "迷茫",
+            "说话",
+            "呢"
+          ],
+          "top_ids": [
+            98281,
+            116706,
+            97470,
+            109197,
+            99977,
+            112929,
+            100701,
+            98047
+          ],
+          "prefix_tokens": [
+            "不知道",
+            "该怎么办",
+            "睡",
+            "但我",
+            "晚上",
+            "迷茫",
+            "说话",
+            "呢"
+          ],
+          "prefix_ids": [
+            98281,
+            116706,
+            97470,
+            109197,
+            99977,
+            112929,
+            100701,
+            98047
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 0,
+          "t_after": 40,
+          "n_tokens": 512,
+          "state_restored_at_start": false,
+          "state_sha256": "886a63bc491660eeac6115d6d3a746a87f57dc9635e734258e72eaf866ec7993",
+          "field_ms": 85.19,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        },
+        {
+          "turn": 2,
+          "user": "工作压力好大，每天都在加班，快撑不住了。",
+          "assistant": "[mock] 我听到你说的是「工作压力好大，每天都在加班，快撑不住了。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real_v1_512_sparse",
+          "mock": true,
+          "matched": [
+            "工作压力",
+            "好",
+            "加班",
+            "撑",
+            "工作",
+            "压力",
+            "在",
+            "不"
+          ],
+          "top": [
+            "释放",
+            "减轻",
+            "工作压力",
+            "压力",
+            "累",
+            "不知道",
+            "最近",
+            "迷茫"
+          ],
+          "top_ids": [
+            103949,
+            104278,
+            123400,
+            98641,
+            97516,
+            98281,
+            99469,
+            112929
+          ],
+          "prefix_tokens": [
+            "释放",
+            "减轻",
+            "工作压力",
+            "压力",
+            "累",
+            "不知道",
+            "最近",
+            "迷茫"
+          ],
+          "prefix_ids": [
+            103949,
+            104278,
+            123400,
+            98641,
+            97516,
+            98281,
+            99469,
+            112929
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 40,
+          "t_after": 80,
+          "n_tokens": 512,
+          "state_restored_at_start": false,
+          "state_sha256": "a6ee78a7f27e98cb38797413eb0f7ce6f30c03aad79d74e0904ed6d2bf1ee252",
+          "field_ms": 89.52,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        },
+        {
+          "turn": 3,
+          "user": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+          "assistant": "[mock] 我听到你说的是「快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real_v1_512_sparse",
+          "mock": true,
+          "matched": [
+            "考试",
+            "了",
+            "紧张",
+            "晚上",
+            "失眠",
+            "怕",
+            "考",
+            "爸妈"
+          ],
+          "top": [
+            "考",
+            "大学",
+            "考试",
+            "毕业",
+            "食欲",
+            "同学",
+            "备考",
+            "考研"
+          ],
+          "top_ids": [
+            96159,
+            96684,
+            97156,
+            97506,
+            105830,
+            97705,
+            109434,
+            103930
+          ],
+          "prefix_tokens": [
+            "考",
+            "大学",
+            "考试",
+            "毕业",
+            "食欲",
+            "同学",
+            "备考",
+            "考研"
+          ],
+          "prefix_ids": [
+            96159,
+            96684,
+            97156,
+            97506,
+            105830,
+            97705,
+            109434,
+            103930
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 80,
+          "t_after": 120,
+          "n_tokens": 512,
+          "state_restored_at_start": true,
+          "state_sha256": "1e66960c22e7994c5061f606dd259385fe1b62ea729fd7d2fc45757149b91f4c",
+          "field_ms": 94.23,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        }
+      ],
+      "session": {
+        "turn_count": 3,
+        "last_backend": "field_real_v1_512_sparse",
+        "field_kind": "sparse_field",
+        "field_n_tokens": 512,
+        "field_t": 120,
+        "field_state_sha256": "1e66960c22e7994c5061f606dd259385fe1b62ea729fd7d2fc45757149b91f4c",
+        "param_hash_match": true,
+        "param_hash_verified": true,
+        "last_readout": "soft_prefix_topk"
+      },
+      "runtime_status": {
+        "mock": null,
+        "backend": null,
+        "readout": null
+      },
+      "state_files": [
+        "field_field_real_v1_512_sparse.json",
+        "field_field_real_v1_512_sparse.npz",
+        "history.jsonl",
+        "session.json"
+      ]
+    }
+  },
+  "v0": {
+    "backend": "field_real",
+    "conversation_id": "exp12_cli_v0",
+    "run1": {
+      "returncode": 0,
+      "elapsed_s": 4.12,
+      "stdout_parsed": {
+        "backend": "field_real",
+        "kind": "real_field",
+        "n_tokens": 128,
+        "field_params": 0,
+        "ours_total_params": 0,
+        "conservative_total_params": 2274069824,
+        "limit_total_params": 3000000000,
+        "within_budget": true,
+        "param_hash_consistent": true,
+        "guard_ok": true,
+        "restored_line": "会话: exp12_cli_v0  |  已恢复历史: 0 轮  |  档位: product  |  场后端: field_real (real_field, 128 tokens, 0 参数)",
+        "resumed_turns": 0,
+        "field_t_restored": null,
+        "mock_notice": true
+      },
+      "history": [
+        {
+          "turn": 1,
+          "user": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+          "assistant": "[mock] 我听到你说的是「我最近总是很焦虑，晚上也睡不好，不知道该怎么办。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real",
+          "mock": true,
+          "matched": [
+            "我",
+            "最近",
+            "总是",
+            "很",
+            "焦虑",
+            "不知道",
+            "该怎么办",
+            "是"
+          ],
+          "top": [
+            "我们可以",
+            "现在",
+            "一起",
+            "了",
+            "无法",
+            "我们",
+            "没有",
+            "寻求"
+          ],
+          "top_ids": [
+            103988,
+            96846,
+            97321,
+            95759,
+            97996,
+            96091,
+            96487,
+            104443
+          ],
+          "prefix_tokens": [
+            "我们可以",
+            "现在",
+            "一起",
+            "了",
+            "无法",
+            "我们",
+            "没有",
+            "寻求"
+          ],
+          "prefix_ids": [
+            103988,
+            96846,
+            97321,
+            95759,
+            97996,
+            96091,
+            96487,
+            104443
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 0,
+          "t_after": 40,
+          "n_tokens": 128,
+          "state_restored_at_start": false,
+          "state_sha256": "754bfa234d3164536f6d090887c84f65572d64443e03d20104db6ae382879216",
+          "field_ms": 80.07,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        },
+        {
+          "turn": 2,
+          "user": "工作压力好大，每天都在加班，快撑不住了。",
+          "assistant": "[mock] 我听到你说的是「工作压力好大，每天都在加班，快撑不住了。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real",
+          "mock": true,
+          "matched": [
+            "好",
+            "压力",
+            "在",
+            "不",
+            "了"
+          ],
+          "top": [
+            "寻求",
+            "帮助",
+            "心理",
+            "一起",
+            "好",
+            "我们可以",
+            "会",
+            "感觉"
+          ],
+          "top_ids": [
+            104443,
+            96791,
+            97716,
+            97321,
+            95887,
+            103988,
+            95825,
+            98414
+          ],
+          "prefix_tokens": [
+            "寻求",
+            "帮助",
+            "心理",
+            "一起",
+            "好",
+            "我们可以",
+            "会",
+            "感觉"
+          ],
+          "prefix_ids": [
+            104443,
+            96791,
+            97716,
+            97321,
+            95887,
+            103988,
+            95825,
+            98414
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 40,
+          "t_after": 80,
+          "n_tokens": 128,
+          "state_restored_at_start": false,
+          "state_sha256": "053b5a107a47ee6bcdc43d48f9217ac3a981b58ffb60a66bd305cff245ce4bc5",
+          "field_ms": 75.02,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        },
+        {
+          "turn": 3,
+          "user": "快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。",
+          "assistant": "[mock] 我听到你说的是「快考试了，我每天都很紧张，晚上还失眠，怕考不好让爸妈失望。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+          "backend": "field_real",
+          "mock": true,
+          "matched": [
+            "了",
+            "我",
+            "很",
+            "不",
+            "好"
+          ],
+          "top": [
+            "过",
+            "很难",
+            "好",
+            "感觉",
+            "一起",
+            "寻求",
+            "让你",
+            "我们"
+          ],
+          "top_ids": [
+            95922,
+            100727,
+            95887,
+            98414,
+            97321,
+            104443,
+            99990,
+            96091
+          ],
+          "prefix_tokens": [
+            "过",
+            "很难",
+            "好",
+            "感觉",
+            "一起",
+            "寻求",
+            "让你",
+            "我们"
+          ],
+          "prefix_ids": [
+            95922,
+            100727,
+            95887,
+            98414,
+            97321,
+            104443,
+            99990,
+            96091
+          ],
+          "readout_mode": "soft_prefix_topk",
+          "t_before": 80,
+          "t_after": 120,
+          "n_tokens": 128,
+          "state_restored_at_start": false,
+          "state_sha256": "657cddbf54fef873e1dfec6ba4baf17f23522b384fe180963d50182e4a6ce30c",
+          "field_ms": 78.2,
+          "safety": {
+            "enabled": true,
+            "crisis": false,
+            "matches": [],
+            "prefix_disabled": false,
+            "fallback_used": false
+          },
+          "vram": {
+            "cuda": true,
+            "device": "cpu",
+            "allocated_gb": 0.0,
+            "peak_allocated_gb": 0.0,
+            "reserved_gb": 0.0,
+            "used_gb": 0.0,
+            "free_gb": 0.0,
+            "total_gb": 0.0,
+            "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+          }
+        }
+      ],
+      "session": {
+        "turn_count": 3,
+        "last_backend": "field_real",
+        "field_kind": "real_field",
+        "field_n_tokens": 128,
+        "field_t": 120,
+        "field_state_sha256": "657cddbf54fef873e1dfec6ba4baf17f23522b384fe180963d50182e4a6ce30c",
+        "param_hash_match": true,
+        "param_hash_verified": true,
+        "last_readout": "soft_prefix_topk"
+      },
+      "state_files": [
+        "field_field_real.json",
+        "field_field_real.npz",
+        "history.jsonl",
+        "session.json"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "check": "sparse_cli_exit0_run1",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "check": "sparse_cli_exit0_run2",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "check": "sparse_cli_selected_backend",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_3_turns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_t_120",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_restart_restored_t80",
+      "ok": true,
+      "detail": "2/80"
+    },
+    {
+      "check": "sparse_cli_turn3_state_restored_flag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_readout_prefix_eq_top",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_readout_len8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_mock_only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_param_hash_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_guard_ok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_budget_ok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "sparse_cli_state_files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "v0_cli_exit0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "check": "v0_cli_default_128",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "v0_cli_3_turns_t120",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "all_ok": true
+}

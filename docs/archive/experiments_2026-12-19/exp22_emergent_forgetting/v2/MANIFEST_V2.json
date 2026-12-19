@@ -1,0 +1,183 @@
+﻿{
+    "schema":  "exp22_v2_manifest_v1",
+    "created_at":  "2026-12-18T21:40:00+08:00",
+    "experiment":  "exp22_emergent_forgetting/v2",
+    "root":  "D:/SurgeMind",
+    "status":  "CPU-only single process; all stages complete; runs finished 21:30:38 + compete RIF-fix rerun 21:32; no background python jobs",
+    "product_modified":  false,
+    "v1_files_modified":  false,
+    "old_experiments_modified":  false,
+    "mechanisms":  {
+                       "review":  "RebindField: Hebbian co-activation re-binding of C[cue,partner] during review window only (experimental; not product)",
+                       "compete":  "CompeteField: additive vs overwrite (anti-Hebbian old-bond depression) vs inhibit (lateral suppression of old amplitude) vs additive_retrieval vs overwrite_retrieval (RIF); task bonds frozen to decouple random bond swaps; experimental",
+                       "filler":  "clean timing: filler pulses t=60..660 end at 670; L480 gap only 10 tick -\u003e excluded; L240/760/960 clean; filler_strong single 240-259",
+                       "longtail":  "dur_eta 1.5/3.0/0.5, 3 pairs, lags 0/480/960/1920/4800 (no two-slow-trace/per-edge subclass implemented)"
+                   },
+    "key_results":  {
+                        "review_rebind_T480_late":  {
+                                                        "peak":  1.07,
+                                                        "latency":  5.3,
+                                                        "soft":  0.84,
+                                                        "edge":  1
+                                                    },
+                        "review_rebind_T960_late":  {
+                                                        "peak":  1.05,
+                                                        "soft":  0.8,
+                                                        "edge":  1,
+                                                        "top5":  1
+                                                    },
+                        "review_rebind_T1920_late":  {
+                                                         "peak":  0.99,
+                                                         "soft":  0.76,
+                                                         "edge":  1
+                                                     },
+                        "review_codrive_T960_late":  {
+                                                         "peak":  0.82,
+                                                         "soft":  0.35,
+                                                         "edge":  0.67
+                                                     },
+                        "codrive_only_no_recovery":  true,
+                        "late_minus_early_rebind":  {
+                                                        "T480_peak":  0.04,
+                                                        "T960_peak":  0.06,
+                                                        "T1920_peak":  0.21,
+                                                        "T1920_soft":  0.41
+                                                    },
+                        "compete_overwrite_C_old":  0.2,
+                        "compete_overwrite_old_rank_med":  [
+                                                               22,
+                                                               40
+                                                           ],
+                        "compete_inhibit_old_rank_med":  [
+                                                             124,
+                                                             125
+                                                         ],
+                        "compete_rif_C_old":  [
+                                                  0.2,
+                                                  0.14
+                                              ],
+                        "compete_rif_behavior":  "weak/mixed (old peak .75-\u003e.71, rank 22-\u003e31; 2/3 worse)",
+                        "filler_clean_960":  {
+                                                 "idle_quiet":  "edge .17/soft .02/lat 99",
+                                                 "idle_med":  "edge .50/soft .36/lat 67.8",
+                                                 "filler_unrelated":  "edge .50/soft .19/lat 83.2",
+                                                 "filler_strong":  "edge .33/soft .20/lat 83.5"
+                                             },
+                        "longtail":  "no early-drop+long-tail; dur3.0 faster collapse (edge 0@960, soft .02), dur0.5 slower but 0@4800; default non-monotone due to random re-creation",
+                        "controls":  "partner_edge_frozen edge1.00/peak.97/top5.67/soft.67/lat35.7; no_swap edge1.00/peak.83; random_swap edge0.00/soft.01; hazard_by_a still decreasing with amplitude",
+                        "savings_proxy":  "weak/negative: T_init=3/4 tick ceiling; area4_ratio rebind 1.23-1.32 vs none 1.16-1.27"
+                    },
+    "memory_guard":  [
+                         {
+                             "paused_1":  "21:18:29 free virtual 5,985MB (\u003c6GB), slow-v2 PID 24456 private 12.4GB"
+                         },
+                         {
+                             "paused_2":  "21:24:09 free virtual 6,039MB (\u003c7GB), slow-v2 PID 22836 private 12.45GB; resumed 21:26:15 free virtual 8,563MB then 18GB"
+                         }
+                     ],
+    "v2_process_mb":  "\u003c50MB",
+    "limits":  [
+                   "n=3-6 pairs",
+                   "single dev seed0",
+                   "no held-out/CI",
+                   "max 4800 ticks, no day-scale",
+                   "experimental subclasses, not product",
+                   "frozen task bonds in compete",
+                   "filler L480 contaminated (10 tick gap)",
+                   "two-slow-trace/per-edge subclass not implemented",
+                   "savings proxy insensitive",
+                   "RIF behavioral effect weak/mixed"
+               ],
+    "docs":  [
+                 "experiments/exp22_emergent_forgetting/REPORT_V2.md",
+                 "experiments/exp22_emergent_forgetting/v2/results/REPORT_TABLES_V2.md",
+                 "docs/design/EMERGENT_FORGETTING_FINDINGS_V2.md"
+             ],
+    "artifacts":  [
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/logs/compete_rif_fix.log",
+                          "bytes":  6362,
+                          "sha256":  "6a360b48e9cbb7e5dcec62d154ca4dfded466e4443b50c95dca405586a1b2a60"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/logs/run_v2.log",
+                          "bytes":  16350,
+                          "sha256":  "57976a967086c387a58859155619962ab4e8aba6c9ecde72f2d0058cda494ec3"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/compete.json",
+                          "bytes":  89564,
+                          "sha256":  "8ca6ce053ead3400b637382e21c7c3a37ece131151ec8bee22735b9234ed0611"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/compete_partial.json",
+                          "bytes":  89021,
+                          "sha256":  "abd8ca181de62c6c86a53cf615b47d3cc1e53840adfb2e6bf1e5d0be04678c68"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/controls.json",
+                          "bytes":  41678,
+                          "sha256":  "a2b86cc6b4899ee7b60152c81d92defb0d06a3ff5728e9784d859b3e50ebfee3"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/controls_partial.json",
+                          "bytes":  40823,
+                          "sha256":  "240f1b2cc5876b69478bcdeeebc8cfbb7c1cb03b086095f4330cd74a93191d78"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/filler.json",
+                          "bytes":  136920,
+                          "sha256":  "a4753b704da03b47144aae60f7576f797b2995e896bf72f9ed3c7a38f6a24ab2"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/filler_partial.json",
+                          "bytes":  135835,
+                          "sha256":  "f1a1f5cf62dbb60f9f21a5b00b415356706e05bb37bcf3df66cdc9e26a869acb"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/longtail.json",
+                          "bytes":  52665,
+                          "sha256":  "07ecce8aafbc7d35d340dfda8d5055b7514d4f680c38183494a45dc509ee11c4"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/longtail_partial.json",
+                          "bytes":  52095,
+                          "sha256":  "f9e7194cfa27b89f7042174931aa026a43c5730dd1a9b7f845c4a62caf6fd1d9"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/REPORT_TABLES_V2.md",
+                          "bytes":  15088,
+                          "sha256":  "984b5bf30ddbbf721b21e256141b9cf4d15a55211b096a2e74d0dc947fc71244"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/review.json",
+                          "bytes":  46318,
+                          "sha256":  "6090033f0fc39a7bda80630c1d6e214d02f1a6de0e31f5d731e3f704b908d4e8"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/review_partial.json",
+                          "bytes":  45911,
+                          "sha256":  "65e5aa2c131bb47cf335d5cb4fd787dbdf9b98de84218c258bb8fba024facdb7"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/results/summary_v2.json",
+                          "bytes":  36838,
+                          "sha256":  "00acad775d2fc2da98b015b01691c40157fb24bb3bbe9200064a781fe4d45c15"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/src/v2_lib.py",
+                          "bytes":  22993,
+                          "sha256":  "e2e2c2dd8b8778514f280729856438247a914232c91cb4c92cc2ee4a9bbe4eed"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/tools/analyze_v2.py",
+                          "bytes":  19888,
+                          "sha256":  "dc8eac8b77cf7a0969207ef384c7912f705af932ee5bf14ba177c3036d56c6ed"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/v2/tools/run_v2.py",
+                          "bytes":  12523,
+                          "sha256":  "a599230928160f211a96483809ca377f28c59c05f482acef4ac8ad716db6834e"
+                      }
+                  ]
+}

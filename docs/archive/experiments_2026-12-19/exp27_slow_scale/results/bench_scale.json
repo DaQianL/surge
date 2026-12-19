@@ -1,0 +1,36 @@
+{
+  "rows": 8,
+  "shuf_every": 2,
+  "q_dropout": 0.3,
+  "results": {
+    "2": {
+      "step_s": 0.647,
+      "components_ms": {
+        "embed_ms": 1.6,
+        "slow_fwd_ms": 13.3,
+        "qwen_fwd_ce_ms": 89.0,
+        "own_backward_ms": 213.5,
+        "shuf_pass_ms": 237.7,
+        "shuf_gap": -0.0011,
+        "clip_opt_ms": 31.9
+      },
+      "peak_alloc_gb": 5.212,
+      "peak_reserved_gb": 5.355,
+      "used_total_gb": 6.98,
+      "free_gb": 1.01,
+      "mean_step_s_remaining": 0.291,
+      "times": [
+        0.647,
+        0.252,
+        0.408,
+        0.212
+      ]
+    }
+  },
+  "runtime_latency": {
+    "device": "cuda",
+    "update_message_ms_L20": 0.944,
+    "readout_ms": 0.363,
+    "n": 30
+  }
+}

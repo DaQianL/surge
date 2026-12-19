@@ -1,0 +1,84 @@
+{
+  "experiment": "SurgeMind exp1 third-layer black-box P0",
+  "run_name": "p1_gru_h256_qwenhidden_e8_s0_retry1",
+  "model": "gru",
+  "args": {
+    "feature_key": "hidden_feats",
+    "model": "gru",
+    "run_name": "p1_gru_h256_qwenhidden_e8_s0_retry1",
+    "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+    "epochs": 8,
+    "batch_size": 32,
+    "eval_batch_size": 32,
+    "hidden": 256,
+    "rank": 8,
+    "lr": 0.001,
+    "core_lr": 0.0003,
+    "slow_lr": 1e-05,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "seed": 0,
+    "device": "auto",
+    "no_noise": false,
+    "max_train_dialogues": 0,
+    "max_val_dialogues": 512,
+    "exclude_train_topics": "",
+    "eval_every": 200,
+    "w_feat": 1.0,
+    "w_len": 0.5,
+    "w_q": 0.2,
+    "w_style": 0.3,
+    "w_cont": 0.2,
+    "comment": "",
+    "weights": {
+      "feat": 1.0,
+      "len": 0.5,
+      "q": 0.2,
+      "style": 0.3,
+      "cont": 0.2
+    }
+  },
+  "data_path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_qwen_hidden_main5120.npz",
+  "feature_key": "hidden_feats",
+  "target_feature": "hidden_feats",
+  "feature_normalization": "L2-normalized per message (unit cosine target)",
+  "param_count": 1453323,
+  "param_groups": [
+    {
+      "name": "L2_fast_io_noise_heads",
+      "lr": 0.001,
+      "n_params": 1054475,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "L2_recurrent_core",
+      "lr": 0.0003,
+      "n_params": 394752,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "L3_low_rank_slow",
+      "lr": 1e-05,
+      "n_params": 4096,
+      "weight_decay": 0.01
+    }
+  ],
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "1.26.4",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "data_stats": {
+    "train_dialogues": 4096,
+    "val_dialogues": 512,
+    "test_dialogues": 512,
+    "messages_total": 60393,
+    "exclude_train_topics": []
+  },
+  "started_at": "2026-12-17T23:04:53+08:00",
+  "comment": ""
+}

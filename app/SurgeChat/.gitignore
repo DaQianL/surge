@@ -1,0 +1,15 @@
+# SurgeChat desktop shell - local runtime data, evidence and caches
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Local run/test state & evidence (not needed to run; safe to delete)
+data/
+logs/
+
+# Machine-specific shortcut; regenerate with tools/make_shortcut.ps1
+SurgeChat.lnk
+
+# Note: config/gui_overrides.json is the shipped default override file (product, {});
+# local edits to it are personal settings and should normally not be committed.
+# assets/, screenshots/, README.md and REPORT.md are deliverables.

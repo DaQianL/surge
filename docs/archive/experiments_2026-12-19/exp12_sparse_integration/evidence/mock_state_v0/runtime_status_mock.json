@@ -1,0 +1,82 @@
+{
+  "updated_at": "2026-12-18T19:05:06+08:00",
+  "product": "SurgeChat",
+  "version": "0.1.0",
+  "conversation_id": "exp12_cli_v0",
+  "mock": true,
+  "backend": "field_real",
+  "readout": "soft_prefix_topk",
+  "param_budget": {
+    "measured_at": "2026-12-18T19:05:06+08:00",
+    "limit_total_params": 3000000000,
+    "qwen": {
+      "model_path": "D:\\models\\qwen3.5-2b-official",
+      "checkpoint_params": 2274069824,
+      "checkpoint_breakdown": {
+        "text_other": 1373265728,
+        "text_embed": 508559360,
+        "vision": 331416576,
+        "mtp": 60828160
+      },
+      "checkpoint_bytes": 4548144832,
+      "runtime_loaded_params": 0,
+      "runtime_text_only": false,
+      "mock": true,
+      "note": "checkpoint_params = full official Qwen3.5-2B (vision+MTP+text, frozen). runtime_loaded_params = params AutoModelForCausalLM actually instantiates for text chat (text decoder only; vision/MTP towers are not loaded). Budget uses checkpoint_params conservatively."
+    },
+    "ours": {
+      "field_backend": "field_real",
+      "field_params": 0,
+      "readout_mode": "soft_prefix_topk",
+      "readout_head_params": 0,
+      "adapter_params": 0,
+      "extra": {},
+      "total_params": 0
+    },
+    "conservative_total_params": 2274069824,
+    "runtime_loaded_total_params": 0,
+    "headroom_params": 725930176,
+    "within_budget": true,
+    "budget_formula": "checkpoint_params(official Qwen) + ours <= 3,000,000,000; ours <= 725,930,176",
+    "vram": {
+      "cuda": true,
+      "device": "cpu",
+      "allocated_gb": 0.0,
+      "peak_allocated_gb": 0.0,
+      "reserved_gb": 0.0,
+      "used_gb": 0.0,
+      "free_gb": 0.0,
+      "total_gb": 0.0,
+      "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+    },
+    "state_bytes": {},
+    "notes": [
+      "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检。",
+      "v0 实际加载的 Qwen 文本解码器为 1.882B；按完整官方 checkpoint 2.274B 计入预算更保守。",
+      "field_real 场在运行期只有状态数组（非参数）；exp6 神经场/读出头若启用，其参数已计入 ours。"
+    ]
+  },
+  "param_hash_before": "3f8550a4013f8b01f01ee6e35559b33b282f7eb990d2c69d23865778b8e09501",
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 0,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  },
+  "vram": {
+    "cuda": true,
+    "device": "cpu",
+    "allocated_gb": 0.0,
+    "peak_allocated_gb": 0.0,
+    "reserved_gb": 0.0,
+    "used_gb": 0.0,
+    "free_gb": 0.0,
+    "total_gb": 0.0,
+    "note": "mock runtime: no Qwen weights loaded; values are not real generation VRAM"
+  },
+  "state_dir": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\mock_state_v0\\exp12_cli_v0"
+}

@@ -1,0 +1,756 @@
+{
+  "generated_at": "2026-12-17 22:13:15",
+  "corpora": {
+    "soulchat": {
+      "dialogues": 258353,
+      "messages_including_system": 3045908,
+      "messages_by_role": {
+        "user": 1528564,
+        "assistant": 1517344
+      },
+      "chars_by_role": {
+        "user": 63300917,
+        "assistant": 136529106
+      },
+      "total_chars_including_system": 199830023,
+      "total_chars_excluding_system": 199830023,
+      "empty_messages": 398,
+      "user_turns_per_dialogue": {
+        "mean": 5.9165715126203295,
+        "median": 6.0,
+        "p90": 7.0,
+        "p99": 10.0,
+        "max": 23,
+        "multi_turn_ge2_fraction": 0.9752470457087783
+      },
+      "message_chars_by_role": {
+        "user": {
+          "mean": 41.41201611447084,
+          "median": 30.0,
+          "p90": 72.0,
+          "p99": 234.0,
+          "max": 1133,
+          "count": 1528564
+        },
+        "assistant": {
+          "mean": 89.97900673808971,
+          "median": 82.0,
+          "p90": 143.0,
+          "p99": 253.0,
+          "max": 1265,
+          "count": 1517344
+        }
+      },
+      "dialogue_chars": {
+        "mean": 773.4766888714279,
+        "median": 730.0,
+        "p90": 1133.0,
+        "p99": 1569.0,
+        "max": 4097
+      },
+      "unique_chars": 6302,
+      "char_unigram_entropy_bits": 8.168527226361393,
+      "exact_duplicate_dialogues": 147,
+      "exact_duplicate_fraction": 0.0005689889414870352,
+      "top_chars": {
+        "，": 10262029,
+        "的": 8692029,
+        "。": 6586313,
+        "我": 5301749,
+        "你": 4988027,
+        "是": 3069071,
+        "自": 2972844,
+        "和": 2814594,
+        "不": 2797716,
+        "一": 2646061,
+        "己": 2474804,
+        "可": 2019035,
+        "有": 1969381,
+        "要": 1902640,
+        "这": 1831859,
+        "以": 1823511,
+        "感": 1731087,
+        "会": 1703049,
+        "很": 1628612,
+        "人": 1547206,
+        "到": 1539320,
+        "情": 1509289,
+        "们": 1490049,
+        "好": 1423670,
+        "心": 1407828,
+        "在": 1320798,
+        "时": 1289644,
+        "了": 1250289,
+        "能": 1238770,
+        "个": 1145990
+      },
+      "topics": {
+        "婚恋": 55111,
+        "情绪": 31796,
+        "人际": 29887,
+        "家庭": 25611,
+        "治疗": 24622,
+        "成长": 24190,
+        "行为": 20960,
+        "自我": 20017,
+        "社会": 9757,
+        "职场": 9174,
+        "心理学知识": 6063,
+        "未明确": 993,
+        "性心理": 172
+      },
+      "labels": {},
+      "dataset_sha256": "c604f4a8a0bed0498f26f9405045b37c36b61e6f81b4f7e288aef87281a6cdb1",
+      "file": "data/raw/soulchat/SoulChatCorpus-sft-multi-Turn.json",
+      "topic_dialogue_counts": {
+        "成长": 24190,
+        "婚恋": 55111,
+        "治疗": 24622,
+        "情绪": 31796,
+        "心理学知识": 6063,
+        "社会": 9757,
+        "自我": 20017,
+        "人际": 29887,
+        "职场": 9174,
+        "未明确": 993,
+        "行为": 20960,
+        "家庭": 25611,
+        "性心理": 172
+      },
+      "topic_mean_turns": {
+        "成长": 5.923191401405539,
+        "婚恋": 5.842027907314329,
+        "治疗": 5.973154089838356,
+        "情绪": 5.96779469115612,
+        "心理学知识": 6.110011545439551,
+        "社会": 6.072665778415496,
+        "自我": 5.976420042963481,
+        "人际": 5.83571452470974,
+        "职场": 5.7885328101155435,
+        "未明确": 5.934541792547835,
+        "行为": 5.95081106870229,
+        "家庭": 5.911483346999336,
+        "性心理": 6.023255813953488
+      },
+      "topic_chars_total": {
+        "成长": 18784232,
+        "婚恋": 42530607,
+        "治疗": 19304310,
+        "情绪": 24939265,
+        "心理学知识": 4190270,
+        "社会": 6632557,
+        "自我": 16356096,
+        "人际": 22614268,
+        "职场": 6957686,
+        "未明确": 545131,
+        "行为": 15743920,
+        "家庭": 21110076,
+        "性心理": 121605
+      }
+    },
+    "psydt": {
+      "train_multiturn_packing": {
+        "dialogues": 4760,
+        "messages_including_system": 176868,
+        "messages_by_role": {
+          "system": 4760,
+          "user": 86054,
+          "assistant": 86054
+        },
+        "chars_by_role": {
+          "system": 3512880,
+          "user": 2714230,
+          "assistant": 4993118
+        },
+        "total_chars_including_system": 11220228,
+        "total_chars_excluding_system": 7707348,
+        "empty_messages": 0,
+        "user_turns_per_dialogue": {
+          "mean": 18.07857142857143,
+          "median": 18.0,
+          "p90": 22.0,
+          "p99": 26.0,
+          "max": 35,
+          "multi_turn_ge2_fraction": 1.0
+        },
+        "message_chars_by_role": {
+          "system": {
+            "mean": 738.0,
+            "median": 738.0,
+            "p90": 738.0,
+            "p99": 738.0,
+            "max": 738,
+            "count": 4760
+          },
+          "user": {
+            "mean": 31.541009133799708,
+            "median": 30.0,
+            "p90": 48.0,
+            "p99": 68.0,
+            "max": 175,
+            "count": 86054
+          },
+          "assistant": {
+            "mean": 58.023078532084504,
+            "median": 56.0,
+            "p90": 83.0,
+            "p99": 113.0,
+            "max": 192,
+            "count": 86054
+          }
+        },
+        "dialogue_chars": {
+          "mean": 2357.190756302521,
+          "median": 2333.0,
+          "p90": 2726.0,
+          "p99": 3137.41,
+          "max": 3871
+        },
+        "unique_chars": 3045,
+        "char_unigram_entropy_bits": 8.25521317533397,
+        "exact_duplicate_dialogues": 0,
+        "exact_duplicate_fraction": 0.0,
+        "top_chars": {
+          "，": 475774,
+          "的": 459608,
+          "。": 302918,
+          "我": 252018,
+          "是": 165455,
+          "理": 157613,
+          "你": 141680,
+          "一": 133959,
+          "这": 124854,
+          "不": 119584,
+          "和": 112840,
+          "来": 112797,
+          "在": 112022,
+          "有": 104608,
+          "感": 103549,
+          "情": 95020,
+          "您": 93770,
+          "到": 84730,
+          "自": 83659,
+          "可": 82287,
+          "为": 78268,
+          "能": 78167,
+          "以": 78099,
+          "了": 78080,
+          "们": 77450,
+          "*": 76160,
+          "信": 73425,
+          "个": 71770,
+          "？": 69448,
+          "性": 68922
+        },
+        "topics": {},
+        "labels": {
+          "婚恋": 1012,
+          "情绪": 658,
+          "人际": 648,
+          "家庭": 510,
+          "治疗": 485,
+          "成长": 374,
+          "自我": 360,
+          "行为": 350,
+          "职场": 153,
+          "社会": 120,
+          "性心理": 56,
+          "心理学知识": 34
+        },
+        "dataset_sha256": "517fabb22502b84de72ff1d62c7efea0bd16f41cf0939d2cd1d52d285c396345",
+        "file": "data/raw/psydt/PsyDTCorpus_train_mulit_turn_packing.json"
+      },
+      "test_single_turn_split": {
+        "dialogues": 4311,
+        "messages_including_system": 88353,
+        "messages_by_role": {
+          "system": 4311,
+          "user": 42021,
+          "assistant": 42021
+        },
+        "chars_by_role": {
+          "system": 3181518,
+          "user": 1441450,
+          "assistant": 2341511
+        },
+        "total_chars_including_system": 6964479,
+        "total_chars_excluding_system": 3782961,
+        "empty_messages": 0,
+        "user_turns_per_dialogue": {
+          "mean": 9.747390396659707,
+          "median": 9.0,
+          "p90": 17.0,
+          "p99": 23.0,
+          "max": 29,
+          "multi_turn_ge2_fraction": 0.9443284620737648
+        },
+        "message_chars_by_role": {
+          "system": {
+            "mean": 738.0,
+            "median": 738.0,
+            "p90": 738.0,
+            "p99": 738.0,
+            "max": 738,
+            "count": 4311
+          },
+          "user": {
+            "mean": 34.30308655196212,
+            "median": 33.0,
+            "p90": 50.0,
+            "p99": 69.0,
+            "max": 109,
+            "count": 42021
+          },
+          "assistant": {
+            "mean": 55.7224007044097,
+            "median": 53.0,
+            "p90": 79.0,
+            "p99": 110.0,
+            "max": 140,
+            "count": 42021
+          }
+        },
+        "dialogue_chars": {
+          "mean": 1615.5135699373695,
+          "median": 1590.0,
+          "p90": 2309.0,
+          "p99": 2776.499999999998,
+          "max": 3286
+        },
+        "unique_chars": 1875,
+        "char_unigram_entropy_bits": 8.223473432424314,
+        "exact_duplicate_dialogues": 0,
+        "exact_duplicate_fraction": 0.0,
+        "top_chars": {
+          "，": 283673,
+          "的": 283192,
+          "。": 151473,
+          "理": 132783,
+          "我": 119631,
+          "是": 96846,
+          "来": 80281,
+          "不": 72413,
+          "情": 71483,
+          "在": 71313,
+          "和": 70160,
+          "你": 69354,
+          "*": 68976,
+          "一": 68164,
+          "这": 66955,
+          "性": 61312,
+          "信": 60762,
+          "为": 60369,
+          "感": 59538,
+          "念": 57460,
+          "有": 56803,
+          "自": 50961,
+          "到": 48815,
+          "了": 46658,
+          "您": 43861,
+          "者": 43410,
+          "么": 42341,
+          "个": 41565,
+          "以": 40329,
+          "对": 40324
+        },
+        "topics": {},
+        "labels": {
+          "自我": 389,
+          "治疗": 382,
+          "家庭": 377,
+          "情绪": 366,
+          "成长": 365,
+          "人际": 356,
+          "性心理": 356,
+          "婚恋": 355,
+          "职场": 345,
+          "行为": 345,
+          "心理学知识": 341,
+          "社会": 334
+        },
+        "dataset_sha256": "5b4eeb46721acbf5e9807fcf46902487855cbcd1ed45770b92f27ab1be95207d",
+        "file": "data/raw/psydt/PsyDTCorpus_test_single_turn_split.json"
+      }
+    },
+    "treeholeecho": {
+      "dialogues": 1012,
+      "messages_including_system": 2024,
+      "messages_by_role": {
+        "user": 1012,
+        "assistant": 1012
+      },
+      "chars_by_role": {
+        "user": 15977,
+        "assistant": 27746
+      },
+      "total_chars_including_system": 43723,
+      "total_chars_excluding_system": 43723,
+      "empty_messages": 0,
+      "user_turns_per_dialogue": {
+        "mean": 1.0,
+        "median": 1.0,
+        "p90": 1.0,
+        "p99": 1.0,
+        "max": 1,
+        "multi_turn_ge2_fraction": 0.0
+      },
+      "message_chars_by_role": {
+        "user": {
+          "mean": 15.787549407114625,
+          "median": 13.0,
+          "p90": 27.0,
+          "p99": 34.0,
+          "max": 38,
+          "count": 1012
+        },
+        "assistant": {
+          "mean": 27.41699604743083,
+          "median": 27.0,
+          "p90": 37.0,
+          "p99": 53.0,
+          "max": 87,
+          "count": 1012
+        }
+      },
+      "dialogue_chars": {
+        "mean": 43.20454545454545,
+        "median": 40.0,
+        "p90": 63.0,
+        "p99": 84.0,
+        "max": 112
+      },
+      "unique_chars": 1494,
+      "char_unigram_entropy_bits": 8.241165116616186,
+      "exact_duplicate_dialogues": 0,
+      "exact_duplicate_fraction": 0.0,
+      "top_chars": {
+        "。": 2068,
+        "了": 2049,
+        "的": 1427,
+        "你": 1312,
+        "不": 1141,
+        "是": 870,
+        "一": 798,
+        "在": 734,
+        "，": 646,
+        "人": 601,
+        "没": 598,
+        "个": 499,
+        "说": 451,
+        "被": 381,
+        "有": 374,
+        "都": 350,
+        "到": 314,
+        "想": 311,
+        "看": 309,
+        "我": 302,
+        "来": 302,
+        "上": 299,
+        "还": 275,
+        "么": 265,
+        "里": 261,
+        "道": 257,
+        "知": 253,
+        "自": 248,
+        "但": 244,
+        "时": 243
+      },
+      "topics": {
+        "emotion_diary": 979,
+        "empathy": 19,
+        "wakeup": 14
+      },
+      "labels": {
+        "焦虑": 124,
+        "无力感": 104,
+        "职场压抑": 102,
+        "孤独": 96,
+        "委屈": 82,
+        "挫败": 80,
+        "迷茫": 78,
+        "自我否定": 73,
+        "愤怒": 69,
+        "羞耻": 65,
+        "亲情冲突": 64,
+        "同辈压力": 61,
+        "绝望": 58,
+        "愧疚": 55,
+        "empathy": 1
+      },
+      "dataset_sha256": "7d58c549d54bdf80bd27d4535e078a59c99aa4be2a86a628b74c39ed367953b4",
+      "file": "data/raw/treeholeecho/data.jsonl"
+    },
+    "mindecho": {
+      "dialogues": 663,
+      "messages_including_system": 4634,
+      "messages_by_role": {
+        "system": 663,
+        "user": 1985,
+        "assistant": 1986
+      },
+      "chars_by_role": {
+        "system": 277155,
+        "user": 108162,
+        "assistant": 160665
+      },
+      "total_chars_including_system": 545982,
+      "total_chars_excluding_system": 268827,
+      "empty_messages": 0,
+      "user_turns_per_dialogue": {
+        "mean": 2.9939668174962293,
+        "median": 3.0,
+        "p90": 3.0,
+        "p99": 3.0,
+        "max": 3,
+        "multi_turn_ge2_fraction": 1.0
+      },
+      "message_chars_by_role": {
+        "user": {
+          "mean": 54.489672544080605,
+          "median": 55.0,
+          "p90": 69.0,
+          "p99": 83.0,
+          "max": 91,
+          "count": 1985
+        },
+        "assistant": {
+          "mean": 80.8987915407855,
+          "median": 80.0,
+          "p90": 100.0,
+          "p99": 118.15000000000009,
+          "max": 133,
+          "count": 1986
+        }
+      },
+      "dialogue_chars": {
+        "mean": 405.47058823529414,
+        "median": 404.0,
+        "p90": 467.0,
+        "p99": 513.0,
+        "max": 575
+      },
+      "unique_chars": 2191,
+      "char_unigram_entropy_bits": 8.438826827496287,
+      "exact_duplicate_dialogues": 0,
+      "exact_duplicate_fraction": 0.0,
+      "top_chars": {
+        ".": 22282,
+        "，": 14423,
+        "的": 13450,
+        " ": 10309,
+        "我": 8075,
+        "\n": 7862,
+        "。": 7260,
+        "你": 5816,
+        "不": 5411,
+        "-": 5324,
+        "是": 5092,
+        "对": 4438,
+        "了": 4404,
+        "这": 4148,
+        "、": 4054,
+        ":": 3980,
+        "心": 3844,
+        "用": 3827,
+        "温": 3658,
+        "在": 3640,
+        "小": 3625,
+        "？": 3579,
+        "时": 3449,
+        "到": 3445,
+        "户": 3319,
+        "一": 3301,
+        "学": 3177,
+        "关": 3144,
+        "说": 3143,
+        "同": 3020
+      },
+      "topics": {},
+      "labels": {},
+      "dataset_sha256": "586014ed6f0d73bc335058cd61a89ab3c91f4338d74fd8a78e7b5e253721298e",
+      "file": "data/raw/mindecho/mindecho_chat.json"
+    },
+    "muice": {
+      "train": {
+        "dialogues": 3376,
+        "messages_including_system": 11196,
+        "messages_by_role": {
+          "system": 3376,
+          "user": 3910,
+          "assistant": 3910
+        },
+        "chars_by_role": {
+          "system": 54016,
+          "user": 42317,
+          "assistant": 126749
+        },
+        "total_chars_including_system": 223082,
+        "total_chars_excluding_system": 169066,
+        "empty_messages": 0,
+        "user_turns_per_dialogue": {
+          "mean": 1.158175355450237,
+          "median": 1.0,
+          "p90": 2.0,
+          "p99": 4.0,
+          "max": 8,
+          "multi_turn_ge2_fraction": 0.10693127962085308
+        },
+        "message_chars_by_role": {
+          "user": {
+            "mean": 10.822762148337596,
+            "median": 10.0,
+            "p90": 18.0,
+            "p99": 30.0,
+            "max": 256,
+            "count": 3910
+          },
+          "assistant": {
+            "mean": 32.416624040920716,
+            "median": 20.0,
+            "p90": 67.0,
+            "p99": 212.72999999999956,
+            "max": 798,
+            "count": 3910
+          }
+        },
+        "dialogue_chars": {
+          "mean": 50.078791469194314,
+          "median": 33.0,
+          "p90": 97.0,
+          "p99": 288.25,
+          "max": 811
+        },
+        "unique_chars": 2697,
+        "char_unigram_entropy_bits": 8.201820829030302,
+        "exact_duplicate_dialogues": 1,
+        "exact_duplicate_fraction": 0.0002962085308056872,
+        "top_chars": {
+          "的": 8814,
+          "你": 7332,
+          "是": 6827,
+          "，": 6581,
+          "一": 5395,
+          "雪": 5321,
+          "个": 4582,
+          "可": 4549,
+          "沐": 4414,
+          "为": 4003,
+          "我": 3882,
+          "子": 3794,
+          "A": 3753,
+          "I": 3747,
+          "爱": 3725,
+          "女": 3560,
+          "孩": 3544,
+          "名": 3481,
+          "不": 2651,
+          "？": 2110,
+          ".": 2042,
+          "！": 1897,
+          "了": 1770,
+          "么": 1633,
+          "有": 1483,
+          "。": 1468,
+          "好": 1267,
+          "在": 1199,
+          "这": 1086,
+          "能": 1022
+        },
+        "topics": {},
+        "labels": {},
+        "dataset_sha256": "3046a3d1f273fad6ff45d500203d5fa45c013a54a8a1f72de8ece523f1cba8b5",
+        "file": "data/raw/muice/train.jsonl"
+      },
+      "test": {
+        "dialogues": 100,
+        "messages_including_system": 300,
+        "messages_by_role": {
+          "system": 100,
+          "user": 100,
+          "assistant": 100
+        },
+        "chars_by_role": {
+          "system": 1600,
+          "user": 955,
+          "assistant": 2429
+        },
+        "total_chars_including_system": 4984,
+        "total_chars_excluding_system": 3384,
+        "empty_messages": 0,
+        "user_turns_per_dialogue": {
+          "mean": 1.0,
+          "median": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1,
+          "multi_turn_ge2_fraction": 0.0
+        },
+        "message_chars_by_role": {
+          "user": {
+            "mean": 9.55,
+            "median": 9.0,
+            "p90": 15.100000000000009,
+            "p99": 20.010000000000005,
+            "max": 21,
+            "count": 100
+          },
+          "assistant": {
+            "mean": 24.29,
+            "median": 19.5,
+            "p90": 37.10000000000001,
+            "p99": 92.65000000000033,
+            "max": 157,
+            "count": 100
+          }
+        },
+        "dialogue_chars": {
+          "mean": 33.84,
+          "median": 28.5,
+          "p90": 50.400000000000034,
+          "p99": 107.64000000000033,
+          "max": 171
+        },
+        "unique_chars": 616,
+        "char_unigram_entropy_bits": 7.269610807648288,
+        "exact_duplicate_dialogues": 0,
+        "exact_duplicate_fraction": 0.0,
+        "top_chars": {
+          "的": 216,
+          "你": 190,
+          "雪": 188,
+          "是": 177,
+          "一": 145,
+          "，": 137,
+          "沐": 135,
+          "可": 127,
+          "个": 122,
+          "爱": 119,
+          "A": 111,
+          "I": 110,
+          "为": 109,
+          "女": 107,
+          "孩": 105,
+          "子": 104,
+          "名": 101,
+          "我": 97,
+          "！": 66,
+          "不": 60,
+          "好": 50,
+          ".": 45,
+          "么": 40,
+          "？": 40,
+          "了": 39,
+          "会": 37,
+          "在": 29,
+          "这": 28,
+          "呢": 25,
+          "吗": 24
+        },
+        "topics": {},
+        "labels": {},
+        "dataset_sha256": "79d7b9af9498a357b0b2ed2fcbfdad66a07a51e30eb96f294110d43904221d2a",
+        "file": "data/raw/muice/test.jsonl"
+      }
+    }
+  }
+}

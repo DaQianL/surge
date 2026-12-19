@@ -1,0 +1,189 @@
+{
+  "checkpoint": "D:\\SurgeMind\\experiments\\exp6_neural_field\\runs\\neural_field.pt",
+  "device": "cuda",
+  "params": {
+    "count": 6835,
+    "breakdown": {
+      "qb": 128,
+      "kb": 128,
+      "w_gain": 1,
+      "w_base": 1,
+      "med_token_bias": 1,
+      "coh_gate_c": 1,
+      "coh_gate_w_raw": 1,
+      "coh_gate_amp": 1,
+      "coh_gate_base": 1,
+      "trunk.0.weight": 512,
+      "trunk.0.bias": 32,
+      "trunk.2.weight": 1024,
+      "trunk.2.bias": 32,
+      "attn_head.weight": 32,
+      "attn_head.bias": 1,
+      "med_ov_head.weight": 32,
+      "med_ov_head.bias": 1,
+      "med_gain_head.weight": 32,
+      "med_gain_head.bias": 1,
+      "haz_head.weight": 32,
+      "haz_head.bias": 1,
+      "attn_lin.weight": 9,
+      "attn_lin.bias": 1,
+      "med_ov_lin.weight": 8,
+      "med_ov_lin.bias": 1,
+      "med_gain_lin.weight": 7,
+      "med_gain_lin.bias": 1,
+      "haz_lin.weight": 16,
+      "haz_lin.bias": 1,
+      "drive_skip.weight": 6,
+      "drive_skip.bias": 1,
+      "drive_mlp.fc1.weight": 144,
+      "drive_mlp.fc1.bias": 24,
+      "drive_mlp.fc2.weight": 576,
+      "drive_mlp.fc2.bias": 24,
+      "drive_mlp.fc3.weight": 24,
+      "drive_mlp.fc3.bias": 1,
+      "decay_skip.weight": 6,
+      "decay_skip.bias": 1,
+      "decay_mlp.fc1.weight": 144,
+      "decay_mlp.fc1.bias": 24,
+      "decay_mlp.fc2.weight": 576,
+      "decay_mlp.fc2.bias": 24,
+      "decay_mlp.fc3.weight": 24,
+      "decay_mlp.fc3.bias": 1,
+      "write_skip.weight": 6,
+      "write_skip.bias": 1,
+      "write_mlp.fc1.weight": 144,
+      "write_mlp.fc1.bias": 24,
+      "write_mlp.fc2.weight": 576,
+      "write_mlp.fc2.bias": 24,
+      "write_mlp.fc3.weight": 24,
+      "write_mlp.fc3.bias": 1,
+      "speak_skip.weight": 6,
+      "speak_skip.bias": 1,
+      "speak_mlp.fc1.weight": 144,
+      "speak_mlp.fc1.bias": 24,
+      "speak_mlp.fc2.weight": 576,
+      "speak_mlp.fc2.bias": 24,
+      "speak_mlp.fc3.weight": 24,
+      "speak_mlp.fc3.bias": 1,
+      "recall_skip.weight": 6,
+      "recall_skip.bias": 1,
+      "recall_mlp.fc1.weight": 144,
+      "recall_mlp.fc1.bias": 24,
+      "recall_mlp.fc2.weight": 576,
+      "recall_mlp.fc2.bias": 24,
+      "recall_mlp.fc3.weight": 24,
+      "recall_mlp.fc3.bias": 1,
+      "med_token_mlp.fc1.weight": 144,
+      "med_token_mlp.fc1.bias": 24,
+      "med_token_mlp.fc2.weight": 576,
+      "med_token_mlp.fc2.bias": 24,
+      "med_token_mlp.fc3.weight": 24,
+      "med_token_mlp.fc3.bias": 1,
+      "med_coh_skip.weight": 2,
+      "med_coh_skip.bias": 1
+    },
+    "budget_bytes": 726000000,
+    "budget_remaining": 725993165,
+    "fraction_of_budget_pct": 0.000941
+  },
+  "checkpoint_meta": {
+    "stage": "distill_gateoff_final",
+    "param_count_ckpt": 6835,
+    "train_args": {
+      "steps": 200,
+      "batch": 16,
+      "lr": 0.002,
+      "hidden": 32,
+      "local_hidden": 24,
+      "device": "cuda",
+      "seed": 1234,
+      "out": "D:\\SurgeMind\\experiments\\exp6_neural_field\\runs\\distill.pt",
+      "states": "D:\\SurgeMind\\experiments\\exp6_neural_field\\runs\\distill_states.pt"
+    }
+  },
+  "runtime": {
+    "grad_enabled_in_observe": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "all_grad_disabled": true,
+    "any_param_grad": false,
+    "param_hash_before": "7b7423a6eec227fae447a77dc68af4a6ec96f9a74809f5530db4c2c99b5e8b95",
+    "param_hash_after": "7b7423a6eec227fae447a77dc68af4a6ec96f9a74809f5530db4c2c99b5e8b95",
+    "params_unchanged": true,
+    "optimizer_constructed": false,
+    "model_training_flag": false,
+    "elapsed_s": 1.796,
+    "trace": [
+      {
+        "tick": 30,
+        "p_speak": 0.0131,
+        "max_a": 0.985,
+        "top": [
+          "一起",
+          "我们可以",
+          "寻求",
+          "帮助"
+        ]
+      },
+      {
+        "tick": 42,
+        "p_speak": 0.99,
+        "max_a": 2.0973,
+        "top": [
+          "情绪",
+          "这些",
+          "无法",
+          "这种"
+        ]
+      },
+      {
+        "tick": 122,
+        "p_speak": 0.154,
+        "max_a": 1.0648,
+        "top": [
+          "情绪",
+          "好",
+          "这些",
+          "未来"
+        ]
+      },
+      {
+        "tick": 142,
+        "p_speak": 0.3749,
+        "max_a": 1.0896,
+        "top": [
+          "这种",
+          "情绪",
+          "这些",
+          "感觉"
+        ]
+      }
+    ]
+  },
+  "determinism": {
+    "same_seed_same_observation": true,
+    "obs": {
+      "tick": 100,
+      "p_speak": 0.0553,
+      "max_a": 1.0395
+    }
+  },
+  "state_roundtrip": {
+    "identical_observation": true,
+    "saved_tick": 100
+  },
+  "offline_grad_check": {
+    "loss": 0.030364,
+    "params_with_finite_nonzero_grad": 63,
+    "grad_norm": 0.02215,
+    "params_changed_by_optimizer": 57,
+    "swap_mode": "soft (mean-field relaxation, offline only)"
+  },
+  "checkpoint_roundtrip": {
+    "param_hash_equal": true,
+    "param_count_equal": true
+  }
+}

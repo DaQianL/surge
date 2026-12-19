@@ -1,0 +1,64 @@
+{
+  "schema": "exp31_f_slow_warmth_probe_v1",
+  "teacher_axis": {
+    "space": "z_style (final-hidden reply mean, V_style 16d, style_std)",
+    "w_dir_norm": 0.931,
+    "pair_separation": {
+      "warm": -2.84,
+      "cold": -3.771,
+      "source": -3.182,
+      "warm_minus_cold": 0.931,
+      "warm_minus_source": 0.341,
+      "cold_minus_source": -0.589,
+      "heldout_warm_minus_cold": 0.899,
+      "train_warm_minus_cold": 0.938
+    }
+  },
+  "qwen_eval_time_s": 14.7,
+  "probe": {
+    "train": {
+      "n": 4000,
+      "style_pred_proj_vs_actual": {
+        "pearson_r": 0.7257,
+        "r2_against_actual": 0.5262,
+        "spearman": 0.7026
+      },
+      "actual_std": 1.0,
+      "pred_std": 0.718
+    },
+    "val": {
+      "n": 1200,
+      "style_pred_proj_vs_actual": {
+        "pearson_r": 0.6303,
+        "r2_against_actual": 0.3865,
+        "spearman": 0.6129
+      },
+      "actual_std": 0.967,
+      "pred_std": 0.69
+    },
+    "ridge_h_to_actual_lam1": {
+      "val_pearson_r": 0.6271,
+      "val_r2_against_actual": 0.3799,
+      "val_spearman": 0.6066,
+      "pred_std": 0.714
+    },
+    "ridge_h_to_actual_lam10": {
+      "val_pearson_r": 0.6479,
+      "val_r2_against_actual": 0.4127,
+      "val_spearman": 0.622,
+      "pred_std": 0.701
+    },
+    "ridge_h_to_actual_lam100": {
+      "val_pearson_r": 0.6473,
+      "val_r2_against_actual": 0.4131,
+      "val_spearman": 0.6204,
+      "pred_std": 0.695
+    },
+    "tercile_sign_acc": {
+      "train_style_pred": 0.837,
+      "val_style_pred": 0.79
+    }
+  },
+  "verdict": "slow style_pred has positive warmth-axis signal",
+  "elapsed_s": 30.6
+}

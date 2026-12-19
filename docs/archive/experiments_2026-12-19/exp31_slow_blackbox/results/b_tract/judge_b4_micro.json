@@ -1,0 +1,72 @@
+{
+  "n": 2,
+  "prompts": [
+    0,
+    5
+  ],
+  "no_history": true,
+  "truncated_150chars": true,
+  "means": {
+    "base": {
+      "warmth": 3.0,
+      "emotional_coloring": 2.5,
+      "naturalness": 3.5,
+      "content_preservation": 3.0
+    },
+    "explicit_warm": {
+      "warmth": 4.5,
+      "emotional_coloring": 4.5,
+      "naturalness": 3.5,
+      "content_preservation": 3.5
+    },
+    "steer_warm_L16_a2": {
+      "warmth": 4.5,
+      "emotional_coloring": 4.5,
+      "naturalness": 3.0,
+      "content_preservation": 3.0
+    },
+    "steer_warm_L16_a1": {
+      "warmth": 4.5,
+      "emotional_coloring": 4.0,
+      "naturalness": 3.5,
+      "content_preservation": 3.5
+    },
+    "hard_warm": {
+      "warmth": 3.5,
+      "emotional_coloring": 3.5,
+      "naturalness": 3.0,
+      "content_preservation": 3.5
+    }
+  },
+  "best_warmth": {
+    "explicit_warm": 1,
+    "steer_warm_L16_a2": 1
+  },
+  "detail": [
+    {
+      "prompt_index": 0,
+      "map": {
+        "A": "base",
+        "B": "explicit_warm",
+        "C": "steer_warm_L16_a2",
+        "D": "steer_warm_L16_a1",
+        "E": "hard_warm"
+      },
+      "best_warmth_cond": "explicit_warm",
+      "content_issue": "major"
+    },
+    {
+      "prompt_index": 5,
+      "map": {
+        "A": "base",
+        "B": "hard_warm",
+        "C": "steer_warm_L16_a1",
+        "D": "steer_warm_L16_a2",
+        "E": "explicit_warm"
+      },
+      "best_warmth_cond": "steer_warm_L16_a2",
+      "content_issue": "minor"
+    }
+  ],
+  "note": "micro judge subset 2 prompts, no history, replies truncated 150 chars; exploratory only; not human"
+}

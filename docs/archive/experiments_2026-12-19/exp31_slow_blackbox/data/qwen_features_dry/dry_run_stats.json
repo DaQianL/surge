@@ -1,0 +1,70 @@
+{
+  "dry_run": true,
+  "note": "tokenizer only; NO Qwen weights loaded; no features written",
+  "splits": {
+    "val": {
+      "n": 8,
+      "prompt_len": [
+        71,
+        194,
+        237,
+        163,
+        205,
+        239,
+        210,
+        251
+      ],
+      "target_len": [
+        29,
+        42,
+        20,
+        30,
+        10,
+        25,
+        23,
+        43
+      ],
+      "kept_history_turns": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "dropped_history_turns": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "user_truncated": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "prompt_budget": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ]
+    }
+  },
+  "elapsed_s": 3.2
+}

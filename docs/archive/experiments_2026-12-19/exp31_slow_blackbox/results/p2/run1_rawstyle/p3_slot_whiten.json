@@ -1,0 +1,29 @@
+{
+  "schema": "exp31_slow_blackbox_p3_slot_whiten_v1",
+  "run_dir": "results\\p2\\run1_rawstyle",
+  "method": "per-sample Gram whitening across 6 slots + row L2 renorm (training-free linear decorrelation layer)",
+  "eps": 0.001,
+  "n_samples": 1200,
+  "pre_whiten": {
+    "slot_norm_mean": 1.0,
+    "slot_norm_min": 1.0,
+    "slot_norm_max": 1.0,
+    "pair_cos_mean": 0.9701,
+    "pair_cos_min": 0.94,
+    "pair_cos_max": 0.9905,
+    "frac_pairs_gt_0.5": 1.0
+  },
+  "post_whiten": {
+    "slot_norm_mean": 1.0,
+    "slot_norm_min": 1.0,
+    "slot_norm_max": 1.0,
+    "pair_cos_mean": 0.0059,
+    "pair_cos_min": 0.0022,
+    "pair_cos_max": 0.0198,
+    "frac_pairs_gt_0.5": 0.0
+  },
+  "gram_eig_min_mean": 0.02869,
+  "gram_eig_max_mean": 5.85169,
+  "note": "post-hoc deterministic layer; NOT retrained; style_head/G2 uses h only unchanged (run2 G2 R2 .3856/.2897/.3546); soft-token style aux readout was trained pre-whitening (future retrain with whitening); norms 1; pair cos max ~0; direct not run",
+  "elapsed_s": 1.1
+}

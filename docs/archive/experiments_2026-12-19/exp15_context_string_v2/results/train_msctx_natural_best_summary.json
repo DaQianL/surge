@@ -1,0 +1,79 @@
+{
+  "best": {
+    "val_nll": 2.5354136142426444,
+    "val_natural_nll": 2.961207641310452,
+    "val_synth_nll": 0.48618327522819693,
+    "val_fact_nll": 0.9346528959068228,
+    "score": 2.961207641310452,
+    "score_kind": "val_natural_nll",
+    "step": 2400,
+    "epoch": 0,
+    "tau": [
+      0.666,
+      1.287,
+      2.423,
+      4.698,
+      9.284,
+      17.587
+    ],
+    "attention": {
+      "fact_mass_max": 0.6981586338952184,
+      "fact_mass_sum": 1.6468398096039891,
+      "fact_top1_hit": 0.9109375085681677,
+      "entropy": 1.2325694607570767
+    }
+  },
+  "step": 2400,
+  "params": 659512,
+  "config": {
+    "hidden_size": 2048,
+    "d_attn": 32,
+    "n_scales": 6,
+    "tau_init": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "summary_dim": 32,
+    "use_summary": true,
+    "use_attn": true,
+    "max_mem_tokens": 256
+  },
+  "args": {
+    "train": "data\\train_mix.jsonl",
+    "val": "data\\dev_select.jsonl",
+    "out": "checkpoints\\msctx_natural_best.pt",
+    "n_scales": 6,
+    "d_attn": 32,
+    "summary_dim": 32,
+    "no_summary": false,
+    "tau_init": "0.5,1,2,4,8,16",
+    "batch": 2,
+    "grad_accum": 1,
+    "max_steps": 2400,
+    "lr": 0.0015,
+    "wd": 0.01,
+    "aux_attn_weight": 0.15,
+    "eval_every": 200,
+    "eval_batch": 2,
+    "val_n": 128,
+    "max_mem": 256,
+    "max_target_tokens": 160,
+    "max_prompt_tokens": 180,
+    "seed": 20261218,
+    "patience": 3,
+    "resume": "",
+    "tag": "",
+    "no_cache": false
+  },
+  "train_rows": 27994,
+  "train_natural": 23994,
+  "train_synth": 4000,
+  "val_rows": 128,
+  "epochs_completed": 0,
+  "train_seconds": 880.8,
+  "note": "natural dev NLL is the checkpoint-selection score; val_synth/fact_nll are monitors only"
+}

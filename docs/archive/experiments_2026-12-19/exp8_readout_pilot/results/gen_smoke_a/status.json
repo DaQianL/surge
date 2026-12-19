@@ -1,0 +1,19 @@
+{
+  "state": "completed",
+  "started_at": "2026-12-18 18:56:22",
+  "args": {
+    "arm": "a_default",
+    "field_tag": "",
+    "static_ckpt": "results\\train\\static_a\\best.pt",
+    "head_ckpt": "checkpoints\\exp8_head_a.pt",
+    "head_hidden": 32,
+    "n_prompts": 2,
+    "max_new_tokens": 12,
+    "mode": "greedy",
+    "seed": 20261218,
+    "out_dir": "gen_smoke_a",
+    "hash_check": false
+  },
+  "finished_at": "2026-12-18 18:56:29",
+  "wall_s": 7.4
+}

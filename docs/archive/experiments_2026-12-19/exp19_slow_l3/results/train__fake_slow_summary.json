@@ -1,0 +1,79 @@
+{
+  "mode": "slow",
+  "best": {
+    "score": 12.590789794921875,
+    "step": 0
+  },
+  "step": 4,
+  "params": {
+    "slow": 274856
+  },
+  "total_trainable_params": 274856,
+  "args": {
+    "mode": "slow",
+    "out": "checkpoints\\_fake_slow.pt",
+    "data_dir": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\data",
+    "batch": 2,
+    "max_steps": 4,
+    "lr": 0.0015,
+    "wd": 0.01,
+    "eval_every": 2,
+    "patience": 3,
+    "seed": 20261218,
+    "device": "cuda",
+    "max_mem": 256,
+    "resume": "",
+    "smoke": true,
+    "fake": true,
+    "fake_hidden": 64,
+    "limit_train": 8,
+    "limit_dev": 4,
+    "_n_train_nat": 4,
+    "_n_train_synth": 4
+  },
+  "train_rows": 8,
+  "epochs_completed": 0,
+  "elapsed_s": 4.7,
+  "out": "checkpoints\\_fake_slow.pt",
+  "slow_describe": {
+    "params": 274856,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "tau_messages": [
+      0.75,
+      1.5,
+      3.0,
+      6.0,
+      12.0,
+      24.0,
+      48.0,
+      96.0
+    ],
+    "tau_turns": [
+      0.375,
+      0.75,
+      1.5,
+      3.0,
+      6.0,
+      12.0,
+      24.0,
+      48.0
+    ],
+    "alpha_per_message": [
+      0.7364,
+      0.48658,
+      0.28347,
+      0.15352,
+      0.07996,
+      0.04081,
+      0.02062,
+      0.01036
+    ],
+    "prefix_shape": [
+      6,
+      64
+    ],
+    "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+  }
+}

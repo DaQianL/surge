@@ -1,0 +1,414 @@
+{
+  "seed": 4,
+  "variant": "primary",
+  "overrides": {},
+  "idle": {
+    "max_a": 1.108,
+    "mean_a_all_tokens": [
+      0.4776,
+      0.4792,
+      0.4669,
+      0.4613,
+      0.5794,
+      0.5989,
+      0.614,
+      0.5974,
+      0.1191,
+      0.351,
+      0.3405,
+      0.3569,
+      0.3988,
+      0.3916,
+      0.3952,
+      0.3938,
+      0.3496,
+      0.3502,
+      0.3488,
+      0.1422,
+      0.0525,
+      0.266,
+      0.0574,
+      0.2929
+    ],
+    "mean_a_nonep_tokens": [
+      0.4791,
+      0.4812,
+      0.4682,
+      0.4623,
+      0.5676,
+      0.586,
+      0.6018,
+      0.5872,
+      0.116,
+      0.3505,
+      0.3398,
+      0.3548,
+      0.3947,
+      0.3877,
+      0.3912,
+      0.3907,
+      0.3426,
+      0.3433,
+      0.3418,
+      0.1437,
+      0.053,
+      0.2647,
+      0.0568,
+      0.2868
+    ],
+    "mean_a_nonep_overall": 0.3663,
+    "nonep_token_p10_p50_p90": [
+      0.124,
+      0.371,
+      0.58
+    ],
+    "mean_a_tail": [
+      0.4681,
+      0.4606,
+      0.4631,
+      0.4587,
+      0.7021,
+      0.7437,
+      0.7999,
+      0.7636,
+      0.0634,
+      0.3246,
+      0.3054,
+      0.3395,
+      0.4129,
+      0.4058,
+      0.387,
+      0.4025,
+      0.3892,
+      0.3861,
+      0.3799,
+      0.0495,
+      0.0512,
+      0.345,
+      0.0586,
+      0.3711
+    ],
+    "mean_a_tail_overall": 0.3971,
+    "freq_tokens": [
+      0.139,
+      0.1423,
+      0.1273,
+      0.1119,
+      0.148,
+      0.1681,
+      0.1543,
+      0.1488,
+      0.0626,
+      0.1101,
+      0.1143,
+      0.1065,
+      0.1113,
+      0.1299,
+      0.1233,
+      0.1198,
+      0.1045,
+      0.1118,
+      0.1046,
+      0.0641,
+      0.0476,
+      0.0958,
+      0.0519,
+      0.1002
+    ],
+    "freq_tail_tokens": [
+      0.1314,
+      0.1442,
+      0.1522,
+      0.0982,
+      0.1869,
+      0.1944,
+      0.1909,
+      0.1866,
+      0.0596,
+      0.1222,
+      0.1005,
+      0.0699,
+      0.1186,
+      0.1377,
+      0.1294,
+      0.1314,
+      0.1031,
+      0.1115,
+      0.1134,
+      0.0397,
+      0.0488,
+      0.1149,
+      0.0551,
+      0.1309
+    ],
+    "freq_amplitude_r": 0.9754,
+    "freq_amplitude_r_nonep": 0.9751,
+    "freq_amplitude_r_tail": 0.9444,
+    "active_tick_fraction": 0.0383,
+    "episode_count": 2,
+    "episodes": [
+      {
+        "start": 47,
+        "end": 57,
+        "duration": 11,
+        "peak": 1.039,
+        "peak_token": 2,
+        "peak_tick": 53
+      },
+      {
+        "start": 1062,
+        "end": 1099,
+        "duration": 38,
+        "peak": 1.108,
+        "peak_token": 6,
+        "peak_tick": 1090
+      }
+    ],
+    "spontaneous_self_talk": true,
+    "deg_final": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      0,
+      2,
+      0,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      3,
+      0,
+      3,
+      0,
+      2
+    ],
+    "deg_final_sum": 50,
+    "n_deg0": 4,
+    "mean_a_nonep_deg0": 0.1414,
+    "mean_a_nonep_deg_ge2": 0.4113,
+    "mean_a_tail_deg0": 0.1196,
+    "mean_a_tail_deg_ge2": 0.4526,
+    "mean_a_tail_deg1": null,
+    "swap_count": 4,
+    "swap_participation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2
+    ],
+    "swap_mean_a": [
+      0.1005,
+      0.0948,
+      0.3861,
+      0.0925
+    ],
+    "swap_mean_s": [
+      0.2878,
+      0.2982,
+      0.3617,
+      0.2966
+    ],
+    "swap_degsum": [
+      3.0,
+      2.0,
+      5.0,
+      3.0
+    ],
+    "swaps_per_tick": 0.00333,
+    "final_s_mean": 0.5312,
+    "labels": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "C0",
+      "C1",
+      "C2",
+      "C3",
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "X0",
+      "X1",
+      "X2",
+      "X3"
+    ]
+  },
+  "seeded_meditation": {
+    "episode_count": 2,
+    "episodes": [
+      {
+        "start": 27,
+        "end": 41,
+        "duration": 15,
+        "peak": 1.046,
+        "peak_token": 3,
+        "peak_tick": 37
+      },
+      {
+        "start": 57,
+        "end": 57,
+        "duration": 1,
+        "peak": 1.004,
+        "peak_token": 0,
+        "peak_tick": 57
+      }
+    ],
+    "self_talk": true,
+    "max_a": 1.046,
+    "A_peak": 1.046,
+    "top_at_first_peak": [
+      [
+        "A3",
+        1.046
+      ],
+      [
+        "A0",
+        1.037
+      ],
+      [
+        "A2",
+        1.026
+      ]
+    ],
+    "first_speech_latency": 27,
+    "first_peak": 1.046,
+    "A_dominates_peak": true
+  },
+  "message": {
+    "pre_max": 1.039,
+    "pre_episodes": [
+      {
+        "start": 47,
+        "end": 57,
+        "duration": 11,
+        "peak": 1.039,
+        "peak_token": 2,
+        "peak_tick": 53
+      }
+    ],
+    "C_peak": 2.156,
+    "C_peak_tick": 109,
+    "overall_max": 2.156,
+    "takeover_latency": 0,
+    "top1_is_message_cluster_at_t112": true,
+    "top3_at_t112": [
+      [
+        "C3",
+        1.394
+      ],
+      [
+        "C1",
+        1.364
+      ],
+      [
+        "C2",
+        1.322
+      ]
+    ],
+    "episodes": [
+      {
+        "start": 47,
+        "end": 57,
+        "duration": 11,
+        "peak": 1.039,
+        "peak_token": 2,
+        "peak_tick": 53
+      },
+      {
+        "start": 100,
+        "end": 116,
+        "duration": 17,
+        "peak": 2.156,
+        "peak_token": 8,
+        "peak_tick": 109
+      }
+    ]
+  },
+  "interrupt": {
+    "A_self_talk_before_message": true,
+    "A_peak_pre": 1.046,
+    "A_peak_full": 1.134,
+    "C_peak": 2.176,
+    "overall_peak": 2.176,
+    "takeover_latency": 0,
+    "top1_message_cluster_at_t52": true,
+    "top3_at_t52": [
+      [
+        "C1",
+        1.379
+      ],
+      [
+        "C3",
+        1.367
+      ],
+      [
+        "C2",
+        1.326
+      ]
+    ],
+    "wake_success": true,
+    "message_peak_gt_med_peak": true
+  },
+  "ping": {
+    "A_peak": 1.166,
+    "D_peak": 0.672,
+    "D_crosses_talk_threshold": false,
+    "top1_switches_to_D": false,
+    "top3_at_t46": [
+      [
+        "A0",
+        0.971
+      ],
+      [
+        "A1",
+        0.967
+      ],
+      [
+        "A2",
+        0.956
+      ]
+    ],
+    "wake": false
+  },
+  "elapsed_s": 3.5,
+  "finished_at": "2026-12-18T13:03:39+08:00"
+}

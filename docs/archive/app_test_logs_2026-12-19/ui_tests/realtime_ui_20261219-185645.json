@@ -1,0 +1,2755 @@
+{
+  "started_at": "2026-12-19T18:56:22+08:00",
+  "ok": false,
+  "errors": [
+    "slow string: state_norm + slow_mod 6 values: {'state_norm': None, 'slow_mod': [None, None, None, None, None, None], 'named_keys': ['gain_a', 'noise_amp', 'med_I', 'attention_temp', 'swap_rate', 'trigger_bias']}",
+    "fast string: energy + trigger + swaps + ticks: {'energy': None, 'a_mean': None, 'a_std': None, 'amplitude_mean': None, 'amplitude_std': None, 'a_top': None, 'attn_peak': None, 'trigger': None, 'trigger_raw': None, 'trigger_eff': None, 'trigger_bias': None, 'swaps': 0, 'phase_coh': None, 'med_mean': None, 'n_ticks': 0, 'tick_n': 0, 'top_tokens': []}",
+    "UI fast row populated: energy=— · 换手 swaps=0 · 快弦 tick=0",
+    "TIMEOUT: post-turn idle ticks grow (app_ticks +3, total +2)"
+  ],
+  "checks": [
+    {
+      "name": "meta: realtime enabled + source=flag",
+      "ok": true,
+      "detail": "{'enabled': True, 'requested': True, 'source': 'flag', 'forced_hybrid': False, 'mode': 'realtime_pure_string', 'context_mode': 'pure_string', 'raw_history_in_prompt': False, 'tick_ms': 250, 'tick_ms_configured': 250, 'top_k': 2, 'field_weight': 3.0, 'slow_mod_scale': 1.0, 'slow_tone_gain': 0.2, 'fallback_on_missing': True, 'active': True, 'fallback': False, 'fallback_reason': None, 'layout': 'fast_coupled+slow_blackbox+slow_mod->fast+field_gated_recall', 'recent_turns_used': 0, 'tick_interval_ms': 250, 'background_tick': True, 'idle_mode': 'quiet_idle', 'ticks': {'total': 0, 'cue': 0, 'quiet': 0, 'med': 0, 'idle_total': 0, 'message_ticks': 0, 'user_msg_ticks': 0, 'assistant_msg_ticks': 0, 'user_msgs_fed': 0, 'assistant_msgs_fed': 0, 'self_msgs_fed': 0, 'self_msg_ticks': 0, 'ticks_since_last_msg': 0, 'last_mode': None, 'last_n': 0, 'last_at': None, 'last_recall_at': None, 'last_writeback_at': None, 'persist_pending': 0}, 'fast': {'energy': None, 'a_mean': None, 'a_std': None, 'amplitude_mean': None, 'amplitude_std': None, 'a_top': None, 'attn_peak': None, 'trigger': None, 'trigger_raw': None, 'trigger_eff': None, 'trigger_bias': None, 'swaps': 0, 'phase_coh': None, 'med_mean': None, 'n_ticks': 0, 'tick_n': 0, 'top_tokens': []}, 'slow': {'norm': None, 'state_norm': None, 'energy': None, 'change': None, 'p_med': None, 'slow_mod': [None, None, None, None, None, None], 'slow_mod_named': {'gain_a': None, 'noise_amp': None, 'med_I': None, 'attention_temp': None, 'swap_rate': None, 'trigger_bias': None}, 'slow_mod_scale': 1.0, 'n_ticks': 0, 'note': 'P1 SlowBlackbox state + slow_mod(6)->fast field; separate from slow+FiLM run6 c (slow_film).', 'tone_gain': 0.2, 'tone_signal': -0.96, 'beta_base': 0.25, 'beta_eff': 0.202}, 'slow_tone': {'beta_base': 0.25, 'beta_eff': 0.202, 'slow_tone_gain': 0.2, 'slow_tone_signal': -0.96, 'slow_tone_signal_raw': -0.48, 'slow_tone_signal_components': {'norm': -1.0, 'energy': -1.0, 'atten': 0.0, 'med': 0.0, 'trigger': 0.0, 'swap': 0.0, 'gain': 0.0, 'noise': 0.0}, 'factor': 0.808, 'factor_raw': 0.808, 'clip': [0.75, 1.25], 'signal_available': True, 'formula': 'beta_eff = beta_base * clip(1 + slow_tone_gain * slow_tone_signal, beta_min, beta_max)', 'note': 'experimental persistent-slow -> FiLM strength coupling; scales residual beta only; v3a c/z direction unchanged; not human-rated; slow_tone_gain=0 -> beta_eff=beta_base'}, 'loop': {'user_msgs_fed': 0, 'assistant_msgs_fed': 0, 'user_msgs': 0, 'assistant_msgs': 0, 'self_msgs': 0, 'self_msgs_fed': 0, 'self_msg_ticks': 0, 'turns_fed': 0, 'feedback_events': 0, 'f2s_applied': 0, 's2f_applied': 0, 'last_trigger': None, 'last_trigger_eff': None, 'last_swaps': None, 'last_mod': {'gain_a': None, 'noise_amp': None, 'med_I': None, 'attention_temp': None, 'swap_rate': None, 'trigger_bias': None}, 'last_feedback': {}, 'last_msg': None, 'n_ticks': 0, 'ticks_since_last_msg': 0, 'last_msg_at': None, 'slow_to_fast': {'status': 'active', 'slow_mod_scale': 1.0, 'mod': {'gain_a': None, 'noise_amp': None, 'med_I': None, 'attention_temp': None, 'swap_rate': None, 'trigger_bias': None}, 'note': 'P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime.'}, 'fast_to_slow': {'status': 'awaiting_fast_runtime', 'events': 0, 'last': {}, 'last_fast_to_slow': {}, 'enabled': False, 'applied_count': 0, 'info_source': None, 'note': 'NOT YET ACTIVE: coupled runtime does not report fast->slow feedback fields/method; slow receives message text + autonomous ticks + slow->fast modulation only; closed_loop=false until fast runtime provides it'}, 'closed_loop': False, 'closed_loop_rule': 'f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active', 'chain': ['user_msg -> on_message(user) -> coupled message tick', 'assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback', 'fast salience/trigger/swaps/event -> slow feedback: AWAITING fast runtime', 'slow state -> slow_mod 6 -> fast field (slow_to_fast active)', 'slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength', 'state_dict -> coupled_state.json -> restore on next boot + idle ticks continue'], 'writeback': {'assistant_msgs_fed': 0, 'last_writeback_at': None, 'saved': False, 'state_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_realtime_test\\\\state\\\\gui_realtime_ui\\\\coupled_state.json', 'last_save_at': None}}, 'feedback': {'fast_to_slow': {}, 'slow_to_fast': {'slow_mod': {'gain_a': None, 'noise_amp': None, 'med_I': None, 'attention_temp': None, 'swap_rate': None, 'trigger_bias': None}, 'applied_every_tick': True, 'applied_count': 0, 'fields': ['gain_a', 'noise_amp', 'med_I', 'attention_temp', 'swap_rate', 'trigger_bias']}, 'loop': {'user_msgs_fed': 0, 'assistant_msgs_fed': 0, 'user_msgs': 0, 'assistant_msgs': 0, 'self_msgs': 0, 'self_msgs_fed': 0, 'self_msg_ticks': 0, 'turns_fed': 0, 'feedback_events': 0, 'f2s_applied': 0, 's2f_applied': 0, 'last_trigger': None, 'last_trigger_eff': None, 'last_swaps': None, 'last_mod': {'gain_a': None, 'noise_amp': None, 'med_I': None, 'attention_temp': None, 'swap_rate': None, 'trigger_bias': None}, 'last_feedback': {}, 'last_msg': None, 'n_ticks': 0, 'ticks_since_last_msg': 0, 'last_msg_at': None, 'slow_to_fast': {'status': 'active', 'slow_mod_scale': 1.0, 'mod': {'gain_a': None, 'noise_amp': None, 'med_I': None, 'attention_temp': None, 'swap_rate': None, 'trigger_bias': None}, 'note': 'P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime.'}, 'fast_to_slow': {'status': 'awaiting_fast_runtime', 'events': 0, 'last': {}, 'last_fast_to_slow': {}, 'enabled': False, 'applied_count': 0, 'info_source': None, 'note': 'NOT YET ACTIVE: coupled runtime does not report fast->slow feedback fields/method; slow receives message text + autonomous ticks + slow->fast modulation only; closed_loop=false until fast runtime provides it'}, 'closed_loop': False, 'closed_loop_rule': 'f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active', 'chain': ['user_msg -> on_message(user) -> coupled message tick', 'assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback', 'fast salience/trigger/swaps/event -> slow feedback: AWAITING fast runtime', 'slow state -> slow_mod 6 -> fast field (slow_to_fast active)', 'slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength', 'state_dict -> coupled_state.json -> restore on next boot + idle ticks continue'], 'writeback': {'assistant_msgs_fed': 0, 'last_writeback_at': None, 'saved': False, 'state_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_realtime_test\\\\state\\\\gui_realtime_ui\\\\coupled_state.json', 'last_save_at': None}}}, 'gate': {'used': False, 'passed': False, 'selected_facts': [], 'facts': [], 'block_present': False, 'block': '', 'reason': 'no_facts', 'gate': None, 'field_signal': None, 'field_weight': 3.0, 'gate_center': None, 'gate_temp': None, 'fact_threshold': None, 'top_k': 2, 'selected': [], 'dropped': [], 'slow_mod_scale': 1.0}, 'coupled': {'loaded': True, 'loaded_from_disk': False, 'persisted': False, 'state_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_realtime_test\\\\state\\\\gui_realtime_ui\\\\coupled_state.json', 'meta_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_realtime_test\\\\state\\\\gui_realtime_ui\\\\coupled_state.meta.json', 'state_format': 'json+base64(pickle state_dict)', 'state_bytes': 0, 'assets_dir': 'D:\\\\SurgeMind\\\\product\\\\surge_chat_v0\\\\surge_string_v2\\\\assets\\\\coupled', 'fast_assets_dir': 'D:\\\\SurgeMind\\\\product\\\\surge_chat_v0\\\\surge_string_v2\\\\assets\\\\fast', 'backend': 'coupled+f1d+lexical', 'version': 'surge-coupled-string-v2.1', 'n_nodes': 0, 'n_ticks': 0, 'history_len': 0, 'last_save_at': None, 'last_load_at': '2026-12-19T18:56:29+0800', 'ticks_restored': 0, 'load_error': None, 'restore_error': None, 'persist_error': None, 'load_ms': 2173.88, 'persist_every_ticks': 5, 'param_counts': {'new_params': 0, 'raw': {'f1d_total': 2313469, 'slow_total': None, 'fast_field': {'nodes': 0, 'dim': 2048}, 'note': 'frozen/inference only: F1d recall head 2,313,469 elements; SlowBlackbox slow_total = 12 trainable(log_tau) + 1,868,428 fixed random buffers (qwen_proj/drive_proj/sw1/sw2/mod_proj/omega); fast field has no trainable params; tokemb = frozen Qwen input-embedding lookup (35759x2048 int8, not model weights); no parameters trained/expanded in runtime', 'f1d_trainable': 0}, 'note': 'coupled reuses F1d head 2,313,469 (already counted in fast_recall) + frozen token table (data, not params); new trainable params = P1 SlowBlackbox (if any) + optional P1 fast-field trainable params; F1d head counted once.'}, 'info_config': {'p1': {'fast_swap_p0': 0.35, 'fast_med_I': 0.6, 'fast_sigma_a': 0.05, 'fast_beta_C': 3.0, 'fast_beta_sem': 1.5, 'fast_beta_a': 1.5, 'fast_dur_eta': 1.5, 'fast_kappa': 3.9384615384615387, 'cue_strength': 3.0, 'msg_drive_mult': 3.0, 'msg_w': 3.2, 'msg_field_w': 0.5, 'trig_b0': -1.5, 'trig_w_a': 1.8, 'trig_a_mid': 0.75, 'trig_a_scale': 0.35, 'trig_w_tb': 1.0, 'trig_tb_scale': 0.8, 'trig_w_attn': 0.3, 'trig_w_med': 0.5, 'trig_w_coh': 0.3, 'trig_gain': 3.0, 'seed': 20261219, 'fast_bond_tries': 16, 'fast_swap_gamma_deg': 0.5, 'fast_swap_beta_s': 0.8, 'fast_swap_beta_a': 0.8, 'fast_assoc_swap_factor': 0.5}, 'tick': {'message_ticks': 1, 'post_message_quiet': 0, 'quiet_mode': 'quiet_idle', 'med_mode': 'meditation'}, 'slow_mod_scale': 1.0, 'feedback': {'enabled': True, 'weight': 0.85, 'role_user': 1.0, 'role_assistant': 0.85, 'role_self': 0.7, 'role_idle': 0.55}, 'self_talk': {'boost': 0.0}, 'gate': {'enabled': True, 'top_k': 2, 'adaptive_topk': True, 'min_gate': 0.0, 'field_weight': 3.0, 'gate_center': 0.42, 'gate_temp': 0.22, 'fact_threshold': 0.22, 'f1d_weight': 0.6, 'field_rel_weight': 0.25, 'field_bonus': 0.4, 'slow_mod_gain_w': 0.5, 'slow_mod_attn_w': 0.5, 'slow_mod_trig_w': 0.4, 'a_ref': 1.5, 'energy_ref': 1.0, 'weights': {'trigger': 0.35, 'a': 0.3, 'attn': 0.2, 'energy': 0.15}}, 'recall': {'enabled': True, 'recent_turns': 4}, 'history': {'max_tokens': 384}}, 'note': 'persistent per-conversation state; saved every persist_every_ticks idle ticks + end of turn + close; restored on startup; keyed by conversation_id (state/<conv>/)'}, 'tick_plan': {'cue_ticks': 1, 'assistant_quiet_ticks': 1, 'turn_med_ticks': 0, 'idle_ticks': 1, 'quiet_ticks': 1, 'med_ticks': 1, 'idle_mode': 'quiet_idle', 'persist_every_ticks': 5, 'note': 'cue/message tick is driven by CoupledStringRuntime.recall/on_message; idle ticks by autonomous_tick(n) (quiet_idle/meditation); no Qwen/history/self-talk.'}, 'slow_film_note': 'run6 slow c -> FiLM v3a remains in humanlike.slow_film (separate readout from realtime.slow P1 SlowBlackbox).', 'self_talk': {'enabled': True, 'configured': True, 'mode': 'both', 'proactive_prob': 0.35, 'min_interval_s': 20.0, 'max_per_minute': 2, 'trigger_boost': 0.0, 'max_new_tokens': 48, 'max_chars': 48, 'writeback': True, 'use_film': True, 'candidate': False, 'candidates': [], 'events': [], 'last_event': None, 'last_candidate': None, 'p_speak_raw': None, 'p_speak_eff': None, 'candidates_count': 0, 'events_count': 0, 'candidate_rate': 0.0, 'due': False, 'cooldown_remaining': 0.0, 'quota_remaining': 2, 'next_allowed_at': None, 'last_text': None, 'last_at': None, 'count': 0, 'inner_count': 0, 'chat_count': 0, 'self_msgs_fed': 0, 'last_record': None, 'closing': 'autonomous_tick NEVER calls Qwen; when due=true app worker calls engine.generate_self_talk(trigger=self_talk.last_event); cooldown/quota re-checked inside; proactive chat bubble only in chat/both mode by probability; inner always recorded in both/inner.', 'note': 'P1 p_speak/refractory/chain logic unchanged (fast runtime); trigger_boost only adds to trigger_bias; candidate events are sampled by coupled engine RNG.'}}"
+    },
+    {
+      "name": "meta: humanlike variant=realtime_pure_string",
+      "ok": true,
+      "detail": "realtime_pure_string"
+    },
+    {
+      "name": "engine state: humanlike variant=realtime_pure_string",
+      "ok": true,
+      "detail": "realtime_pure_string"
+    },
+    {
+      "name": "engine state: realtime block enabled (not absent)",
+      "ok": true,
+      "detail": "{'enabled': True, 'active': True, 'fallback': False, 'present_in_engine': True}"
+    },
+    {
+      "name": "realtime not in fallback (true coupled runtime)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "raw_history_in_prompt=false",
+      "ok": true,
+      "detail": "{'raw_history_in_prompt': False, 'context_mode': 'pure_string', 'recent_turns_used': 0}"
+    },
+    {
+      "name": "pure-string context_mode",
+      "ok": true,
+      "detail": "pure_string"
+    },
+    {
+      "name": "recent_turns_used=0",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "name": "coupled runtime loaded",
+      "ok": true,
+      "detail": "{'loaded': True, 'loaded_from_disk': False, 'persisted': False, 'state_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_realtime_test\\\\state\\\\gui_realtime_ui\\\\coupled_state.json', 'meta_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_realtime_test\\\\state\\\\gui_realtime_ui\\\\coupled_state.meta.json', 'state_format': 'json+base64(pickle state_dict)', 'state_bytes': 0, 'assets_dir': 'D:\\\\SurgeMind\\\\product\\\\surge_chat_v0\\\\surge_string_v2\\\\assets\\\\coupled', 'fast_assets_dir': 'D:\\\\SurgeMind\\\\product\\\\surge_chat_v0\\\\surge_string_v2\\\\assets\\\\fast', 'backend': 'coupled+f1d+lexical', 'version': 'surge-coupled-string-v2.1', 'n_nodes': 0, 'n_ticks': 0, 'history_len': 0, 'last_save_at': None, 'last_load_at': '2026-12-19T18:56:29+0800', 'ticks_restored': 0, 'load_error': None, 'restore_error': None, 'persist_error': None, 'load_ms': 2173.88, 'persist_every_ticks': 5, 'param_counts': {'new_params': 0, 'raw': {'f1d_total': 2313469, 'slow_total': None, 'fast_field': {'nodes': 0, 'dim': 2048}, 'note': 'frozen/inference only: F1d recall head 2,313,469 elements; SlowBlackbox slow_total = 12 trainable(log_tau) + 1,868,428 fixed random buffers (qwen_proj/drive_proj/sw1/sw2/mod_proj/omega); fast field has no trainable params; tokemb = frozen Qwen input-embedding lookup (35759x2048 int8, not model weights); no parameters trained/expanded in runtime', 'f1d_trainable': 0}, 'note': 'coupled reuses F1d head 2,313,469 (already counted in fast_recall) + frozen token table (data, not params); new trainable params = P1 SlowBlackbox (if any) + optional P1 fast-field trainable params; F1d head counted once.'}, 'info_config': {'p1': {'fast_swap_p0': 0.35, 'fast_med_I': 0.6, 'fast_sigma_a': 0.05, 'fast_beta_C': 3.0, 'fast_beta_sem': 1.5, 'fast_beta_a': 1.5, 'fast_dur_eta': 1.5, 'fast_kappa': 3.9384615384615387, 'cue_strength': 3.0, 'msg_drive_mult': 3.0, 'msg_w': 3.2, 'msg_field_w': 0.5, 'trig_b0': -1.5, 'trig_w_a': 1.8, 'trig_a_mid': 0.75, 'trig_a_scale': 0.35, 'trig_w_tb': 1.0, 'trig_tb_scale': 0.8, 'trig_w_attn': 0.3, 'trig_w_med': 0.5, 'trig_w_coh': 0.3, 'trig_gain': 3.0, 'seed': 20261219, 'fast_bond_tries': 16, 'fast_swap_gamma_deg': 0.5, 'fast_swap_beta_s': 0.8, 'fast_swap_beta_a': 0.8, 'fast_assoc_swap_factor': 0.5}, 'tick': {'message_ticks': 1, 'post_message_quiet': 0, 'quiet_mode': 'quiet_idle', 'med_mode': 'meditation'}, 'slow_mod_scale': 1.0, 'feedback': {'enabled': True, 'weight': 0.85, 'role_user': 1.0, 'role_assistant': 0.85, 'role_self': 0.7, 'role_idle': 0.55}, 'self_talk': {'boost': 0.0}, 'gate': {'enabled': True, 'top_k': 2, 'adaptive_topk': True, 'min_gate': 0.0, 'field_weight': 3.0, 'gate_center': 0.42, 'gate_temp': 0.22, 'fact_threshold': 0.22, 'f1d_weight': 0.6, 'field_rel_weight': 0.25, 'field_bonus': 0.4, 'slow_mod_gain_w': 0.5, 'slow_mod_attn_w': 0.5, 'slow_mod_trig_w': 0.4, 'a_ref': 1.5, 'energy_ref': 1.0, 'weights': {'trigger': 0.35, 'a': 0.3, 'attn': 0.2, 'energy': 0.15}}, 'recall': {'enabled': True, 'recent_turns': 4}, 'history': {'max_tokens': 384}}, 'note': 'persistent per-conversation state; saved every persist_every_ticks idle ticks + end of turn + close; restored on startup; keyed by conversation_id (state/<conv>/)'}"
+    },
+    {
+      "name": "slow string: state_norm + slow_mod 6 values",
+      "ok": false,
+      "detail": "{'state_norm': None, 'slow_mod': [None, None, None, None, None, None], 'named_keys': ['gain_a', 'noise_amp', 'med_I', 'attention_temp', 'swap_rate', 'trigger_bias']}"
+    },
+    {
+      "name": "fast string: energy + trigger + swaps + ticks",
+      "ok": false,
+      "detail": "{'energy': None, 'a_mean': None, 'a_std': None, 'amplitude_mean': None, 'amplitude_std': None, 'a_top': None, 'attn_peak': None, 'trigger': None, 'trigger_raw': None, 'trigger_eff': None, 'trigger_bias': None, 'swaps': 0, 'phase_coh': None, 'med_mean': None, 'n_ticks': 0, 'tick_n': 0, 'top_tokens': []}"
+    },
+    {
+      "name": "slow->fast / fast->slow feedback structures present",
+      "ok": true,
+      "detail": "{'loop_keys': ['user_msgs_fed', 'assistant_msgs_fed', 'user_msgs', 'assistant_msgs', 'self_msgs', 'self_msgs_fed', 'self_msg_ticks', 'turns_fed', 'feedback_events', 'f2s_applied', 's2f_applied', 'last_trigger', 'last_trigger_eff', 'last_swaps', 'last_mod', 'last_feedback', 'last_msg', 'n_ticks', 'ticks_since_last_msg', 'last_msg_at', 'slow_to_fast', 'fast_to_slow', 'closed_loop', 'closed_loop_rule', 'chain', 'writeback'], 'feedback_keys': ['fast_to_slow', 'slow_to_fast', 'loop']}"
+    },
+    {
+      "name": "ribbon status shows 拟人弦·实时 + MOCK",
+      "ok": true,
+      "detail": "● 就绪 · 拟人弦·实时 · MOCK"
+    },
+    {
+      "name": "mode pill shows 拟人弦·实时 + MOCK",
+      "ok": true,
+      "detail": "拟人弦·实时 · MOCK 占位"
+    },
+    {
+      "name": "sidebar card title = 拟人弦·实时（纯弦上下文）",
+      "ok": true,
+      "detail": "拟人弦·实时（纯弦上下文）"
+    },
+    {
+      "name": "UI mode row: pure string + raw_history_in_prompt=false",
+      "ok": true,
+      "detail": "拟人弦·实时（纯弦上下文） · profile balanced · behavior3 prompt · raw_history_in_prompt=false · 最近原文进 prompt 0 轮 · 纯弦上下文：只静态 system + 【记忆】+ 当前句（不放最近原文） · temp 0.75 · top_p 0.90 · rep 1.08 · max_new 160"
+    },
+    {
+      "name": "UI fast row populated",
+      "ok": false,
+      "detail": "energy=— · 换手 swaps=0 · 快弦 tick=0"
+    },
+    {
+      "name": "UI slow row populated",
+      "ok": true,
+      "detail": "state_norm=— · tone_signal=-0.960 · slow_tone_gain=0.20 · β_eff=0.202（base 0.25）"
+    },
+    {
+      "name": "UI slow_mod row shows 6 named values",
+      "ok": true,
+      "detail": "gain_a=— · noise_amp=— · med_I=— · attention_temp=— · swap_rate=— · trigger_bias=—"
+    },
+    {
+      "name": "UI loop row shows 闭环/回写",
+      "ok": true,
+      "detail": "closed_loop=false · 慢→快 active（applied None） · scale 1.00 · 快→慢 awaiting_fast_runtime（feedback_events 0） · applied=0 · 回写 user×0 / assistant×0 · turns_fed=0 · ticks_since_msg=0 · n_ticks=0 · self_msgs_fed=0 · 回写落盘=否 · last_mod=gain_a=—/noise_amp=—/med_I=—/attention_temp=—/swap_rate=—/trigger_bias=— · chain: user_msg -> on_message(user) -> coupled message tick → assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback → fast salience/trigger/swaps/event -> slow feedback: AWAITING fast runtime → slow state -> slow_mod 6 -> fast field (slow_to_fast active) → slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength → state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+    },
+    {
+      "name": "UI tick row shows total + APP tick count",
+      "ok": true,
+      "detail": "total 0 · cue 0 / quiet 0 / med 0 · idle_total=0 · APP 后台 tick 次数 0 · 调度 ~250ms"
+    },
+    {
+      "name": "UI gate/facts row populated",
+      "ok": true,
+      "detail": "passed=false · used=false · top_k=2 · field_weight=3.00 · block=未注入 · reason=no_facts · facts: —（本轮未召回事实）"
+    },
+    {
+      "name": "humanlike chips/hint preserved",
+      "ok": true,
+      "detail": "拟人弦·实时（纯弦上下文）：快慢两根弦后台实时涨落；Qwen 只看到静态系统提示 + 【记忆】召回块 + 当前句（不放最近原文）。机制可视化 ≠ 人评/像人；fast 召回实验性、slow+FiLM 仅边界信号；仍可能记错/答非所问，不宣称已记住 / 真实情绪。"
+    },
+    {
+      "name": "idle ticks: engine tick total increased while no messages",
+      "ok": true,
+      "detail": "t0=0 now=4"
+    },
+    {
+      "name": "idle ticks: APP background tick count increased",
+      "ok": true,
+      "detail": "app_ticks=4"
+    },
+    {
+      "name": "idle ticks: fast n_ticks increased / string state changed",
+      "ok": true,
+      "detail": "{'energy0': None, 'energy': 0.10697, 'n_ticks': 4, 'slow0': None, 'slow': 1.50635}"
+    },
+    {
+      "name": "idle ticks: no Qwen call / no history write / no self-talk (app result flags)",
+      "ok": true,
+      "detail": "{'performed': True, 'skipped': False, 'qwen_called': False, 'history_written': False, 'self_talk': False, 'ticks_total': 4, 'elapsed_ms': 18.2}"
+    },
+    {
+      "name": "idle ticks: history stays empty (no self-talk turns)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "idle ticks: UI tick row updated with APP tick count",
+      "ok": true,
+      "detail": "total 4 · cue 0 / quiet 4 / med 0 · idle_total=4 · last=quiet_idle×1 · APP 后台 tick 次数 4 · 调度 ~250ms"
+    },
+    {
+      "name": "idle ticks: Tk main loop stayed responsive (heartbeat advanced)",
+      "ok": true,
+      "detail": "hb 112->139"
+    },
+    {
+      "name": "log: realtime_tick_loop_start + realtime_ticks with qwen_called/history_written=false",
+      "ok": true,
+      "detail": "D:\\SurgeMind\\app\\SurgeChat\\logs\\gui\\app_20261219-185622_24068.log"
+    },
+    {
+      "name": "turn 1: record variant=realtime_pure_string",
+      "ok": true,
+      "detail": "('realtime_pure_string', 'realtime_pure_string')"
+    },
+    {
+      "name": "turn 1: raw_history_in_prompt=false in record",
+      "ok": true,
+      "detail": "(False, False)"
+    },
+    {
+      "name": "turn 1: pure-string prompt has no recent raw turns (kept_history_turns=0)",
+      "ok": true,
+      "detail": "{'kept_history_turns': 0, 'history_in_prompt': False, 'raw_history_in_prompt': False, 'prompt_tokens': 231, 'total_tokens': 282}"
+    },
+    {
+      "name": "turn 1: reply non-empty [mock]",
+      "ok": true,
+      "detail": "[mock] 我听到你说的是「我叫林见夏，今年33岁。」。这是离线集成测试用的占"
+    },
+    {
+      "name": "turn 1: assistant writeback incremented (assistant_msgs_fed>=1)",
+      "ok": true,
+      "detail": "{'assistant_msgs_fed': 1, 'user_msgs_fed': 1, 'feedback_events': 7}"
+    },
+    {
+      "name": "turn 1: tick loop resumed after turn",
+      "ok": true,
+      "detail": "enabled=True pause=False inflight=False"
+    },
+    {
+      "name": "turn 1: FiLM mock_no_qwen (not applied in MOCK)",
+      "ok": true,
+      "detail": "{'film_applied': False, 'reason': 'mock_no_qwen', 'beta': 0.25, 'beta_eff': 0.27075}"
+    },
+    {
+      "name": "turn 2: user text is small-talk phrase",
+      "ok": true,
+      "detail": "今天下班有点累，想随便聊聊。"
+    },
+    {
+      "name": "turn 2: reply non-empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "turn 2: assistant writeback incremented to >=2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "turn 3: user text is recall question",
+      "ok": true,
+      "detail": "你还记得我叫什么名字、今年多大吗？"
+    },
+    {
+      "name": "turn 3: reply non-empty [mock]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "turn 3: fast recall facts contain name + age",
+      "ok": true,
+      "detail": "['用户今年33岁。', '用户叫林见夏。']"
+    },
+    {
+      "name": "turn 3: gate passed/used + facts injected",
+      "ok": true,
+      "detail": "{'passed': True, 'used': True, 'block_present': True, 'reason': 'ok', 'gate': 0.83587, 'field_signal': 0.53285, 'selected': ['age', 'name'], 'dropped': []}"
+    },
+    {
+      "name": "turn 3: pure-string prompt kept_history_turns=0 + raw_history_in_prompt=false",
+      "ok": true,
+      "detail": "({'max_context_tokens': 8192, 'reserve_output_tokens': 256, 'safety_margin_tokens': 16, 'budget_prompt_tokens': 7920, 'prompt_tokens': 251, 'text_tokens': 251, 'prefix_len': 0, 'kept_history_turns': 0, 'dropped_history_turns': 0, 'dropped_token_budget_turns': 0, 'history_turns_available': 0, 'user_truncated': False, 'user_chars_kept': 17, 'user_chars_total': 17, 'gen_tokens': 51, 'total_tokens': 302, 'limit': 8192, 'max_new_tokens_allowed': 160, 'within_limit': True, 'history_in_prompt': False, 'recent_turns_requested': 0, 'raw_history_in_prompt': False, 'context_mode': 'pure_string', 'history_turns_on_disk': 2, 'memory_block_present': True, 'leak_check': {'checked': True, 'mode': 'pure_string', 'raw_history_in_prompt': False, 'kept_history_turns': 0, 'history_turns_on_disk': 2, 'note': 'pure-string prompt built with empty history: only static system + optional gated 【记忆】 block + current; history is used only for coupled string state/recall and tone.prepare (not inserted into Qwen prompt)'}}, False, False)"
+    },
+    {
+      "name": "turn 3: assistant_msgs_fed==3 & user_msgs_fed>=3",
+      "ok": true,
+      "detail": "{'assistant': 3, 'user': 3, 'turns_fed': 3}"
+    },
+    {
+      "name": "turn 3: feedback_events / f2s_applied > 0",
+      "ok": true,
+      "detail": "{'feedback_events': 13, 'f2s_applied': 13, 's2f_applied': 13, 'slow_delta': None}"
+    },
+    {
+      "name": "turn 3: slow_mod 6 values + beta_eff/tone_gain present",
+      "ok": true,
+      "detail": "{'slow_mod': [1.03346, 1.45006, 0.98632, 1.07479, 1.46539, -0.22602], 'beta_eff': 0.26406, 'sf_beta_eff': 0.26648, 'tone_gain': 0.2, 'tone_signal': 0.2812}"
+    },
+    {
+      "name": "turn 3: FiLM not applied in MOCK + reason mock_no_qwen",
+      "ok": true,
+      "detail": "{'film_applied': False, 'reason': 'mock_no_qwen', 'beta': 0.25, 'beta_eff': 0.26648}"
+    },
+    {
+      "name": "turn 3: fallback false",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "UI after t3: loop row shows assistant×3 writeback",
+      "ok": true,
+      "detail": "closed_loop=true · 慢→快 active（applied None） · scale 1.00 · 快→慢 active（feedback_events 13） · applied=13 · trigger=0.841→eff 0.993 · swaps=145 · 回写 user×3 / assistant×3 · turns_fed=3 · ticks_since_msg=1 · n_ticks=13 · self_msgs_fed=0 · last_writeback=:32+0800 · 回写落盘=是 · last_mod=gain_a=1.03/noise_amp=1.45/med_I=0.99/attention_temp=1.07/swap_rate=1.47/trigger_bias=-0.23 · chain: user_msg -> on_message(user) -> coupled message tick → assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback → fast salience/trigger/swaps/event -> slow feedback (fast runtime) → slow state -> slow_mod 6 -> fast field (slow_to_fast active) → slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength → state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+    },
+    {
+      "name": "UI after t3: loop row shows 快→慢 feedback + closed state",
+      "ok": true,
+      "detail": "closed_loop=true · 慢→快 active（applied None） · scale 1.00 · 快→慢 active（feedback_events 13） · applied=13 · trigger=0.841→eff 0.993 · swaps=145 · 回写 user×3 / assistant×3 · turns_fed=3 · ticks_since_msg=1 · n_ticks=13 · self_msgs_fed=0 · last_writeback=:32+0800 · 回写落盘=是 · last_mod=gain_a=1.03/noise_amp=1.45/med_I=0.99/attention_temp=1.07/swap_rate=1.47/trigger_bias=-0.23 · chain: user_msg -> on_message(user) -> coupled message tick → assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback → fast salience/trigger/swaps/event -> slow feedback (fast runtime) → slow state -> slow_mod 6 -> fast field (slow_to_fast active) → slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength → state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+    },
+    {
+      "name": "UI after t3: gate row shows facts + passed=true",
+      "ok": true,
+      "detail": "passed=true · used=true · gate=0.836 · field_signal=0.533 · top_k=2 · field_weight=3.00 · block=已注入 · reason=ok · facts: 用户今年33岁。 · 用户叫林见夏。"
+    },
+    {
+      "name": "UI after t3: slow row has state_norm + β_eff",
+      "ok": true,
+      "detail": "state_norm=1.624 · energy=0.418 · change=0.6858 · p_med=0.047 · tone_signal=0.281 · slow_tone_gain=0.20 · β_eff=0.264（base 0.25）"
+    },
+    {
+      "name": "UI after t3: slow_mod row shows gain_a/noise_amp/...",
+      "ok": true,
+      "detail": "gain_a=1.023 · noise_amp=1.476 · med_I=1.001 · attention_temp=1.063 · swap_rate=1.462 · trigger_bias=-0.343"
+    },
+    {
+      "name": "UI after t3: FiLM row has mock_no_qwen + β_eff or base β",
+      "ok": true,
+      "detail": "未生效 · MOCK 不加载 Qwen（mock_no_qwen）· β=0.25 / β_eff=0.266 · c=— · z=— · 准备 0ms · tone_gain=0.20 · signal=0.330"
+    },
+    {
+      "name": "UI after t3: last context says pure string / no recent raw turns",
+      "ok": true,
+      "detail": "302 / 8192 tokens · 纯弦上下文：最近原文 0 轮进 Qwen（raw_history_in_prompt=false）"
+    },
+    {
+      "name": "UI after t3: status/pill still 拟人弦·实时 + MOCK",
+      "ok": true,
+      "detail": "('● 就绪 · 拟人弦·实时 · MOCK', '拟人弦·实时 · MOCK 占位')"
+    }
+  ],
+  "events": [
+    {
+      "t": 8.066,
+      "event": "ready",
+      "meta_mode": "humanlike",
+      "meta_realtime": {
+        "enabled": true,
+        "requested": true,
+        "source": "flag",
+        "forced_hybrid": false,
+        "mode": "realtime_pure_string",
+        "context_mode": "pure_string",
+        "raw_history_in_prompt": false,
+        "tick_ms": 250,
+        "tick_ms_configured": 250,
+        "top_k": 2,
+        "field_weight": 3.0,
+        "slow_mod_scale": 1.0,
+        "slow_tone_gain": 0.2,
+        "fallback_on_missing": true,
+        "active": true,
+        "fallback": false,
+        "fallback_reason": null,
+        "layout": "fast_coupled+slow_blackbox+slow_mod->fast+field_gated_recall",
+        "recent_turns_used": 0,
+        "tick_interval_ms": 250,
+        "background_tick": true,
+        "idle_mode": "quiet_idle",
+        "ticks": {
+          "total": 13,
+          "cue": 6,
+          "quiet": 7,
+          "med": 0,
+          "idle_total": 7,
+          "message_ticks": 6,
+          "user_msg_ticks": 3,
+          "assistant_msg_ticks": 3,
+          "user_msgs_fed": 3,
+          "assistant_msgs_fed": 3,
+          "self_msgs_fed": 0,
+          "self_msg_ticks": 0,
+          "ticks_since_last_msg": 1,
+          "last_mode": "quiet_idle",
+          "last_n": 1,
+          "last_at": "2026-12-19T18:56:32+0800",
+          "last_recall_at": null,
+          "last_writeback_at": "2026-12-19T18:56:32+0800",
+          "persist_pending": 0
+        },
+        "fast": {
+          "energy": 0.18817,
+          "a_mean": 0.42966,
+          "a_std": 0.05968,
+          "amplitude_mean": 0.42966,
+          "amplitude_std": 0.05968,
+          "a_top": 0.55933,
+          "attn_peak": 0.19934,
+          "trigger": 0.99335,
+          "trigger_raw": 0.84142,
+          "trigger_eff": 0.99335,
+          "trigger_bias": -0.22602,
+          "swaps": 145,
+          "phase_coh": 0.15548,
+          "med_mean": 0.0,
+          "n_ticks": 13,
+          "tick_n": 13,
+          "top_tokens": [
+            {
+              "token": "。",
+              "a": 0.5697,
+              "attn": 0.3553,
+              "cue": 0.0
+            },
+            {
+              "token": "夏",
+              "a": 0.5548,
+              "attn": 0.0252,
+              "cue": 0.0
+            },
+            {
+              "token": "今年",
+              "a": 0.5535,
+              "attn": 0.1691,
+              "cue": 0.0
+            },
+            {
+              "token": "链路",
+              "a": 0.5015,
+              "attn": 0.0654,
+              "cue": 0.0
+            },
+            {
+              "token": "持久",
+              "a": 0.4967,
+              "attn": 0.0449,
+              "cue": 0.0
+            }
+          ]
+        },
+        "slow": {
+          "norm": 1.62407,
+          "state_norm": 1.62407,
+          "energy": 0.41804,
+          "change": 0.68576,
+          "p_med": 0.04743,
+          "slow_mod": [
+            1.03346,
+            1.45006,
+            0.98632,
+            1.07479,
+            1.46539,
+            -0.22602
+          ],
+          "slow_mod_named": {
+            "gain_a": 1.02279,
+            "noise_amp": 1.47588,
+            "med_I": 1.00144,
+            "attention_temp": 1.06314,
+            "swap_rate": 1.46213,
+            "trigger_bias": -0.34274
+          },
+          "slow_mod_scale": 1.0,
+          "n_ticks": 13,
+          "note": "P1 SlowBlackbox state + slow_mod(6)->fast field; separate from slow+FiLM run6 c (slow_film).",
+          "tone_gain": 0.2,
+          "tone_signal": 0.2812,
+          "beta_base": 0.25,
+          "beta_eff": 0.26406
+        },
+        "slow_tone": {
+          "beta_base": 0.25,
+          "beta_eff": 0.26406,
+          "slow_tone_gain": 0.2,
+          "slow_tone_signal": 0.2812,
+          "slow_tone_signal_raw": 0.1406,
+          "slow_tone_signal_components": {
+            "norm": 0.20678,
+            "energy": 0.3402,
+            "atten": 0.4986,
+            "med": -0.1368,
+            "trigger": -0.7534,
+            "swap": 0.77565,
+            "gain": 0.3346,
+            "noise": 0.7501
+          },
+          "factor": 1.05624,
+          "factor_raw": 1.05624,
+          "clip": [
+            0.75,
+            1.25
+          ],
+          "signal_available": true,
+          "formula": "beta_eff = beta_base * clip(1 + slow_tone_gain * slow_tone_signal, beta_min, beta_max)",
+          "note": "experimental persistent-slow -> FiLM strength coupling; scales residual beta only; v3a c/z direction unchanged; not human-rated; slow_tone_gain=0 -> beta_eff=beta_base",
+          "beta_eff_used_this_turn": 0.26648
+        },
+        "loop": {
+          "user_msgs_fed": 3,
+          "assistant_msgs_fed": 3,
+          "user_msgs": 3,
+          "assistant_msgs": 3,
+          "self_msgs": 0,
+          "self_msgs_fed": 0,
+          "self_msg_ticks": 0,
+          "turns_fed": 3,
+          "feedback_events": 13,
+          "f2s_applied": 13,
+          "s2f_applied": 13,
+          "last_trigger": 0.84142,
+          "last_trigger_eff": 0.99335,
+          "last_swaps": 145,
+          "last_mod": {
+            "gain_a": 1.03346,
+            "noise_amp": 1.45006,
+            "med_I": 0.98632,
+            "attention_temp": 1.07479,
+            "swap_rate": 1.46539,
+            "trigger_bias": -0.22602
+          },
+          "last_feedback": {
+            "fast_to_slow": {
+              "enabled": true,
+              "trigger": 0.04242,
+              "trigger_eff": 9e-05,
+              "salience": 0.04242,
+              "swaps": 0,
+              "swaps_delta": 0,
+              "event": 0.8758,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "slow_delta": 0.53333,
+              "last_role": "idle",
+              "role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "slow_to_fast": {
+              "slow_mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "applied_every_tick": true,
+              "applied_count": 4,
+              "fields": [
+                "gain_a",
+                "noise_amp",
+                "med_I",
+                "attention_temp",
+                "swap_rate",
+                "trigger_bias"
+              ]
+            },
+            "event": 0.8758,
+            "role": "idle",
+            "tick_n": 4,
+            "trigger_raw": 0.04242,
+            "trigger_eff": 9e-05,
+            "a_mean": 0.32707,
+            "a_top": 0.32707,
+            "energy": 0.10697,
+            "attn_peak": 1.0,
+            "swaps_delta": 0,
+            "swaps_total": 0,
+            "p_msg_wins": 0.0,
+            "cue_match": 0.0,
+            "fb_norm": 0.8758,
+            "fb_weight": 0.85,
+            "slow_state_norm": 1.50635,
+            "slow_delta": 0.53333,
+            "mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "enabled": true,
+            "trigger": 0.04242,
+            "salience": 0.04242,
+            "swaps": 0,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "last_role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "last_msg": "2026-12-19T18:56:32+0800",
+          "n_ticks": 13,
+          "ticks_since_last_msg": 1,
+          "last_msg_at": "2026-12-19T18:56:32+0800",
+          "slow_to_fast": {
+            "status": "active",
+            "slow_mod_scale": 1.0,
+            "mod": {
+              "gain_a": 1.03346,
+              "noise_amp": 1.45006,
+              "med_I": 0.98632,
+              "attention_temp": 1.07479,
+              "swap_rate": 1.46539,
+              "trigger_bias": -0.22602
+            },
+            "note": "P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime."
+          },
+          "fast_to_slow": {
+            "status": "active",
+            "events": 13,
+            "last": {
+              "fast_to_slow": {
+                "enabled": true,
+                "trigger": 0.04242,
+                "trigger_eff": 9e-05,
+                "salience": 0.04242,
+                "swaps": 0,
+                "swaps_delta": 0,
+                "event": 0.8758,
+                "applied_count": 4,
+                "last_applied_at": 4,
+                "slow_delta": 0.53333,
+                "last_role": "idle",
+                "role": "idle",
+                "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+              },
+              "slow_to_fast": {
+                "slow_mod": {
+                  "gain_a": 1.02279,
+                  "noise_amp": 1.47588,
+                  "med_I": 1.00144,
+                  "attention_temp": 1.06314,
+                  "swap_rate": 1.46213,
+                  "trigger_bias": -0.34274
+                },
+                "applied_every_tick": true,
+                "applied_count": 4,
+                "fields": [
+                  "gain_a",
+                  "noise_amp",
+                  "med_I",
+                  "attention_temp",
+                  "swap_rate",
+                  "trigger_bias"
+                ]
+              },
+              "event": 0.8758,
+              "role": "idle",
+              "tick_n": 4,
+              "trigger_raw": 0.04242,
+              "trigger_eff": 9e-05,
+              "a_mean": 0.32707,
+              "a_top": 0.32707,
+              "energy": 0.10697,
+              "attn_peak": 1.0,
+              "swaps_delta": 0,
+              "swaps_total": 0,
+              "p_msg_wins": 0.0,
+              "cue_match": 0.0,
+              "fb_norm": 0.8758,
+              "fb_weight": 0.85,
+              "slow_state_norm": 1.50635,
+              "slow_delta": 0.53333,
+              "mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "enabled": true,
+              "trigger": 0.04242,
+              "salience": 0.04242,
+              "swaps": 0,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "last_role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "last_fast_to_slow": {
+              "enabled": true,
+              "trigger": 0.75465,
+              "trigger_eff": 0.96678,
+              "salience": 0.75465,
+              "swaps": 145,
+              "swaps_delta": 25,
+              "event": 1.2625,
+              "applied_count": 13,
+              "last_applied_at": 13,
+              "slow_delta": 0.58614,
+              "last_role": "idle",
+              "role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "enabled": true,
+            "applied_count": 13,
+            "info_source": "info",
+            "note": "fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state"
+          },
+          "closed_loop": true,
+          "closed_loop_rule": "f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active",
+          "chain": [
+            "user_msg -> on_message(user) -> coupled message tick",
+            "assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback",
+            "fast salience/trigger/swaps/event -> slow feedback (fast runtime)",
+            "slow state -> slow_mod 6 -> fast field (slow_to_fast active)",
+            "slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength",
+            "state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+          ],
+          "writeback": {
+            "assistant_msgs_fed": 3,
+            "last_writeback_at": "2026-12-19T18:56:32+0800",
+            "saved": true,
+            "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+            "last_save_at": "2026-12-19T18:56:32+0800"
+          }
+        },
+        "feedback": {
+          "fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.04242,
+            "trigger_eff": 9e-05,
+            "salience": 0.04242,
+            "swaps": 0,
+            "swaps_delta": 0,
+            "event": 0.8758,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "slow_delta": 0.53333,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "slow_to_fast": {
+            "slow_mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "applied_every_tick": true,
+            "applied_count": 4,
+            "fields": [
+              "gain_a",
+              "noise_amp",
+              "med_I",
+              "attention_temp",
+              "swap_rate",
+              "trigger_bias"
+            ]
+          },
+          "loop": {
+            "user_msgs_fed": 3,
+            "assistant_msgs_fed": 3,
+            "user_msgs": 3,
+            "assistant_msgs": 3,
+            "self_msgs": 0,
+            "self_msgs_fed": 0,
+            "self_msg_ticks": 0,
+            "turns_fed": 3,
+            "feedback_events": 13,
+            "f2s_applied": 13,
+            "s2f_applied": 13,
+            "last_trigger": 0.84142,
+            "last_trigger_eff": 0.99335,
+            "last_swaps": 145,
+            "last_mod": {
+              "gain_a": 1.03346,
+              "noise_amp": 1.45006,
+              "med_I": 0.98632,
+              "attention_temp": 1.07479,
+              "swap_rate": 1.46539,
+              "trigger_bias": -0.22602
+            },
+            "last_feedback": {
+              "fast_to_slow": {
+                "enabled": true,
+                "trigger": 0.04242,
+                "trigger_eff": 9e-05,
+                "salience": 0.04242,
+                "swaps": 0,
+                "swaps_delta": 0,
+                "event": 0.8758,
+                "applied_count": 4,
+                "last_applied_at": 4,
+                "slow_delta": 0.53333,
+                "last_role": "idle",
+                "role": "idle",
+                "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+              },
+              "slow_to_fast": {
+                "slow_mod": {
+                  "gain_a": 1.02279,
+                  "noise_amp": 1.47588,
+                  "med_I": 1.00144,
+                  "attention_temp": 1.06314,
+                  "swap_rate": 1.46213,
+                  "trigger_bias": -0.34274
+                },
+                "applied_every_tick": true,
+                "applied_count": 4,
+                "fields": [
+                  "gain_a",
+                  "noise_amp",
+                  "med_I",
+                  "attention_temp",
+                  "swap_rate",
+                  "trigger_bias"
+                ]
+              },
+              "event": 0.8758,
+              "role": "idle",
+              "tick_n": 4,
+              "trigger_raw": 0.04242,
+              "trigger_eff": 9e-05,
+              "a_mean": 0.32707,
+              "a_top": 0.32707,
+              "energy": 0.10697,
+              "attn_peak": 1.0,
+              "swaps_delta": 0,
+              "swaps_total": 0,
+              "p_msg_wins": 0.0,
+              "cue_match": 0.0,
+              "fb_norm": 0.8758,
+              "fb_weight": 0.85,
+              "slow_state_norm": 1.50635,
+              "slow_delta": 0.53333,
+              "mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "enabled": true,
+              "trigger": 0.04242,
+              "salience": 0.04242,
+              "swaps": 0,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "last_role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "last_msg": "2026-12-19T18:56:32+0800",
+            "n_ticks": 13,
+            "ticks_since_last_msg": 1,
+            "last_msg_at": "2026-12-19T18:56:32+0800",
+            "slow_to_fast": {
+              "status": "active",
+              "slow_mod_scale": 1.0,
+              "mod": {
+                "gain_a": 1.03346,
+                "noise_amp": 1.45006,
+                "med_I": 0.98632,
+                "attention_temp": 1.07479,
+                "swap_rate": 1.46539,
+                "trigger_bias": -0.22602
+              },
+              "note": "P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime."
+            },
+            "fast_to_slow": {
+              "status": "active",
+              "events": 13,
+              "last": {
+                "fast_to_slow": {
+                  "enabled": true,
+                  "trigger": 0.04242,
+                  "trigger_eff": 9e-05,
+                  "salience": 0.04242,
+                  "swaps": 0,
+                  "swaps_delta": 0,
+                  "event": 0.8758,
+                  "applied_count": 4,
+                  "last_applied_at": 4,
+                  "slow_delta": 0.53333,
+                  "last_role": "idle",
+                  "role": "idle",
+                  "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+                },
+                "slow_to_fast": {
+                  "slow_mod": {
+                    "gain_a": 1.02279,
+                    "noise_amp": 1.47588,
+                    "med_I": 1.00144,
+                    "attention_temp": 1.06314,
+                    "swap_rate": 1.46213,
+                    "trigger_bias": -0.34274
+                  },
+                  "applied_every_tick": true,
+                  "applied_count": 4,
+                  "fields": [
+                    "gain_a",
+                    "noise_amp",
+                    "med_I",
+                    "attention_temp",
+                    "swap_rate",
+                    "trigger_bias"
+                  ]
+                },
+                "event": 0.8758,
+                "role": "idle",
+                "tick_n": 4,
+                "trigger_raw": 0.04242,
+                "trigger_eff": 9e-05,
+                "a_mean": 0.32707,
+                "a_top": 0.32707,
+                "energy": 0.10697,
+                "attn_peak": 1.0,
+                "swaps_delta": 0,
+                "swaps_total": 0,
+                "p_msg_wins": 0.0,
+                "cue_match": 0.0,
+                "fb_norm": 0.8758,
+                "fb_weight": 0.85,
+                "slow_state_norm": 1.50635,
+                "slow_delta": 0.53333,
+                "mod": {
+                  "gain_a": 1.02279,
+                  "noise_amp": 1.47588,
+                  "med_I": 1.00144,
+                  "attention_temp": 1.06314,
+                  "swap_rate": 1.46213,
+                  "trigger_bias": -0.34274
+                },
+                "enabled": true,
+                "trigger": 0.04242,
+                "salience": 0.04242,
+                "swaps": 0,
+                "applied_count": 4,
+                "last_applied_at": 4,
+                "last_role": "idle",
+                "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+              },
+              "last_fast_to_slow": {
+                "enabled": true,
+                "trigger": 0.75465,
+                "trigger_eff": 0.96678,
+                "salience": 0.75465,
+                "swaps": 145,
+                "swaps_delta": 25,
+                "event": 1.2625,
+                "applied_count": 13,
+                "last_applied_at": 13,
+                "slow_delta": 0.58614,
+                "last_role": "idle",
+                "role": "idle",
+                "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+              },
+              "enabled": true,
+              "applied_count": 13,
+              "info_source": "info",
+              "note": "fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state"
+            },
+            "closed_loop": true,
+            "closed_loop_rule": "f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active",
+            "chain": [
+              "user_msg -> on_message(user) -> coupled message tick",
+              "assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback",
+              "fast salience/trigger/swaps/event -> slow feedback (fast runtime)",
+              "slow state -> slow_mod 6 -> fast field (slow_to_fast active)",
+              "slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength",
+              "state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+            ],
+            "writeback": {
+              "assistant_msgs_fed": 3,
+              "last_writeback_at": "2026-12-19T18:56:32+0800",
+              "saved": true,
+              "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+              "last_save_at": "2026-12-19T18:56:32+0800"
+            }
+          }
+        },
+        "gate": {
+          "used": true,
+          "passed": true,
+          "selected_facts": [
+            "用户今年33岁。",
+            "用户叫林见夏。"
+          ],
+          "facts": [
+            "用户今年33岁。",
+            "用户叫林见夏。"
+          ],
+          "block_present": true,
+          "block": "【记忆】- 用户今年33岁。 - 用户叫林见夏。",
+          "reason": "ok",
+          "gate": 0.83587,
+          "field_signal": 0.53285,
+          "field_weight": 3.0,
+          "gate_center": 0.42,
+          "gate_temp": 0.22,
+          "fact_threshold": 0.22,
+          "top_k": 2,
+          "selected": [
+            "age",
+            "name"
+          ],
+          "dropped": [],
+          "slow_mod_scale": 1.0
+        },
+        "coupled": {
+          "loaded": true,
+          "loaded_from_disk": false,
+          "persisted": true,
+          "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+          "meta_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.meta.json",
+          "state_format": "json+base64(pickle state_dict)",
+          "state_bytes": 211141,
+          "assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\coupled",
+          "fast_assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\fast",
+          "backend": "coupled+f1d+lexical",
+          "version": "surge-coupled-string-v2.1",
+          "n_nodes": 63,
+          "n_ticks": 13,
+          "history_len": 6,
+          "last_save_at": "2026-12-19T18:56:32+0800",
+          "last_load_at": "2026-12-19T18:56:29+0800",
+          "ticks_restored": 0,
+          "load_error": null,
+          "restore_error": null,
+          "persist_error": null,
+          "load_ms": 2173.88,
+          "persist_every_ticks": 5,
+          "param_counts": {
+            "new_params": 1868440,
+            "raw": {
+              "f1d_total": 2313469,
+              "slow_total": 1868440,
+              "fast_field": {
+                "nodes": 63,
+                "dim": 2048
+              },
+              "note": "frozen/inference only: F1d recall head 2,313,469 elements; SlowBlackbox slow_total = 12 trainable(log_tau) + 1,868,428 fixed random buffers (qwen_proj/drive_proj/sw1/sw2/mod_proj/omega); fast field has no trainable params; tokemb = frozen Qwen input-embedding lookup (35759x2048 int8, not model weights); no parameters trained/expanded in runtime",
+              "f1d_trainable": 0,
+              "slow_trainable": 12,
+              "slow_fixed_buffers": 1868428
+            },
+            "note": "coupled reuses F1d head 2,313,469 (already counted in fast_recall) + frozen token table (data, not params); new trainable params = P1 SlowBlackbox (if any) + optional P1 fast-field trainable params; F1d head counted once."
+          },
+          "info_config": {
+            "p1": {
+              "fast_swap_p0": 0.35,
+              "fast_med_I": 0.6,
+              "fast_sigma_a": 0.05,
+              "fast_beta_C": 3.0,
+              "fast_beta_sem": 1.5,
+              "fast_beta_a": 1.5,
+              "fast_dur_eta": 1.5,
+              "fast_kappa": 3.9384615384615387,
+              "cue_strength": 3.0,
+              "msg_drive_mult": 3.0,
+              "msg_w": 3.2,
+              "msg_field_w": 0.5,
+              "trig_b0": -1.5,
+              "trig_w_a": 1.8,
+              "trig_a_mid": 0.75,
+              "trig_a_scale": 0.35,
+              "trig_w_tb": 1.0,
+              "trig_tb_scale": 0.8,
+              "trig_w_attn": 0.3,
+              "trig_w_med": 0.5,
+              "trig_w_coh": 0.3,
+              "trig_gain": 3.0,
+              "seed": 20261219,
+              "fast_bond_tries": 16,
+              "fast_swap_gamma_deg": 0.5,
+              "fast_swap_beta_s": 0.8,
+              "fast_swap_beta_a": 0.8,
+              "fast_assoc_swap_factor": 0.5
+            },
+            "tick": {
+              "message_ticks": 1,
+              "post_message_quiet": 0,
+              "quiet_mode": "quiet_idle",
+              "med_mode": "meditation"
+            },
+            "slow_mod_scale": 1.0,
+            "feedback": {
+              "enabled": true,
+              "weight": 0.85,
+              "role_user": 1.0,
+              "role_assistant": 0.85,
+              "role_self": 0.7,
+              "role_idle": 0.55
+            },
+            "self_talk": {
+              "boost": 0.0
+            },
+            "gate": {
+              "enabled": true,
+              "top_k": 2,
+              "adaptive_topk": true,
+              "min_gate": 0.0,
+              "field_weight": 3.0,
+              "gate_center": 0.42,
+              "gate_temp": 0.22,
+              "fact_threshold": 0.22,
+              "f1d_weight": 0.6,
+              "field_rel_weight": 0.25,
+              "field_bonus": 0.4,
+              "slow_mod_gain_w": 0.5,
+              "slow_mod_attn_w": 0.5,
+              "slow_mod_trig_w": 0.4,
+              "a_ref": 1.5,
+              "energy_ref": 1.0,
+              "weights": {
+                "trigger": 0.35,
+                "a": 0.3,
+                "attn": 0.2,
+                "energy": 0.15
+              }
+            },
+            "recall": {
+              "enabled": true,
+              "recent_turns": 4
+            },
+            "history": {
+              "max_tokens": 384
+            }
+          },
+          "note": "persistent per-conversation state; saved every persist_every_ticks idle ticks + end of turn + close; restored on startup; keyed by conversation_id (state/<conv>/)"
+        },
+        "tick_plan": {
+          "cue_ticks": 1,
+          "assistant_quiet_ticks": 1,
+          "turn_med_ticks": 0,
+          "idle_ticks": 1,
+          "quiet_ticks": 1,
+          "med_ticks": 1,
+          "idle_mode": "quiet_idle",
+          "persist_every_ticks": 5,
+          "note": "cue/message tick is driven by CoupledStringRuntime.recall/on_message; idle ticks by autonomous_tick(n) (quiet_idle/meditation); no Qwen/history/self-talk."
+        },
+        "slow_film_note": "run6 slow c -> FiLM v3a remains in humanlike.slow_film (separate readout from realtime.slow P1 SlowBlackbox).",
+        "self_talk": {
+          "enabled": true,
+          "configured": true,
+          "mode": "both",
+          "proactive_prob": 0.35,
+          "min_interval_s": 20.0,
+          "max_per_minute": 2,
+          "trigger_boost": 0.0,
+          "max_new_tokens": 48,
+          "max_chars": 48,
+          "writeback": true,
+          "use_film": true,
+          "candidate": true,
+          "candidates": [
+            {
+              "tick": 8,
+              "mode": "message",
+              "role": "user",
+              "candidate": true,
+              "p_speak_raw": 0.84182,
+              "p_speak_eff": 0.99341,
+              "cand_prob": 0.81283,
+              "draw": 0.21143,
+              "refractory": 1.0,
+              "chain_budget": 0.9656,
+              "chain_len": 0,
+              "phase": "after_message",
+              "salience": 0.0
+            },
+            {
+              "tick": 35,
+              "mode": "quiet_idle",
+              "role": "idle",
+              "candidate": true,
+              "p_speak_raw": 0.12803,
+              "p_speak_eff": 0.00316,
+              "cand_prob": 0.06194,
+              "draw": 0.01951,
+              "refractory": 0.501,
+              "chain_budget": 0.9656,
+              "chain_len": 0,
+              "phase": "idle",
+              "salience": 0.0
+            }
+          ],
+          "events": [
+            {
+              "tick": 44,
+              "mode": "quiet_idle",
+              "role": "idle",
+              "candidate": false,
+              "p_speak_raw": 0.1266,
+              "p_speak_eff": 0.00304,
+              "cand_prob": 0.02316,
+              "draw": 0.52905,
+              "refractory": 0.2175,
+              "chain_budget": 0.8411,
+              "chain_len": 1,
+              "phase": "idle",
+              "salience": 0.0
+            }
+          ],
+          "last_event": {
+            "tick": 35,
+            "mode": "quiet_idle",
+            "role": "idle",
+            "candidate": true,
+            "p_speak_raw": 0.12803,
+            "p_speak_eff": 0.00316,
+            "cand_prob": 0.06194,
+            "draw": 0.01951,
+            "refractory": 0.501,
+            "chain_budget": 0.9656,
+            "chain_len": 0,
+            "phase": "idle",
+            "salience": 0.0
+          },
+          "last_candidate": {
+            "tick": 35,
+            "mode": "quiet_idle",
+            "role": "idle",
+            "candidate": true,
+            "p_speak_raw": 0.12803,
+            "p_speak_eff": 0.00316,
+            "cand_prob": 0.06194,
+            "draw": 0.01951,
+            "refractory": 0.501,
+            "chain_budget": 0.9656,
+            "chain_len": 0,
+            "phase": "idle",
+            "salience": 0.0
+          },
+          "p_speak_raw": 0.12803,
+          "p_speak_eff": 0.00316,
+          "candidates_count": 2,
+          "events_count": 44,
+          "candidate_rate": 0.04545,
+          "due": true,
+          "cooldown_remaining": 0.0,
+          "quota_remaining": 2,
+          "next_allowed_at": null,
+          "last_text": null,
+          "last_at": null,
+          "count": 0,
+          "inner_count": 0,
+          "chat_count": 0,
+          "self_msgs_fed": 0,
+          "last_record": null,
+          "closing": "autonomous_tick NEVER calls Qwen; when due=true app worker calls engine.generate_self_talk(trigger=self_talk.last_event); cooldown/quota re-checked inside; proactive chat bubble only in chat/both mode by probability; inner always recorded in both/inner.",
+          "note": "P1 p_speak/refractory/chain logic unchanged (fast runtime); trigger_boost only adds to trigger_bias; candidate events are sampled by coupled engine RNG."
+        },
+        "safety_bypass": false,
+        "tick_scope": "user_message_in_recall+assistant_writeback+quiet/med+persist",
+        "writeback_this_turn": {
+          "assistant_ingested": true,
+          "quiet_ticks": 1,
+          "med_ticks": 0,
+          "saved": true,
+          "last_writeback_at": "2026-12-19T18:56:32+0800",
+          "n_ticks": 7,
+          "assistant_msgs_fed": 1,
+          "user_msgs_fed": 1
+        },
+        "memory_block_present": true,
+        "facts": [
+          "用户今年33岁。",
+          "用户叫林见夏。"
+        ],
+        "beta_eff_used_this_turn": 0.26648,
+        "beta_eff_applied_this_turn": null
+      },
+      "state_variant": "realtime_pure_string",
+      "state_raw_history": false,
+      "rt_enabled": true,
+      "rt_fallback": false,
+      "rt_fallback_reason": null,
+      "rt_raw": false,
+      "rt_context_mode": "pure_string",
+      "coupled": {
+        "loaded": true,
+        "loaded_from_disk": false,
+        "persisted": false,
+        "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+        "meta_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.meta.json",
+        "state_format": "json+base64(pickle state_dict)",
+        "state_bytes": 0,
+        "assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\coupled",
+        "fast_assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\fast",
+        "backend": "coupled+f1d+lexical",
+        "version": "surge-coupled-string-v2.1",
+        "n_nodes": 0,
+        "n_ticks": 0,
+        "history_len": 0,
+        "last_save_at": null,
+        "last_load_at": "2026-12-19T18:56:29+0800",
+        "ticks_restored": 0,
+        "load_error": null,
+        "restore_error": null,
+        "persist_error": null,
+        "load_ms": 2173.88,
+        "persist_every_ticks": 5,
+        "param_counts": {
+          "new_params": 0,
+          "raw": {
+            "f1d_total": 2313469,
+            "slow_total": null,
+            "fast_field": {
+              "nodes": 0,
+              "dim": 2048
+            },
+            "note": "frozen/inference only: F1d recall head 2,313,469 elements; SlowBlackbox slow_total = 12 trainable(log_tau) + 1,868,428 fixed random buffers (qwen_proj/drive_proj/sw1/sw2/mod_proj/omega); fast field has no trainable params; tokemb = frozen Qwen input-embedding lookup (35759x2048 int8, not model weights); no parameters trained/expanded in runtime",
+            "f1d_trainable": 0
+          },
+          "note": "coupled reuses F1d head 2,313,469 (already counted in fast_recall) + frozen token table (data, not params); new trainable params = P1 SlowBlackbox (if any) + optional P1 fast-field trainable params; F1d head counted once."
+        },
+        "info_config": {
+          "p1": {
+            "fast_swap_p0": 0.35,
+            "fast_med_I": 0.6,
+            "fast_sigma_a": 0.05,
+            "fast_beta_C": 3.0,
+            "fast_beta_sem": 1.5,
+            "fast_beta_a": 1.5,
+            "fast_dur_eta": 1.5,
+            "fast_kappa": 3.9384615384615387,
+            "cue_strength": 3.0,
+            "msg_drive_mult": 3.0,
+            "msg_w": 3.2,
+            "msg_field_w": 0.5,
+            "trig_b0": -1.5,
+            "trig_w_a": 1.8,
+            "trig_a_mid": 0.75,
+            "trig_a_scale": 0.35,
+            "trig_w_tb": 1.0,
+            "trig_tb_scale": 0.8,
+            "trig_w_attn": 0.3,
+            "trig_w_med": 0.5,
+            "trig_w_coh": 0.3,
+            "trig_gain": 3.0,
+            "seed": 20261219,
+            "fast_bond_tries": 16,
+            "fast_swap_gamma_deg": 0.5,
+            "fast_swap_beta_s": 0.8,
+            "fast_swap_beta_a": 0.8,
+            "fast_assoc_swap_factor": 0.5
+          },
+          "tick": {
+            "message_ticks": 1,
+            "post_message_quiet": 0,
+            "quiet_mode": "quiet_idle",
+            "med_mode": "meditation"
+          },
+          "slow_mod_scale": 1.0,
+          "feedback": {
+            "enabled": true,
+            "weight": 0.85,
+            "role_user": 1.0,
+            "role_assistant": 0.85,
+            "role_self": 0.7,
+            "role_idle": 0.55
+          },
+          "self_talk": {
+            "boost": 0.0
+          },
+          "gate": {
+            "enabled": true,
+            "top_k": 2,
+            "adaptive_topk": true,
+            "min_gate": 0.0,
+            "field_weight": 3.0,
+            "gate_center": 0.42,
+            "gate_temp": 0.22,
+            "fact_threshold": 0.22,
+            "f1d_weight": 0.6,
+            "field_rel_weight": 0.25,
+            "field_bonus": 0.4,
+            "slow_mod_gain_w": 0.5,
+            "slow_mod_attn_w": 0.5,
+            "slow_mod_trig_w": 0.4,
+            "a_ref": 1.5,
+            "energy_ref": 1.0,
+            "weights": {
+              "trigger": 0.35,
+              "a": 0.3,
+              "attn": 0.2,
+              "energy": 0.15
+            }
+          },
+          "recall": {
+            "enabled": true,
+            "recent_turns": 4
+          },
+          "history": {
+            "max_tokens": 384
+          }
+        },
+        "note": "persistent per-conversation state; saved every persist_every_ticks idle ticks + end of turn + close; restored on startup; keyed by conversation_id (state/<conv>/)"
+      },
+      "ticks": {
+        "total": 0,
+        "cue": 0,
+        "quiet": 0,
+        "med": 0,
+        "idle_total": 0,
+        "message_ticks": 0,
+        "user_msg_ticks": 0,
+        "assistant_msg_ticks": 0,
+        "user_msgs_fed": 0,
+        "assistant_msgs_fed": 0,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "ticks_since_last_msg": 0,
+        "last_mode": null,
+        "last_n": 0,
+        "last_at": null,
+        "last_recall_at": null,
+        "last_writeback_at": null,
+        "persist_pending": 0
+      },
+      "slow_keys": [
+        "norm",
+        "state_norm",
+        "energy",
+        "change",
+        "p_med",
+        "slow_mod",
+        "slow_mod_named",
+        "slow_mod_scale",
+        "n_ticks",
+        "note",
+        "tone_gain",
+        "tone_signal",
+        "beta_base",
+        "beta_eff"
+      ],
+      "fast_keys": [
+        "energy",
+        "a_mean",
+        "a_std",
+        "amplitude_mean",
+        "amplitude_std",
+        "a_top",
+        "attn_peak",
+        "trigger",
+        "trigger_raw",
+        "trigger_eff",
+        "trigger_bias",
+        "swaps",
+        "phase_coh",
+        "med_mean",
+        "n_ticks",
+        "tick_n",
+        "top_tokens"
+      ]
+    },
+    {
+      "t": 8.067,
+      "event": "idle_wait_start",
+      "ticks_total": 0,
+      "app_ticks": 0,
+      "energy": null,
+      "slow_norm": null
+    },
+    {
+      "t": 9.519,
+      "event": "idle_wait_done",
+      "waited": 1.45,
+      "app_ticks": 4,
+      "ticks_total": 4,
+      "t0": 0,
+      "fast": {
+        "energy": 0.10697,
+        "a_mean": 0.32707,
+        "a_std": 0.0,
+        "amplitude_mean": 0.32707,
+        "amplitude_std": 0.0,
+        "a_top": 0.32707,
+        "attn_peak": 1.0,
+        "trigger": 0.00024,
+        "trigger_raw": 0.05822,
+        "trigger_eff": 0.00024,
+        "trigger_bias": -0.34274,
+        "swaps": 0,
+        "phase_coh": 1.0,
+        "med_mean": 0.0,
+        "n_ticks": 4,
+        "tick_n": 4,
+        "top_tokens": [
+          {
+            "token": "。",
+            "a": 0.3271,
+            "attn": 1.0,
+            "cue": 0.0
+          }
+        ]
+      },
+      "slow": {
+        "norm": 1.50635,
+        "state_norm": 1.50635,
+        "energy": 0.39475,
+        "change": 0.64802,
+        "p_med": 0.04743,
+        "slow_mod": [
+          1.02279,
+          1.47588,
+          1.00144,
+          1.06314,
+          1.46213,
+          -0.34274
+        ],
+        "slow_mod_named": {
+          "gain_a": 1.02279,
+          "noise_amp": 1.47588,
+          "med_I": 1.00144,
+          "attention_temp": 1.06314,
+          "swap_rate": 1.46213,
+          "trigger_bias": -0.34274
+        },
+        "slow_mod_scale": 1.0,
+        "n_ticks": 4,
+        "note": "P1 SlowBlackbox state + slow_mod(6)->fast field; separate from slow+FiLM run6 c (slow_film).",
+        "tone_gain": 0.2,
+        "tone_signal": 0.07307,
+        "beta_base": 0.25,
+        "beta_eff": 0.25365
+      },
+      "loop": {
+        "user_msgs_fed": 0,
+        "assistant_msgs_fed": 0,
+        "user_msgs": 0,
+        "assistant_msgs": 0,
+        "self_msgs": 0,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "turns_fed": 0,
+        "feedback_events": 4,
+        "f2s_applied": 4,
+        "s2f_applied": 4,
+        "last_trigger": 0.05822,
+        "last_trigger_eff": 0.00024,
+        "last_swaps": 0,
+        "last_mod": {
+          "gain_a": 1.02279,
+          "noise_amp": 1.47588,
+          "med_I": 1.00144,
+          "attention_temp": 1.06314,
+          "swap_rate": 1.46213,
+          "trigger_bias": -0.34274
+        },
+        "last_feedback": {
+          "fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.04242,
+            "trigger_eff": 9e-05,
+            "salience": 0.04242,
+            "swaps": 0,
+            "swaps_delta": 0,
+            "event": 0.8758,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "slow_delta": 0.53333,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "slow_to_fast": {
+            "slow_mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "applied_every_tick": true,
+            "applied_count": 4,
+            "fields": [
+              "gain_a",
+              "noise_amp",
+              "med_I",
+              "attention_temp",
+              "swap_rate",
+              "trigger_bias"
+            ]
+          },
+          "event": 0.8758,
+          "role": "idle",
+          "tick_n": 4,
+          "trigger_raw": 0.04242,
+          "trigger_eff": 9e-05,
+          "a_mean": 0.32707,
+          "a_top": 0.32707,
+          "energy": 0.10697,
+          "attn_peak": 1.0,
+          "swaps_delta": 0,
+          "swaps_total": 0,
+          "p_msg_wins": 0.0,
+          "cue_match": 0.0,
+          "fb_norm": 0.8758,
+          "fb_weight": 0.85,
+          "slow_state_norm": 1.50635,
+          "slow_delta": 0.53333,
+          "mod": {
+            "gain_a": 1.02279,
+            "noise_amp": 1.47588,
+            "med_I": 1.00144,
+            "attention_temp": 1.06314,
+            "swap_rate": 1.46213,
+            "trigger_bias": -0.34274
+          },
+          "enabled": true,
+          "trigger": 0.04242,
+          "salience": 0.04242,
+          "swaps": 0,
+          "applied_count": 4,
+          "last_applied_at": 4,
+          "last_role": "idle",
+          "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+        },
+        "last_msg": null,
+        "n_ticks": 4,
+        "ticks_since_last_msg": 4,
+        "last_msg_at": null,
+        "slow_to_fast": {
+          "status": "active",
+          "slow_mod_scale": 1.0,
+          "mod": {
+            "gain_a": 1.02279,
+            "noise_amp": 1.47588,
+            "med_I": 1.00144,
+            "attention_temp": 1.06314,
+            "swap_rate": 1.46213,
+            "trigger_bias": -0.34274
+          },
+          "note": "P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime."
+        },
+        "fast_to_slow": {
+          "status": "active",
+          "events": 4,
+          "last": {
+            "fast_to_slow": {
+              "enabled": true,
+              "trigger": 0.04242,
+              "trigger_eff": 9e-05,
+              "salience": 0.04242,
+              "swaps": 0,
+              "swaps_delta": 0,
+              "event": 0.8758,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "slow_delta": 0.53333,
+              "last_role": "idle",
+              "role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "slow_to_fast": {
+              "slow_mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "applied_every_tick": true,
+              "applied_count": 4,
+              "fields": [
+                "gain_a",
+                "noise_amp",
+                "med_I",
+                "attention_temp",
+                "swap_rate",
+                "trigger_bias"
+              ]
+            },
+            "event": 0.8758,
+            "role": "idle",
+            "tick_n": 4,
+            "trigger_raw": 0.04242,
+            "trigger_eff": 9e-05,
+            "a_mean": 0.32707,
+            "a_top": 0.32707,
+            "energy": 0.10697,
+            "attn_peak": 1.0,
+            "swaps_delta": 0,
+            "swaps_total": 0,
+            "p_msg_wins": 0.0,
+            "cue_match": 0.0,
+            "fb_norm": 0.8758,
+            "fb_weight": 0.85,
+            "slow_state_norm": 1.50635,
+            "slow_delta": 0.53333,
+            "mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "enabled": true,
+            "trigger": 0.04242,
+            "salience": 0.04242,
+            "swaps": 0,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "last_role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "last_fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.04242,
+            "trigger_eff": 9e-05,
+            "salience": 0.04242,
+            "swaps": 0,
+            "swaps_delta": 0,
+            "event": 0.8758,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "slow_delta": 0.53333,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "enabled": true,
+          "applied_count": 4,
+          "info_source": "info",
+          "note": "fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state"
+        },
+        "closed_loop": false,
+        "closed_loop_rule": "f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active",
+        "chain": [
+          "user_msg -> on_message(user) -> coupled message tick",
+          "assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback",
+          "fast salience/trigger/swaps/event -> slow feedback (fast runtime)",
+          "slow state -> slow_mod 6 -> fast field (slow_to_fast active)",
+          "slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength",
+          "state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+        ],
+        "writeback": {
+          "assistant_msgs_fed": 0,
+          "last_writeback_at": null,
+          "saved": false,
+          "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+          "last_save_at": null
+        }
+      },
+      "app_tick_last_elapsed_ms": 18.2,
+      "hb": 139,
+      "hb0": 112,
+      "history_len": 0
+    },
+    {
+      "t": 9.809,
+      "event": "t1",
+      "user": "我叫林见夏，今年33岁。",
+      "reply_chars": 83,
+      "variant": "realtime_pure_string",
+      "raw_history": false,
+      "context": {
+        "max_context_tokens": 8192,
+        "reserve_output_tokens": 256,
+        "safety_margin_tokens": 16,
+        "budget_prompt_tokens": 7920,
+        "prompt_tokens": 231,
+        "text_tokens": 231,
+        "prefix_len": 0,
+        "kept_history_turns": 0,
+        "dropped_history_turns": 0,
+        "dropped_token_budget_turns": 0,
+        "history_turns_available": 0,
+        "user_truncated": false,
+        "user_chars_kept": 12,
+        "user_chars_total": 12,
+        "gen_tokens": 51,
+        "total_tokens": 282,
+        "limit": 8192,
+        "max_new_tokens_allowed": 160,
+        "within_limit": true,
+        "history_in_prompt": false,
+        "recent_turns_requested": 0,
+        "raw_history_in_prompt": false,
+        "context_mode": "pure_string",
+        "history_turns_on_disk": 0,
+        "memory_block_present": false,
+        "leak_check": {
+          "checked": true,
+          "mode": "pure_string",
+          "raw_history_in_prompt": false,
+          "kept_history_turns": 0,
+          "history_turns_on_disk": 0,
+          "note": "pure-string prompt built with empty history: only static system + optional gated 【记忆】 block + current; history is used only for coupled string state/recall and tone.prepare (not inserted into Qwen prompt)"
+        }
+      },
+      "loop": {
+        "user_msgs_fed": 1,
+        "assistant_msgs_fed": 1,
+        "user_msgs": 1,
+        "assistant_msgs": 1,
+        "self_msgs": 0,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "turns_fed": 1,
+        "feedback_events": 7,
+        "f2s_applied": 7,
+        "s2f_applied": 7,
+        "last_trigger": 0.73397,
+        "last_trigger_eff": 0.95455,
+        "last_swaps": 28,
+        "last_mod": {
+          "gain_a": 1.01986,
+          "noise_amp": 1.45121,
+          "med_I": 1.01468,
+          "attention_temp": 1.08034,
+          "swap_rate": 1.46384,
+          "trigger_bias": -0.21743
+        },
+        "last_feedback": {
+          "fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.04242,
+            "trigger_eff": 9e-05,
+            "salience": 0.04242,
+            "swaps": 0,
+            "swaps_delta": 0,
+            "event": 0.8758,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "slow_delta": 0.53333,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "slow_to_fast": {
+            "slow_mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "applied_every_tick": true,
+            "applied_count": 4,
+            "fields": [
+              "gain_a",
+              "noise_amp",
+              "med_I",
+              "attention_temp",
+              "swap_rate",
+              "trigger_bias"
+            ]
+          },
+          "event": 0.8758,
+          "role": "idle",
+          "tick_n": 4,
+          "trigger_raw": 0.04242,
+          "trigger_eff": 9e-05,
+          "a_mean": 0.32707,
+          "a_top": 0.32707,
+          "energy": 0.10697,
+          "attn_peak": 1.0,
+          "swaps_delta": 0,
+          "swaps_total": 0,
+          "p_msg_wins": 0.0,
+          "cue_match": 0.0,
+          "fb_norm": 0.8758,
+          "fb_weight": 0.85,
+          "slow_state_norm": 1.50635,
+          "slow_delta": 0.53333,
+          "mod": {
+            "gain_a": 1.02279,
+            "noise_amp": 1.47588,
+            "med_I": 1.00144,
+            "attention_temp": 1.06314,
+            "swap_rate": 1.46213,
+            "trigger_bias": -0.34274
+          },
+          "enabled": true,
+          "trigger": 0.04242,
+          "salience": 0.04242,
+          "swaps": 0,
+          "applied_count": 4,
+          "last_applied_at": 4,
+          "last_role": "idle",
+          "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+        },
+        "last_msg": "2026-12-19T18:56:31+0800",
+        "n_ticks": 7,
+        "ticks_since_last_msg": 1,
+        "last_msg_at": "2026-12-19T18:56:31+0800",
+        "slow_to_fast": {
+          "status": "active",
+          "slow_mod_scale": 1.0,
+          "mod": {
+            "gain_a": 1.01986,
+            "noise_amp": 1.45121,
+            "med_I": 1.01468,
+            "attention_temp": 1.08034,
+            "swap_rate": 1.46384,
+            "trigger_bias": -0.21743
+          },
+          "note": "P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime."
+        },
+        "fast_to_slow": {
+          "status": "active",
+          "events": 7,
+          "last": {
+            "fast_to_slow": {
+              "enabled": true,
+              "trigger": 0.04242,
+              "trigger_eff": 9e-05,
+              "salience": 0.04242,
+              "swaps": 0,
+              "swaps_delta": 0,
+              "event": 0.8758,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "slow_delta": 0.53333,
+              "last_role": "idle",
+              "role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "slow_to_fast": {
+              "slow_mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "applied_every_tick": true,
+              "applied_count": 4,
+              "fields": [
+                "gain_a",
+                "noise_amp",
+                "med_I",
+                "attention_temp",
+                "swap_rate",
+                "trigger_bias"
+              ]
+            },
+            "event": 0.8758,
+            "role": "idle",
+            "tick_n": 4,
+            "trigger_raw": 0.04242,
+            "trigger_eff": 9e-05,
+            "a_mean": 0.32707,
+            "a_top": 0.32707,
+            "energy": 0.10697,
+            "attn_peak": 1.0,
+            "swaps_delta": 0,
+            "swaps_total": 0,
+            "p_msg_wins": 0.0,
+            "cue_match": 0.0,
+            "fb_norm": 0.8758,
+            "fb_weight": 0.85,
+            "slow_state_norm": 1.50635,
+            "slow_delta": 0.53333,
+            "mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "enabled": true,
+            "trigger": 0.04242,
+            "salience": 0.04242,
+            "swaps": 0,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "last_role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "last_fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.64183,
+            "trigger_eff": 0.85195,
+            "salience": 0.64183,
+            "swaps": 28,
+            "swaps_delta": 15,
+            "event": 1.1842,
+            "applied_count": 7,
+            "last_applied_at": 7,
+            "slow_delta": 0.62117,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "enabled": true,
+          "applied_count": 7,
+          "info_source": "info",
+          "note": "fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state"
+        },
+        "closed_loop": true,
+        "closed_loop_rule": "f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active",
+        "chain": [
+          "user_msg -> on_message(user) -> coupled message tick",
+          "assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback",
+          "fast salience/trigger/swaps/event -> slow feedback (fast runtime)",
+          "slow state -> slow_mod 6 -> fast field (slow_to_fast active)",
+          "slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength",
+          "state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+        ],
+        "writeback": {
+          "assistant_msgs_fed": 1,
+          "last_writeback_at": "2026-12-19T18:56:32+0800",
+          "saved": true,
+          "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+          "last_save_at": "2026-12-19T18:56:32+0800"
+        }
+      },
+      "fast": {
+        "energy": 0.14611,
+        "a_mean": 0.38063,
+        "a_std": 0.03503,
+        "amplitude_mean": 0.38063,
+        "amplitude_std": 0.03503,
+        "a_top": 0.46855,
+        "attn_peak": 0.19831,
+        "trigger": 0.95455,
+        "trigger_raw": 0.73397,
+        "trigger_eff": 0.95455,
+        "trigger_bias": -0.21743,
+        "swaps": 28,
+        "phase_coh": 0.24036,
+        "med_mean": 0.0,
+        "n_ticks": 7,
+        "tick_n": 7,
+        "top_tokens": [
+          {
+            "token": "今年",
+            "a": 0.4797,
+            "attn": 0.0359,
+            "cue": 0.0
+          },
+          {
+            "token": "夏",
+            "a": 0.475,
+            "attn": 0.035,
+            "cue": 0.0
+          },
+          {
+            "token": "见",
+            "a": 0.451,
+            "attn": 0.0281,
+            "cue": 0.0
+          },
+          {
+            "token": "林",
+            "a": 0.4501,
+            "attn": 0.0372,
+            "cue": 0.0
+          },
+          {
+            "token": "，",
+            "a": 0.4499,
+            "attn": 0.3616,
+            "cue": 0.0
+          }
+        ]
+      },
+      "slow": {
+        "norm": 1.63443,
+        "state_norm": 1.63443,
+        "energy": 0.42005,
+        "change": 0.67821,
+        "p_med": 0.04743,
+        "slow_mod": [
+          1.01986,
+          1.45121,
+          1.01468,
+          1.08034,
+          1.46384,
+          -0.21743
+        ],
+        "slow_mod_named": {
+          "gain_a": 1.02279,
+          "noise_amp": 1.47588,
+          "med_I": 1.00144,
+          "attention_temp": 1.06314,
+          "swap_rate": 1.46213,
+          "trigger_bias": -0.34274
+        },
+        "slow_mod_scale": 1.0,
+        "n_ticks": 7,
+        "note": "P1 SlowBlackbox state + slow_mod(6)->fast field; separate from slow+FiLM run6 c (slow_film).",
+        "tone_gain": 0.2,
+        "tone_signal": 0.36225,
+        "beta_base": 0.25,
+        "beta_eff": 0.26811
+      },
+      "ticks": {
+        "total": 7,
+        "cue": 2,
+        "quiet": 5,
+        "med": 0,
+        "idle_total": 5,
+        "message_ticks": 2,
+        "user_msg_ticks": 1,
+        "assistant_msg_ticks": 1,
+        "user_msgs_fed": 1,
+        "assistant_msgs_fed": 1,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "ticks_since_last_msg": 1,
+        "last_mode": "quiet_idle",
+        "last_n": 1,
+        "last_at": "2026-12-19T18:56:32+0800",
+        "last_recall_at": null,
+        "last_writeback_at": "2026-12-19T18:56:32+0800",
+        "persist_pending": 0
+      },
+      "gate": {
+        "used": false,
+        "passed": false,
+        "selected_facts": [],
+        "facts": [],
+        "block_present": false,
+        "block": "",
+        "reason": "no_facts",
+        "gate": 0.86224,
+        "field_signal": 0.55914,
+        "field_weight": 3.0,
+        "gate_center": 0.42,
+        "gate_temp": 0.22,
+        "fact_threshold": 0.22,
+        "top_k": 2,
+        "selected": [],
+        "dropped": [],
+        "slow_mod_scale": 1.0
+      },
+      "fallback": false,
+      "app_ticks": 4,
+      "pause_cleared": true
+    },
+    {
+      "t": 10.115,
+      "event": "t2",
+      "user": "今天下班有点累，想随便聊聊。",
+      "reply_chars": 85,
+      "loop": {
+        "user_msgs_fed": 2,
+        "assistant_msgs_fed": 2,
+        "user_msgs": 2,
+        "assistant_msgs": 2,
+        "self_msgs": 0,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "turns_fed": 2,
+        "feedback_events": 10,
+        "f2s_applied": 10,
+        "s2f_applied": 10,
+        "last_trigger": 0.80361,
+        "last_trigger_eff": 0.98561,
+        "last_swaps": 83,
+        "last_mod": {
+          "gain_a": 1.03065,
+          "noise_amp": 1.45726,
+          "med_I": 0.98689,
+          "attention_temp": 1.0725,
+          "swap_rate": 1.4785,
+          "trigger_bias": -0.19511
+        },
+        "last_feedback": {
+          "fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.04242,
+            "trigger_eff": 9e-05,
+            "salience": 0.04242,
+            "swaps": 0,
+            "swaps_delta": 0,
+            "event": 0.8758,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "slow_delta": 0.53333,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "slow_to_fast": {
+            "slow_mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "applied_every_tick": true,
+            "applied_count": 4,
+            "fields": [
+              "gain_a",
+              "noise_amp",
+              "med_I",
+              "attention_temp",
+              "swap_rate",
+              "trigger_bias"
+            ]
+          },
+          "event": 0.8758,
+          "role": "idle",
+          "tick_n": 4,
+          "trigger_raw": 0.04242,
+          "trigger_eff": 9e-05,
+          "a_mean": 0.32707,
+          "a_top": 0.32707,
+          "energy": 0.10697,
+          "attn_peak": 1.0,
+          "swaps_delta": 0,
+          "swaps_total": 0,
+          "p_msg_wins": 0.0,
+          "cue_match": 0.0,
+          "fb_norm": 0.8758,
+          "fb_weight": 0.85,
+          "slow_state_norm": 1.50635,
+          "slow_delta": 0.53333,
+          "mod": {
+            "gain_a": 1.02279,
+            "noise_amp": 1.47588,
+            "med_I": 1.00144,
+            "attention_temp": 1.06314,
+            "swap_rate": 1.46213,
+            "trigger_bias": -0.34274
+          },
+          "enabled": true,
+          "trigger": 0.04242,
+          "salience": 0.04242,
+          "swaps": 0,
+          "applied_count": 4,
+          "last_applied_at": 4,
+          "last_role": "idle",
+          "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+        },
+        "last_msg": "2026-12-19T18:56:32+0800",
+        "n_ticks": 10,
+        "ticks_since_last_msg": 1,
+        "last_msg_at": "2026-12-19T18:56:32+0800",
+        "slow_to_fast": {
+          "status": "active",
+          "slow_mod_scale": 1.0,
+          "mod": {
+            "gain_a": 1.03065,
+            "noise_amp": 1.45726,
+            "med_I": 0.98689,
+            "attention_temp": 1.0725,
+            "swap_rate": 1.4785,
+            "trigger_bias": -0.19511
+          },
+          "note": "P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime."
+        },
+        "fast_to_slow": {
+          "status": "active",
+          "events": 10,
+          "last": {
+            "fast_to_slow": {
+              "enabled": true,
+              "trigger": 0.04242,
+              "trigger_eff": 9e-05,
+              "salience": 0.04242,
+              "swaps": 0,
+              "swaps_delta": 0,
+              "event": 0.8758,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "slow_delta": 0.53333,
+              "last_role": "idle",
+              "role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "slow_to_fast": {
+              "slow_mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "applied_every_tick": true,
+              "applied_count": 4,
+              "fields": [
+                "gain_a",
+                "noise_amp",
+                "med_I",
+                "attention_temp",
+                "swap_rate",
+                "trigger_bias"
+              ]
+            },
+            "event": 0.8758,
+            "role": "idle",
+            "tick_n": 4,
+            "trigger_raw": 0.04242,
+            "trigger_eff": 9e-05,
+            "a_mean": 0.32707,
+            "a_top": 0.32707,
+            "energy": 0.10697,
+            "attn_peak": 1.0,
+            "swaps_delta": 0,
+            "swaps_total": 0,
+            "p_msg_wins": 0.0,
+            "cue_match": 0.0,
+            "fb_norm": 0.8758,
+            "fb_weight": 0.85,
+            "slow_state_norm": 1.50635,
+            "slow_delta": 0.53333,
+            "mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "enabled": true,
+            "trigger": 0.04242,
+            "salience": 0.04242,
+            "swaps": 0,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "last_role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "last_fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.72672,
+            "trigger_eff": 0.94951,
+            "salience": 0.72672,
+            "swaps": 83,
+            "swaps_delta": 17,
+            "event": 1.2065,
+            "applied_count": 10,
+            "last_applied_at": 10,
+            "slow_delta": 0.57451,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "enabled": true,
+          "applied_count": 10,
+          "info_source": "info",
+          "note": "fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state"
+        },
+        "closed_loop": true,
+        "closed_loop_rule": "f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active",
+        "chain": [
+          "user_msg -> on_message(user) -> coupled message tick",
+          "assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback",
+          "fast salience/trigger/swaps/event -> slow feedback (fast runtime)",
+          "slow state -> slow_mod 6 -> fast field (slow_to_fast active)",
+          "slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength",
+          "state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+        ],
+        "writeback": {
+          "assistant_msgs_fed": 2,
+          "last_writeback_at": "2026-12-19T18:56:32+0800",
+          "saved": true,
+          "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+          "last_save_at": "2026-12-19T18:56:32+0800"
+        }
+      },
+      "fallback": false
+    },
+    {
+      "t": 10.417,
+      "event": "t3",
+      "user": "你还记得我叫什么名字、今年多大吗？",
+      "assistant": "[mock] 我听到你说的是「你还记得我叫什么名字、今年多大吗？」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。",
+      "fast": {
+        "energy": 0.18817,
+        "a_mean": 0.42966,
+        "a_std": 0.05968,
+        "amplitude_mean": 0.42966,
+        "amplitude_std": 0.05968,
+        "a_top": 0.55933,
+        "attn_peak": 0.19934,
+        "trigger": 0.99335,
+        "trigger_raw": 0.84142,
+        "trigger_eff": 0.99335,
+        "trigger_bias": -0.22602,
+        "swaps": 145,
+        "phase_coh": 0.15548,
+        "med_mean": 0.0,
+        "n_ticks": 13,
+        "tick_n": 13,
+        "top_tokens": [
+          {
+            "token": "。",
+            "a": 0.5697,
+            "attn": 0.3553,
+            "cue": 0.0
+          },
+          {
+            "token": "夏",
+            "a": 0.5548,
+            "attn": 0.0252,
+            "cue": 0.0
+          },
+          {
+            "token": "今年",
+            "a": 0.5535,
+            "attn": 0.1691,
+            "cue": 0.0
+          },
+          {
+            "token": "链路",
+            "a": 0.5015,
+            "attn": 0.0654,
+            "cue": 0.0
+          },
+          {
+            "token": "持久",
+            "a": 0.4967,
+            "attn": 0.0449,
+            "cue": 0.0
+          }
+        ]
+      },
+      "slow": {
+        "norm": 1.62407,
+        "state_norm": 1.62407,
+        "energy": 0.41804,
+        "change": 0.68576,
+        "p_med": 0.04743,
+        "slow_mod": [
+          1.03346,
+          1.45006,
+          0.98632,
+          1.07479,
+          1.46539,
+          -0.22602
+        ],
+        "slow_mod_named": {
+          "gain_a": 1.02279,
+          "noise_amp": 1.47588,
+          "med_I": 1.00144,
+          "attention_temp": 1.06314,
+          "swap_rate": 1.46213,
+          "trigger_bias": -0.34274
+        },
+        "slow_mod_scale": 1.0,
+        "n_ticks": 13,
+        "note": "P1 SlowBlackbox state + slow_mod(6)->fast field; separate from slow+FiLM run6 c (slow_film).",
+        "tone_gain": 0.2,
+        "tone_signal": 0.2812,
+        "beta_base": 0.25,
+        "beta_eff": 0.26406
+      },
+      "gate": {
+        "used": true,
+        "passed": true,
+        "selected_facts": [
+          "用户今年33岁。",
+          "用户叫林见夏。"
+        ],
+        "facts": [
+          "用户今年33岁。",
+          "用户叫林见夏。"
+        ],
+        "block_present": true,
+        "block": "【记忆】- 用户今年33岁。 - 用户叫林见夏。",
+        "reason": "ok",
+        "gate": 0.83587,
+        "field_signal": 0.53285,
+        "field_weight": 3.0,
+        "gate_center": 0.42,
+        "gate_temp": 0.22,
+        "fact_threshold": 0.22,
+        "top_k": 2,
+        "selected": [
+          "age",
+          "name"
+        ],
+        "dropped": [],
+        "slow_mod_scale": 1.0
+      },
+      "loop": {
+        "user_msgs_fed": 3,
+        "assistant_msgs_fed": 3,
+        "user_msgs": 3,
+        "assistant_msgs": 3,
+        "self_msgs": 0,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "turns_fed": 3,
+        "feedback_events": 13,
+        "f2s_applied": 13,
+        "s2f_applied": 13,
+        "last_trigger": 0.84142,
+        "last_trigger_eff": 0.99335,
+        "last_swaps": 145,
+        "last_mod": {
+          "gain_a": 1.03346,
+          "noise_amp": 1.45006,
+          "med_I": 0.98632,
+          "attention_temp": 1.07479,
+          "swap_rate": 1.46539,
+          "trigger_bias": -0.22602
+        },
+        "last_feedback": {
+          "fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.04242,
+            "trigger_eff": 9e-05,
+            "salience": 0.04242,
+            "swaps": 0,
+            "swaps_delta": 0,
+            "event": 0.8758,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "slow_delta": 0.53333,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "slow_to_fast": {
+            "slow_mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "applied_every_tick": true,
+            "applied_count": 4,
+            "fields": [
+              "gain_a",
+              "noise_amp",
+              "med_I",
+              "attention_temp",
+              "swap_rate",
+              "trigger_bias"
+            ]
+          },
+          "event": 0.8758,
+          "role": "idle",
+          "tick_n": 4,
+          "trigger_raw": 0.04242,
+          "trigger_eff": 9e-05,
+          "a_mean": 0.32707,
+          "a_top": 0.32707,
+          "energy": 0.10697,
+          "attn_peak": 1.0,
+          "swaps_delta": 0,
+          "swaps_total": 0,
+          "p_msg_wins": 0.0,
+          "cue_match": 0.0,
+          "fb_norm": 0.8758,
+          "fb_weight": 0.85,
+          "slow_state_norm": 1.50635,
+          "slow_delta": 0.53333,
+          "mod": {
+            "gain_a": 1.02279,
+            "noise_amp": 1.47588,
+            "med_I": 1.00144,
+            "attention_temp": 1.06314,
+            "swap_rate": 1.46213,
+            "trigger_bias": -0.34274
+          },
+          "enabled": true,
+          "trigger": 0.04242,
+          "salience": 0.04242,
+          "swaps": 0,
+          "applied_count": 4,
+          "last_applied_at": 4,
+          "last_role": "idle",
+          "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+        },
+        "last_msg": "2026-12-19T18:56:32+0800",
+        "n_ticks": 13,
+        "ticks_since_last_msg": 1,
+        "last_msg_at": "2026-12-19T18:56:32+0800",
+        "slow_to_fast": {
+          "status": "active",
+          "slow_mod_scale": 1.0,
+          "mod": {
+            "gain_a": 1.03346,
+            "noise_amp": 1.45006,
+            "med_I": 0.98632,
+            "attention_temp": 1.07479,
+            "swap_rate": 1.46539,
+            "trigger_bias": -0.22602
+          },
+          "note": "P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime."
+        },
+        "fast_to_slow": {
+          "status": "active",
+          "events": 13,
+          "last": {
+            "fast_to_slow": {
+              "enabled": true,
+              "trigger": 0.04242,
+              "trigger_eff": 9e-05,
+              "salience": 0.04242,
+              "swaps": 0,
+              "swaps_delta": 0,
+              "event": 0.8758,
+              "applied_count": 4,
+              "last_applied_at": 4,
+              "slow_delta": 0.53333,
+              "last_role": "idle",
+              "role": "idle",
+              "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+            },
+            "slow_to_fast": {
+              "slow_mod": {
+                "gain_a": 1.02279,
+                "noise_amp": 1.47588,
+                "med_I": 1.00144,
+                "attention_temp": 1.06314,
+                "swap_rate": 1.46213,
+                "trigger_bias": -0.34274
+              },
+              "applied_every_tick": true,
+              "applied_count": 4,
+              "fields": [
+                "gain_a",
+                "noise_amp",
+                "med_I",
+                "attention_temp",
+                "swap_rate",
+                "trigger_bias"
+              ]
+            },
+            "event": 0.8758,
+            "role": "idle",
+            "tick_n": 4,
+            "trigger_raw": 0.04242,
+            "trigger_eff": 9e-05,
+            "a_mean": 0.32707,
+            "a_top": 0.32707,
+            "energy": 0.10697,
+            "attn_peak": 1.0,
+            "swaps_delta": 0,
+            "swaps_total": 0,
+            "p_msg_wins": 0.0,
+            "cue_match": 0.0,
+            "fb_norm": 0.8758,
+            "fb_weight": 0.85,
+            "slow_state_norm": 1.50635,
+            "slow_delta": 0.53333,
+            "mod": {
+              "gain_a": 1.02279,
+              "noise_amp": 1.47588,
+              "med_I": 1.00144,
+              "attention_temp": 1.06314,
+              "swap_rate": 1.46213,
+              "trigger_bias": -0.34274
+            },
+            "enabled": true,
+            "trigger": 0.04242,
+            "salience": 0.04242,
+            "swaps": 0,
+            "applied_count": 4,
+            "last_applied_at": 4,
+            "last_role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "last_fast_to_slow": {
+            "enabled": true,
+            "trigger": 0.75465,
+            "trigger_eff": 0.96678,
+            "salience": 0.75465,
+            "swaps": 145,
+            "swaps_delta": 25,
+            "event": 1.2625,
+            "applied_count": 13,
+            "last_applied_at": 13,
+            "slow_delta": 0.58614,
+            "last_role": "idle",
+            "role": "idle",
+            "method": "SlowBlackbox._step(kind='message', features=fb_64d)"
+          },
+          "enabled": true,
+          "applied_count": 13,
+          "info_source": "info",
+          "note": "fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state"
+        },
+        "closed_loop": true,
+        "closed_loop_rule": "f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active",
+        "chain": [
+          "user_msg -> on_message(user) -> coupled message tick",
+          "assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback",
+          "fast salience/trigger/swaps/event -> slow feedback (fast runtime)",
+          "slow state -> slow_mod 6 -> fast field (slow_to_fast active)",
+          "slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength",
+          "state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+        ],
+        "writeback": {
+          "assistant_msgs_fed": 3,
+          "last_writeback_at": "2026-12-19T18:56:32+0800",
+          "saved": true,
+          "state_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_realtime_test\\state\\gui_realtime_ui\\coupled_state.json",
+          "last_save_at": "2026-12-19T18:56:32+0800"
+        }
+      },
+      "ticks": {
+        "total": 13,
+        "cue": 6,
+        "quiet": 7,
+        "med": 0,
+        "idle_total": 7,
+        "message_ticks": 6,
+        "user_msg_ticks": 3,
+        "assistant_msg_ticks": 3,
+        "user_msgs_fed": 3,
+        "assistant_msgs_fed": 3,
+        "self_msgs_fed": 0,
+        "self_msg_ticks": 0,
+        "ticks_since_last_msg": 1,
+        "last_mode": "quiet_idle",
+        "last_n": 1,
+        "last_at": "2026-12-19T18:56:32+0800",
+        "last_recall_at": null,
+        "last_writeback_at": "2026-12-19T18:56:32+0800",
+        "persist_pending": 0
+      },
+      "fallback": false,
+      "slow_film": {
+        "film_applied": false,
+        "reason": "mock_no_qwen",
+        "beta": 0.25,
+        "beta_eff": 0.26648,
+        "slow_tone_gain": 0.2,
+        "slow_tone_signal": 0.32952
+      },
+      "context": {
+        "prompt_tokens": 251,
+        "gen_tokens": 51,
+        "total_tokens": 302,
+        "kept_history_turns": 0,
+        "history_in_prompt": false,
+        "raw_history_in_prompt": false
+      }
+    },
+    {
+      "t": 10.417,
+      "event": "ui_after_t3",
+      "hl_mode": "拟人弦·实时（纯弦上下文） · profile balanced · behavior3 prompt · raw_history_in_prompt=false · 最近原文进 prompt 0 轮 · 纯弦上下文：只静态 system + 【记忆】+ 当前句（不放最近原文） · temp 0.75 · top_p 0.90 · rep 1.08 · max_new 160",
+      "hl_rt_fast": "energy=0.188 · 幅度 mean/std=0.430/0.060 · trigger=0.993 → eff 0.993 · 换手 swaps=145 · 快弦 tick=13 · attn_peak=0.20",
+      "hl_rt_slow": "state_norm=1.624 · energy=0.418 · change=0.6858 · p_med=0.047 · tone_signal=0.281 · slow_tone_gain=0.20 · β_eff=0.264（base 0.25）",
+      "hl_rt_mod": "gain_a=1.023 · noise_amp=1.476 · med_I=1.001 · attention_temp=1.063 · swap_rate=1.462 · trigger_bias=-0.343",
+      "hl_rt_loop": "closed_loop=true · 慢→快 active（applied None） · scale 1.00 · 快→慢 active（feedback_events 13） · applied=13 · trigger=0.841→eff 0.993 · swaps=145 · 回写 user×3 / assistant×3 · turns_fed=3 · ticks_since_msg=1 · n_ticks=13 · self_msgs_fed=0 · last_writeback=:32+0800 · 回写落盘=是 · last_mod=gain_a=1.03/noise_amp=1.45/med_I=0.99/attention_temp=1.07/swap_rate=1.47/trigger_bias=-0.23 · chain: user_msg -> on_message(user) -> coupled message tick → assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback → fast salience/trigger/swaps/event -> slow feedback (fast runtime) → slow state -> slow_mod 6 -> fast field (slow_to_fast active) → slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength → state_dict -> coupled_state.json -> restore on next boot + idle ticks continue",
+      "hl_rt_ticks": "total 13 · cue 6 / quiet 7 / med 0 · idle_total=7 · last=quiet_idle×1 · APP 后台 tick 次数 4 · 调度 ~250ms",
+      "hl_rt_gate": "passed=true · used=true · gate=0.836 · field_signal=0.533 · top_k=2 · field_weight=3.00 · block=已注入 · reason=ok · facts: 用户今年33岁。 · 用户叫林见夏。",
+      "hl_film": "未生效 · MOCK 不加载 Qwen（mock_no_qwen）· β=0.25 / β_eff=0.266 · c=— · z=— · 准备 0ms · tone_gain=0.20 · signal=0.330",
+      "lat_context": "302 / 8192 tokens · 纯弦上下文：最近原文 0 轮进 Qwen（raw_history_in_prompt=false）",
+      "pill": "拟人弦·实时 · MOCK 占位",
+      "status": "● 就绪 · 拟人弦·实时 · MOCK",
+      "ribbon_field": "拟人弦·实时 · tick 13 · 能量 0.19"
+    },
+    {
+      "t": 10.417,
+      "event": "post_turn_idle_start",
+      "ticks_total": 13,
+      "app_ticks": 4
+    },
+    {
+      "t": 22.483,
+      "event": "TIMEOUT",
+      "desc": "post-turn idle ticks grow (app_ticks +3, total +2)",
+      "op": "idle",
+      "rt_inflight": false,
+      "app_ticks": 35
+    }
+  ],
+  "tick_ms": 250,
+  "app_ticks": 35,
+  "close": {
+    "turn_count": 3,
+    "param_hash_match": true,
+    "param_hash_verified": true,
+    "mock": true,
+    "backend": "humanlike",
+    "conversation_id": "gui_realtime_ui"
+  },
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 3,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  }
+}

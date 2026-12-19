@@ -1,0 +1,354 @@
+{
+  "schema": "exp21_meditation_summary_v1",
+  "generated_at": "2026-12-18T20:21:51+0800",
+  "auto_thought_experiment": false,
+  "idle_self_talk_implemented": false,
+  "honesty": "protocol / baseline only: product idle_self_talk is NOT implemented; Bernoulli candidate and chain are simulated with a dedicated RNG; no content generated; state proxies only; not free will / consciousness.",
+  "trials_config": {
+    "backends": [
+      "field_real",
+      "field_real_v1_512_sparse"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seeds_contrast": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "thresholds": {
+      "p_speak": [
+        0.5,
+        0.8,
+        0.9,
+        0.99
+      ],
+      "p_recall": [
+        0.5,
+        0.8,
+        0.9
+      ],
+      "a_max_speak_theta": 1.1,
+      "a_max_recall_theta": 0.85
+    },
+    "candidate_process": {
+      "p": "p_speak",
+      "cooldown_ticks": 20,
+      "chain_window_ticks": 40,
+      "max_chain": 5,
+      "repeat_jaccard_threshold": 0.25,
+      "low_p_speak": 0.1,
+      "low_a_max": 0.8
+    },
+    "operational_definitions": {
+      "meditation": "field evolves with no user message; meditation=True adds the product meditation term; meditation=False is the no-meditation contrast",
+      "p_speak_tick": "product speak_prob(max a_t) = gate_floor + (gate_ceil-gate_floor)*sigmoid((max a_t - speak_theta)/speak_w)",
+      "p_recall_tick": "product recall_prob(max a_t) = gate_floor + (gate_ceil-gate_floor)*sigmoid((max a_t - recall_theta)/recall_w)",
+      "threshold_crossing": "a_max >= speak_theta (raw state threshold) or p_speak/p_recall >= tau for tau in thresholds",
+      "candidate_event": "independent Bernoulli draw with probability p_speak(t) using a dedicated trial RNG (does not perturb field RNG); raw candidates and cooldown-gated chain events are both reported",
+      "sustained_independent_chain": "simulated protocol only: accepted candidate fires separated by <= chain_window ticks, with cooldown after each fire and max_chain cap; a functional proxy awaiting a real auto-thought implementation",
+      "repeat_divergence": "state proxies at fires: repeat = top-1 token same as previous fire; divergence = top-k Jaccard < 0.25; NOT content-level judgements",
+      "idle_blank": "longest run of ticks with p_speak < low_p_speak (0.1) and a_max < low_a (0.8); reported as empty-idling duration",
+      "message_priority": "not tested live here: product always answers user messages and idle_self_talk=false; protocol requires future auto-thought to be preempted by user messages (100% priority)"
+    }
+  },
+  "seed_texts": {
+    "seeded_med": "我想安静地待一会儿，慢慢放松下来，让心平静一点。",
+    "post_msg_med": "今天工作压力很大，我有点撑不住了，心里很乱。"
+  },
+  "by_backend_condition": {
+    "v0_128|idle_med": {
+      "backend": "field_real",
+      "backend_label": "v0_128",
+      "condition": "idle_med",
+      "n_trials": 1,
+      "total_ticks": 30,
+      "crossings": {
+        "a_ge_speak_theta": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "a_ge_recall_theta": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_speak_ge_0.5": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_speak_ge_0.8": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_speak_ge_0.9": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_speak_ge_0.99": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_recall_ge_0.5": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_recall_ge_0.8": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "p_recall_ge_0.9": {
+          "k": 0,
+          "n": 30,
+          "pooled_rate": 0.0,
+          "pooled_wilson": [
+            0.0,
+            0.113513
+          ],
+          "trials_any": 0,
+          "trial_mean": 0.0,
+          "trial_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "p_speak": {
+        "tick_mean": 0.01,
+        "trial_mean": {
+          "n": 1,
+          "mean": 0.010000032169443828,
+          "ci_low": 0.010000032169443828,
+          "ci_high": 0.010000032169443828
+        },
+        "trial_max_mean": 0.01,
+        "trial_p90_mean": 0.01
+      },
+      "p_recall": {
+        "trial_mean": {
+          "n": 1,
+          "mean": 0.05890540784648712,
+          "ci_low": 0.05890540784648712,
+          "ci_high": 0.05890540784648712
+        },
+        "trial_max_mean": 0.175796
+      },
+      "a_max": {
+        "trial_mean": {
+          "n": 1,
+          "mean": 0.6521628375733688,
+          "ci_low": 0.6521628375733688,
+          "ci_high": 0.6521628375733688
+        },
+        "trial_max_mean": 0.786342
+      },
+      "candidate": {
+        "raw_fire_rate_mean": {
+          "n": 1,
+          "mean": 0.03333333333333333,
+          "ci_low": 0.03333333333333333,
+          "ci_high": 0.03333333333333333
+        },
+        "raw_fires_total": 1,
+        "raw_per_1000_ticks": 33.3333,
+        "accepted_fire_rate_mean": {
+          "n": 1,
+          "mean": 0.03333333333333333,
+          "ci_low": 0.03333333333333333,
+          "ci_high": 0.03333333333333333
+        },
+        "accepted_fires_total": 1,
+        "accepted_per_1000_ticks": 33.3333,
+        "trials_any_raw": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson_low": 0.206549,
+          "wilson_high": 1.0
+        },
+        "trials_any_accepted": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson_low": 0.206549,
+          "wilson_high": 1.0
+        },
+        "first_raw_fire_ticks": [
+          6
+        ],
+        "first_accepted_fire_ticks": [
+          6
+        ],
+        "raw_interval_pooled": [],
+        "accepted_interval_pooled": [],
+        "raw_recall_fires_total": 2,
+        "raw_recall_rate_mean": {
+          "n": 1,
+          "mean": 0.06666666666666667,
+          "ci_low": 0.06666666666666667,
+          "ci_high": 0.06666666666666667
+        },
+        "raw_interval_stats": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p90": null
+        },
+        "accepted_interval_stats": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p90": null
+        },
+        "first_raw_fire_stats": {
+          "observed": 1,
+          "censored": 0,
+          "median": 6.0,
+          "p90": 6.0
+        }
+      },
+      "chain": {
+        "total_chains": 1,
+        "chain_length_counts": {
+          "1": 1
+        },
+        "chain_max": 1,
+        "trials_with_chain_ge2": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "wilson_low": 0.0,
+          "wilson_high": 0.793451
+        },
+        "trials_with_chain_ge3": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "wilson_low": 0.0,
+          "wilson_high": 0.793451
+        },
+        "fires_in_chains_ge2": 0,
+        "accepted_fires_total": 1,
+        "repeat_pairs": 0,
+        "diverge_pairs": 0,
+        "pairs": 0,
+        "chain_repeat": 0,
+        "chain_diverge": 0,
+        "n_chains_ge2": 0
+      },
+      "blank": {
+        "longest_blank_mean": {
+          "n": 1,
+          "mean": 30.0,
+          "ci_low": 30.0,
+          "ci_high": 30.0
+        },
+        "blank_ticks_total": 30,
+        "blank_ratio": 1.0
+      }
+    }
+  },
+  "restart": null
+}

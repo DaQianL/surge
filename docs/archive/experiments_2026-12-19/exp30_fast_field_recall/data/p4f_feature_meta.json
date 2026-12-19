@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-19 16:25:07",
+  "base_swap_p0": 0.02,
+  "trigger_scale": 0.2,
+  "trigger_wiring": "cue & history drive strength *= 3.0*(1+0.20*trigger_bias)",
+  "swap_wiring": "slow-on: swap_p0=0.02*swap_rate; off: swap_p0=0 (exact F1d)",
+  "off_vs_orig_maxdiff": {
+    "train_own": 0.5679803490638733,
+    "dev_own": 0.0,
+    "eval_own_shuf": 0.0
+  },
+  "slow_on_dev_vs_orig_own_maxdiff": 0.5550942420959473,
+  "n_train_real": 600,
+  "n_train_mix": 3000,
+  "n_dev": 192,
+  "n_eval": {
+    "probes": 35,
+    "synth": 32,
+    "natural": 96,
+    "fact_long": 64
+  },
+  "seconds": 296.5
+}

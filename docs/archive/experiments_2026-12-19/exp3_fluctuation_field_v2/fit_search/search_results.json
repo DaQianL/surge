@@ -1,0 +1,1594 @@
+{
+  "target": [
+    0.582,
+    0.442,
+    0.358,
+    0.337,
+    0.278,
+    0.254,
+    0.211
+  ],
+  "warning": "Ebbinghaus target was used only for diagnostic curve-tunability search after user correction; mechanism-frozen config was NOT tuned on Ebbinghaus. See REPORT_FIT.md.",
+  "search_rows": [
+    {
+      "id": "row_default",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {},
+      "mean_curve": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.17,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.448,
+      "mean_swaps": 49.5,
+      "used_ebbinghaus_as_target": true,
+      "note": "v2 default row swap"
+    },
+    {
+      "id": "row_p0.2",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.2
+      },
+      "mean_curve": [
+        1.0,
+        0.67,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.256,
+      "mean_swaps": 450.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "row_p0.2_ba.8_bs.8_gd.2",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 0.8,
+        "swap_beta_s": 0.8,
+        "swap_gamma_deg": 0.2
+      },
+      "mean_curve": [
+        0.5,
+        0.17,
+        0.33,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.234,
+      "mean_swaps": 25917.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "row_p0.5_ba.5_bs.5_gd.1",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.5,
+        "swap_beta_a": 0.5,
+        "swap_beta_s": 0.5,
+        "swap_gamma_deg": 0.1
+      },
+      "mean_curve": [
+        0.17,
+        0.0,
+        0.0,
+        0.0,
+        0.17,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.323,
+      "mean_swaps": 124830.5,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "row_p0.2_ba2_bs1_gd0",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 1,
+        "swap_gamma_deg": 0
+      },
+      "mean_curve": [
+        0.0,
+        0.17,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.347,
+      "mean_swaps": 42381.5,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "row_sig1_p0.2_ba.8_bs.8_gd.2",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 0.8,
+        "swap_beta_s": 0.8,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1
+      },
+      "mean_curve": [
+        0.17,
+        0.33,
+        0.0,
+        0.17,
+        0.0,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.259,
+      "mean_swaps": 24807.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "row_sig1_p0.5_ba.5_bs.5_gd.1",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.5,
+        "swap_beta_a": 0.5,
+        "swap_beta_s": 0.5,
+        "swap_gamma_deg": 0.1,
+        "consol_sigma": 1
+      },
+      "mean_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.338,
+      "mean_swaps": 136194.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "row_sig1_p0.2_ba2_bs1_gd0",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 1,
+        "swap_gamma_deg": 0,
+        "consol_sigma": 1
+      },
+      "mean_curve": [
+        0.17,
+        0.33,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.296,
+      "mean_swaps": 42901.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "row_sig.8_p0.1_ba1_bs1_gd.2",
+      "family": "row_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "row",
+      "overrides": {
+        "swap_p0": 0.1,
+        "swap_beta_a": 1,
+        "swap_beta_s": 1,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 0.8
+      },
+      "mean_curve": [
+        0.17,
+        0.33,
+        0.0,
+        0.17,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.275,
+      "mean_swaps": 8548.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_default_p0.02_bs5_gd.8",
+      "family": "bond_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {},
+      "mean_curve": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.83,
+        0.67
+      ],
+      "direct_rmse": 0.586,
+      "mean_swaps": 6.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "v2 defaults + local bond swap"
+    },
+    {
+      "id": "bond_p0.2_bs1_gd.2",
+      "family": "bond_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 1,
+        "swap_gamma_deg": 0.2
+      },
+      "mean_curve": [
+        0.67,
+        0.0,
+        0.0,
+        0.17,
+        0.17,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.262,
+      "mean_swaps": 5056.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p0.5_ba1_bs.5_gd.1",
+      "family": "bond_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.5,
+        "swap_beta_a": 1,
+        "swap_beta_s": 0.5,
+        "swap_gamma_deg": 0.1
+      },
+      "mean_curve": [
+        0.17,
+        0.17,
+        0.17,
+        0.17,
+        0.0,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.239,
+      "mean_swaps": 35430.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p0.2_ba2_bs.5_gd.1",
+      "family": "bond_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 0.5,
+        "swap_gamma_deg": 0.1
+      },
+      "mean_curve": [
+        0.67,
+        0.0,
+        0.17,
+        0.0,
+        0.17,
+        0.17,
+        0.33
+      ],
+      "direct_rmse": 0.235,
+      "mean_swaps": 9972.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p0.1_ba1_bs0_gd0",
+      "family": "bond_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.1,
+        "swap_beta_a": 1,
+        "swap_beta_s": 0,
+        "swap_gamma_deg": 0
+      },
+      "mean_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.358,
+      "mean_swaps": 14902.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p0.05_ba1_bs0_gd0",
+      "family": "bond_explore",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 1,
+        "swap_beta_s": 0,
+        "swap_gamma_deg": 0
+      },
+      "mean_curve": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.275,
+      "mean_swaps": 7633.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.01_bs1_gd0.2",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.01,
+        "swap_beta_a": 2,
+        "swap_beta_s": 1,
+        "swap_gamma_deg": 0.2
+      },
+      "mean_curve": [
+        1.0,
+        1.0,
+        0.67,
+        0.67,
+        0.33,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.326,
+      "mean_swaps": 265.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.01_bs2_gd0.2",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.01,
+        "swap_beta_a": 2,
+        "swap_beta_s": 2,
+        "swap_gamma_deg": 0.2
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        0.67,
+        0.67,
+        0.33,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.29,
+      "mean_swaps": 203.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.02_bs2_gd0.2",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 2,
+        "swap_gamma_deg": 0.2
+      },
+      "mean_curve": [
+        1.0,
+        1.0,
+        0.83,
+        0.67,
+        0.17,
+        0.33,
+        0.33
+      ],
+      "direct_rmse": 0.349,
+      "mean_swaps": 342.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.02_bs2_gd0.4",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 2,
+        "swap_gamma_deg": 0.4
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        0.67,
+        0.67,
+        0.17,
+        0.17,
+        0.33
+      ],
+      "direct_rmse": 0.285,
+      "mean_swaps": 144.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.02_bs3_gd0.4",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 3,
+        "swap_gamma_deg": 0.4
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        1.0,
+        1.0,
+        0.67,
+        0.33,
+        0.17
+      ],
+      "direct_rmse": 0.437,
+      "mean_swaps": 102.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.05_bs2_gd0.4",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 2,
+        "swap_beta_s": 2,
+        "swap_gamma_deg": 0.4
+      },
+      "mean_curve": [
+        1.0,
+        1.0,
+        0.83,
+        0.33,
+        0.33,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.331,
+      "mean_swaps": 299.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.05_bs3_gd0.6",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 2,
+        "swap_beta_s": 3,
+        "swap_gamma_deg": 0.6
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        1.0,
+        0.83,
+        0.17,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.38,
+      "mean_swaps": 105.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.1_bs3_gd0.6",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.1,
+        "swap_beta_a": 2,
+        "swap_beta_s": 3,
+        "swap_gamma_deg": 0.6
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        0.5,
+        0.83,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.334,
+      "mean_swaps": 232.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.1_bs4_gd0.8",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.1,
+        "swap_beta_a": 2,
+        "swap_beta_s": 4,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        1.0,
+        1.0,
+        0.67,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.444,
+      "mean_swaps": 69.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.05_bs4_gd0.8",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 2,
+        "swap_beta_s": 4,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        1.0,
+        0.83,
+        0.67,
+        0.67,
+        0.33
+      ],
+      "direct_rmse": 0.435,
+      "mean_swaps": 29.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.1_bs5_gd0.8",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.1,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        1.0,
+        0.83,
+        0.5,
+        0.33,
+        0.0
+      ],
+      "direct_rmse": 0.394,
+      "mean_swaps": 55.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_p00.2_bs5_gd0.8",
+      "family": "bond_coarse",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        0.83,
+        1.0,
+        0.33,
+        0.33,
+        0.17
+      ],
+      "direct_rmse": 0.379,
+      "mean_swaps": 110.5,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1_p00.05_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1
+      },
+      "mean_curve": [
+        1.0,
+        1.0,
+        0.33,
+        0.17,
+        0.33,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.286,
+      "mean_swaps": 430.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1_p00.15_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.15,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1
+      },
+      "mean_curve": [
+        0.83,
+        0.83,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.17
+      ],
+      "direct_rmse": 0.266,
+      "mean_swaps": 1328.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1_p00.4_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.4,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1
+      },
+      "mean_curve": [
+        0.83,
+        0.83,
+        0.5,
+        0.17,
+        0.17,
+        0.0,
+        0.0
+      ],
+      "direct_rmse": 0.235,
+      "mean_swaps": 3856.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1.6_p00.05_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.6
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        0.5,
+        0.5,
+        0.17,
+        0.0,
+        0.17
+      ],
+      "direct_rmse": 0.255,
+      "mean_swaps": 396.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1.6_p00.15_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.15,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.6
+      },
+      "mean_curve": [
+        1.0,
+        0.83,
+        0.33,
+        0.33,
+        0.17,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.224,
+      "mean_swaps": 1328.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1.6_p00.4_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.4,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.6
+      },
+      "mean_curve": [
+        0.5,
+        0.0,
+        0.17,
+        0.17,
+        0.33,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.2,
+      "mean_swaps": 3176.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig2.2_p00.05_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.05,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 2.2
+      },
+      "mean_curve": [
+        0.33,
+        1.0,
+        0.5,
+        0.0,
+        0.17,
+        0.17,
+        0.17
+      ],
+      "direct_rmse": 0.275,
+      "mean_swaps": 406.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig2.2_p00.15_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.15,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 2.2
+      },
+      "mean_curve": [
+        0.67,
+        0.5,
+        0.0,
+        0.33,
+        0.0,
+        0.0,
+        0.33
+      ],
+      "direct_rmse": 0.205,
+      "mean_swaps": 1066.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig2.2_p00.4_bs5_gd.2",
+      "family": "bond_het",
+      "seeds": [
+        0,
+        1
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.4,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 2.2
+      },
+      "mean_curve": [
+        0.17,
+        0.17,
+        0.0,
+        0.0,
+        0.17,
+        0.17,
+        0.0
+      ],
+      "direct_rmse": 0.281,
+      "mean_swaps": 3475.0,
+      "used_ebbinghaus_as_target": true,
+      "note": ""
+    },
+    {
+      "id": "bond_sig1.2_p00.2_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.2
+      },
+      "mean_curve": [
+        0.78,
+        0.78,
+        0.22,
+        0.22,
+        0.0,
+        0.11,
+        0.11
+      ],
+      "direct_rmse": 0.204,
+      "mean_swaps": 1836.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig1.2_p00.35_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.35,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.2
+      },
+      "mean_curve": [
+        0.56,
+        0.89,
+        0.22,
+        0.0,
+        0.0,
+        0.11,
+        0.11
+      ],
+      "direct_rmse": 0.251,
+      "mean_swaps": 3249.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig1.2_p00.6_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.6,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.2
+      },
+      "mean_curve": [
+        0.56,
+        0.67,
+        0.11,
+        0.22,
+        0.0,
+        0.11,
+        0.11
+      ],
+      "direct_rmse": 0.182,
+      "mean_swaps": 4381.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig1.6_p00.2_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.6
+      },
+      "mean_curve": [
+        0.89,
+        1.0,
+        0.11,
+        0.11,
+        0.44,
+        0.22,
+        0.11
+      ],
+      "direct_rmse": 0.282,
+      "mean_swaps": 1436.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig1.6_p00.35_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.35,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.6
+      },
+      "mean_curve": [
+        0.78,
+        0.89,
+        0.44,
+        0.11,
+        0.11,
+        0.11,
+        0.0
+      ],
+      "direct_rmse": 0.236,
+      "mean_swaps": 2663.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig1.6_p00.6_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.6,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 1.6
+      },
+      "mean_curve": [
+        0.44,
+        0.33,
+        0.11,
+        0.11,
+        0.11,
+        0.22,
+        0.0
+      ],
+      "direct_rmse": 0.176,
+      "mean_swaps": 4266.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig2.0_p00.2_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.2,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 2.0
+      },
+      "mean_curve": [
+        0.44,
+        0.78,
+        0.11,
+        0.22,
+        0.11,
+        0.22,
+        0.11
+      ],
+      "direct_rmse": 0.187,
+      "mean_swaps": 1432.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig2.0_p00.35_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.35,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 2.0
+      },
+      "mean_curve": [
+        0.56,
+        0.56,
+        0.11,
+        0.11,
+        0.11,
+        0.0,
+        0.11
+      ],
+      "direct_rmse": 0.18,
+      "mean_swaps": 2550.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "bond_sig2.0_p00.6_bs6_gd.2",
+      "family": "bond_het2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "swap_p0": 0.6,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.2,
+        "consol_sigma": 2.0
+      },
+      "mean_curve": [
+        0.44,
+        0.44,
+        0.11,
+        0.0,
+        0.0,
+        0.11,
+        0.11
+      ],
+      "direct_rmse": 0.207,
+      "mean_swaps": 4814.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "collapse"
+    },
+    {
+      "id": "targetfit_k3.58_p0.02_bs5_gd.8",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.58,
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        0.667,
+        0.222,
+        0.556,
+        0.278,
+        0.278,
+        0.5,
+        0.111
+      ],
+      "direct_rmse": 0.155,
+      "mean_swaps": 26.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only; kappa near probe threshold"
+    },
+    {
+      "id": "targetfit_k3.6_p0.02_bs5_gd.8",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.6,
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        0.333,
+        0.5,
+        0.278,
+        0.333,
+        0.278,
+        0.333,
+        0.111
+      ],
+      "direct_rmse": 0.112,
+      "mean_swaps": 23.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only; kappa near probe threshold"
+    },
+    {
+      "id": "targetfit_k3.62_p0.02_bs5_gd.8",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.62,
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        0.556,
+        0.556,
+        0.556,
+        0.444,
+        0.389,
+        0.278,
+        0.056
+      ],
+      "direct_rmse": 0.12,
+      "mean_swaps": 24.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only; kappa near probe threshold"
+    },
+    {
+      "id": "targetfit_k3.64_p0.02_bs5_gd.8",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.64,
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8
+      },
+      "mean_curve": [
+        0.667,
+        0.389,
+        0.556,
+        0.5,
+        0.5,
+        0.222,
+        0.278
+      ],
+      "direct_rmse": 0.136,
+      "mean_swaps": 21.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only; kappa near probe threshold"
+    },
+    {
+      "id": "targetfit_k3.61_p0.02",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.61,
+        "swap_p0": 0.02,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8,
+        "consol_sigma": 0
+      },
+      "mean_curve": [
+        0.833,
+        0.722,
+        0.778,
+        0.333,
+        0.333,
+        0.5,
+        0.111
+      ],
+      "direct_rmse": 0.236,
+      "mean_swaps": 21.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only"
+    },
+    {
+      "id": "targetfit_k3.60_p0.01",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.6,
+        "swap_p0": 0.01,
+        "swap_beta_a": 2,
+        "swap_beta_s": 5,
+        "swap_gamma_deg": 0.8,
+        "consol_sigma": 0
+      },
+      "mean_curve": [
+        0.333,
+        0.5,
+        0.389,
+        0.444,
+        0.389,
+        0.278,
+        0.222
+      ],
+      "direct_rmse": 0.114,
+      "mean_swaps": 11.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only"
+    },
+    {
+      "id": "targetfit_k3.60_p0.015_bs6_gd.9",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.6,
+        "swap_p0": 0.015,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.9,
+        "consol_sigma": 0
+      },
+      "mean_curve": [
+        0.333,
+        0.5,
+        0.444,
+        0.667,
+        0.222,
+        0.389,
+        0.278
+      ],
+      "direct_rmse": 0.172,
+      "mean_swaps": 12.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only"
+    },
+    {
+      "id": "targetfit_k3.62_p0.01_bs6_gd.9",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.62,
+        "swap_p0": 0.01,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.9,
+        "consol_sigma": 0
+      },
+      "mean_curve": [
+        0.667,
+        0.667,
+        0.444,
+        0.278,
+        0.556,
+        0.389,
+        0.222
+      ],
+      "direct_rmse": 0.153,
+      "mean_swaps": 6.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only"
+    },
+    {
+      "id": "targetfit_k3.61_p0.015_bs6_gd.9_sig.5",
+      "family": "target_diagnostic",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "swap_mode": "bond",
+      "overrides": {
+        "kappa": 3.61,
+        "swap_p0": 0.015,
+        "swap_beta_a": 2,
+        "swap_beta_s": 6,
+        "swap_gamma_deg": 0.9,
+        "consol_sigma": 0.5
+      },
+      "mean_curve": [
+        0.333,
+        0.5,
+        0.556,
+        0.389,
+        0.333,
+        0.389,
+        0.333
+      ],
+      "direct_rmse": 0.143,
+      "mean_swaps": 9.0,
+      "used_ebbinghaus_as_target": true,
+      "note": "target-fit diagnostic only"
+    }
+  ]
+}

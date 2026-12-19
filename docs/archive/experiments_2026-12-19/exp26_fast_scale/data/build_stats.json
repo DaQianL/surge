@@ -1,0 +1,85 @@
+{
+  "natural_exp15": 24000,
+  "synth_exp13_original": 16000,
+  "synth_exp13_kept": 14424,
+  "synth_exp13_removed_factlong_or_eval": 1576,
+  "synth_exp25_plus": 16000,
+  "synth_natstyle_generated": 20000,
+  "synth_natstyle_tries": 82914,
+  "seed": 20261218,
+  "natural_total": 24000,
+  "synth_total": 50424,
+  "train_total": 74424,
+  "synth_fraction_dataset": 0.6775,
+  "synth_by_source": {
+    "synth_natstyle": 20000,
+    "synth_exp13": 14424,
+    "synth_exp25_plus": 16000
+  },
+  "natural_by_source": {
+    "natural_exp15": 24000
+  },
+  "synth_fact_type": {
+    "entity": 19003,
+    "name": 7075,
+    "pref": 9561,
+    "plan": 6301,
+    "negation": 2917,
+    "age": 1540,
+    "multi_fact": 2684,
+    "relation": 1343
+  },
+  "dev_total": 192,
+  "dev_natural": 64,
+  "dev_synth": 128,
+  "dev_synth_sources": {
+    "dev_synth_exp13": 64,
+    "synth_natstyle": 64
+  },
+  "exp25": {
+    "synth_plus_found": true,
+    "train_mix_found": false,
+    "synth_rows": 16000,
+    "natural_rows": 0,
+    "synth_plus_total": 48000
+  },
+  "leakage_checks": {
+    "natural96": {
+      "n_eval": 96,
+      "pair_overlap_train": 0,
+      "current_overlap_train": 0,
+      "line_overlap_train": 14
+    },
+    "probes35": {
+      "n_eval": 35,
+      "pair_overlap_train": 0,
+      "current_overlap_train": 0,
+      "line_overlap_train": 1
+    },
+    "synth32": {
+      "n_eval": 32,
+      "pair_overlap_train": 0,
+      "current_overlap_train": 0,
+      "line_overlap_train": 0
+    },
+    "fact_long64": {
+      "n_eval": 64,
+      "pair_overlap_train": 0,
+      "current_overlap_train": 36,
+      "line_overlap_train": 190
+    },
+    "dev_vs_fact_long_pairs": 0,
+    "dev_vs_probes_pairs": 0,
+    "test_sealed": "exp9 test and exp19 eval_natural_test were never read"
+  },
+  "files": {
+    "train_mix_scale.jsonl": {
+      "sha256": "cdacd23ad540660bed02496ee6cfa9e32ad0fc5dddac8d5f24ce9ea4759284df",
+      "rows": 74424
+    },
+    "dev_select_scale.jsonl": {
+      "sha256": "e316faafc5ea76bb3fa6e608bdd474cf632856f23fcb21194c16f06104be3fd9",
+      "rows": 192
+    }
+  }
+}

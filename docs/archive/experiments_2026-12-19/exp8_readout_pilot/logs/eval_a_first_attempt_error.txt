@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\SurgeMind\experiments\exp8_readout_pilot\src\eval_readout.py", line 224, in main
+    delta_random = delta_random / delta_random.reshape(N, -1).norm(dim=1, keepdim=True) * norm_true[:, None, None]
+                   ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: The size of tensor a (8) must match the size of tensor b (929) at non-singleton dimension 1

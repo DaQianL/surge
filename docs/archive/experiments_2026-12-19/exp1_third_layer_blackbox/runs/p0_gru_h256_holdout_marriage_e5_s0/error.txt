@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\SurgeMind\experiments\exp1_third_layer_blackbox\src\train_p0.py", line 204, in main
+    json.dump(config, open(os.path.join(run_dir, "config.json"), "w"), indent=2, ensure_ascii=False)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 180, in dump
+    fp.write(chunk)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 1-2: character maps to <undefined>

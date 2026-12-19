@@ -1,0 +1,182 @@
+{
+  "schema": "exp25_train_mix_stats_v1",
+  "generated_at": "2026-12-18T22:17:48+0800",
+  "seed": 20261218,
+  "build_mode": "minimal_lightweight_landing",
+  "PENDING": [
+    "new natural rows are from exp_full_plus new train pairs before old-vs-new decontamination; old/new near-dup & pair-key scan pending -> train_mix is NOT yet certified leak-free against old val/test"
+  ],
+  "plan": {
+    "natural": 72000,
+    "synthetic": 48000,
+    "total": 120000,
+    "natural_share_rows": 0.6,
+    "synthetic_share_rows": 0.4,
+    "natural_share_tokens": 0.8274,
+    "synthetic_share_tokens": 0.1726
+  },
+  "sampling": {
+    "old_exp_full_train_pairs": {
+      "population": 1774595,
+      "sampled": 48000,
+      "weight": 0.027048
+    },
+    "new_exp_full_plus_train_pairs": {
+      "population": 153834,
+      "sampled": 24000,
+      "weight": 0.156012
+    },
+    "synth_plus_train": {
+      "population": 48000,
+      "sampled": 48000,
+      "weight": 1.0
+    },
+    "excluded": "old exp_full val/test; new_heldout val/test; official_test; synth_plus/dev; exp13/15/19/21/23 eval/dev/probes/synth32; all exp25 synth dev"
+  },
+  "files": {
+    "train_mix": {
+      "path": "data/train_mix.jsonl",
+      "rows": 120000,
+      "bytes": 324663155,
+      "tokens": 41106963,
+      "sha256": "0bac2a7fea665f8d27624d870fb306ea56c9b2e804e85f05afa9d85dac5a243d"
+    },
+    "train_natural": {
+      "path": "data/train_natural.jsonl",
+      "rows": 72000,
+      "bytes": 240768525,
+      "tokens": 34010356,
+      "sha256": "554f968a53e002d68a55ebd0ac157b73b75479d899178d2ee2a8677dd41da8f7"
+    },
+    "synth_plus_train": {
+      "path": "data/synth_plus/train.jsonl",
+      "rows": 48000,
+      "tokens": 7096607,
+      "sha256": "f274837d63202449c5181fe23331489cee0988fb1e1fb09395d374f3a4b218e6"
+    }
+  },
+  "breakdown": {
+    "natural": {
+      "rows": 72000,
+      "tokens": 34010356,
+      "old_rows": 48000,
+      "new_rows": 24000,
+      "by_source": {
+        "soulchat": 39576,
+        "aux_counseltraj": 8424,
+        "psydt": 12714,
+        "cpsycound": 3574,
+        "roleplay_chinese": 6699,
+        "mindecho": 275,
+        "muice": 587,
+        "treeholeecho": 151
+      },
+      "risk_any": 9395,
+      "risk_flags": {
+        "violence_mention": 3032,
+        "sexual_content_mention": 1759,
+        "self_harm_mention": 5536,
+        "sensitive_topic_sexual": 225,
+        "pii_pattern_mention": 6,
+        "garbled_or_low_quality": 9
+      }
+    },
+    "synthetic": {
+      "rows": 48000,
+      "tokens": 7096607,
+      "by_fact_type": {
+        "multi_fact": 7949,
+        "pref": 7132,
+        "entity": 6992,
+        "negation": 6761,
+        "plan": 6685,
+        "relation": 6293,
+        "name": 6188
+      },
+      "by_conflict_type": {
+        "none": 33020,
+        "new_value": 10532,
+        "polarity_flip": 4448
+      },
+      "by_polarity": {
+        "neutral": 30090,
+        "positive": 9274,
+        "negative": 8636
+      },
+      "fact_age_histogram": {
+        "1": 6140,
+        "2": 5150,
+        "3": 4317,
+        "4": 3557,
+        "5": 3066,
+        "6": 2666,
+        "7": 2715,
+        "8": 2513,
+        "9": 2638,
+        "10": 2176,
+        "11": 2146,
+        "12": 2135,
+        "13": 2171,
+        "14": 2208,
+        "15": 2164,
+        "16": 2238
+      },
+      "distractor_rows": 11067
+    },
+    "all": {
+      "rows": 120000,
+      "tokens": 41106963
+    }
+  },
+  "row_fields": {
+    "common": [
+      "id",
+      "schema",
+      "row_kind(natural|synthetic)",
+      "split=train",
+      "source",
+      "source_dataset",
+      "source_id",
+      "dialogue_id",
+      "turn_index",
+      "topic",
+      "license_tag",
+      "risk_flags",
+      "history:[{user,assistant}]",
+      "current",
+      "gold",
+      "system(natural only, may be null)",
+      "has_system_context",
+      "n_history_turns",
+      "n_context_tokens",
+      "n_user_tokens",
+      "n_assistant_tokens",
+      "n_total_tokens"
+    ],
+    "synthetic_extra": [
+      "fact_type",
+      "fact_kind",
+      "fact",
+      "fact_aliases",
+      "fact_polarity",
+      "expected_polarity",
+      "fact_age",
+      "fact_turn",
+      "question_style",
+      "conflict_type",
+      "old_fact",
+      "distractor",
+      "distractor_statement",
+      "target_statement",
+      "multi_facts",
+      "requires_history"
+    ]
+  },
+  "notes": [
+    "natural rows keep full context (history not capped); system context of new sources is stored in `system` and excluded from history; n_context_tokens includes system tokens for new-source rows.",
+    "synth rows are byte-identical to synth_plus/train.jsonl lines (shuffled into mix); row_kind=synthetic; dev not mixed.",
+    "old natural rows come from exp_full pairs_train (no val/test); new natural rows come from new-source train pairs; 4:1 old:new within natural.",
+    "old exp_full val/test are NOT in train_mix; synth dev / existing eval sets NOT in train_mix."
+  ],
+  "elapsed_sec": 12.5
+}

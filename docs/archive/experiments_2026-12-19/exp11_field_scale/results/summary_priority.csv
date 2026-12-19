@@ -1,0 +1,8 @@
+﻿variant,idle_mean_p,seeded_mean_p,seeded_max_p,seeded_ignite_frac,message_drive_mean_p,message_drive_max_p
+v0_128_dense,0.1315,0.1267,0.4661,0.25,0.8813,0.99
+dense_512_old,0.5702,0.5928,0.9794,1.0,0.8815,0.99
+sparse_only,0.01,0.01,0.0102,0.0,0.874,0.99
+sparse_hub,0.0107,0.0101,0.0279,0.0,0.8716,0.99
+sparse_recall,0.0146,0.01,0.018,0.0,0.8741,0.99
+prototype,0.0311,0.0115,0.1557,0.0,0.8716,0.99
+prototype_m20,0.3741,0.0819,0.4839,0.25,0.8733,0.99

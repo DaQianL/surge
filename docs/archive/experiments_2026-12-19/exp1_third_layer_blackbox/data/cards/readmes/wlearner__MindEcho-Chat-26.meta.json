@@ -1,0 +1,11 @@
+{
+  "repo": "wlearner/MindEcho-Chat-26",
+  "license": "Apache License 2.0",
+  "name": "MindEcho-Chat-26",
+  "chinese_name": "高仿真多轮心理咨询微调数据集",
+  "downloads": 280,
+  "tags": null,
+  "description": "MindEcho-Chat-26是一个专门面向临床心理咨询、心理 Agent 话术重塑与角色扮演（Role-Playing Agent）打造的高质量多轮仿真对话数据集。该数据集精选并预设了 **26 种典型且常见的高校及社会心理亚健康/心理障碍画像**（包含但不限于：考前应激焦虑、恋爱遗弃恐惧、抑郁性认知歪曲、社交惊恐、强迫性思维、习得性无助等）。数据集利用业界领先的 **DeepSeek-V3.2 大模型** 作为核心生成器，通过精心构建的心理咨询 Checklist 和多角色提示链（Prompt Chain），深入模拟了患者（来访者）与温柔非批判性心理咨询师（如心理委员小影）之间**深度、沉浸式的多轮互动过程**。",
+  "readme_file": "wlearner__MindEcho-Chat-26.README.md",
+  "readme_sha256": "de274db1ea42463dad9a7fb51a73cb6306d7d9293c44862cfb26eb9b866147bc"
+}

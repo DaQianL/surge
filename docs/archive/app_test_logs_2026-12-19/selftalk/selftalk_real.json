@@ -1,0 +1,109 @@
+﻿{
+    "generated_at":  "2026-12-19T19:10:17+08:00",
+    "run":  "GUI real Qwen smoke · gui_realtime_real_1",
+    "entry":  "start_surgechat.bat (default: --humanlike --humanlike-realtime)",
+    "smoke_config":  {
+                         "self_talk_mode":  "both",
+                         "self_talk_min_interval_s":  5,
+                         "self_talk_proactive_prob":  1,
+                         "self_talk_trigger_boost":  2,
+                         "realtime_tick_ms":  500,
+                         "auto_start_delay_ms":  4500,
+                         "auto_hold_ms":  11000,
+                         "note":  "short-cooldown/high-prob/boost smoke configuration to exercise self-talk; NOT product defaults (defaults: min_interval=20s, proactive_prob=0.35, trigger_boost=1.5, tick_ms=500)"
+                     },
+    "default_not_claimed":  "这些不是默认频率/默认触发率；默认配置下空会话可能数十分钟无候选，历史会话才会偶发。",
+    "state_self_talk":  {
+                            "enabled":  true,
+                            "mode":  "both",
+                            "total_count":  2,
+                            "inner_count":  2,
+                            "proactive_count":  2,
+                            "self_msgs_fed":  2,
+                            "p_speak_raw":  0.99808,
+                            "p_speak_eff":  1.0,
+                            "min_interval_s":  5.0,
+                            "proactive_prob":  1.0,
+                            "trigger_boost":  2.0
+                        },
+    "items":  [
+                  {
+                      "text":  "脑子像被轻轻吹过，静得只听见自己的呼吸声。",
+                      "ts":  1797678574.0,
+                      "mode":  "chat",
+                      "product_mode":  "both",
+                      "proactive":  true,
+                      "mock":  false,
+                      "p_speak_raw":  0.35676,
+                      "p_speak_eff":  0.14575,
+                      "candidate":  1,
+                      "history_written":  true,
+                      "self_msgs_fed":  1
+                  },
+                  {
+                      "text":  "有点想忙，但又觉得还能歇会儿。",
+                      "ts":  1797678588.0,
+                      "mode":  "chat",
+                      "product_mode":  "both",
+                      "proactive":  true,
+                      "mock":  false,
+                      "p_speak_raw":  0.99808,
+                      "p_speak_eff":  1.0,
+                      "candidate":  19,
+                      "history_written":  true,
+                      "self_msgs_fed":  2
+                  }
+              ],
+    "events":  [
+                   {
+                       "event":  "selftalk_proactive",
+                       "text":  "脑子像被轻轻吹过，静得只听见自己的呼吸声。",
+                       "at":  "2026-12-19T19:09:36+08:00",
+                       "mock":  false,
+                       "mode":  "chat",
+                       "appended_to_chat":  true
+                   },
+                   {
+                       "event":  "selftalk_proactive",
+                       "text":  "有点想忙，但又觉得还能歇会儿。",
+                       "at":  "2026-12-19T19:09:49+08:00",
+                       "mock":  false,
+                       "mode":  "chat",
+                       "appended_to_chat":  true
+                   }
+               ],
+    "history_selftalk_records":  [
+                                     {
+                                         "turn":  1,
+                                         "ts":  "2026-12-19T19:09:34+08:00",
+                                         "user":  "",
+                                         "assistant":  "脑子像被轻轻吹过，静得只听见自己的呼吸声。",
+                                         "proactive":  true,
+                                         "kind":  "self_talk",
+                                         "mock":  false,
+                                         "self_talk_id":  "st-1797678574530",
+                                         "p_speak_raw":  null,
+                                         "p_speak_eff":  null,
+                                         "context_raw_history_in_prompt":  false,
+                                         "context_mode":  "pure_string_selftalk"
+                                     },
+                                     {
+                                         "turn":  5,
+                                         "ts":  "2026-12-19T19:09:48+08:00",
+                                         "user":  "",
+                                         "assistant":  "有点想忙，但又觉得还能歇会儿。",
+                                         "proactive":  true,
+                                         "kind":  "self_talk",
+                                         "mock":  false,
+                                         "self_talk_id":  "st-1797678588384",
+                                         "p_speak_raw":  null,
+                                         "p_speak_eff":  null,
+                                         "context_raw_history_in_prompt":  false,
+                                         "context_mode":  "pure_string_selftalk"
+                                     }
+                                 ],
+    "history_file":  "data\\rt_real_state\\gui_realtime_real_1\\history.jsonl",
+    "auto_result":  "logs\\auto\\auto_real_20261219-191001.json",
+    "screenshot":  "screenshots/08_selftalk_real.png",
+    "note":  "mock=false; each proactive bubble was generated by real Qwen through engine.generate_self_talk(trigger) in a dedicated daemon worker under _rt_lock; tick itself never calls Qwen; product wrote history record (proactive=true, kind=self_talk) and self_talk.jsonl; app appended the bubble once."
+}

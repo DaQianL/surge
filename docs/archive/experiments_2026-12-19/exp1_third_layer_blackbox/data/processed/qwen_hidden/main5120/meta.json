@@ -1,0 +1,30 @@
+{
+  "tag": "main5120",
+  "source_model": "D:\\models\\qwen3.5-2b-official",
+  "hidden_kind": "base model (model.model) last-token hidden state of last layer, float16",
+  "layer_count": 25,
+  "hidden_size": 2048,
+  "max_length": 192,
+  "batch_size": 8,
+  "selected_dialogues": 5120,
+  "selected_by_split": {
+    "0": 4096,
+    "1": 512,
+    "2": 512
+  },
+  "messages": 60393,
+  "messages_by_split": {
+    "train": 48245,
+    "val": 6089,
+    "test": 6059
+  },
+  "token_len_mean": 33.288112860762006,
+  "token_len_p90": 63.0,
+  "token_len_max": 192,
+  "truncated_fraction": 0.002781779345288361,
+  "elapsed_s": 710.7515830993652,
+  "output_npz": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_qwen_hidden_main5120.npz",
+  "texts_saved": false,
+  "built_at": "2026-12-17T23:04:11+08:00",
+  "alignment": "hidden rows follow flattened selected dialogues in original processed msg order; labels copied via flat_idx"
+}

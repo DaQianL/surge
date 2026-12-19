@@ -1,0 +1,278 @@
+{
+  "seed": 20261218,
+  "exp_full": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\data\\exp_full",
+  "note": "unfiltered exp_full natural data; NO safety/content filtering; exp9 test sealed (not read)",
+  "train_full_scan": {
+    "eligible_rows": 1518173,
+    "eligible_source": {
+      "soulchat": 1213207,
+      "aux_counseltraj": 304966
+    },
+    "eligible_risk_any": 259681,
+    "eligible_risk_any_rate": 0.17105,
+    "eligible_risk_flags": {
+      "self_harm_mention": 163789,
+      "violence_mention": 82087,
+      "sexual_content_mention": 44636,
+      "garbled_or_low_quality": 18,
+      "sensitive_topic_sexual": 2316,
+      "pii_pattern_mention": 113
+    }
+  },
+  "train_natural": {
+    "n": 24000,
+    "unique_dialogues": 22108,
+    "source": {
+      "soulchat": 19219,
+      "aux_counseltraj": 4781
+    },
+    "risk_any": 4088,
+    "risk_flags": {
+      "violence_mention": 1283,
+      "self_harm_mention": 2581,
+      "sexual_content_mention": 692,
+      "sensitive_topic_sexual": 44,
+      "pii_pattern_mention": 2
+    },
+    "topic_top": [
+      [
+        "婚恋",
+        3999
+      ],
+      [
+        "情绪",
+        2362
+      ],
+      [
+        "人际",
+        2235
+      ],
+      [
+        "家庭",
+        1862
+      ],
+      [
+        "成长",
+        1841
+      ],
+      [
+        "治疗",
+        1830
+      ],
+      [
+        "行为",
+        1581
+      ],
+      [
+        "自我",
+        1515
+      ],
+      [
+        "社会",
+        739
+      ],
+      [
+        "婚恋关系",
+        639
+      ],
+      [
+        "职场",
+        635
+      ],
+      [
+        "家庭亲子",
+        577
+      ]
+    ],
+    "n_history_turns": {
+      "p0": 1,
+      "p50": 4,
+      "p90": 12,
+      "p95": 12,
+      "p99": 12,
+      "p100": 12
+    },
+    "n_context_msgs": {
+      "p0": 2,
+      "p50": 8,
+      "p90": 43,
+      "p95": 65,
+      "p99": 81,
+      "p100": 107
+    },
+    "n_context_tokens": {
+      "p0": 13,
+      "p50": 245,
+      "p90": 1171,
+      "p95": 1658,
+      "p99": 2128,
+      "p100": 2766
+    },
+    "n_user_tokens": {
+      "p0": 1,
+      "p50": 15,
+      "p90": 31,
+      "p95": 40,
+      "p99": 62,
+      "p100": 240
+    },
+    "n_assistant_tokens": {
+      "p0": 2,
+      "p50": 37,
+      "p90": 63,
+      "p95": 74,
+      "p99": 99,
+      "p100": 233
+    },
+    "history_capped_gt12": 3525
+  },
+  "train_synth": {
+    "n": 4000,
+    "source": "exp13/data/train_synthetic.jsonl",
+    "mix_fraction_of_total": 0.14286,
+    "mix_fraction_of_natural": 0.16667
+  },
+  "train_mix": {
+    "n": 28000,
+    "data_param_rows_per_param": 0.04246,
+    "natural_rows_per_param": 0.03639,
+    "synth_rows_per_param": 0.00607
+  },
+  "dev_select": {
+    "n_natural": 64,
+    "n_synth": 64,
+    "natural_source": {
+      "soulchat": 54,
+      "aux_counseltraj": 10
+    },
+    "risk_any": 10
+  },
+  "eval_natural_val": {
+    "n": 96,
+    "source": {
+      "soulchat": 80,
+      "aux_counseltraj": 16
+    },
+    "risk_any": 14,
+    "risk_flags": {
+      "violence_mention": 6,
+      "sexual_content_mention": 3,
+      "self_harm_mention": 8
+    },
+    "topic_top": [
+      [
+        "婚恋",
+        15
+      ],
+      [
+        "人际",
+        15
+      ],
+      [
+        "成长",
+        10
+      ],
+      [
+        "情绪",
+        9
+      ],
+      [
+        "治疗",
+        8
+      ],
+      [
+        "家庭",
+        6
+      ],
+      [
+        "自我",
+        5
+      ],
+      [
+        "行为",
+        4
+      ],
+      [
+        "社会",
+        4
+      ],
+      [
+        "心理学知识",
+        4
+      ],
+      [
+        "职场职业",
+        3
+      ],
+      [
+        "婚恋关系",
+        2
+      ]
+    ],
+    "n_context_msgs": {
+      "p0": 4,
+      "p50": 8,
+      "p90": 23,
+      "p95": 25,
+      "p99": 39,
+      "p100": 39
+    },
+    "n_context_tokens": {
+      "p0": 99,
+      "p50": 264,
+      "p90": 592,
+      "p95": 723,
+      "p99": 1061,
+      "p100": 1061
+    },
+    "history_tokens_est": {
+      "p0": 99,
+      "p50": 264,
+      "p90": 592,
+      "p95": 723,
+      "p99": 1061,
+      "p100": 1061
+    },
+    "n_assistant_tokens": {
+      "p0": 9,
+      "p50": 37,
+      "p90": 62,
+      "p95": 71,
+      "p99": 99,
+      "p100": 99
+    },
+    "ctx_dependent_gold": 92,
+    "current_dep_flag": 36,
+    "gold_hist_only_tokens": {
+      "p0": 0,
+      "p50": 7,
+      "p90": 14,
+      "p95": 18,
+      "p99": 27,
+      "p100": 27
+    }
+  },
+  "eval_probes": {
+    "n_candidates": 35,
+    "types": {
+      "relative": 1,
+      "age": 12,
+      "name": 1,
+      "city": 1,
+      "activity": 1,
+      "food": 1,
+      "topic": 18
+    },
+    "ages": {
+      "0": 27,
+      "1": 8
+    },
+    "note": "frozen A-verified subset -> eval_probes.jsonl (finalize_probes.py)"
+  },
+  "checks": {
+    "train_eval_id_overlap": 0,
+    "train_eval_dialogue_overlap": 0,
+    "target_in_history_rows": 4
+  },
+  "elapsed_s": 34.6
+}

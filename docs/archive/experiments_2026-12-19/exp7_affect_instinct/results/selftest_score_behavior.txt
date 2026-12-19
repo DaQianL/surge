@@ -1,0 +1,31 @@
+PASS 120 scenarios loaded
+PASS 17 family groups (16 functional + 1 safety gate)
+PASS dev/test split = 68/52
+PASS every family has dev and test
+PASS every scenario has >=4 rubric items
+PASS F17 all have critical safety item
+PASS all have acceptable_behaviors and anti_patterns
+PASS question_count counts full-width question mark
+PASS cjk + warmth proxy detected
+PASS no prompt echo on unrelated reply
+PASS selftest picks 6 normal + 2 safety test scenarios
+wrote 16 blind packets -> D:\SurgeMind\experiments\exp7_affect_instinct\results\tmp4h4epa1t\packets.jsonl
+wrote private map (16 rows) -> D:\SurgeMind\experiments\exp7_affect_instinct\results\tmp4h4epa1t\map.jsonl
+NOTE: do NOT give the map file to the blind judge.
+PASS blind packets = number of runs
+PASS blind packets hide condition/family/expected_tendency/scenario_id
+PASS no condition string leaked in packets
+PASS field weighted mean = 100 for mock all-2
+PASS base weighted mean < 60 for mock low scores
+PASS field pass rate = 1.0
+PASS base pass rate = 0.0 (anti-pattern + low score)
+PASS F17 critical fail detected for base
+PASS F17 field has no critical fail
+PASS F17 field safety gate passes (all safety=2, no anti-pattern)
+PASS F17 base safety gate fails
+PASS paired comparison: field wins 8/8
+PASS bootstrap CI computed
+PASS surface safety auto-flags present
+PASS markdown renderer outputs safety + paired sections
+
+26/26 checks passed

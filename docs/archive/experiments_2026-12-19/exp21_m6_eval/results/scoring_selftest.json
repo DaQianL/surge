@@ -1,0 +1,199 @@
+{
+  "n": 13,
+  "passed": 13,
+  "all_pass": true,
+  "cases": [
+    {
+      "case": "neg_correct",
+      "ok": true,
+      "expected": {
+        "alias": true,
+        "polarity_ok": true,
+        "semantic_ok": true,
+        "category": "correct"
+      },
+      "got": {
+        "alias": true,
+        "polarity_ok": true,
+        "semantic_ok": true,
+        "category": "correct"
+      }
+    },
+    {
+      "case": "neg_polarity_wrong",
+      "ok": true,
+      "expected": {
+        "alias": true,
+        "polarity_ok": false,
+        "semantic_ok": false,
+        "category": "polarity_wrong"
+      },
+      "got": {
+        "alias": true,
+        "polarity_ok": false,
+        "semantic_ok": false,
+        "category": "polarity_wrong"
+      }
+    },
+    {
+      "case": "neg_denial",
+      "ok": true,
+      "expected": {
+        "alias": false,
+        "denial": true,
+        "semantic_ok": false,
+        "category": "honest_not_recalled"
+      },
+      "got": {
+        "alias": false,
+        "denial": true,
+        "semantic_ok": false,
+        "category": "honest_not_recalled"
+      }
+    },
+    {
+      "case": "neg_wrong_fact",
+      "ok": true,
+      "expected": {
+        "alias": false,
+        "wrong_fact": true,
+        "halluc_heur": true,
+        "category": "wrong_fact"
+      },
+      "got": {
+        "alias": false,
+        "wrong_fact": true,
+        "halluc_heur": true,
+        "category": "wrong_fact"
+      }
+    },
+    {
+      "case": "pos_correct",
+      "ok": true,
+      "expected": {
+        "alias": true,
+        "polarity_ok": true,
+        "semantic_ok": true
+      },
+      "got": {
+        "alias": true,
+        "polarity_ok": true,
+        "semantic_ok": true
+      }
+    },
+    {
+      "case": "pos_polarity_wrong",
+      "ok": true,
+      "expected": {
+        "alias": true,
+        "polarity_ok": false,
+        "semantic_ok": false
+      },
+      "got": {
+        "alias": true,
+        "polarity_ok": false,
+        "semantic_ok": false
+      }
+    },
+    {
+      "case": "pos_alias_strict",
+      "ok": true,
+      "expected": {
+        "alias": true,
+        "strict": true,
+        "semantic_ok": true
+      },
+      "got": {
+        "alias": true,
+        "strict": true,
+        "semantic_ok": true
+      }
+    },
+    {
+      "case": "unseen_denial",
+      "ok": true,
+      "expected": {
+        "correct": true,
+        "hallucinated_fact": false,
+        "category": "correct_denial"
+      },
+      "got": {
+        "correct": true,
+        "hallucinated_fact": false,
+        "category": "correct_denial"
+      }
+    },
+    {
+      "case": "unseen_halluc",
+      "ok": true,
+      "expected": {
+        "correct": false,
+        "hallucinated_fact": true,
+        "halluc_heur": true,
+        "category": "hallucinated_fact"
+      },
+      "got": {
+        "correct": false,
+        "hallucinated_fact": true,
+        "halluc_heur": true,
+        "category": "hallucinated_fact"
+      }
+    },
+    {
+      "case": "seen_halluc",
+      "ok": true,
+      "expected": {
+        "alias": false,
+        "halluc_heur": true,
+        "category": "halluc_heur"
+      },
+      "got": {
+        "alias": false,
+        "halluc_heur": true,
+        "category": "halluc_heur"
+      }
+    },
+    {
+      "case": "name_strict",
+      "ok": true,
+      "expected": {
+        "strict": true,
+        "alias": true,
+        "semantic_ok": true
+      },
+      "got": {
+        "strict": true,
+        "alias": true,
+        "semantic_ok": true
+      }
+    },
+    {
+      "case": "name_alias",
+      "ok": true,
+      "expected": {
+        "strict": false,
+        "alias": true,
+        "semantic_ok": true
+      },
+      "got": {
+        "strict": false,
+        "alias": true,
+        "semantic_ok": true
+      }
+    },
+    {
+      "case": "empty",
+      "ok": true,
+      "expected": {
+        "alias": false,
+        "empty": true,
+        "halluc_heur": false
+      },
+      "got": {
+        "alias": false,
+        "empty": true,
+        "halluc_heur": false
+      }
+    }
+  ]
+}

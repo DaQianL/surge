@@ -1,0 +1,673 @@
+{
+  "schema": "exp17.manifest.v1",
+  "generated_at": "2026-12-18T21:10:52+08:00",
+  "experiment": "exp17_complete_mechanism",
+  "version": "exp17.string_core.v1",
+  "status": "complete mechanism skeleton + mock-verified full loop; real Qwen smoke see key_results.real_smoke; fast=real exp13 ckpt (exp15 pending); slow=exp19 untrained (gated zero; trained ckpt pending); behavior=rule placeholder (exp18 pilot adapter verified; bh_ngram_v1.pt pending); behavior-slot projector untrained zero. NOT a claim that the complete mechanism is trained/efficacious.",
+  "writes_only_in": "experiments/exp17_complete_mechanism/",
+  "product_modified": false,
+  "old_experiments_modified": false,
+  "qwen_trained_or_lora": false,
+  "runtime_backprop": false,
+  "files": [
+    {
+      "path": "checkpoints/msctx_d_exp13.pt",
+      "size": 2644531,
+      "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d"
+    },
+    {
+      "path": "checkpoints/msctx_v2_natural.pt",
+      "size": 2645541,
+      "sha256": "950f542b348053ccdeabf962595bd41cb915440c9503334571859225cf888bfa"
+    },
+    {
+      "path": "checkpoints/slow_l3_seed20261218.pt",
+      "size": 9790787,
+      "sha256": "3be451bed4a4f577f51874a1e0c9a88c7efb8ae93551118ef2614eae0e8d165f"
+    },
+    {
+      "path": "data/eval_synth32.jsonl",
+      "size": 15696,
+      "sha256": "23722b20440343da1b07a6e670614f6b60249bad3c721852e783dc16e56d9500"
+    },
+    {
+      "path": "logs/eval_mock32_full.log",
+      "size": 144459,
+      "sha256": "c1f34e97218dd62f0460a242afa20cacb139095b0a217d55c3d66322d32755c7"
+    },
+    {
+      "path": "logs/eval_mock32_full.stdout.log",
+      "size": 57397,
+      "sha256": "1714661db9cbf9634096a5b018dd3273c31044828aeee8232f15caa64bb0c75f"
+    },
+    {
+      "path": "logs/eval_mock_smoke4.log",
+      "size": 8352,
+      "sha256": "d66c179227299334771d1e6c2c86260876a56001a9deb60fe536e55408429ec3"
+    },
+    {
+      "path": "logs/eval_real_smoke_eval.console.log",
+      "size": 2118,
+      "sha256": "089d273371517b7dd7fb23fc7e87eb00d653dd59b46da0a1b19b7334e24c0fcc"
+    },
+    {
+      "path": "logs/eval_real_smoke_eval.log",
+      "size": 2103,
+      "sha256": "317d5ad3fa467100554dabca17fb95d5dab00e201948e3e04f4b8577c05fbcfb"
+    },
+    {
+      "path": "logs/real_smoke.console.log",
+      "size": 1976,
+      "sha256": "41b4650e61d9083b3a31dbbe9c644f109798319fc4e74403aa90156317e80274"
+    },
+    {
+      "path": "logs/real_smoke.stdout.log",
+      "size": 4359,
+      "sha256": "10b70a09d5824c2b909efa66609463d7b701c9c49458542097aaa5c2df030f7e"
+    },
+    {
+      "path": "logs/real_smoke_attempt1_interrupted_exp13.log",
+      "size": 1421,
+      "sha256": "5764ea1c206acb3fd854639a063f7ae853a6c50c5cd976eae6799066e5261658"
+    },
+    {
+      "path": "logs/real_smoke_slow12.console.log",
+      "size": 2219,
+      "sha256": "c7af8e5f0eac0801cc7ebe57318424f3457729a7a166012617765e0d95bfd2ee"
+    },
+    {
+      "path": "logs/real_smoke_slow12.stdout.log",
+      "size": 2206,
+      "sha256": "f89f6241aae6e37459934318b1ecbdfe9fbb4bac565cbf764834087fe98d755d"
+    },
+    {
+      "path": "logs/test_exp18_adapter.log",
+      "size": 596,
+      "sha256": "44a187f022fa54749d68265a52b5b20d1baf6dd5eb66d0d0117fd3493ecaa47c"
+    },
+    {
+      "path": "logs/tests_mock.log",
+      "size": 4512,
+      "sha256": "da6e31e5f638c6267b87e637faa4111a149f2f3f49efa6e406e91cf4eed23aba"
+    },
+    {
+      "path": "PRODUCT_INTEGRATION.md",
+      "size": 33222,
+      "sha256": "b482d0c18b00414a8b2b8eb9fae337e62ac69af07f4a1eeea82d2ba17e54b65f"
+    },
+    {
+      "path": "README.md",
+      "size": 32248,
+      "sha256": "3db90fafc2fea414308d8e85c9ef89bfef226f4af9082a6f18aeaa23dd9821f1"
+    },
+    {
+      "path": "REPORT.md",
+      "size": 65445,
+      "sha256": "b417f1183cc0e764e26ff1a31e1cc70676cd494839a813ab34e7f2cc8bd0adb3"
+    },
+    {
+      "path": "results/budget_mock.json",
+      "size": 13315,
+      "sha256": "8816c173fa0f1a87ea94921c1b8a187b206d41904d8172263c98a3b5f4e23963"
+    },
+    {
+      "path": "results/demo_mock.json",
+      "size": 73150,
+      "sha256": "4f205e49e4960d46d8981c6c514993ae9677bac7f67f9a81ca2aadf0f4b602f6"
+    },
+    {
+      "path": "results/demo_mock_restart.json",
+      "size": 61901,
+      "sha256": "1224c9ecd0c6c4ab15a2390f0a5d632a26280543403ea68ab2503bd1efe8fed4"
+    },
+    {
+      "path": "results/eval_mock32_full/records.jsonl",
+      "size": 476971,
+      "sha256": "5e046c17256db0a1dd2cc11e97ff4a4ce448ed819c83785b49e0fb802fb4eeaf"
+    },
+    {
+      "path": "results/eval_mock32_full/summary.json",
+      "size": 11728,
+      "sha256": "630b8c046127dda286d980f6b8c2e888249d3e73ea7dee007917e7f252c4bbc8"
+    },
+    {
+      "path": "results/eval_mock32_full/summary.md",
+      "size": 2150,
+      "sha256": "f5e67f514622f8e3678497c6768ae99f0e95a926c2779bb6b7e0ed13e84254d7"
+    },
+    {
+      "path": "results/eval_mock_smoke4/records.jsonl",
+      "size": 51568,
+      "sha256": "77f50dbf59601fa8b6e8bf938719b466ef34c6c4d047a8c4c18032f101bb97e5"
+    },
+    {
+      "path": "results/eval_mock_smoke4/summary.json",
+      "size": 10515,
+      "sha256": "da073b9ef889f09647dc9bafed1f2b578b9a0f4afe882d92b0631bf42132d796"
+    },
+    {
+      "path": "results/eval_mock_smoke4/summary.md",
+      "size": 1980,
+      "sha256": "65321b42dd96c331d2763cacad568d96fe168a75e0b7ffcfc956a8797dd58393"
+    },
+    {
+      "path": "results/eval_real_smoke_eval/records.jsonl",
+      "size": 13488,
+      "sha256": "fca02809ffb4d59eb250d25dd545b1dacec2a095fb5b85a2cf7d1ced59e75b0f"
+    },
+    {
+      "path": "results/eval_real_smoke_eval/summary.json",
+      "size": 8641,
+      "sha256": "1d82d2ede34c02a91f21b91c32b6f6497fd79e47c5bcebbbfb77aec424df8f6e"
+    },
+    {
+      "path": "results/eval_real_smoke_eval/summary.md",
+      "size": 1614,
+      "sha256": "07f98b86280e0cfeff8728c472bb17a7a3e1c276a0695c9de5b1ed2c29de59aa"
+    },
+    {
+      "path": "results/mock_demo.json",
+      "size": 91168,
+      "sha256": "e0ac9b591a8ce2f92d873d6c833f8625ab505533a90530c6899319129888eaa2"
+    },
+    {
+      "path": "results/real_smoke.json",
+      "size": 106857,
+      "sha256": "f4c8d857f38fc2ebf197cce732263cc12279be872922ac973f2fdcfc973b1e64"
+    },
+    {
+      "path": "results/real_smoke_slow12.json",
+      "size": 109080,
+      "sha256": "0be4d10cb29558d314da78d299f4949c9ea2f9d06c8dcfd15d0d3585ef545b2e"
+    },
+    {
+      "path": "results/safety_drift_latest.json",
+      "size": 394,
+      "sha256": "344c59e94793a04086619a51318068bfbc1d073e0d7550ed6e2fd0fa8b22511b"
+    },
+    {
+      "path": "scripts/make_manifest.py",
+      "size": 10108,
+      "sha256": "20284fd9c7a121666615a8381a48d5947407e2164bd4eff2657f26049bc295bb"
+    },
+    {
+      "path": "scripts/normalize_logs.py",
+      "size": 799,
+      "sha256": "1d44e34c5e7acc4ce6f2d494ae7bccd4ac239d449bf15836139d309a934ec95f"
+    },
+    {
+      "path": "scripts/run_mock_demo.py",
+      "size": 3789,
+      "sha256": "d7d700fb946b2836927a77fba1ea9c6365120d8ba95a1ac566344450ef1319dc"
+    },
+    {
+      "path": "scripts/run_real_smoke.py",
+      "size": 11530,
+      "sha256": "793b11468107af8d3ed92ca5617e671dab35c5a200ced8e7f439506903ceb350"
+    },
+    {
+      "path": "scripts/snapshot_budget.py",
+      "size": 3719,
+      "sha256": "335cf864ebbe7c04683bf583c4a7eefa17c72d338efac1927e43ec7c3713246a"
+    },
+    {
+      "path": "scripts/summarize_real.py",
+      "size": 5427,
+      "sha256": "5f1e8bdcc312a640ad2f52ddf5cb35de0b18dbe64aee0201ee3d7166abc56886"
+    },
+    {
+      "path": "scripts/sync_product_safety.py",
+      "size": 3965,
+      "sha256": "6a19f55919b9892238d1e90f3a144447ebd7a54847cc67ae698105bbb536a7c3"
+    },
+    {
+      "path": "surge_string/__init__.py",
+      "size": 1024,
+      "sha256": "a7a73dbb0c2e2f11bbc428f453f1821ee5a150e25db2bbaf0abe03297cfb2179"
+    },
+    {
+      "path": "surge_string/backends.py",
+      "size": 18328,
+      "sha256": "20aa6082b8bd4527118977cb0a9935fbb4ca267d97ff156a37a50c832f9324bb"
+    },
+    {
+      "path": "surge_string/behavior_head.py",
+      "size": 22694,
+      "sha256": "bcc5b6615b3144c5137231b8e413006c2a7da4104a76983c2e63f909facd7808"
+    },
+    {
+      "path": "surge_string/budget.py",
+      "size": 9163,
+      "sha256": "ec2376504ca1d9033afb76328b7a5eb2c8095d6a7815c7f12df892ec4864ceb2"
+    },
+    {
+      "path": "surge_string/cli.py",
+      "size": 8442,
+      "sha256": "fdf2011a0de7a960b360c0ffeb85470b003f45c2874896ee167d413b6610e5c0"
+    },
+    {
+      "path": "surge_string/config.py",
+      "size": 4324,
+      "sha256": "f60c70a2ee3f0a8f1510a8a700916e4487e0e22b7aaccec2a3f217db5f26478b"
+    },
+    {
+      "path": "surge_string/engine.py",
+      "size": 55498,
+      "sha256": "be955764fcc4d9f2c6f05cfe12e34a48d00884ec27a6d790b987b2a51dda95bf"
+    },
+    {
+      "path": "surge_string/eval_protocol.py",
+      "size": 19306,
+      "sha256": "2e8d59321851e541d9b460344be814bf510e4cfd74e773c27a4f0d7e7d8f1fb3"
+    },
+    {
+      "path": "surge_string/fast_context.py",
+      "size": 17105,
+      "sha256": "9a776f03961b2d47af88fbad60840598855aee667458141d056d71053077cbb0"
+    },
+    {
+      "path": "surge_string/product_adapter.py",
+      "size": 11912,
+      "sha256": "82c947d80f08aa443e22c29c2b23677fd1af3d7e521ad6d7e3f54e1a9aa573af"
+    },
+    {
+      "path": "surge_string/readout.py",
+      "size": 15144,
+      "sha256": "89080aab7f627bed617f7296183897e707dc7d33b0ff4d712e9147136c6e273f"
+    },
+    {
+      "path": "surge_string/runtime_guard.py",
+      "size": 4450,
+      "sha256": "aa627a55497dcc4f8cb8f7f3fefced245b7689c0a0c8821d3931b7139bcfc0bf"
+    },
+    {
+      "path": "surge_string/safety.py",
+      "size": 34402,
+      "sha256": "8c45b979f60201fd766fce5217d7980a4199663790605c4ee774d8de548f5e20"
+    },
+    {
+      "path": "surge_string/slow_l3.py",
+      "size": 14041,
+      "sha256": "7e96cbbd9294b3e36da506bd53b52915d20847b2dac5f2ecb03e9bc92fb19bf5"
+    },
+    {
+      "path": "surge_string/state_store.py",
+      "size": 7866,
+      "sha256": "96ef66789cc0ac727c00c0b58e4c24e2f4c141897bd2900a4a93151ae26849f3"
+    },
+    {
+      "path": "surge_string/vendor/__init__.py",
+      "size": 98,
+      "sha256": "dfc1a2931f5a308f6a2626ab07a2125691fb84f3fd241a0edf0979237163aed5"
+    },
+    {
+      "path": "surge_string/vendor/behavior_head_exp18.py",
+      "size": 45328,
+      "sha256": "54468cc0ab03e8ef6366dfe66c3a25a12efa8b16df01407844f0cddce5128c91"
+    },
+    {
+      "path": "surge_string/vendor/product_safety_snapshot.py",
+      "size": 32649,
+      "sha256": "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50"
+    },
+    {
+      "path": "surge_string/vendor/PROVENANCE.json",
+      "size": 684,
+      "sha256": "11f54ca7faa041b2c73c4875ed22a2402a8b2e36fc39ab4d987751c5671e2545"
+    },
+    {
+      "path": "surge_string/vendor/slow_l3_exp19.py",
+      "size": 25746,
+      "sha256": "249b70a188fe70752f07fe54e91b7efedaafd1300ef00d0a643fc574dc94d5bc"
+    },
+    {
+      "path": "tests/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_string_core.py",
+      "size": 67039,
+      "sha256": "af803ec4d4cb14b234a5bbdd8019e2d9b160b654e43c6800647bc692912eaa4d"
+    }
+  ],
+  "files_count": 64,
+  "files_total_bytes": 16948288,
+  "provenance_readonly": {
+    "exp13_msctx_d_pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp13_context_string\\checkpoints\\msctx_d.pt",
+      "size": 2644531,
+      "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d"
+    },
+    "exp19_slow_l3_untrained_pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+      "size": 9789554,
+      "sha256": "e5e429f1a84cfa0c43d840d134778f800c54c8cc8b2a1f19877b7c3e22a67d9b"
+    },
+    "exp19_slow_l3_trained_pt_if_present": {
+      "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_seed20261218.pt",
+      "size": 9790787,
+      "sha256": "3be451bed4a4f577f51874a1e0c9a88c7efb8ae93551118ef2614eae0e8d165f"
+    },
+    "exp17_copied_slow_trained_pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\slow_l3_seed20261218.pt",
+      "size": 9790787,
+      "sha256": "3be451bed4a4f577f51874a1e0c9a88c7efb8ae93551118ef2614eae0e8d165f"
+    },
+    "exp17_copied_fast_exp15_pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_v2_natural.pt",
+      "size": 2645541,
+      "sha256": "950f542b348053ccdeabf962595bd41cb915440c9503334571859225cf888bfa"
+    },
+    "exp19_slow_l3_src": {
+      "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\src\\slow_l3.py",
+      "size": 25746,
+      "sha256": "249b70a188fe70752f07fe54e91b7efedaafd1300ef00d0a643fc574dc94d5bc"
+    },
+    "exp18_behavior_src": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\src\\behavior_head.py",
+      "size": 45328,
+      "sha256": "54468cc0ab03e8ef6366dfe66c3a25a12efa8b16df01407844f0cddce5128c91"
+    },
+    "exp15_natural_best_if_present": {
+      "path": "D:\\SurgeMind\\experiments\\exp15_context_string_v2\\checkpoints\\msctx_natural_best.pt",
+      "size": 2645541,
+      "sha256": "950f542b348053ccdeabf962595bd41cb915440c9503334571859225cf888bfa"
+    },
+    "exp15_release_if_present": {
+      "path": "D:\\SurgeMind\\experiments\\exp15_context_string_v2\\release\\msctx_v2_natural.pt",
+      "size": 2645541,
+      "sha256": "950f542b348053ccdeabf962595bd41cb915440c9503334571859225cf888bfa"
+    },
+    "product_safety_py": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\safety.py",
+      "size": 32649,
+      "sha256": "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50"
+    },
+    "product_runtime_guard_py": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\runtime_guard.py",
+      "size": 4792,
+      "sha256": "4fec13d624325c94738810276bdc91e52aa3bdf8de0c123177f025cab3b59b47"
+    },
+    "product_engine_py": {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\engine.py",
+      "size": 59402,
+      "sha256": "f81c5001dade5bb1d4db8b217a011f5a5d8872fe24e5c623d12e2b1182acdd59"
+    },
+    "exp18_bh_ngram_v1.pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\bh_ngram_v1.pt",
+      "size": 12657670,
+      "sha256": "e936d4d957af1a813680cbeb92eecf6e6536c54681ac823eba51a294a360b15a"
+    },
+    "exp18_pilot.pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\pilot.pt",
+      "size": 12650731,
+      "sha256": "9e66656a8c7d87ebf32c3423d6d893f83ab0496769aa2b7bfd50abbb9a41adf8"
+    },
+    "exp18_pilot48.pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\pilot48.pt",
+      "size": 12650761,
+      "sha256": "c9aee707f4301a52c96c42a931bf6b013b2192cf03b55e6dfbdfc2cfbb5fbc70"
+    },
+    "exp18_sw1.pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\sw1.pt",
+      "size": 12651085,
+      "sha256": "90bef97b65fc0cdafd541dbeb9fb3e0767616fbd4cbb8958ef3ca55316d47fcd"
+    },
+    "exp18_sw2.pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\sw2.pt",
+      "size": 12651085,
+      "sha256": "3d6354ab644c041719de0bba19848c0064ae092bbfb480f10a25fbeca64feae7"
+    },
+    "exp18_sw3.pt": {
+      "path": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\sw3.pt",
+      "size": 12651085,
+      "sha256": "7b92c2fc7990cbda33d3ff1eaa87d6a5afffb8e6c0bc03cb2ed81bc423db1f1f"
+    }
+  },
+  "key_results": {
+    "budget_mock": {
+      "ours_modules": {
+        "fast_readout": 659512,
+        "slow_l3": 2445352,
+        "behavior_head": 0,
+        "readout_fusion": 270880
+      },
+      "ours_total": 3375744,
+      "trained_flags": {
+        "fast_readout": true,
+        "slow_l3": false,
+        "behavior_head": false,
+        "readout_fusion": false
+      },
+      "qwen_official_params": null,
+      "conservative_total": 2277445568,
+      "within_budget": true,
+      "headroom": null,
+      "state_files": {
+        "history.jsonl": 8100,
+        "history_archive_20261218-202414_fresh.jsonl": 7802,
+        "session.json": 5633,
+        "string_state.json": 3991,
+        "string_state.npz": 708050,
+        "total": 733576
+      },
+      "param_hash_match": true,
+      "guard_ok": true
+    },
+    "mock_demo": {
+      "note": "MOCK demo: placeholder replies, not Qwen; validates closed loop/restart/safety.",
+      "continuity": {
+        "resumed": true,
+        "resumed_turns": 3,
+        "first_turn_state_sha_before": "e66e0b74a89dc57140c4f1d5afcfc0674de011f338a495eec48b43a183a518af",
+        "previous_close_state_sha": "e66e0b74a89dc57140c4f1d5afcfc0674de011f338a495eec48b43a183a518af",
+        "match": true
+      },
+      "runs": [
+        {
+          "run": "fresh_3_turns",
+          "turns": 3,
+          "close_hash_match": true,
+          "guard_ok": true,
+          "state_sha256": "e66e0b74a89dc57140c4f1d5afcfc0674de011f338a495eec48b43a183a518af"
+        },
+        {
+          "run": "restart_2_turns",
+          "turns": 2,
+          "close_hash_match": true,
+          "guard_ok": true,
+          "state_sha256": "6a42209f759102156d6ab15c1b5a0f89a976df34a701397b29d765abbda05913"
+        }
+      ]
+    },
+    "real_smoke": {
+      "ok": true,
+      "note": "REAL frozen Qwen smoke: loop/persistence/safety/hash verification. Small n, not an efficacy claim.",
+      "fast_ckpt": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_v2_natural.pt",
+      "slow_ckpt": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+      "behavior_ckpt": "D:\\SurgeMind\\product\\surge_chat_v0\\checkpoints\\bh_ngram_v1.pt",
+      "elapsed_s": 35.33,
+      "qwen_load_s": 6.98,
+      "qwen_params_loaded": 1881825088,
+      "runs": [
+        {
+          "run": "fresh_3_turns_string",
+          "turns": 3,
+          "prefix_slots": [
+            0,
+            6,
+            6
+          ],
+          "slow_used": [
+            false,
+            false,
+            false
+          ],
+          "hashes_match": true,
+          "guard_ok": true
+        },
+        {
+          "run": "restart_new_engine_1_turn",
+          "turns": 1,
+          "prefix_slots": [
+            6
+          ],
+          "slow_used": [
+            false
+          ],
+          "hashes_match": true,
+          "guard_ok": true
+        },
+        {
+          "run": "resume_with_exp18_behavior_1_turn",
+          "turns": 1,
+          "prefix_slots": [
+            6
+          ],
+          "slow_used": [
+            false
+          ],
+          "hashes_match": true,
+          "guard_ok": true
+        }
+      ]
+    },
+    "real_smoke_slow12": {
+      "ok": true,
+      "note": "REAL frozen Qwen smoke: loop/persistence/safety/hash verification. Small n, not an efficacy claim.",
+      "fast_ckpt": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_v2_natural.pt",
+      "slow_ckpt": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\slow_l3_seed20261218.pt",
+      "behavior_ckpt": "D:\\SurgeMind\\product\\surge_chat_v0\\checkpoints\\bh_ngram_v1.pt",
+      "elapsed_s": 37.21,
+      "qwen_load_s": 9.03,
+      "qwen_params_loaded": 1881825088,
+      "runs": [
+        {
+          "run": "fresh_3_turns_string",
+          "turns": 3,
+          "prefix_slots": [
+            6,
+            12,
+            12
+          ],
+          "slow_used": [
+            true,
+            true,
+            true
+          ],
+          "hashes_match": true,
+          "guard_ok": true
+        },
+        {
+          "run": "restart_new_engine_1_turn",
+          "turns": 1,
+          "prefix_slots": [
+            12
+          ],
+          "slow_used": [
+            true
+          ],
+          "hashes_match": true,
+          "guard_ok": true
+        },
+        {
+          "run": "resume_with_exp18_behavior_1_turn",
+          "turns": 1,
+          "prefix_slots": [
+            12
+          ],
+          "slow_used": [
+            true
+          ],
+          "hashes_match": true,
+          "guard_ok": true
+        }
+      ]
+    },
+    "eval_mock32_full": {
+      "records": 256,
+      "items": 32,
+      "mock": true,
+      "note": "MOCK RUN: replies are deterministic placeholders, not real generations; recall/NLL are NOT meaningful. This validates the protocol/plumbing only.",
+      "conditions": {
+        "A": {
+          "n": 32,
+          "history_in_prompt_frac": 1.0,
+          "prompt_tokens_mean": 195.8125,
+          "prefix_len_mean": 0.0,
+          "recall_any": 0.0
+        },
+        "C": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 101.75,
+          "prefix_len_mean": 0.0,
+          "recall_any": 0.0
+        },
+        "D": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 150.2812,
+          "prefix_len_mean": 6.0,
+          "recall_any": 0.0
+        },
+        "D_shuf": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 150.2812,
+          "prefix_len_mean": 6.0,
+          "recall_any": 0.0
+        },
+        "D_no_behavior": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 107.75,
+          "prefix_len_mean": 6.0,
+          "recall_any": 0.0
+        },
+        "D_fast_only": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 107.75,
+          "prefix_len_mean": 6.0,
+          "recall_any": 0.0
+        },
+        "D_slow_only": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 101.75,
+          "prefix_len_mean": 0.0,
+          "recall_any": 0.0
+        },
+        "D_behavior_only": {
+          "n": 32,
+          "history_in_prompt_frac": 0.0,
+          "prompt_tokens_mean": 144.2812,
+          "prefix_len_mean": 0.0,
+          "recall_any": 0.0
+        }
+      }
+    }
+  },
+  "tests": {
+    "log": "logs/tests_mock.log",
+    "exists": true,
+    "ran": 23,
+    "seconds": 31.252,
+    "ok": true,
+    "skipped": false,
+    "failures": false
+  },
+  "transient_artifacts_not_listed": {
+    "results_test_runs_dirs": 19,
+    "logs_sessions_files": 41,
+    "eval_state_dir": "results/eval_state/",
+    "budget_state_dirs": 1
+  },
+  "notes": [
+    "files excludes transient test_runs/, state_*/ and logs/sessions/; those are regenerated artifacts inside exp17.",
+    "Qwen weights (2.274B) are never copied here; external ckpts stay in their experiment directories and are loaded read-only.",
+    "Untrained modules are labeled trained=false in records/budget/APP status and gated/zero; rule driver is marked placeholder."
+  ]
+}

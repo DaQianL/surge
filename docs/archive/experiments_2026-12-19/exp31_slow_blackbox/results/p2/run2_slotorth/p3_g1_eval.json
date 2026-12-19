@@ -1,0 +1,609 @@
+{
+  "schema": "exp31_slow_blackbox_p3_g1_eval_v1",
+  "run_dir": "results\\p2\\run2_slotorth",
+  "ckpt": "results\\p2\\run2_slotorth\\p2_model.pt",
+  "n_train": 4000,
+  "n_val": 1200,
+  "n_val_dialogues": 29,
+  "labels": {
+    "topic": {
+      "full": {
+        "ridge": 0.3492,
+        "knn": 0.5733,
+        "rff": 0.32
+      },
+      "full_probe_transfer": {
+        "shuffled_own": {
+          "ridge": 0.3242,
+          "knn": 0.5733
+        },
+        "current_only_own": {
+          "ridge": 0.0867,
+          "knn": 0.5733
+        },
+        "zero": {
+          "ridge": 0.5733,
+          "knn": 0.5733
+        }
+      },
+      "baselines_own": {
+        "shuffled_own": {
+          "ridge": 0.31,
+          "knn": 0.5733,
+          "rff": 0.2992
+        },
+        "current_only_own": {
+          "ridge": 0.3125,
+          "knn": 0.5733,
+          "rff": 0.3358
+        }
+      }
+    },
+    "content_bin": {
+      "full": {
+        "ridge": 0.5183,
+        "knn": 0.515,
+        "rff": 0.5008
+      },
+      "full_probe_transfer": {
+        "shuffled_own": {
+          "ridge": 0.5,
+          "knn": 0.4892
+        },
+        "current_only_own": {
+          "ridge": 0.5,
+          "knn": 0.5
+        },
+        "zero": {
+          "ridge": 0.5,
+          "knn": 0.5
+        }
+      },
+      "baselines_own": {
+        "shuffled_own": {
+          "ridge": 0.4983,
+          "knn": 0.5092,
+          "rff": 0.4992
+        },
+        "current_only_own": {
+          "ridge": 0.5058,
+          "knn": 0.5308,
+          "rff": 0.5067
+        }
+      }
+    },
+    "hash": {
+      "full": {
+        "ridge": -0.1212,
+        "knn": -0.1386,
+        "rff": -0.1738
+      },
+      "full_probe_transfer": {
+        "shuffled_own": {
+          "ridge": -0.1281,
+          "knn": -0.1396
+        },
+        "current_only_own": {
+          "ridge": -0.3091,
+          "knn": -0.1337
+        },
+        "zero": {
+          "ridge": -0.0053,
+          "knn": -0.1524
+        }
+      },
+      "baselines_own": {
+        "shuffled_own": {
+          "ridge": -0.1298,
+          "knn": -0.1402,
+          "rff": -0.1777
+        },
+        "current_only_own": {
+          "ridge": -0.0176,
+          "knn": -0.1407,
+          "rff": -0.0331
+        }
+      }
+    },
+    "entity": {
+      "full": {
+        "ridge": -25316096033.037,
+        "knn": -38268158737.8286,
+        "rff": -28637561527.8313
+      },
+      "full_probe_transfer": {
+        "shuffled_own": {
+          "ridge": -26628899727.1084,
+          "knn": -53765607731.3979
+        },
+        "current_only_own": {
+          "ridge": -28189441728.2987,
+          "knn": 0.0084
+        },
+        "zero": {
+          "ridge": 0.1384,
+          "knn": 0.1463
+        }
+      },
+      "baselines_own": {
+        "shuffled_own": {
+          "ridge": -17024116851.0465,
+          "knn": -19270787235.3519,
+          "rff": -20561324236.4637
+        },
+        "current_only_own": {
+          "ridge": -1387768799.5874,
+          "knn": -20711856124.1381,
+          "rff": -3097307189.2078
+        }
+      }
+    },
+    "bow_svd8": {
+      "full": {
+        "ridge": -0.0707,
+        "knn": -0.0891,
+        "rff": -0.0914
+      },
+      "full_probe_transfer": {
+        "shuffled_own": {
+          "ridge": -0.1386,
+          "knn": -0.1385
+        },
+        "current_only_own": {
+          "ridge": -0.4289,
+          "knn": -0.083
+        },
+        "zero": {
+          "ridge": -0.0009,
+          "knn": -0.1667
+        }
+      },
+      "baselines_own": {
+        "shuffled_own": {
+          "ridge": -0.1066,
+          "knn": -0.1335,
+          "rff": -0.1562
+        },
+        "current_only_own": {
+          "ridge": -0.008,
+          "knn": -0.1366,
+          "rff": -0.0181
+        }
+      }
+    }
+  },
+  "note": "CPU re-evaluation on cached states; NO Qwen; NO test; self-supervised content labels (topic used diagnostic only, not slow training); no thresholds relaxed; RFF R2 diagnostic (can be very negative on degenerate baselines); primary G1 delta uses ridge+kNN.",
+  "states": {},
+  "positive_controls": {
+    "z_reply": {
+      "topic": {
+        "ridge": 0.3025,
+        "knn": 0.5733,
+        "rff": 0.3292
+      },
+      "content_bin": {
+        "ridge": 0.5342,
+        "knn": 0.5333,
+        "rff": 0.4925
+      },
+      "hash": {
+        "ridge": -1.0094,
+        "knn": -0.0977,
+        "rff": -0.1513
+      },
+      "entity": {
+        "ridge": -147574832230.6673,
+        "knn": -29459412099.716,
+        "rff": -17084030528.1221
+      },
+      "bow_svd8": {
+        "ridge": 0.3315,
+        "knn": 0.2698,
+        "rff": -0.1481
+      }
+    },
+    "z_ctx": {
+      "topic": {
+        "ridge": 0.3242,
+        "knn": 0.5733,
+        "rff": 0.355
+      },
+      "content_bin": {
+        "ridge": 0.5125,
+        "knn": 0.5258,
+        "rff": 0.4825
+      },
+      "hash": {
+        "ridge": -1.9231,
+        "knn": -0.1405,
+        "rff": -0.157
+      },
+      "entity": {
+        "ridge": -194008067220.7974,
+        "knn": -36919600981.957,
+        "rff": -17514068652.4146
+      },
+      "bow_svd8": {
+        "ridge": -1.8254,
+        "knn": -0.1008,
+        "rff": -0.1581
+      }
+    },
+    "z_cur": {
+      "topic": {
+        "ridge": 0.3208,
+        "knn": 0.5733,
+        "rff": 0.3517
+      },
+      "content_bin": {
+        "ridge": 0.4883,
+        "knn": 0.5092,
+        "rff": 0.5075
+      },
+      "hash": {
+        "ridge": -1.1341,
+        "knn": -0.1408,
+        "rff": -0.1498
+      },
+      "entity": {
+        "ridge": -127805858382.5984,
+        "knn": -22728238679.836,
+        "rff": -18155188886.5563
+      },
+      "bow_svd8": {
+        "ridge": -1.0237,
+        "knn": -0.0764,
+        "rff": -0.1505
+      }
+    }
+  },
+  "negative_controls": {
+    "shuffled_labels_on_full": {
+      "topic": {
+        "ridge": 0.3492,
+        "knn": 0.5733
+      },
+      "content_bin": {
+        "ridge": 0.5083,
+        "knn": 0.5008
+      },
+      "hash": {
+        "ridge": -0.1313,
+        "knn": -0.1419
+      },
+      "entity": {
+        "ridge": -13924584358.8734,
+        "knn": -10545736032.1983
+      },
+      "bow_svd8": {
+        "ridge": -0.1204,
+        "knn": -0.1514
+      }
+    },
+    "zero_states": {
+      "topic": {
+        "ridge": 0.5733,
+        "knn": 0.5733
+      },
+      "content_bin": {
+        "ridge": 0.5,
+        "knn": 0.5
+      },
+      "hash": {
+        "ridge": -0.0053,
+        "knn": -0.1524
+      },
+      "entity": {
+        "ridge": 0.1384,
+        "knn": 0.1463
+      },
+      "bow_svd8": {
+        "ridge": -0.0009,
+        "knn": -0.1667
+      }
+    }
+  },
+  "positive_control_ok": {
+    "topic": false,
+    "content_bin": false,
+    "hash": false,
+    "entity": false,
+    "bow_svd8": true
+  },
+  "G1": {
+    "deltas": {
+      "topic__ridge__full_minus_shuffled_own": {
+        "point": 0.0392,
+        "ci95": [
+          -0.023,
+          0.1068
+        ],
+        "ci95_upper": 0.1068,
+        "reps": 300
+      },
+      "topic__ridge__full_minus_current_only_own": {
+        "point": 0.0367,
+        "ci95": [
+          -0.0096,
+          0.0818
+        ],
+        "ci95_upper": 0.0818,
+        "reps": 300
+      },
+      "topic__knn__full_minus_shuffled_own": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci95_upper": 0.0,
+        "reps": 300
+      },
+      "topic__knn__full_minus_current_only_own": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci95_upper": 0.0,
+        "reps": 300
+      },
+      "content_bin__ridge__full_minus_shuffled_own": {
+        "point": 0.02,
+        "ci95": [
+          -0.0218,
+          0.0605
+        ],
+        "ci95_upper": 0.0605,
+        "reps": 300
+      },
+      "content_bin__ridge__full_minus_current_only_own": {
+        "point": 0.0125,
+        "ci95": [
+          -0.0259,
+          0.0517
+        ],
+        "ci95_upper": 0.0517,
+        "reps": 300
+      },
+      "content_bin__knn__full_minus_shuffled_own": {
+        "point": 0.0058,
+        "ci95": [
+          -0.0301,
+          0.0416
+        ],
+        "ci95_upper": 0.0416,
+        "reps": 300
+      },
+      "content_bin__knn__full_minus_current_only_own": {
+        "point": -0.0158,
+        "ci95": [
+          -0.0612,
+          0.0321
+        ],
+        "ci95_upper": 0.0321,
+        "reps": 300
+      },
+      "hash__ridge__full_minus_shuffled_own": {
+        "point": 0.0086,
+        "ci95": [
+          -0.0015,
+          0.0197
+        ],
+        "ci95_upper": 0.0197,
+        "reps": 300
+      },
+      "hash__ridge__full_minus_current_only_own": {
+        "point": -0.1036,
+        "ci95": [
+          -0.1118,
+          -0.0964
+        ],
+        "ci95_upper": -0.0964,
+        "reps": 300
+      },
+      "hash__knn__full_minus_shuffled_own": {
+        "point": 0.0017,
+        "ci95": [
+          -0.0052,
+          0.0079
+        ],
+        "ci95_upper": 0.0079,
+        "reps": 300
+      },
+      "hash__knn__full_minus_current_only_own": {
+        "point": 0.0021,
+        "ci95": [
+          -0.0071,
+          0.0112
+        ],
+        "ci95_upper": 0.0112,
+        "reps": 300
+      },
+      "entity__ridge__full_minus_shuffled_own": {
+        "point": -8291979181.9905,
+        "ci95": [
+          -25283111997.0813,
+          2431748420.7308
+        ],
+        "ci95_upper": 2431748420.7308,
+        "reps": 300
+      },
+      "entity__ridge__full_minus_current_only_own": {
+        "point": -23928327233.4497,
+        "ci95": [
+          -70841488358.5715,
+          -21118099442.0974
+        ],
+        "ci95_upper": -21118099442.0974,
+        "reps": 300
+      },
+      "entity__knn__full_minus_shuffled_own": {
+        "point": -18997371502.4766,
+        "ci95": [
+          -50068197291.1621,
+          9394919868.2619
+        ],
+        "ci95_upper": 9394919868.2619,
+        "reps": 300
+      },
+      "entity__knn__full_minus_current_only_own": {
+        "point": -17556302613.6904,
+        "ci95": [
+          -49952503577.6552,
+          12626448051.8942
+        ],
+        "ci95_upper": 12626448051.8942,
+        "reps": 300
+      },
+      "bow_svd8__ridge__full_minus_shuffled_own": {
+        "point": 0.036,
+        "ci95": [
+          0.0155,
+          0.0566
+        ],
+        "ci95_upper": 0.0566,
+        "reps": 300
+      },
+      "bow_svd8__ridge__full_minus_current_only_own": {
+        "point": -0.0626,
+        "ci95": [
+          -0.0921,
+          -0.0399
+        ],
+        "ci95_upper": -0.0399,
+        "reps": 300
+      },
+      "bow_svd8__knn__full_minus_shuffled_own": {
+        "point": 0.0443,
+        "ci95": [
+          0.0139,
+          0.0697
+        ],
+        "ci95_upper": 0.0697,
+        "reps": 300
+      },
+      "bow_svd8__knn__full_minus_current_only_own": {
+        "point": 0.0475,
+        "ci95": [
+          0.0256,
+          0.0661
+        ],
+        "ci95_upper": 0.0661,
+        "reps": 300
+      }
+    },
+    "abs_near_chance": {
+      "topic__ridge": {
+        "full": 0.3492,
+        "chance": 0.5733,
+        "ok": true
+      },
+      "topic__knn": {
+        "full": 0.5733,
+        "chance": 0.5733,
+        "ok": true
+      },
+      "content_bin__ridge": {
+        "full": 0.5183,
+        "chance": 0.5,
+        "ok": true
+      },
+      "content_bin__knn": {
+        "full": 0.515,
+        "chance": 0.5,
+        "ok": true
+      },
+      "hash__ridge": {
+        "full": -0.1212,
+        "chance": 0.0,
+        "ok": true
+      },
+      "hash__knn": {
+        "full": -0.1386,
+        "chance": 0.0,
+        "ok": true
+      },
+      "entity__ridge": {
+        "full": -25316096033.037,
+        "chance": 0.0,
+        "ok": true
+      },
+      "entity__knn": {
+        "full": -38268158737.8286,
+        "chance": 0.0,
+        "ok": true
+      },
+      "bow_svd8__ridge": {
+        "full": -0.0707,
+        "chance": 0.0,
+        "ok": true
+      },
+      "bow_svd8__knn": {
+        "full": -0.0891,
+        "chance": 0.0,
+        "ok": true
+      }
+    },
+    "checks": {
+      "topic__ridge__full_minus_shuffled_own": false,
+      "topic__ridge__full_minus_current_only_own": false,
+      "topic__knn__full_minus_shuffled_own": true,
+      "topic__knn__full_minus_current_only_own": true,
+      "content_bin__ridge__full_minus_shuffled_own": false,
+      "content_bin__ridge__full_minus_current_only_own": false,
+      "content_bin__knn__full_minus_shuffled_own": true,
+      "content_bin__knn__full_minus_current_only_own": true,
+      "hash__ridge__full_minus_shuffled_own": true,
+      "hash__ridge__full_minus_current_only_own": true,
+      "hash__knn__full_minus_shuffled_own": true,
+      "hash__knn__full_minus_current_only_own": true,
+      "entity__ridge__full_minus_shuffled_own": false,
+      "entity__ridge__full_minus_current_only_own": true,
+      "entity__knn__full_minus_shuffled_own": false,
+      "entity__knn__full_minus_current_only_own": false,
+      "bow_svd8__ridge__full_minus_shuffled_own": false,
+      "bow_svd8__ridge__full_minus_current_only_own": true,
+      "bow_svd8__knn__full_minus_shuffled_own": false,
+      "bow_svd8__knn__full_minus_current_only_own": false
+    },
+    "leak_evidence": {
+      "topic__ridge__shuffled_own": false,
+      "topic__ridge__current_only_own": false,
+      "topic__knn__shuffled_own": false,
+      "topic__knn__current_only_own": false,
+      "content_bin__ridge__shuffled_own": false,
+      "content_bin__ridge__current_only_own": false,
+      "content_bin__knn__shuffled_own": false,
+      "content_bin__knn__current_only_own": false,
+      "hash__ridge__shuffled_own": false,
+      "hash__ridge__current_only_own": false,
+      "hash__knn__shuffled_own": false,
+      "hash__knn__current_only_own": false,
+      "entity__ridge__shuffled_own": false,
+      "entity__ridge__current_only_own": false,
+      "entity__knn__shuffled_own": false,
+      "entity__knn__current_only_own": false,
+      "bow_svd8__ridge__shuffled_own": false,
+      "bow_svd8__ridge__current_only_own": false,
+      "bow_svd8__knn__shuffled_own": false,
+      "bow_svd8__knn__current_only_own": false
+    },
+    "positive_control_ok": {
+      "topic": false,
+      "content_bin": false,
+      "hash": false,
+      "entity": false,
+      "bow_svd8": true
+    },
+    "valid_labels": [
+      "bow_svd8"
+    ],
+    "all_abs_near_chance": true,
+    "all_delta_checks_pass": false,
+    "all_abs_near_chance_valid": true,
+    "all_delta_checks_pass_valid": false,
+    "classification": "G1-C UNRESOLVED / NOT PASSED (valid label(s): bow_svd8; full abs near chance or strict non-inferiority CI not all met)"
+  },
+  "elapsed_s": 46.1
+}

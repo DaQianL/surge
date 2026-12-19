@@ -1,0 +1,30 @@
+{
+  "tag": "pilot1b",
+  "source_model": "D:\\models\\qwen3.5-2b-official",
+  "hidden_kind": "base model (model.model) last-token hidden state of last layer, float16",
+  "layer_count": 25,
+  "hidden_size": 2048,
+  "max_length": 192,
+  "batch_size": 8,
+  "selected_dialogues": 112,
+  "selected_by_split": {
+    "0": 80,
+    "1": 16,
+    "2": 16
+  },
+  "messages": 1343,
+  "messages_by_split": {
+    "train": 979,
+    "val": 192,
+    "test": 172
+  },
+  "token_len_mean": 31.631422189128816,
+  "token_len_p90": 59.799999999999955,
+  "token_len_max": 192,
+  "truncated_fraction": 0.0029784065524944155,
+  "elapsed_s": 24.374027013778687,
+  "output_npz": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_qwen_hidden_pilot1b.npz",
+  "texts_saved": false,
+  "built_at": "2026-12-17T22:52:16+08:00",
+  "alignment": "hidden rows follow flattened selected dialogues in original processed msg order; labels copied via flat_idx"
+}

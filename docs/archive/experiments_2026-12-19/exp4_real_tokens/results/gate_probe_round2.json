@@ -1,0 +1,1252 @@
+{
+  "generated_at": "2026-12-18T15:26:17+08:00",
+  "engine": "experiments/exp4_real_tokens/src/field_real.py (unmodified); GateField subclass is local to this script",
+  "primary": {
+    "med_I": 0.5,
+    "med_theta": 0.86,
+    "med_w": 0.025,
+    "speak_theta": 1.1,
+    "speak_w": 0.02,
+    "recall_theta": 0.85,
+    "recall_w": 0.04,
+    "swap_p0": 0.004,
+    "dur_eta": 1.5
+  },
+  "clusters": {
+    "情绪": {
+      "label": "非hub（原簇）",
+      "seed": "情绪"
+    },
+    "焦虑": {
+      "label": "混合/内容簇",
+      "seed": "焦虑"
+    },
+    "寻求": {
+      "label": "hub簇",
+      "seed": "寻求"
+    },
+    "一起": {
+      "label": "hub簇",
+      "seed": "一起"
+    }
+  },
+  "protocol": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "idle_ticks": 800,
+    "seeded_ticks": 650,
+    "message_ticks": 450,
+    "seeded": "cue + 5 co-occurrence neighbours phase-reset to 0 at t=0",
+    "message": "cue 情绪 ext=10 for t=100..111",
+    "acceptance": "idle <=1/8 seeds max_p>0.9; seeded >=6/8 per cluster; message 8/8 max_p>=0.985 (drive p~.99)",
+    "coherence_med": "m=min(alpha,alpha.T); q=sum(m*ov)/sum(m); ema=(1-rho)ema+rho*q; c=sigmoid((ema-q0)/qw); med=med_I*c*(alpha*ov).sum(1)",
+    "note": "baseline GateField uses med_mode='default' and should reproduce field_real; all mods are local to this script"
+  },
+  "variants": {
+    "B_ro3_l312_b035_q88": {
+      "desc": "lam=3.12 + lambda_attn=.25 + 严格相干读出 b=0.35（q0=0.88,qw=0.025）",
+      "cfg_override": {
+        "lam": 3.12,
+        "lambda_attn": 0.25
+      },
+      "mods": {
+        "readout_coh_b": 0.35,
+        "ro_q0": 0.88,
+        "ro_qw": 0.025,
+        "ro_rho": 0.05
+      },
+      "idle": {
+        "n": 8,
+        "n_pass_gt0.9": 3,
+        "pass_frac": 0.375,
+        "max_p_list": [
+          0.99,
+          0.329,
+          0.01,
+          0.99,
+          0.018,
+          0.99,
+          0.607,
+          0.01
+        ],
+        "mean_max_p": 0.493,
+        "mean_p": 0.122,
+        "mean_p_list": [
+          0.246,
+          0.013,
+          0.01,
+          0.131,
+          0.01,
+          0.538,
+          0.015,
+          0.01
+        ],
+        "mean_frac_gt0.9": 0.1023,
+        "mean_frac_gt0.5": 0.1122,
+        "mean_max_a": 1.001,
+        "max_a_list": [
+          1.098,
+          1.039,
+          0.787,
+          1.089,
+          1.003,
+          1.162,
+          0.931,
+          0.899
+        ]
+      },
+      "idle_clusters": {
+        "情绪": {
+          "mean_seed_cluster_max_a": 0.754,
+          "top_at_peak_in_cluster": 0
+        },
+        "焦虑": {
+          "mean_seed_cluster_max_a": 0.803,
+          "top_at_peak_in_cluster": 0
+        },
+        "寻求": {
+          "mean_seed_cluster_max_a": 0.79,
+          "top_at_peak_in_cluster": 1
+        },
+        "一起": {
+          "mean_seed_cluster_max_a": 0.861,
+          "top_at_peak_in_cluster": 2
+        }
+      },
+      "seeded": {
+        "情绪": {
+          "n": 8,
+          "n_pass_gt0.9": 2,
+          "pass_frac": 0.25,
+          "max_p_list": [
+            0.975,
+            0.56,
+            0.463,
+            0.01,
+            0.99,
+            0.017,
+            0.756,
+            0.01
+          ],
+          "mean_max_p": 0.473,
+          "mean_p": 0.09,
+          "mean_p_list": [
+            0.063,
+            0.03,
+            0.015,
+            0.01,
+            0.56,
+            0.01,
+            0.018,
+            0.01
+          ],
+          "mean_frac_gt0.9": 0.0696,
+          "mean_frac_gt0.5": 0.0769,
+          "mean_max_a": 0.982,
+          "max_a_list": [
+            1.088,
+            1.08,
+            1.038,
+            0.845,
+            1.162,
+            1.001,
+            0.873,
+            0.769
+          ],
+          "top_at_peak_in_cluster": 0,
+          "mean_seed_cluster_max_a": 0.776,
+          "mean_seed_cluster_mean_max_a": 0.682,
+          "mean_med_on_seed": 0.235,
+          "mean_med_all": 0.093
+        },
+        "焦虑": {
+          "n": 8,
+          "n_pass_gt0.9": 5,
+          "pass_frac": 0.625,
+          "max_p_list": [
+            0.99,
+            0.012,
+            0.01,
+            0.989,
+            0.99,
+            0.99,
+            0.01,
+            0.99
+          ],
+          "mean_max_p": 0.623,
+          "mean_p": 0.124,
+          "mean_p_list": [
+            0.171,
+            0.01,
+            0.01,
+            0.035,
+            0.134,
+            0.063,
+            0.01,
+            0.562
+          ],
+          "mean_frac_gt0.9": 0.0969,
+          "mean_frac_gt0.5": 0.1098,
+          "mean_max_a": 0.983,
+          "max_a_list": [
+            1.092,
+            0.8,
+            0.812,
+            1.066,
+            1.122,
+            1.033,
+            0.779,
+            1.162
+          ],
+          "top_at_peak_in_cluster": 1,
+          "mean_seed_cluster_max_a": 0.832,
+          "mean_seed_cluster_mean_max_a": 0.696,
+          "mean_med_on_seed": 0.222,
+          "mean_med_all": 0.091
+        },
+        "寻求": {
+          "n": 8,
+          "n_pass_gt0.9": 7,
+          "pass_frac": 0.875,
+          "max_p_list": [
+            0.018,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.869,
+          "mean_p": 0.255,
+          "mean_p_list": [
+            0.01,
+            0.258,
+            0.075,
+            0.345,
+            0.286,
+            0.612,
+            0.196,
+            0.254
+          ],
+          "mean_frac_gt0.9": 0.2092,
+          "mean_frac_gt0.5": 0.2437,
+          "mean_max_a": 1.058,
+          "max_a_list": [
+            0.854,
+            1.088,
+            1.048,
+            1.09,
+            1.079,
+            1.161,
+            1.076,
+            1.071
+          ],
+          "top_at_peak_in_cluster": 6,
+          "mean_seed_cluster_max_a": 1.033,
+          "mean_seed_cluster_mean_max_a": 0.913,
+          "mean_med_on_seed": 0.351,
+          "mean_med_all": 0.098
+        },
+        "一起": {
+          "n": 8,
+          "n_pass_gt0.9": 8,
+          "pass_frac": 1.0,
+          "max_p_list": [
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.99,
+          "mean_p": 0.373,
+          "mean_p_list": [
+            0.419,
+            0.434,
+            0.777,
+            0.116,
+            0.107,
+            0.389,
+            0.56,
+            0.183
+          ],
+          "mean_frac_gt0.9": 0.3188,
+          "mean_frac_gt0.5": 0.3683,
+          "mean_max_a": 1.122,
+          "max_a_list": [
+            1.15,
+            1.117,
+            1.15,
+            1.089,
+            1.098,
+            1.15,
+            1.165,
+            1.055
+          ],
+          "top_at_peak_in_cluster": 7,
+          "mean_seed_cluster_max_a": 1.112,
+          "mean_seed_cluster_mean_max_a": 0.834,
+          "mean_med_on_seed": 0.259,
+          "mean_med_all": 0.094
+        }
+      },
+      "message": {
+        "n": 8,
+        "n_pass_gt0.9": 8,
+        "pass_frac": 1.0,
+        "max_p_list": [
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99
+        ],
+        "mean_max_p": 0.99,
+        "mean_p": 0.089,
+        "mean_p_list": [
+          0.044,
+          0.071,
+          0.038,
+          0.038,
+          0.038,
+          0.403,
+          0.038,
+          0.04
+        ],
+        "mean_frac_gt0.9": 0.0725,
+        "mean_frac_gt0.5": 0.0783,
+        "mean_max_a": 2.101,
+        "max_a_list": [
+          2.069,
+          2.107,
+          2.076,
+          2.117,
+          2.124,
+          2.084,
+          2.136,
+          2.098
+        ],
+        "n_drive_p99": 8,
+        "mean_drive_mean_p": 0.9899,
+        "mean_max_a_drive": 2.101,
+        "mean_post_mean_p": 0.0788,
+        "mean_last100_mean_p": 0.1214
+      },
+      "elapsed_s": 15.9
+    },
+    "B_ro3_l315_b035_q88": {
+      "desc": "lam=3.15 + lambda_attn=.25 + 严格相干读出 b=0.35（q0=0.88,qw=0.025）",
+      "cfg_override": {
+        "lam": 3.15,
+        "lambda_attn": 0.25
+      },
+      "mods": {
+        "readout_coh_b": 0.35,
+        "ro_q0": 0.88,
+        "ro_qw": 0.025,
+        "ro_rho": 0.05
+      },
+      "idle": {
+        "n": 8,
+        "n_pass_gt0.9": 3,
+        "pass_frac": 0.375,
+        "max_p_list": [
+          0.99,
+          0.044,
+          0.01,
+          0.99,
+          0.011,
+          0.99,
+          0.212,
+          0.01
+        ],
+        "mean_max_p": 0.407,
+        "mean_p": 0.104,
+        "mean_p_list": [
+          0.208,
+          0.01,
+          0.01,
+          0.109,
+          0.01,
+          0.46,
+          0.011,
+          0.01
+        ],
+        "mean_frac_gt0.9": 0.0784,
+        "mean_frac_gt0.5": 0.0955,
+        "mean_max_a": 0.961,
+        "max_a_list": [
+          1.044,
+          0.997,
+          0.754,
+          1.068,
+          0.95,
+          1.143,
+          0.886,
+          0.845
+        ]
+      },
+      "idle_clusters": {
+        "情绪": {
+          "mean_seed_cluster_max_a": 0.714,
+          "top_at_peak_in_cluster": 0
+        },
+        "焦虑": {
+          "mean_seed_cluster_max_a": 0.768,
+          "top_at_peak_in_cluster": 0
+        },
+        "寻求": {
+          "mean_seed_cluster_max_a": 0.756,
+          "top_at_peak_in_cluster": 1
+        },
+        "一起": {
+          "mean_seed_cluster_max_a": 0.83,
+          "top_at_peak_in_cluster": 2
+        }
+      },
+      "seeded": {
+        "情绪": {
+          "n": 8,
+          "n_pass_gt0.9": 1,
+          "pass_frac": 0.125,
+          "max_p_list": [
+            0.066,
+            0.99,
+            0.893,
+            0.01,
+            0.301,
+            0.011,
+            0.335,
+            0.01
+          ],
+          "mean_max_p": 0.327,
+          "mean_p": 0.072,
+          "mean_p_list": [
+            0.011,
+            0.464,
+            0.044,
+            0.01,
+            0.017,
+            0.01,
+            0.012,
+            0.01
+          ],
+          "mean_frac_gt0.9": 0.0498,
+          "mean_frac_gt0.5": 0.0629,
+          "mean_max_a": 0.946,
+          "max_a_list": [
+            0.996,
+            1.143,
+            1.067,
+            0.804,
+            1.037,
+            0.946,
+            0.83,
+            0.74
+          ],
+          "top_at_peak_in_cluster": 0,
+          "mean_seed_cluster_max_a": 0.744,
+          "mean_seed_cluster_mean_max_a": 0.655,
+          "mean_med_on_seed": 0.234,
+          "mean_med_all": 0.093
+        },
+        "焦虑": {
+          "n": 8,
+          "n_pass_gt0.9": 5,
+          "pass_frac": 0.625,
+          "max_p_list": [
+            0.99,
+            0.011,
+            0.982,
+            0.01,
+            0.987,
+            0.924,
+            0.99,
+            0.01
+          ],
+          "mean_max_p": 0.613,
+          "mean_p": 0.098,
+          "mean_p_list": [
+            0.154,
+            0.01,
+            0.025,
+            0.01,
+            0.047,
+            0.059,
+            0.469,
+            0.01
+          ],
+          "mean_frac_gt0.9": 0.0665,
+          "mean_frac_gt0.5": 0.0898,
+          "mean_max_a": 0.957,
+          "max_a_list": [
+            1.124,
+            0.776,
+            1.035,
+            0.776,
+            0.999,
+            1.052,
+            1.144,
+            0.75
+          ],
+          "top_at_peak_in_cluster": 0,
+          "mean_seed_cluster_max_a": 0.8,
+          "mean_seed_cluster_mean_max_a": 0.667,
+          "mean_med_on_seed": 0.222,
+          "mean_med_all": 0.091
+        },
+        "寻求": {
+          "n": 8,
+          "n_pass_gt0.9": 7,
+          "pass_frac": 0.875,
+          "max_p_list": [
+            0.99,
+            0.99,
+            0.013,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.868,
+          "mean_p": 0.188,
+          "mean_p_list": [
+            0.261,
+            0.193,
+            0.01,
+            0.071,
+            0.231,
+            0.213,
+            0.38,
+            0.147
+          ],
+          "mean_frac_gt0.9": 0.1375,
+          "mean_frac_gt0.5": 0.1819,
+          "mean_max_a": 1.027,
+          "max_a_list": [
+            1.068,
+            1.052,
+            0.812,
+            1.005,
+            1.051,
+            1.035,
+            1.139,
+            1.05
+          ],
+          "top_at_peak_in_cluster": 5,
+          "mean_seed_cluster_max_a": 0.998,
+          "mean_seed_cluster_mean_max_a": 0.874,
+          "mean_med_on_seed": 0.351,
+          "mean_med_all": 0.098
+        },
+        "一起": {
+          "n": 8,
+          "n_pass_gt0.9": 8,
+          "pass_frac": 1.0,
+          "max_p_list": [
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.99,
+          "mean_p": 0.321,
+          "mean_p_list": [
+            0.281,
+            0.304,
+            0.091,
+            0.637,
+            0.115,
+            0.469,
+            0.377,
+            0.29
+          ],
+          "mean_frac_gt0.9": 0.2563,
+          "mean_frac_gt0.5": 0.3192,
+          "mean_max_a": 1.109,
+          "max_a_list": [
+            1.129,
+            1.101,
+            1.068,
+            1.129,
+            1.081,
+            1.149,
+            1.133,
+            1.086
+          ],
+          "top_at_peak_in_cluster": 7,
+          "mean_seed_cluster_max_a": 1.096,
+          "mean_seed_cluster_mean_max_a": 0.809,
+          "mean_med_on_seed": 0.258,
+          "mean_med_all": 0.094
+        }
+      },
+      "message": {
+        "n": 8,
+        "n_pass_gt0.9": 8,
+        "pass_frac": 1.0,
+        "max_p_list": [
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99
+        ],
+        "mean_max_p": 0.99,
+        "mean_p": 0.078,
+        "mean_p_list": [
+          0.061,
+          0.039,
+          0.038,
+          0.038,
+          0.038,
+          0.33,
+          0.038,
+          0.039
+        ],
+        "mean_frac_gt0.9": 0.0603,
+        "mean_frac_gt0.5": 0.0706,
+        "mean_max_a": 2.093,
+        "max_a_list": [
+          2.1,
+          2.063,
+          2.071,
+          2.108,
+          2.116,
+          2.075,
+          2.125,
+          2.09
+        ],
+        "n_drive_p99": 8,
+        "mean_drive_mean_p": 0.9899,
+        "mean_max_a_drive": 2.093,
+        "mean_post_mean_p": 0.0652,
+        "mean_last100_mean_p": 0.1114
+      },
+      "elapsed_s": 15.6
+    },
+    "B_ro3_l312_b05_q88": {
+      "desc": "lam=3.12 + lambda_attn=.25 + 严格相干读出 b=0.5（q0=0.88,qw=0.025）",
+      "cfg_override": {
+        "lam": 3.12,
+        "lambda_attn": 0.25
+      },
+      "mods": {
+        "readout_coh_b": 0.5,
+        "ro_q0": 0.88,
+        "ro_qw": 0.025,
+        "ro_rho": 0.05
+      },
+      "idle": {
+        "n": 8,
+        "n_pass_gt0.9": 5,
+        "pass_frac": 0.625,
+        "max_p_list": [
+          0.99,
+          0.927,
+          0.01,
+          0.99,
+          0.019,
+          0.99,
+          0.989,
+          0.01
+        ],
+        "mean_max_p": 0.616,
+        "mean_p": 0.14,
+        "mean_p_list": [
+          0.288,
+          0.024,
+          0.01,
+          0.161,
+          0.01,
+          0.571,
+          0.046,
+          0.01
+        ],
+        "mean_frac_gt0.9": 0.1187,
+        "mean_frac_gt0.5": 0.13,
+        "mean_max_a": 1.001,
+        "max_a_list": [
+          1.098,
+          1.039,
+          0.787,
+          1.089,
+          1.003,
+          1.162,
+          0.931,
+          0.899
+        ]
+      },
+      "idle_clusters": {
+        "情绪": {
+          "mean_seed_cluster_max_a": 0.754,
+          "top_at_peak_in_cluster": 0
+        },
+        "焦虑": {
+          "mean_seed_cluster_max_a": 0.803,
+          "top_at_peak_in_cluster": 0
+        },
+        "寻求": {
+          "mean_seed_cluster_max_a": 0.79,
+          "top_at_peak_in_cluster": 1
+        },
+        "一起": {
+          "mean_seed_cluster_max_a": 0.861,
+          "top_at_peak_in_cluster": 2
+        }
+      },
+      "seeded": {
+        "情绪": {
+          "n": 8,
+          "n_pass_gt0.9": 4,
+          "pass_frac": 0.5,
+          "max_p_list": [
+            0.99,
+            0.85,
+            0.962,
+            0.01,
+            0.017,
+            0.989,
+            0.989,
+            0.01
+          ],
+          "mean_max_p": 0.602,
+          "mean_p": 0.105,
+          "mean_p_list": [
+            0.589,
+            0.054,
+            0.027,
+            0.01,
+            0.01,
+            0.091,
+            0.045,
+            0.01
+          ],
+          "mean_frac_gt0.9": 0.0815,
+          "mean_frac_gt0.5": 0.0938,
+          "mean_max_a": 0.982,
+          "max_a_list": [
+            1.162,
+            1.08,
+            1.038,
+            0.845,
+            1.001,
+            1.088,
+            0.873,
+            0.769
+          ],
+          "top_at_peak_in_cluster": 0,
+          "mean_seed_cluster_max_a": 0.776,
+          "mean_seed_cluster_mean_max_a": 0.682,
+          "mean_med_on_seed": 0.234,
+          "mean_med_all": 0.093
+        },
+        "焦虑": {
+          "n": 8,
+          "n_pass_gt0.9": 5,
+          "pass_frac": 0.625,
+          "max_p_list": [
+            0.99,
+            0.738,
+            0.99,
+            0.045,
+            0.99,
+            0.99,
+            0.014,
+            0.99
+          ],
+          "mean_max_p": 0.718,
+          "mean_p": 0.152,
+          "mean_p_list": [
+            0.237,
+            0.019,
+            0.055,
+            0.01,
+            0.199,
+            0.603,
+            0.01,
+            0.08
+          ],
+          "mean_frac_gt0.9": 0.1148,
+          "mean_frac_gt0.5": 0.141,
+          "mean_max_a": 0.983,
+          "max_a_list": [
+            1.092,
+            0.8,
+            1.066,
+            0.812,
+            1.122,
+            1.162,
+            0.779,
+            1.033
+          ],
+          "top_at_peak_in_cluster": 1,
+          "mean_seed_cluster_max_a": 0.832,
+          "mean_seed_cluster_mean_max_a": 0.696,
+          "mean_med_on_seed": 0.222,
+          "mean_med_all": 0.091
+        },
+        "寻求": {
+          "n": 8,
+          "n_pass_gt0.9": 8,
+          "pass_frac": 1.0,
+          "max_p_list": [
+            0.912,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.98,
+          "mean_p": 0.304,
+          "mean_p_list": [
+            0.031,
+            0.335,
+            0.096,
+            0.449,
+            0.304,
+            0.247,
+            0.301,
+            0.668
+          ],
+          "mean_frac_gt0.9": 0.2671,
+          "mean_frac_gt0.5": 0.2962,
+          "mean_max_a": 1.058,
+          "max_a_list": [
+            0.854,
+            1.088,
+            1.048,
+            1.09,
+            1.079,
+            1.076,
+            1.071,
+            1.161
+          ],
+          "top_at_peak_in_cluster": 6,
+          "mean_seed_cluster_max_a": 1.033,
+          "mean_seed_cluster_mean_max_a": 0.913,
+          "mean_med_on_seed": 0.351,
+          "mean_med_all": 0.098
+        },
+        "一起": {
+          "n": 8,
+          "n_pass_gt0.9": 8,
+          "pass_frac": 1.0,
+          "max_p_list": [
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.99,
+          "mean_p": 0.422,
+          "mean_p_list": [
+            0.514,
+            0.521,
+            0.137,
+            0.602,
+            0.156,
+            0.825,
+            0.216,
+            0.403
+          ],
+          "mean_frac_gt0.9": 0.3819,
+          "mean_frac_gt0.5": 0.4169,
+          "mean_max_a": 1.122,
+          "max_a_list": [
+            1.15,
+            1.117,
+            1.098,
+            1.165,
+            1.089,
+            1.15,
+            1.055,
+            1.15
+          ],
+          "top_at_peak_in_cluster": 7,
+          "mean_seed_cluster_max_a": 1.112,
+          "mean_seed_cluster_mean_max_a": 0.834,
+          "mean_med_on_seed": 0.259,
+          "mean_med_all": 0.094
+        }
+      },
+      "message": {
+        "n": 8,
+        "n_pass_gt0.9": 8,
+        "pass_frac": 1.0,
+        "max_p_list": [
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99
+        ],
+        "mean_max_p": 0.99,
+        "mean_p": 0.106,
+        "mean_p_list": [
+          0.062,
+          0.085,
+          0.038,
+          0.038,
+          0.039,
+          0.459,
+          0.038,
+          0.085
+        ],
+        "mean_frac_gt0.9": 0.085,
+        "mean_frac_gt0.5": 0.0953,
+        "mean_max_a": 2.101,
+        "max_a_list": [
+          2.069,
+          2.107,
+          2.076,
+          2.117,
+          2.124,
+          2.084,
+          2.136,
+          2.098
+        ],
+        "n_drive_p99": 8,
+        "mean_drive_mean_p": 0.9899,
+        "mean_max_a_drive": 2.101,
+        "mean_post_mean_p": 0.0915,
+        "mean_last100_mean_p": 0.1295
+      },
+      "elapsed_s": 15.0
+    },
+    "B_ro3_l315_b05_q88": {
+      "desc": "lam=3.15 + lambda_attn=.25 + 严格相干读出 b=0.5（q0=0.88,qw=0.025）",
+      "cfg_override": {
+        "lam": 3.15,
+        "lambda_attn": 0.25
+      },
+      "mods": {
+        "readout_coh_b": 0.5,
+        "ro_q0": 0.88,
+        "ro_qw": 0.025,
+        "ro_rho": 0.05
+      },
+      "idle": {
+        "n": 8,
+        "n_pass_gt0.9": 4,
+        "pass_frac": 0.5,
+        "max_p_list": [
+          0.99,
+          0.521,
+          0.01,
+          0.99,
+          0.011,
+          0.99,
+          0.982,
+          0.01
+        ],
+        "mean_max_p": 0.563,
+        "mean_p": 0.124,
+        "mean_p_list": [
+          0.255,
+          0.014,
+          0.01,
+          0.141,
+          0.01,
+          0.513,
+          0.036,
+          0.01
+        ],
+        "mean_frac_gt0.9": 0.1041,
+        "mean_frac_gt0.5": 0.1141,
+        "mean_max_a": 0.961,
+        "max_a_list": [
+          1.044,
+          0.997,
+          0.754,
+          1.068,
+          0.95,
+          1.143,
+          0.886,
+          0.845
+        ]
+      },
+      "idle_clusters": {
+        "情绪": {
+          "mean_seed_cluster_max_a": 0.714,
+          "top_at_peak_in_cluster": 0
+        },
+        "焦虑": {
+          "mean_seed_cluster_max_a": 0.768,
+          "top_at_peak_in_cluster": 0
+        },
+        "寻求": {
+          "mean_seed_cluster_max_a": 0.756,
+          "top_at_peak_in_cluster": 1
+        },
+        "一起": {
+          "mean_seed_cluster_max_a": 0.83,
+          "top_at_peak_in_cluster": 2
+        }
+      },
+      "seeded": {
+        "情绪": {
+          "n": 8,
+          "n_pass_gt0.9": 3,
+          "pass_frac": 0.375,
+          "max_p_list": [
+            0.99,
+            0.633,
+            0.705,
+            0.01,
+            0.011,
+            0.986,
+            0.986,
+            0.01
+          ],
+          "mean_max_p": 0.541,
+          "mean_p": 0.091,
+          "mean_p_list": [
+            0.53,
+            0.029,
+            0.018,
+            0.01,
+            0.01,
+            0.082,
+            0.04,
+            0.01
+          ],
+          "mean_frac_gt0.9": 0.0685,
+          "mean_frac_gt0.5": 0.0806,
+          "mean_max_a": 0.946,
+          "max_a_list": [
+            1.143,
+            1.037,
+            0.996,
+            0.804,
+            0.946,
+            1.067,
+            0.83,
+            0.74
+          ],
+          "top_at_peak_in_cluster": 0,
+          "mean_seed_cluster_max_a": 0.744,
+          "mean_seed_cluster_mean_max_a": 0.655,
+          "mean_med_on_seed": 0.234,
+          "mean_med_all": 0.093
+        },
+        "焦虑": {
+          "n": 8,
+          "n_pass_gt0.9": 5,
+          "pass_frac": 0.625,
+          "max_p_list": [
+            0.99,
+            0.99,
+            0.51,
+            0.035,
+            0.989,
+            0.99,
+            0.99,
+            0.013
+          ],
+          "mean_max_p": 0.688,
+          "mean_p": 0.121,
+          "mean_p_list": [
+            0.199,
+            0.035,
+            0.016,
+            0.01,
+            0.099,
+            0.066,
+            0.529,
+            0.01
+          ],
+          "mean_frac_gt0.9": 0.0985,
+          "mean_frac_gt0.5": 0.1098,
+          "mean_max_a": 0.957,
+          "max_a_list": [
+            1.124,
+            1.035,
+            0.776,
+            0.776,
+            1.052,
+            0.999,
+            1.144,
+            0.75
+          ],
+          "top_at_peak_in_cluster": 0,
+          "mean_seed_cluster_max_a": 0.8,
+          "mean_seed_cluster_mean_max_a": 0.667,
+          "mean_med_on_seed": 0.222,
+          "mean_med_all": 0.091
+        },
+        "寻求": {
+          "n": 8,
+          "n_pass_gt0.9": 7,
+          "pass_frac": 0.875,
+          "max_p_list": [
+            0.99,
+            0.836,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.971,
+          "mean_p": 0.246,
+          "mean_p_list": [
+            0.274,
+            0.025,
+            0.092,
+            0.359,
+            0.286,
+            0.279,
+            0.46,
+            0.196
+          ],
+          "mean_frac_gt0.9": 0.2092,
+          "mean_frac_gt0.5": 0.2388,
+          "mean_max_a": 1.027,
+          "max_a_list": [
+            1.052,
+            0.812,
+            1.005,
+            1.068,
+            1.051,
+            1.035,
+            1.139,
+            1.05
+          ],
+          "top_at_peak_in_cluster": 5,
+          "mean_seed_cluster_max_a": 0.998,
+          "mean_seed_cluster_mean_max_a": 0.874,
+          "mean_med_on_seed": 0.351,
+          "mean_med_all": 0.098
+        },
+        "一起": {
+          "n": 8,
+          "n_pass_gt0.9": 8,
+          "pass_frac": 1.0,
+          "max_p_list": [
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99,
+            0.99
+          ],
+          "mean_max_p": 0.99,
+          "mean_p": 0.386,
+          "mean_p_list": [
+            0.384,
+            0.382,
+            0.757,
+            0.144,
+            0.544,
+            0.146,
+            0.33,
+            0.398
+          ],
+          "mean_frac_gt0.9": 0.3404,
+          "mean_frac_gt0.5": 0.38,
+          "mean_max_a": 1.109,
+          "max_a_list": [
+            1.129,
+            1.101,
+            1.129,
+            1.081,
+            1.149,
+            1.068,
+            1.086,
+            1.133
+          ],
+          "top_at_peak_in_cluster": 7,
+          "mean_seed_cluster_max_a": 1.096,
+          "mean_seed_cluster_mean_max_a": 0.809,
+          "mean_med_on_seed": 0.258,
+          "mean_med_all": 0.094
+        }
+      },
+      "message": {
+        "n": 8,
+        "n_pass_gt0.9": 8,
+        "pass_frac": 1.0,
+        "max_p_list": [
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99
+        ],
+        "mean_max_p": 0.99,
+        "mean_p": 0.089,
+        "mean_p_list": [
+          0.075,
+          0.046,
+          0.038,
+          0.038,
+          0.371,
+          0.038,
+          0.067,
+          0.038
+        ],
+        "mean_frac_gt0.9": 0.0733,
+        "mean_frac_gt0.5": 0.0781,
+        "mean_max_a": 2.093,
+        "max_a_list": [
+          2.1,
+          2.063,
+          2.071,
+          2.108,
+          2.075,
+          2.116,
+          2.09,
+          2.125
+        ],
+        "n_drive_p99": 8,
+        "mean_drive_mean_p": 0.9899,
+        "mean_max_a_drive": 2.093,
+        "mean_post_mean_p": 0.0747,
+        "mean_last100_mean_p": 0.123
+      },
+      "elapsed_s": 14.9
+    }
+  },
+  "elapsed_s": 61.4
+}

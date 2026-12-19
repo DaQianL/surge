@@ -1,0 +1,217 @@
+{
+  "schema": "exp21_trials_meditation_v1",
+  "created_at": "2026-12-18T20:44:50+08:00",
+  "purpose": "trigger probability / candidate process of meditation + spontaneous-thought-like events on CPU hand-written fields",
+  "auto_thought_experiment": false,
+  "auto_thought_note": "product field.idle_self_talk is NOT implemented (default false). This experiment measures p_speak/p_recall soft readouts and threshold crossings + simulates candidate chains; it does NOT claim implemented self-talk, free will or consciousness.",
+  "operational_definitions": {
+    "meditation": "field evolves with no user message; meditation=True adds the product meditation term; meditation=False is the no-meditation contrast",
+    "p_speak_tick": "product speak_prob(max a_t) = gate_floor + (gate_ceil-gate_floor)*sigmoid((max a_t - speak_theta)/speak_w)",
+    "p_recall_tick": "product recall_prob(max a_t) = gate_floor + (gate_ceil-gate_floor)*sigmoid((max a_t - recall_theta)/recall_w)",
+    "threshold_crossing": "a_max >= speak_theta (raw state threshold) or p_speak/p_recall >= tau for tau in thresholds",
+    "candidate_event": "independent Bernoulli draw with probability p_speak(t) using a dedicated trial RNG (does not perturb field RNG); raw candidates and cooldown-gated chain events are both reported",
+    "sustained_independent_chain": "simulated protocol only: accepted candidate fires separated by <= chain_window ticks, with cooldown after each fire and max_chain cap; a functional proxy awaiting a real auto-thought implementation",
+    "repeat_divergence": "state proxies at fires: repeat = top-1 token same as previous fire; divergence = top-k Jaccard < 0.25; NOT content-level judgements",
+    "idle_blank": "longest run of ticks with p_speak < low_p_speak (0.1) and a_max < low_a (0.8); reported as empty-idling duration",
+    "message_priority": "not tested live here: product always answers user messages and idle_self_talk=false; protocol requires future auto-thought to be preempted by user messages (100% priority)"
+  },
+  "backends": [
+    "field_real",
+    "field_real_v1_512_sparse"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seeds_contrast": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "conditions": [
+    {
+      "id": "idle_med",
+      "seed_mode": "none",
+      "meditation": true,
+      "ticks": 800,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "desc": "empty field -> idle ticks with meditation=True (primary)"
+    },
+    {
+      "id": "seeded_med",
+      "seed_mode": "drive",
+      "seed_text": "我想安静地待一会儿，慢慢放松下来，让心平静一点。",
+      "meditation": true,
+      "ticks": 800,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "desc": "seed charge (drive one seed phrase) -> idle with meditation=True"
+    },
+    {
+      "id": "idle_nomed",
+      "seed_mode": "none",
+      "meditation": false,
+      "ticks": 600,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "desc": "empty field -> idle ticks with meditation=False (contrast)"
+    },
+    {
+      "id": "post_msg_med",
+      "seed_mode": "drive",
+      "seed_text": "今天工作压力很大，我有点撑不住了，心里很乱。",
+      "meditation": true,
+      "ticks": 600,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "desc": "after one message turn -> idle with meditation=True (contrast)"
+    }
+  ],
+  "restart": {
+    "condition": "idle_med",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "ticks": 600,
+    "split_at": 300,
+    "desc": "export_state at tick 300 -> fresh backend -> load_state -> continue to 600; compare with uninterrupted idle_med"
+  },
+  "thresholds": {
+    "p_speak": [
+      0.5,
+      0.8,
+      0.9,
+      0.99
+    ],
+    "p_recall": [
+      0.5,
+      0.8,
+      0.9
+    ],
+    "a_max_speak_theta": 1.1,
+    "a_max_recall_theta": 0.85
+  },
+  "candidate_process": {
+    "p": "p_speak",
+    "cooldown_ticks": 20,
+    "chain_window_ticks": 40,
+    "max_chain": 5,
+    "repeat_jaccard_threshold": 0.25,
+    "low_p_speak": 0.1,
+    "low_a_max": 0.8
+  },
+  "ci": {
+    "per_tick_rate": "Wilson 95% pooled + trial-level mean with bootstrap 95% (resample trials)",
+    "at_least_one_trigger": "Wilson 95% over trials",
+    "first_fire": "median / p90 with censoring at ticks",
+    "intervals": "empirical quantiles"
+  },
+  "field_snapshot": {
+    "note": "product defaults, read-only snapshot; no product tuning in exp21",
+    "drive_ticks": 20,
+    "settle_ticks": 20,
+    "drive_strength": 3.0,
+    "max_matched_tokens": 8,
+    "meditation_during_turn": true,
+    "idle_self_talk": false,
+    "backends": {
+      "field_real": {
+        "kind": "real_field",
+        "dynamics": {
+          "lam": 3.0,
+          "sigma_a": 0.05,
+          "med_I": 0.5,
+          "med_theta": 0.86,
+          "med_w": 0.025,
+          "speak_theta": 1.1,
+          "speak_w": 0.02,
+          "recall_theta": 0.85,
+          "recall_w": 0.04,
+          "lambda_attn": 0.35,
+          "lam_s": 0.008,
+          "swap_p0": 0.004
+        },
+        "data_npz": "data/real_tokens_v0.npz"
+      },
+      "field_real_v1_512_sparse": {
+        "kind": "sparse_field",
+        "dynamics": {
+          "attention_mode": "sparse",
+          "topk": 16,
+          "cand_kc": 8,
+          "cand_ks": 8,
+          "cand_mode": "c_plus_sem",
+          "sem_gate_floor": 0.1,
+          "hub_gamma": 1.0,
+          "hub_med_extra": 0.0,
+          "hub_clip": 10.0,
+          "slow_to_fast": 0.35,
+          "med_I": 0.1,
+          "med_theta": 0.86,
+          "med_w": 0.025,
+          "swaps_on": true,
+          "swap_pairs": "cand",
+          "swap_p0": 0.004
+        },
+        "data_npz": "data/real_tokens_v1_512.npz"
+      }
+    }
+  }
+}

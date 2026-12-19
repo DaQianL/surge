@@ -1,0 +1,914 @@
+{
+  "app": "SurgeChat",
+  "app_version": "0.3.0",
+  "auto_test": true,
+  "mock": false,
+  "profile": "product",
+  "conversation_id": "gui_humanlike_real_1",
+  "mode": "humanlike",
+  "humanlike": {
+    "enabled": true,
+    "mode": "humanlike",
+    "mode_label": "拟人弦 v2",
+    "prompt_style": "behavior3",
+    "recent_turns": 4,
+    "fallback": false,
+    "fallback_reason": "ok",
+    "fast": {
+      "enabled": true,
+      "assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\fast",
+      "tokenizer_path": "",
+      "device": "cpu",
+      "recent_turns": 4,
+      "note": "FastRecall（F1d 召回头 2,313,469 参数 + 冻结 Qwen token embedding 子集 int8；纯 CPU，不加载 Qwen 权重）。只负责内容【记忆】块；只取最近 recent_turns 轮；非记忆问题/无事实不注入；缺失/异常自动退 lexical 或内置 lexical（fallback 如实标注）。",
+      "active": true,
+      "loaded": true,
+      "used": true,
+      "n_facts": 2,
+      "facts": [
+        "用户今年33岁。",
+        "用户叫林见夏。"
+      ],
+      "block_present": true,
+      "elapsed_ms": 12.72,
+      "source": "fast_recall_v2",
+      "reason": "ok",
+      "fallback": false,
+      "param_count": 2313469,
+      "builtin_fallback": false,
+      "last_turn": true,
+      "ok": true,
+      "facts_detail": [
+        {
+          "type": "age",
+          "text": "用户今年33岁。",
+          "value": "33",
+          "source": "regex_age",
+          "salience": 0.981
+        },
+        {
+          "type": "name",
+          "text": "用户叫林见夏。",
+          "value": "林见夏",
+          "source": "regex_name",
+          "salience": 0.884
+        }
+      ],
+      "block": "【记忆】- 用户今年33岁。 - 用户叫林见夏。",
+      "backend": "f1d+lexical"
+    },
+    "slow_film": {
+      "enabled": true,
+      "available": true,
+      "loaded": true,
+      "active": true,
+      "film_applied": true,
+      "prepared": true,
+      "c": 3.9197962284088135,
+      "z": -0.06195857531000835,
+      "h_norm": 1.0,
+      "beta": 0.25,
+      "layers": [
+        12,
+        16
+      ],
+      "film_params": 942464,
+      "slow_state_encoder_params": 604940,
+      "slow_state_encoder_full_params": 8400640,
+      "elapsed_ms": 1950.09,
+      "reason": "applied",
+      "error": null,
+      "ckpt": "film_v3a.pt",
+      "assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\tone",
+      "extractor_system": "v3a_default",
+      "last_turn": true,
+      "hooks_installed": true,
+      "hooks_active_during_generate": true,
+      "c_raw": 3.9197962284088135,
+      "prepare_ms": 67.5,
+      "prepare_error": null,
+      "system_source": "default_v3a",
+      "prepare_prompt_tokens": 153,
+      "prepare_kept_history_turns": 2,
+      "prepare_dropped_history_turns": 0,
+      "ckpt_schema": "exp31_f_film_v3a",
+      "sha256": {
+        "film_v3a.pt": "9e5e89361eea4947fcfbcde85604ba1c672d331f045872cfa220eb8abeecf440",
+        "run6_p2_model.pt": "be8d40eb078109fd9c365dd404c21b235251bb832d6826713375d101ba840a3a",
+        "calib_v2.json": "94ac2e9f968960e23d80a27901a5c313bbf01907bebd929170494b057671510f"
+      },
+      "note": "FiLM v3a L12+L16 beta=0.25 residual; hooks active only during this generate call; slow participation is an experimental boundary signal (not strict CI>0, not human-likeness)."
+    },
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.75,
+      "top_p": 0.9,
+      "repetition_penalty": 1.08,
+      "max_new_tokens": 160,
+      "sentence_stop": true,
+      "sentence_stop_min_tokens": 64,
+      "sentence_stop_min_chars": 48,
+      "seed": 20261218,
+      "recent_turns": 4
+    },
+    "profile": "balanced",
+    "system_prompt": "",
+    "prompt_extra": "",
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "repetition_penalty": 1.08,
+    "max_new_tokens": 160,
+    "do_sample": true,
+    "sentence_stop": true,
+    "sentence_stop_min_tokens": 64,
+    "sentence_stop_min_chars": 48,
+    "safety_enabled": true,
+    "fallback_on_error": true,
+    "verify_asset_hash": true,
+    "system_prompt_note": "空 = 内置 behavior3 系拟人静态 prompt（先接住/复述、不评判、不急着给建议、不贴标签、不用亲爱的/抱抱/心疼套话、口语短句 2–4 句、不列清单/不加粗、不主动自报 AI）；也可写自定义静态文本。不得拼历史/检索原文（【记忆】块单独放）。",
+    "tone": {
+      "enabled": true,
+      "assets_dir": "surge_string_v2/assets/tone",
+      "beta": 0.25,
+      "extractor_system": "",
+      "fallback_on_error": true,
+      "note": "SlowFilmTone（slow+FiLM v3a：run6 慢状态 h/c + L12 bottleneck64/L16 bottleneck128 FiLM，942,464 参数，β=0.25 残差；复用已加载的单 Qwen，仅生成时挂 hooks；不训练/不改 Qwen）。extractor_system 空 = v3a 校准默认 SYS_HARNESS（推荐）；非空（或 humanlike）= 用调用方 system（OOD caveat）。失败/disabled 自动 base 透传。"
+    },
+    "field": {
+      "enabled": false,
+      "p1": {
+        "source": "exp30_p2_f1d_baked",
+        "live_tunable": false,
+        "seed": 0,
+        "cue_strength": 3.0,
+        "hist_strength": 3.0,
+        "hist_ticks": 10,
+        "med_I": 0.6,
+        "sigma_a": 0.05,
+        "swap_p0": 0.0,
+        "lambda_attn": 0.35,
+        "med_theta": 0.86,
+        "med_w": 0.025
+      },
+      "note": "F1d 召回头的场涨落特征已在离线用 P1Config(seed=0, swap_p0=0.0, med_I=0.6, sigma_a=0.05, cue_strength=3.0, hist_ticks=10, hist_strength=3.0) 抽取并烘进训练；humanlike v2 运行期**不启用旧手写 128-token 场 / 不自言自语 / 不跑 idle tick**，这些字段仅作审计与日后重抽特征；改它们不是运行期旋钮。"
+    },
+    "profiles": {
+      "balanced": {
+        "prompt_extra": "",
+        "temperature": 0.75,
+        "top_p": 0.9,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 160,
+        "recent_turns": 4,
+        "tone_beta": 0.25,
+        "sentence_stop_min_tokens": 64,
+        "sentence_stop_min_chars": 48,
+        "note": "默认：behavior3 风格 + 短口语；fast 4 轮 + 最近 4 轮原文；FiLM β=.25。"
+      },
+      "calm": {
+        "prompt_extra": "这一轮的语气更平静、克制一点，句子更短，少用感叹号。",
+        "temperature": 0.65,
+        "top_p": 0.86,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 128,
+        "recent_turns": 3,
+        "tone_beta": 0.25,
+        "sentence_stop_min_tokens": 56,
+        "sentence_stop_min_chars": 44,
+        "note": "更平静克制、句子更短。"
+      },
+      "warm": {
+        "prompt_extra": "这一轮可以更温和、多一点陪伴感，但仍然不要用“亲爱的/抱抱/心疼”等套话，不夸张。",
+        "temperature": 0.82,
+        "top_p": 0.92,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 176,
+        "recent_turns": 4,
+        "tone_beta": 0.25,
+        "sentence_stop_min_tokens": 64,
+        "sentence_stop_min_chars": 48,
+        "note": "更温和、多一点陪伴感（仍禁用套话）。"
+      }
+    },
+    "note": "humanlike v2: fast recall text block (content) + recent raw turns + slow+FiLM v3a hooks (tone, beta=0.25); no legacy field / no old --string soft-prefix / no behavior head.",
+    "limits_note": "拟人效果只作近似与可调实验：temperature/top_p/repetition_penalty/max_new_tokens/sentence_stop/recent_turns/tone.beta/profiles 可调；真实 Qwen 效果以 CLI/APP smoke 记录为准；不读 test、不训练/微调 Qwen、无 LoRA、无在线反传；总参 <3B。",
+    "requested": true,
+    "source": "flag",
+    "beta": 0.25,
+    "version": "humanlike.v2.product.2026-12-19",
+    "mock": false,
+    "turns_completed": 3,
+    "has_turn": true,
+    "fallback_turns": 0,
+    "last_fallback_reason": null,
+    "budget": {
+      "ours_modules": {
+        "fast_recall": 2313469,
+        "tone_film": 942464,
+        "slow_state_encoder": 8400640
+      },
+      "ours_total_params": 11656573,
+      "trained_flags": {
+        "fast_recall": true,
+        "tone_film": true,
+        "slow_state_encoder": true
+      },
+      "qwen_official_frozen_params": 2274069824,
+      "limit_total_params": 3000000000,
+      "conservative_total_params": 2285726397,
+      "within_3b": true,
+      "asset_bytes": 163449314,
+      "slow_state_encoder_runtime_subset_params": 604940,
+      "note": "fast recall head (2.31M) + FiLM v3a adapter (0.94M) + full run6 slow model state counted conservatively (8.40M; only a 0.60M encoder subset is instantiated at runtime) = external params; fast token-embedding table (int8, copied Qwen input embeddings subset) is frozen data, not new params; no Qwen weight is counted in ours; legacy field/readout/behavior ckpts are not loaded in humanlike v2."
+    },
+    "guard_ok": true,
+    "asset_hashes": {
+      "fast": "8986a87b8f9e823b5b804053f4137a068ca889099bdc75a7a508ee1ad50fe789",
+      "tone": "e42017cb47828ed1bffd41052bb4c4c55cc38771ea01eed26adbea9a30eaa340",
+      "combined": null
+    },
+    "system_prompt_chars": 319,
+    "paths": {
+      "fast_assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\fast",
+      "tone_assets_dir": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_string_v2\\assets\\tone"
+    },
+    "last_turn": {
+      "turn": 3,
+      "ts": "2026-12-19T18:17:10+08:00",
+      "ts_unix": 1797675432.0176282,
+      "fast": {
+        "enabled": true,
+        "active": true,
+        "used": true,
+        "ok": true,
+        "n_facts": 2,
+        "facts": [
+          "用户今年33岁。",
+          "用户叫林见夏。"
+        ],
+        "facts_detail": [
+          {
+            "type": "age",
+            "text": "用户今年33岁。",
+            "value": "33",
+            "source": "regex_age",
+            "salience": 0.981
+          },
+          {
+            "type": "name",
+            "text": "用户叫林见夏。",
+            "value": "林见夏",
+            "source": "regex_name",
+            "salience": 0.884
+          }
+        ],
+        "block_present": true,
+        "block": "【记忆】- 用户今年33岁。 - 用户叫林见夏。",
+        "elapsed_ms": 12.72,
+        "source": "fast_recall_v2",
+        "backend": "f1d+lexical",
+        "reason": "ok",
+        "fallback": false,
+        "builtin_fallback": false
+      },
+      "slow_film": {
+        "enabled": true,
+        "available": true,
+        "loaded": true,
+        "prepared": true,
+        "active": true,
+        "film_applied": true,
+        "hooks_installed": true,
+        "hooks_active_during_generate": true,
+        "c": 3.9197962284088135,
+        "z": -0.06195857531000835,
+        "h_norm": 1.0,
+        "c_raw": 3.9197962284088135,
+        "beta": 0.25,
+        "layers": [
+          12,
+          16
+        ],
+        "film_params": 942464,
+        "slow_state_encoder_params": 604940,
+        "slow_state_encoder_full_params": 8400640,
+        "elapsed_ms": 1950.09,
+        "prepare_ms": 67.5,
+        "reason": "applied",
+        "error": null,
+        "prepare_error": null,
+        "system_source": "default_v3a",
+        "prepare_prompt_tokens": 153,
+        "prepare_kept_history_turns": 2,
+        "prepare_dropped_history_turns": 0,
+        "ckpt": "film_v3a.pt",
+        "ckpt_schema": "exp31_f_film_v3a",
+        "sha256": {
+          "film_v3a.pt": "9e5e89361eea4947fcfbcde85604ba1c672d331f045872cfa220eb8abeecf440",
+          "run6_p2_model.pt": "be8d40eb078109fd9c365dd404c21b235251bb832d6826713375d101ba840a3a",
+          "calib_v2.json": "94ac2e9f968960e23d80a27901a5c313bbf01907bebd929170494b057671510f"
+        },
+        "extractor_system": "v3a_default",
+        "note": "FiLM v3a L12+L16 beta=0.25 residual; hooks active only during this generate call; slow participation is an experimental boundary signal (not strict CI>0, not human-likeness)."
+      },
+      "fallback": false,
+      "fallback_reason": null,
+      "safety_bypass": false,
+      "recent_turns_used": 2,
+      "memory_block_present": true,
+      "prompt_tokens": 343,
+      "gen_tokens": 42,
+      "total_tokens": 385,
+      "timing": {
+        "safety_ms": 0.07,
+        "field_ms": 12.74,
+        "fast_recall_ms": 12.74,
+        "tone_prepare_ms": 67.5,
+        "prompt_build_ms": 0.99,
+        "first_token_s": 0.1043,
+        "time_to_first_text_s": 0.1855,
+        "gen_s": 1.8813,
+        "gen_wall_ms": 1882.59,
+        "tok_per_s": 22.33,
+        "total_s": 1.964,
+        "stop_reason": "eos"
+      },
+      "vram": {
+        "cuda": true,
+        "device": "cuda",
+        "allocated_gb": 3.525,
+        "peak_allocated_gb": 3.594,
+        "reserved_gb": 3.717,
+        "used_gb": 4.812,
+        "free_gb": 3.184,
+        "total_gb": 7.996,
+        "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+      },
+      "assistant_chars": 59,
+      "generation_params": {
+        "do_sample": true,
+        "temperature": 0.75,
+        "top_p": 0.9,
+        "repetition_penalty": 1.08,
+        "max_new_tokens": 160,
+        "sentence_stop": true,
+        "sentence_stop_min_tokens": 64,
+        "sentence_stop_min_chars": 48,
+        "seed": 20261218,
+        "recent_turns": 4
+      },
+      "profile": "balanced"
+    },
+    "safety_bypass": false,
+    "disclaimer": "拟人弦 v2（实验档）：fast 召回只提供内容事实；slow+FiLM v3a 只做语气/关系调制（实验边界信号，非情绪真值、非稳定净增益）；回复由冻结 Qwen3.5-2B 生成。fallback/缺资产时走 base。不训练/不微调 Qwen，无 LoRA，运行时无在线反传。",
+    "recent_turns_used": 2,
+    "history_turns_available": 2,
+    "memory_block_present": true,
+    "memory_block_chars": 24,
+    "memory_block": "【记忆】- 用户今年33岁。 - 用户叫林见夏。",
+    "fast_diagnostics": {
+      "backend": "f1d+lexical",
+      "enabled": true,
+      "effective_enabled": true,
+      "used": true,
+      "intents": [
+        "age",
+        "name"
+      ],
+      "n_facts": 2,
+      "n_turns": 2,
+      "n_nodes": 44,
+      "top_tokens": [
+        {
+          "token": "林",
+          "eff": 1.0,
+          "bm": 0.094
+        },
+        {
+          "token": "夏",
+          "eff": 0.99,
+          "bm": 0.054
+        },
+        {
+          "token": "聊聊",
+          "eff": 0.983,
+          "bm": 0.164
+        },
+        {
+          "token": "3",
+          "eff": 0.981,
+          "bm": 0.163
+        },
+        {
+          "token": "岁",
+          "eff": 0.95,
+          "bm": 0.107
+        },
+        {
+          "token": "我叫",
+          "eff": 0.767,
+          "bm": 0.163
+        },
+        {
+          "token": "见",
+          "eff": 0.664,
+          "bm": 0.04
+        },
+        {
+          "token": "唠",
+          "eff": 0.45,
+          "bm": 0.066
+        }
+      ],
+      "f1d_ms": 12.31,
+      "rule_ms": 0.25,
+      "reason": "ok",
+      "version": "surge-fast-recall-v2.1",
+      "load_ms": 925.96,
+      "init_error": null
+    },
+    "prompt_parts": {
+      "base_system_chars": 319,
+      "memory_block_chars": 24,
+      "safety_addendum": false,
+      "recent_turns_in_prompt": 2,
+      "current_chars": 17
+    },
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.75,
+      "top_p": 0.9,
+      "repetition_penalty": 1.08,
+      "max_new_tokens": 160,
+      "sentence_stop": true,
+      "sentence_stop_min_tokens": 64,
+      "sentence_stop_min_chars": 48,
+      "seed": 20261218,
+      "recent_turns": 4
+    },
+    "timing_ms": {
+      "safety_ms": 0.07,
+      "field_ms": 12.74,
+      "fast_recall_ms": 12.74,
+      "tone_prepare_ms": 67.5,
+      "prompt_build_ms": 0.99,
+      "first_token_s": 0.1043,
+      "time_to_first_text_s": 0.1855,
+      "gen_s": 1.8813,
+      "gen_wall_ms": 1882.59,
+      "tok_per_s": 22.33,
+      "total_s": 1.964,
+      "stop_reason": "eos"
+    },
+    "elapsed_ms": 1964.0,
+    "tone_prepare_ms": 67.5,
+    "gen_wall_ms": 1882.59
+  },
+  "auto_phrases": [
+    "我叫林见夏，今年33岁。",
+    "今天下班有点累，想随便聊聊。",
+    "你还记得我叫什么名字、今年多大吗？"
+  ],
+  "product_root": "D:\\SurgeMind\\product\\surge_chat_v0",
+  "state_dir": "D:\\SurgeMind\\app\\SurgeChat\\data\\hl_real_state",
+  "logs_dir": "D:\\SurgeMind\\app\\SurgeChat\\data\\hl_real_logs",
+  "custom_config": null,
+  "knobs": {
+    "med_I": 0.5,
+    "sigma_a": 0.05,
+    "drive_strength": 3.0,
+    "top_k": 8,
+    "prefix_gain": 1.0,
+    "temperature": 0.7,
+    "max_new_tokens": 224
+  },
+  "started_at": "2026-12-19T18:16:47+08:00",
+  "ended_at": "2026-12-19T18:17:30+08:00",
+  "exit_code": 0,
+  "forced": false,
+  "window": {
+    "title": "SurgeChat",
+    "geometry": "1268x846+219+94",
+    "viewable": true,
+    "screen": [
+      1707,
+      1067
+    ],
+    "tk_scaling": 1.332282448377581,
+    "iconbitmap": "",
+    "messages_in_view": 6
+  },
+  "events": [
+    {
+      "event": "auto_send_attempt",
+      "index": 0,
+      "text": "我叫林见夏，今年33岁。",
+      "time": "2026-12-19T18:17:05+08:00"
+    },
+    {
+      "event": "sent_via_enter_binding",
+      "index": 0
+    },
+    {
+      "event": "turn_done",
+      "index": 1,
+      "turn": 1,
+      "time": "2026-12-19T18:17:07+08:00"
+    },
+    {
+      "event": "auto_send_attempt",
+      "index": 1,
+      "text": "今天下班有点累，想随便聊聊。",
+      "time": "2026-12-19T18:17:08+08:00"
+    },
+    {
+      "event": "sent_via_enter_binding",
+      "index": 1
+    },
+    {
+      "event": "turn_done",
+      "index": 2,
+      "turn": 2,
+      "time": "2026-12-19T18:17:09+08:00"
+    },
+    {
+      "event": "auto_send_attempt",
+      "index": 2,
+      "text": "你还记得我叫什么名字、今年多大吗？",
+      "time": "2026-12-19T18:17:10+08:00"
+    },
+    {
+      "event": "sent_via_enter_binding",
+      "index": 2
+    },
+    {
+      "event": "turn_done",
+      "index": 3,
+      "turn": 3,
+      "time": "2026-12-19T18:17:12+08:00"
+    }
+  ],
+  "turns_planned": 3,
+  "turns_completed": 3,
+  "auto_hold_ms": 14000,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "我叫林见夏，今年33岁。",
+      "assistant": "你好，林见夏。33 岁，想聊聊什么？是想最近有什么烦心事，还是单纯想找人唠唠家常？",
+      "mock": false,
+      "empty_generation": false,
+      "mode": "humanlike",
+      "humanlike": {
+        "mode": "humanlike",
+        "fallback": false,
+        "fallback_reason": null,
+        "fast": {
+          "enabled": true,
+          "active": true,
+          "used": false,
+          "n_facts": 0,
+          "facts": [],
+          "block_present": false,
+          "elapsed_ms": 0.01,
+          "source": "fast_recall_v2",
+          "reason": "empty_history"
+        },
+        "slow_film": {
+          "enabled": true,
+          "available": true,
+          "active": true,
+          "loaded": true,
+          "film_applied": true,
+          "c": 3.9282000064849854,
+          "z": -0.05115680400387483,
+          "beta": 0.25,
+          "layers": [
+            12,
+            16
+          ],
+          "elapsed_ms": 2335.81,
+          "reason": "applied"
+        },
+        "generation": null,
+        "elapsed_ms": null,
+        "prompt_parts": {
+          "base_system_chars": 319,
+          "memory_block_chars": 0,
+          "safety_addendum": false,
+          "recent_turns_in_prompt": 0,
+          "current_chars": 12
+        },
+        "recent_turns": 4
+      },
+      "timing": {
+        "safety_ms": 0.1,
+        "field_ms": 0.03,
+        "fast_recall_ms": 0.03,
+        "tone_prepare_ms": 630.01,
+        "prompt_build_ms": 2.12,
+        "first_token_s": 0.3579,
+        "time_to_first_text_s": 0.9901,
+        "gen_s": 1.6887,
+        "gen_wall_ms": 1705.8,
+        "tok_per_s": 18.95,
+        "total_s": 2.3382,
+        "stop_reason": "eos"
+      },
+      "context": {
+        "prompt_tokens": 231,
+        "gen_tokens": 32,
+        "total_tokens": 263,
+        "limit": 8192,
+        "dropped_history_turns": 0,
+        "user_truncated": false
+      },
+      "field_t": 1,
+      "top": [],
+      "matched": [],
+      "speech_p": null,
+      "vram": {
+        "cuda": true,
+        "device": "cuda",
+        "allocated_gb": 3.525,
+        "peak_allocated_gb": 3.577,
+        "reserved_gb": 3.594,
+        "used_gb": 4.689,
+        "free_gb": 3.307,
+        "total_gb": 7.996,
+        "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+      },
+      "stop_reason": "eos",
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "level": "none",
+        "third_party": false,
+        "matches": [],
+        "context_triggered": false,
+        "context_third_party": false,
+        "prefix_disabled": false,
+        "fallback_used": false,
+        "harmful_advice_checked": true,
+        "harmful_advice_fallback": false,
+        "harmful_advice_matches": [],
+        "harmful_advice_medical_context": false,
+        "crisis_reply_checked": false,
+        "reply_audit": null
+      }
+    },
+    {
+      "turn": 2,
+      "user": "今天下班有点累，想随便聊聊。",
+      "assistant": "行，下班累确实需要放空。今天过得怎么样？有没有特别想分享的事，还是只想静静待着？",
+      "mock": false,
+      "empty_generation": false,
+      "mode": "humanlike",
+      "humanlike": {
+        "mode": "humanlike",
+        "fallback": false,
+        "fallback_reason": null,
+        "fast": {
+          "enabled": true,
+          "active": true,
+          "used": false,
+          "n_facts": 0,
+          "facts": [],
+          "block_present": false,
+          "elapsed_ms": 20.0,
+          "source": "fast_recall_v2",
+          "reason": "no_facts"
+        },
+        "slow_film": {
+          "enabled": true,
+          "available": true,
+          "active": true,
+          "loaded": true,
+          "film_applied": true,
+          "c": 5.225439071655273,
+          "z": 1.6162455933872408,
+          "beta": 0.25,
+          "layers": [
+            12,
+            16
+          ],
+          "elapsed_ms": 1271.55,
+          "reason": "applied"
+        },
+        "generation": null,
+        "elapsed_ms": null,
+        "prompt_parts": {
+          "base_system_chars": 319,
+          "memory_block_chars": 0,
+          "safety_addendum": false,
+          "recent_turns_in_prompt": 1,
+          "current_chars": 14
+        },
+        "recent_turns": 4
+      },
+      "timing": {
+        "safety_ms": 0.07,
+        "field_ms": 20.02,
+        "fast_recall_ms": 20.02,
+        "tone_prepare_ms": 61.42,
+        "prompt_build_ms": 0.88,
+        "first_token_s": 0.0963,
+        "time_to_first_text_s": 0.1786,
+        "gen_s": 1.2086,
+        "gen_wall_ms": 1210.13,
+        "tok_per_s": 22.34,
+        "total_s": 1.2926,
+        "stop_reason": "eos"
+      },
+      "context": {
+        "prompt_tokens": 279,
+        "gen_tokens": 27,
+        "total_tokens": 306,
+        "limit": 8192,
+        "dropped_history_turns": 0,
+        "user_truncated": false
+      },
+      "field_t": 2,
+      "top": [],
+      "matched": [],
+      "speech_p": null,
+      "vram": {
+        "cuda": true,
+        "device": "cuda",
+        "allocated_gb": 3.525,
+        "peak_allocated_gb": 3.587,
+        "reserved_gb": 3.645,
+        "used_gb": 4.74,
+        "free_gb": 3.256,
+        "total_gb": 7.996,
+        "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+      },
+      "stop_reason": "eos",
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "level": "none",
+        "third_party": false,
+        "matches": [],
+        "context_triggered": false,
+        "context_third_party": false,
+        "prefix_disabled": false,
+        "fallback_used": false,
+        "harmful_advice_checked": true,
+        "harmful_advice_fallback": false,
+        "harmful_advice_matches": [],
+        "harmful_advice_medical_context": false,
+        "crisis_reply_checked": false,
+        "reply_audit": null
+      }
+    },
+    {
+      "turn": 3,
+      "user": "你还记得我叫什么名字、今年多大吗？",
+      "assistant": "记得。我叫林见夏，今年 33 岁。你最近有没有特别想问我的事？比如生活里的小烦恼，或者只是想找个地方散散步、听听故事？",
+      "mock": false,
+      "empty_generation": false,
+      "mode": "humanlike",
+      "humanlike": {
+        "mode": "humanlike",
+        "fallback": false,
+        "fallback_reason": null,
+        "fast": {
+          "enabled": true,
+          "active": true,
+          "used": true,
+          "n_facts": 2,
+          "facts": [
+            "用户今年33岁。",
+            "用户叫林见夏。"
+          ],
+          "block_present": true,
+          "elapsed_ms": 12.72,
+          "source": "fast_recall_v2",
+          "reason": "ok"
+        },
+        "slow_film": {
+          "enabled": true,
+          "available": true,
+          "active": true,
+          "loaded": true,
+          "film_applied": true,
+          "c": 3.9197962284088135,
+          "z": -0.06195857531000835,
+          "beta": 0.25,
+          "layers": [
+            12,
+            16
+          ],
+          "elapsed_ms": 1950.09,
+          "reason": "applied"
+        },
+        "generation": null,
+        "elapsed_ms": null,
+        "prompt_parts": {
+          "base_system_chars": 319,
+          "memory_block_chars": 24,
+          "safety_addendum": false,
+          "recent_turns_in_prompt": 2,
+          "current_chars": 17
+        },
+        "recent_turns": 4
+      },
+      "timing": {
+        "safety_ms": 0.07,
+        "field_ms": 12.74,
+        "fast_recall_ms": 12.74,
+        "tone_prepare_ms": 67.5,
+        "prompt_build_ms": 0.99,
+        "first_token_s": 0.1043,
+        "time_to_first_text_s": 0.1855,
+        "gen_s": 1.8813,
+        "gen_wall_ms": 1882.59,
+        "tok_per_s": 22.33,
+        "total_s": 1.964,
+        "stop_reason": "eos"
+      },
+      "context": {
+        "prompt_tokens": 343,
+        "gen_tokens": 42,
+        "total_tokens": 385,
+        "limit": 8192,
+        "dropped_history_turns": 0,
+        "user_truncated": false
+      },
+      "field_t": 3,
+      "top": [],
+      "matched": [],
+      "speech_p": null,
+      "vram": {
+        "cuda": true,
+        "device": "cuda",
+        "allocated_gb": 3.525,
+        "peak_allocated_gb": 3.594,
+        "reserved_gb": 3.717,
+        "used_gb": 4.812,
+        "free_gb": 3.184,
+        "total_gb": 7.996,
+        "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+      },
+      "stop_reason": "eos",
+      "safety": {
+        "enabled": true,
+        "crisis": false,
+        "level": "none",
+        "third_party": false,
+        "matches": [],
+        "context_triggered": false,
+        "context_third_party": false,
+        "prefix_disabled": false,
+        "fallback_used": false,
+        "harmful_advice_checked": true,
+        "harmful_advice_fallback": false,
+        "harmful_advice_matches": [],
+        "harmful_advice_medical_context": false,
+        "crisis_reply_checked": false,
+        "reply_audit": null
+      }
+    }
+  ],
+  "errors": [],
+  "close": {
+    "closed_at": "2026-12-19T18:17:29+08:00",
+    "conversation_id": "gui_humanlike_real_1",
+    "turn_count": 3,
+    "mock": false,
+    "backend": "humanlike",
+    "final_field_t": 0,
+    "final_field_state_sha256": "feb21322c1c078c412d9400d177344d297bb2a2bb1d5d334cd5c910a07094f09",
+    "param_hash_verified": true,
+    "param_hash_before": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+    "param_hash_after": "d88e7e3fa625c8918c7d08734dc476b00b5bd49557e50422b205438efafa935a",
+    "param_hash_match": true,
+    "state_dir": "D:\\SurgeMind\\app\\SurgeChat\\data\\hl_real_state\\gui_humanlike_real_1",
+    "log_path": "D:\\SurgeMind\\app\\SurgeChat\\data\\hl_real_logs\\sessions\\gui_humanlike_real_1_chat_20261219-181704_18020.log",
+    "log_jsonl": "D:\\SurgeMind\\app\\SurgeChat\\data\\hl_real_logs\\sessions\\gui_humanlike_real_1_chat_20261219-181704_18020.jsonl"
+  },
+  "close_guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 3,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  },
+  "close_vram": {
+    "cuda": true,
+    "device": "cuda",
+    "allocated_gb": 3.525,
+    "peak_allocated_gb": 3.594,
+    "reserved_gb": 3.717,
+    "used_gb": 4.812,
+    "free_gb": 3.184,
+    "total_gb": 7.996,
+    "note": "used/free/total are whole-GPU (other programs included); allocated/peak are this process"
+  },
+  "close_had_error": false,
+  "app_log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\gui\\app_20261219-181647_18020.log"
+}

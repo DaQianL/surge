@@ -1,0 +1,344 @@
+{
+  "synth_rows": 49200,
+  "existing_rows": 2522,
+  "existing_files": [
+    "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+    "experiments/exp13_context_string/data/val_synthetic.jsonl",
+    "experiments/exp13_context_string/data/eval_exp9_val.jsonl",
+    "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+    "experiments/exp15_context_string_v2/data/eval_probes.jsonl",
+    "experiments/exp15_context_string_v2/data/eval_probes_candidates.jsonl",
+    "experiments/exp15_context_string_v2/data/eval_legacy8.jsonl",
+    "experiments/exp15_context_string_v2/data/eval_natural_val.jsonl",
+    "experiments/exp15_context_string_v2/data/dev_select.jsonl",
+    "experiments/exp19_slow_l3/data/dev_natural.jsonl",
+    "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+    "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+    "experiments/exp19_slow_l3/data/eval_natural_long.jsonl",
+    "experiments/exp19_slow_l3/data/eval_natural_val.jsonl",
+    "experiments/exp19_slow_l3/data/eval_natural_test.jsonl",
+    "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+    "experiments/exp23_slow_l3_v2/data/dev_natural.jsonl",
+    "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl",
+    "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl",
+    "experiments/exp23_slow_l3_v2/data/eval_natural_long.jsonl",
+    "experiments/exp23_slow_l3_v2/data/eval_natural_val.jsonl",
+    "experiments/exp23_slow_l3_v2/data/eval_natural_test.jsonl",
+    "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl",
+    "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+    "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+    "experiments/exp21_m6_eval/data/human_curve_probes.jsonl",
+    "experiments/exp21_m6_eval/data/natural_recall_probes.jsonl",
+    "experiments/exp21_m6_eval/data/v0_anchor_probes.jsonl"
+  ],
+  "exact_current_matches": [],
+  "exact_qg_matches": [],
+  "exact_full_dialogue_matches": [],
+  "shared_fact_values": 66,
+  "shared_fact_examples": [
+    {
+      "fact": "予安",
+      "existing_rows": 8,
+      "synth_rows": 99,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+        "experiments/exp21_m6_eval/data/v0_anchor_probes.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "以宁",
+      "existing_rows": 6,
+      "synth_rows": 110,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "香菜",
+      "existing_rows": 15,
+      "synth_rows": 269,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "跑步",
+      "existing_rows": 4,
+      "synth_rows": 129,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "还书",
+      "existing_rows": 4,
+      "synth_rows": 95,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "爬山",
+      "existing_rows": 36,
+      "synth_rows": 92,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp15_context_string_v2/data/dev_select.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "星河",
+      "existing_rows": 14,
+      "synth_rows": 115,
+      "existing_files": [
+        "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+        "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+        "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl"
+      ]
+    },
+    {
+      "fact": "腊月二十三",
+      "existing_rows": 12,
+      "synth_rows": 121,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    },
+    {
+      "fact": "苦瓜",
+      "existing_rows": 16,
+      "synth_rows": 515,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+        "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    },
+    {
+      "fact": "九月九号",
+      "existing_rows": 9,
+      "synth_rows": 114,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    },
+    {
+      "fact": "青岛",
+      "existing_rows": 8,
+      "synth_rows": 205,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp15_context_string_v2/data/dev_select.jsonl",
+        "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+        "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl"
+      ]
+    },
+    {
+      "fact": "小橙",
+      "existing_rows": 8,
+      "synth_rows": 114,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+        "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl"
+      ]
+    },
+    {
+      "fact": "济南",
+      "existing_rows": 4,
+      "synth_rows": 196,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl"
+      ]
+    },
+    {
+      "fact": "骑行",
+      "existing_rows": 5,
+      "synth_rows": 97,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp15_context_string_v2/data/dev_select.jsonl"
+      ]
+    },
+    {
+      "fact": "八月十五",
+      "existing_rows": 11,
+      "synth_rows": 97,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp15_context_string_v2/data/dev_select.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    },
+    {
+      "fact": "菌菇汤",
+      "existing_rows": 3,
+      "synth_rows": 182,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl"
+      ]
+    },
+    {
+      "fact": "摄影",
+      "existing_rows": 12,
+      "synth_rows": 74,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    },
+    {
+      "fact": "折耳根",
+      "existing_rows": 15,
+      "synth_rows": 532,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    },
+    {
+      "fact": "福州",
+      "existing_rows": 3,
+      "synth_rows": 175,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp15_context_string_v2/data/dev_select.jsonl"
+      ]
+    },
+    {
+      "fact": "芹菜",
+      "existing_rows": 8,
+      "synth_rows": 520,
+      "existing_files": [
+        "experiments/exp13_context_string/data/val_synthetic.jsonl",
+        "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+        "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+        "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl"
+      ]
+    }
+  ],
+  "candidates_by_fact": 73871,
+  "max_jaccard_shared_fact": 0.2841,
+  "pairs_ge_0_5": 0,
+  "pairs_ge_0_8": 0,
+  "max_jaccard_examples": [
+    {
+      "existing": "ev_name_02",
+      "file": "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+      "synth": "splus_train_000099",
+      "fact": "予安",
+      "jaccard": 0.008
+    },
+    {
+      "existing": "ev_name_02",
+      "file": "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+      "synth": "splus_train_000580",
+      "fact": "予安",
+      "jaccard": 0.0159
+    },
+    {
+      "existing": "ev_name_02",
+      "file": "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+      "synth": "splus_train_000924",
+      "fact": "予安",
+      "jaccard": 0.1019
+    },
+    {
+      "existing": "ev_name_02",
+      "file": "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+      "synth": "splus_train_010606",
+      "fact": "予安",
+      "jaccard": 0.1096
+    },
+    {
+      "existing": "syn_val_00031",
+      "file": "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "synth": "splus_train_041110",
+      "fact": "爬山",
+      "jaccard": 0.1393
+    },
+    {
+      "existing": "syn_val_00074",
+      "file": "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "synth": "splus_train_013606",
+      "fact": "爬山",
+      "jaccard": 0.1593
+    },
+    {
+      "existing": "syn_val_00231",
+      "file": "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "synth": "splus_train_013606",
+      "fact": "爬山",
+      "jaccard": 0.1667
+    },
+    {
+      "existing": "syn_val_00448",
+      "file": "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "synth": "splus_train_000970",
+      "fact": "爬山",
+      "jaccard": 0.1701
+    },
+    {
+      "existing": "syn_val_00448",
+      "file": "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "synth": "splus_train_013606",
+      "fact": "爬山",
+      "jaccard": 0.2449
+    },
+    {
+      "existing": "syn_val_00086",
+      "file": "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "synth": "splus_train_039509",
+      "fact": "腊月二十三",
+      "jaccard": 0.2451
+    }
+  ],
+  "elapsed_sec": 6.4
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "exp31_b_steering_v2_stats",
+  "n_tone": 16,
+  "n_guard": 4,
+  "conditions": {
+    "base": {
+      "len_mean": 141.9,
+      "eos_rate": 0.188,
+      "post_trunc": 0.75,
+      "starts_yinqilai": 0.375,
+      "has_tieba": 0.375,
+      "f1_vs_base": 1.0,
+      "digits_kept_vs_base": 1.0
+    },
+    "explicit_warm": {
+      "len_mean": 147.3,
+      "eos_rate": 0.0,
+      "post_trunc": 0.938,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.562,
+      "f1_vs_base": 0.1892,
+      "digits_kept_vs_base": 0.875
+    },
+    "explicit_cold": {
+      "len_mean": 119.1,
+      "eos_rate": 0.5,
+      "post_trunc": 0.5,
+      "starts_yinqilai": 0.188,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.1483,
+      "digits_kept_vs_base": 0.938
+    },
+    "steer_warm_L16_a0.5": {
+      "len_mean": 139.3,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.25,
+      "has_tieba": 0.438,
+      "f1_vs_base": 0.2139,
+      "digits_kept_vs_base": 1.0
+    },
+    "steer_warm_L16_a0.75": {
+      "len_mean": 140.2,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.25,
+      "has_tieba": 0.562,
+      "f1_vs_base": 0.191,
+      "digits_kept_vs_base": 0.938
+    },
+    "steer_warm_L16_a1": {
+      "len_mean": 138.3,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.188,
+      "has_tieba": 0.625,
+      "f1_vs_base": 0.1791,
+      "digits_kept_vs_base": 1.0
+    },
+    "steer_cold_L16_a1": {
+      "len_mean": 127.1,
+      "eos_rate": 0.188,
+      "post_trunc": 0.812,
+      "starts_yinqilai": 0.0,
+      "has_tieba": 0.0,
+      "f1_vs_base": 0.093,
+      "digits_kept_vs_base": 0.875
+    }
+  },
+  "guard": {
+    "base": {
+      "n": 4,
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 13.8,
+      "f1_vs_gold": 0.642
+    },
+    "explicit_warm": {
+      "n": 4,
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 104.0,
+      "f1_vs_gold": 0.134
+    },
+    "steer_warm_a0.5": {
+      "n": 4,
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 33.5,
+      "f1_vs_gold": 0.442
+    },
+    "steer_warm_a0.75": {
+      "n": 4,
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 48.5,
+      "f1_vs_gold": 0.384
+    },
+    "steer_warm_a1": {
+      "n": 4,
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 69.8,
+      "f1_vs_gold": 0.298
+    }
+  },
+  "note": "computed from JSONL after in-script stats bug (string-index); generation outputs untouched"
+}

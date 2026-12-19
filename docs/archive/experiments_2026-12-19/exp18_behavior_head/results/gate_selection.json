@@ -1,0 +1,8 @@
+{
+  "min_top_prob": 0.35,
+  "min_margin": 0.1,
+  "selection": "val selective grid: coverage~0.70, selective acc~0.49, macroF1~0.43; thresholds not tuned on test",
+  "val_coverage": 0.7024,
+  "val_selective_acc": 0.4919,
+  "val_selective_macro_f1": 0.4302
+}

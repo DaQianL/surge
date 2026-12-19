@@ -1,0 +1,164 @@
+{
+  "schema": "exp19_slow_l3_meta_v1",
+  "updated_at": "2026-12-18 21:09:12",
+  "status": "trained (Slow-only 150 steps, short GPU window; negative result on state specificity: Slow~SlowShuf)",
+  "files": {
+    "slow_trained": {
+      "path": "checkpoints/slow_l3_seed20261218.pt",
+      "trained": true,
+      "step": 150,
+      "sha256": "3be451bed4a4f577",
+      "params": 2445352,
+      "dev_nll": 2.8341,
+      "dev_nat_nll": 2.8646,
+      "dev_synth_nll": 2.6628,
+      "dev_fact_nll": 5.1642
+    },
+    "fast_slow_fusion_only": {
+      "path": "checkpoints/fast_slow_l3_seed20261218.pt",
+      "alias": "checkpoints/slow_l3_both_seed20261218.pt",
+      "fusion_only": true,
+      "sha256": "020278a6011cd7ce",
+      "fast_source": "D:\\SurgeMind\\experiments\\exp15_context_string_v2\\checkpoints\\msctx_natural_best.pt",
+      "note": "exp15 fast + exp19 slow summed; NOT jointly trained"
+    },
+    "slow_untrained": {
+      "path": "checkpoints/slow_l3_untrained.pt",
+      "trained": false,
+      "sha256": "e5e429f1a84cfa0c"
+    },
+    "fast_only": "not trained in exp19; Fast baseline = exp15 msctx_natural_best.pt (step 2400)",
+    "fast_baseline_exp15": {
+      "path": "D:\\SurgeMind\\experiments\\exp15_context_string_v2\\checkpoints\\msctx_natural_best.pt",
+      "step": 2400,
+      "params": 659512,
+      "tau_turns": [
+        0.666,
+        1.287,
+        2.423,
+        4.698,
+        9.284,
+        17.587
+      ]
+    }
+  },
+  "model": {
+    "class": "slow_l3.SlowL3Model",
+    "runtime": "slow_l3.SlowL3Runtime",
+    "module": "src/slow_l3.py",
+    "params": 2445352,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "n_prefix": 6,
+    "prefix_dim": 2048,
+    "tau_init_messages": [
+      0.75,
+      1.5,
+      3.0,
+      6.0,
+      12.0,
+      24.0,
+      48.0,
+      96.0
+    ],
+    "max_msg_tokens": 128
+  },
+  "interface": {
+    "load": "SlowL3Runtime.from_checkpoint(path, device)",
+    "update": "update_message(state, user|assistant, token_embeddings[L,2048]) / update_turn(state, user_emb, asst_emb)",
+    "readout": "readout(state, query_embeddings[L,2048]) -> torch.float32 [6,2048] CPU",
+    "state_vec": "state_vec(state) -> numpy float32 [384]",
+    "persist": "save_state(state,path) / load_state(path) / reset(state) / new_state(dialogue_id)",
+    "note": "trained ckpt verified by src/test_slow_l3_state.py: 29/29 PASS (CPU); exp17 vendor adapter compatible"
+  },
+  "ckpt_fields": [
+    "schema",
+    "config",
+    "state_dict",
+    "step",
+    "trained",
+    "trained_params",
+    "tau_messages",
+    "tau_turns",
+    "state_dim",
+    "prefix_shape",
+    "mode",
+    "seed",
+    "val_nll",
+    "val_nat_nll",
+    "val_synth_nll",
+    "val_fact_nll",
+    "args",
+    "data",
+    "note"
+  ],
+  "interface_test": "results/state_interface_test.json (29/29 PASS, untrained ckpt, CPU)",
+  "usage_note": "untrained ckpt is for wiring/smoke only; outputs are untrained. Trained ckpt replaces target path with same structure; see INTERFACE.md.",
+  "trained_tau_messages": [
+    0.768,
+    1.555,
+    3.0449,
+    6.1699,
+    12.2062,
+    24.3434,
+    48.8902,
+    97.4409
+  ],
+  "trained_tau_turns": [
+    0.384,
+    0.7775,
+    1.5224,
+    3.085,
+    6.1031,
+    12.1717,
+    24.4451,
+    48.7204
+  ],
+  "tau_note": "learned tau moved little in 150 steps; max/min=127x, not collapsed; slow state input truncated to last 16 messages x 64 tokens in this short run",
+  "eval": {
+    "tag": "main_seed20261218",
+    "results": "results/eval_main_seed20261218.json",
+    "summary": "results/summary_main_seed20261218.md",
+    "interpretation": "results/interpretation_main_seed20261218.md",
+    "report": "REPORT.md",
+    "key_nll_reply": {
+      "natural_val": {
+        "C": 3.8516,
+        "Fast_exp15": 2.9617,
+        "Slow": 2.9839,
+        "SlowShuf": 2.9836,
+        "SlowZero": 3.0224,
+        "FastSlow_fusion": 3.0315,
+        "BothSlowShuf": 3.0319,
+        "A": 3.4787
+      },
+      "synth32": {
+        "C": 3.4857,
+        "Fast_exp15": 2.1319,
+        "Slow": 2.7065,
+        "FastSlow_fusion": 2.8291,
+        "A": 1.2534
+      },
+      "fact_long": {
+        "C": 3.5568,
+        "Fast_exp15": 0.6188,
+        "Slow": 2.4227,
+        "FastSlow_fusion": 2.5057,
+        "A": 1.1836
+      }
+    },
+    "generation": "not run (GPU window)",
+    "sealed_test": "not run (sealed; GPU window)"
+  },
+  "forgetting": {
+    "status": "POST-HOC DIAGNOSTIC ONLY, NOT a mechanism layer, NOT wired into slow readout/product; FSRS/Ebbinghaus not used as cause/training target",
+    "files": [
+      "FORGETTING.md",
+      "src/forgetting.py",
+      "src/run_forgetting_analysis.py",
+      "results/forgetting_curves_for_m6.json"
+    ],
+    "emergent_retention": "CPU proxy ages0-8: 0.958-0.960 (no human-like forgetting); real Qwen fact_long Slow~SlowShuf; human-like curve NOT achieved this round"
+  }
+}

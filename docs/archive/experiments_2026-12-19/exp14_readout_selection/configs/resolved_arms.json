@@ -1,0 +1,353 @@
+{
+  "sparse512": {
+    "T_star": 0.025,
+    "gamma": 32.0,
+    "floor": 0.02,
+    "arms": [
+      {
+        "name": "none",
+        "family": "none",
+        "display": "无前缀（对照）"
+      },
+      {
+        "name": "topk_8",
+        "family": "topk",
+        "k": 8,
+        "display": "固定 top-8（产品默认）"
+      },
+      {
+        "name": "topk_16",
+        "family": "topk",
+        "k": 16,
+        "display": "固定 top-16"
+      },
+      {
+        "name": "topk_32",
+        "family": "topk",
+        "k": 32,
+        "display": "固定 top-32"
+      },
+      {
+        "name": "topk_64",
+        "family": "topk",
+        "k": 64,
+        "display": "固定 top-64"
+      },
+      {
+        "name": "topk_128",
+        "family": "topk",
+        "k": 128,
+        "display": "固定 top-128"
+      },
+      {
+        "name": "shuffled_32",
+        "family": "shuffled",
+        "k": 32,
+        "shuffle_seed": 17,
+        "display": "top-32 打乱顺序（顺序对照）"
+      },
+      {
+        "name": "rand_32",
+        "family": "random",
+        "k": 32,
+        "shuffle_seed": 1701,
+        "display": "随机 32 个场词（内容对照）"
+      },
+      {
+        "name": "prob_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64,seed101"
+      },
+      {
+        "name": "prob_s202",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 202,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64,seed202"
+      },
+      {
+        "name": "prob_s303",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 303,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64,seed303"
+      },
+      {
+        "name": "prob_kmax32_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 32,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax32"
+      },
+      {
+        "name": "prob_rho80_s101",
+        "family": "probabilistic",
+        "rho": 0.8,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.8,Kmax64（更少 token）"
+      },
+      {
+        "name": "prob_sharp_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.02,
+        "display": "概率采样 0.8T*,更锐"
+      },
+      {
+        "name": "prob_flat_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.03,
+        "display": "概率采样 1.2T*,更平"
+      },
+      {
+        "name": "prob_gamma32_s101",
+        "family": "probabilistic",
+        "prob_family": "power",
+        "gamma": 32.0,
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "display": "概率采样 a^32,ρ.9,Kmax64"
+      },
+      {
+        "name": "nucleus_rho90",
+        "family": "nucleus",
+        "rho": 0.9,
+        "K_max": 64,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "确定性 top-p 核 ρ.9（可变K）"
+      },
+      {
+        "name": "topk_32_softw",
+        "family": "topk",
+        "k": 32,
+        "soft": "amp_mean1",
+        "display": "top-32 + 幅度软权重 w=a/mean(a)"
+      },
+      {
+        "name": "topk_64_softw",
+        "family": "topk",
+        "k": 64,
+        "soft": "amp_mean1",
+        "display": "top-64 + 幅度软权重"
+      },
+      {
+        "name": "prob_softw_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "soft": "amp_mean1",
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64 + 幅度软权重"
+      }
+    ]
+  },
+  "field128": {
+    "T_star": 0.025,
+    "gamma": 32.0,
+    "floor": 0.02,
+    "arms": [
+      {
+        "name": "none",
+        "family": "none",
+        "display": "无前缀（对照）"
+      },
+      {
+        "name": "topk_8",
+        "family": "topk",
+        "k": 8,
+        "display": "固定 top-8（产品默认）"
+      },
+      {
+        "name": "topk_16",
+        "family": "topk",
+        "k": 16,
+        "display": "固定 top-16"
+      },
+      {
+        "name": "topk_32",
+        "family": "topk",
+        "k": 32,
+        "display": "固定 top-32"
+      },
+      {
+        "name": "topk_64",
+        "family": "topk",
+        "k": 64,
+        "display": "固定 top-64"
+      },
+      {
+        "name": "topk_128",
+        "family": "topk",
+        "k": 128,
+        "display": "固定 top-128"
+      },
+      {
+        "name": "shuffled_32",
+        "family": "shuffled",
+        "k": 32,
+        "shuffle_seed": 17,
+        "display": "top-32 打乱顺序（顺序对照）"
+      },
+      {
+        "name": "rand_32",
+        "family": "random",
+        "k": 32,
+        "shuffle_seed": 1701,
+        "display": "随机 32 个场词（内容对照）"
+      },
+      {
+        "name": "prob_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64,seed101"
+      },
+      {
+        "name": "prob_s202",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 202,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64,seed202"
+      },
+      {
+        "name": "prob_s303",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 303,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64,seed303"
+      },
+      {
+        "name": "prob_kmax32_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 32,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax32"
+      },
+      {
+        "name": "prob_rho80_s101",
+        "family": "probabilistic",
+        "rho": 0.8,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.8,Kmax64（更少 token）"
+      },
+      {
+        "name": "prob_sharp_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.02,
+        "display": "概率采样 0.8T*,更锐"
+      },
+      {
+        "name": "prob_flat_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "temperature": 0.03,
+        "display": "概率采样 1.2T*,更平"
+      },
+      {
+        "name": "prob_gamma32_s101",
+        "family": "probabilistic",
+        "prob_family": "power",
+        "gamma": 32.0,
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "display": "概率采样 a^32,ρ.9,Kmax64"
+      },
+      {
+        "name": "nucleus_rho90",
+        "family": "nucleus",
+        "rho": 0.9,
+        "K_max": 64,
+        "floor": 0.02,
+        "temperature": 0.025,
+        "display": "确定性 top-p 核 ρ.9（可变K）"
+      },
+      {
+        "name": "topk_32_softw",
+        "family": "topk",
+        "k": 32,
+        "soft": "amp_mean1",
+        "display": "top-32 + 幅度软权重 w=a/mean(a)"
+      },
+      {
+        "name": "topk_64_softw",
+        "family": "topk",
+        "k": 64,
+        "soft": "amp_mean1",
+        "display": "top-64 + 幅度软权重"
+      },
+      {
+        "name": "prob_softw_s101",
+        "family": "probabilistic",
+        "rho": 0.9,
+        "K_max": 64,
+        "seed": 101,
+        "floor": 0.02,
+        "soft": "amp_mean1",
+        "temperature": 0.025,
+        "display": "概率采样 T*,ρ.9,Kmax64 + 幅度软权重"
+      }
+    ]
+  },
+  "gen_arms": [
+    "none",
+    "topk_8",
+    "topk_32",
+    "topk_64",
+    "prob_s101",
+    "prob_gamma32_s101",
+    "topk_32_softw"
+  ]
+}

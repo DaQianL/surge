@@ -1,0 +1,97 @@
+{
+  "app": "D:\\SurgeMind\\app\\SurgeChat",
+  "time": "2026-12-19T19:12:48+08:00",
+  "mock_only": true,
+  "real_qwen": "verify_all itself is MOCK-only; separate real-Qwen GUI smokes: 2026-12-18 classic 2-turn (logs/auto/auto_real_20261218-185051.json) and 2026-12-19 humanlike v2 3-turn (logs/auto/auto_real_20261219-181730.json, logs/humanlike_real/REAL_SMOKE_RESULT.md)",
+  "ok": true,
+  "results": [
+    {
+      "step": "syntax",
+      "exit": 0,
+      "ok": true,
+      "seconds": 0.24,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_syntax_20261219-191055.txt",
+      "detail": ""
+    },
+    {
+      "step": "unittest_config",
+      "exit": 0,
+      "ok": true,
+      "seconds": 2.86,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_unittest_config_20261219-191055.txt",
+      "detail": "29 tests expected"
+    },
+    {
+      "step": "ui_flow",
+      "exit": 0,
+      "ok": true,
+      "seconds": 9.77,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_ui_flow_20261219-191055.txt",
+      "detail": "49/49 assertions expected"
+    },
+    {
+      "step": "safety_ui",
+      "exit": 0,
+      "ok": true,
+      "seconds": 7.46,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_safety_ui_20261219-191055.txt",
+      "detail": "15/15 assertions expected"
+    },
+    {
+      "step": "humanlike_ui_mock",
+      "exit": 0,
+      "ok": true,
+      "seconds": 8.71,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_humanlike_ui_mock_20261219-191055.txt",
+      "detail": "humanlike UI assertions expected"
+    },
+    {
+      "step": "realtime_ui_mock",
+      "exit": 0,
+      "ok": true,
+      "seconds": 14.2,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_realtime_ui_mock_20261219-191055.txt",
+      "detail": "realtime UI assertions expected"
+    },
+    {
+      "step": "selftalk_ui_mock",
+      "exit": 0,
+      "ok": true,
+      "seconds": 13.17,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_selftalk_ui_mock_20261219-191055.txt",
+      "detail": "self-talk UI assertions expected"
+    },
+    {
+      "step": "auto_mock_3turns",
+      "exit": 0,
+      "ok": true,
+      "seconds": 7.58,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_auto_mock_3turns_20261219-191055.txt",
+      "detail": "result=auto_mock_20261219-191159.json exit=0 turns=3/3 hash=True guard_ok=True tracked=3 field_t=120 transports=['sent_via_enter_binding', 'sent_via_enter_binding', 'sent_via_enter_binding']"
+    },
+    {
+      "step": "auto_humanlike_mock_3turns",
+      "exit": 0,
+      "ok": true,
+      "seconds": 10.6,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_auto_humanlike_mock_3turns_20261219-191055.txt",
+      "detail": "result=auto_mock_20261219-191209.json exit=0 turns=3/3 mode=humanlike hash=True guard_ok=True tracked=3 facts_any=True mock_film_reasons=['mock_no_qwen', 'mock_no_qwen', 'mock_no_qwen'] fallbacks=[False, False, False]"
+    },
+    {
+      "step": "auto_realtime_mock_3turns",
+      "exit": 0,
+      "ok": true,
+      "seconds": 16.17,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_auto_realtime_mock_3turns_20261219-191055.txt",
+      "detail": "result=auto_mock_20261219-191225.json exit=0 turns=3/3 mode=humanlike raw_history=false:True kept0:True facts_any=True film={'mock_no_qwen'} fallbacks=[False, False, False] coupled=True slow_mod=True beta_eff=0.27958 am_fed=3 um_fed=3 feedback_events=14 f2s_applied=14 app_ticks=11 ticks_total=21 ticks_first=6 ticks_last=14 tick_grow=True"
+    },
+    {
+      "step": "auto_selftalk_mock",
+      "exit": 0,
+      "ok": true,
+      "seconds": 21.43,
+      "log": "D:\\SurgeMind\\app\\SurgeChat\\logs\\tests\\verify_auto_selftalk_mock_20261219-191055.txt",
+      "detail": "result=auto_mock_20261219-191247.json exit=0 turns=3/3 mock_items=2/2 chat_events=2 inner_events=0 st_events=2 self_msgs_fed(loop)=2 self_msgs_fed(state)=2 count=2 chat=2 ticks=32 app_ticks=21 close_turn_count=5"
+    }
+  ]
+}

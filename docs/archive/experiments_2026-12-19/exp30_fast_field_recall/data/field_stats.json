@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-19 12:07:56",
+  "seed": 20261218,
+  "pools": {
+    "stage_a": {
+      "name": "stage_a",
+      "rows": 4304,
+      "nodes": 158742,
+      "mean_nodes": 36.9,
+      "max_nodes": 66,
+      "pos_rate": 0.1554,
+      "fact_rate": 0.0557,
+      "rel_rate": 0.0999,
+      "rows_with_pos": 4304,
+      "rows_with_fact": 4304,
+      "mean_cue_tokens": 6.2
+    },
+    "stage_b": {
+      "name": "stage_b",
+      "rows": 3200,
+      "nodes": 308805,
+      "mean_nodes": 96.5,
+      "max_nodes": 175,
+      "pos_rate": 0.0609,
+      "fact_rate": 0.0205,
+      "rel_rate": 0.0405,
+      "rows_with_pos": 3200,
+      "rows_with_fact": 3200,
+      "mean_cue_tokens": 6.15
+    },
+    "natural": {
+      "name": "natural",
+      "rows": 6000,
+      "nodes": 820676,
+      "mean_nodes": 136.8,
+      "max_nodes": 291,
+      "pos_rate": 0.1102,
+      "fact_rate": 0.0,
+      "rel_rate": 0.1102,
+      "rows_with_pos": 4725,
+      "rows_with_fact": 0,
+      "mean_cue_tokens": 16.17
+    }
+  },
+  "eval": {
+    "probes": {
+      "name": "probes",
+      "rows": 35,
+      "nodes": 3208,
+      "mean_nodes": 91.7,
+      "max_nodes": 160,
+      "pos_rate": 0.1319,
+      "fact_rate": 0.0215,
+      "rel_rate": 0.1103,
+      "rows_with_pos": 35,
+      "rows_with_fact": 35,
+      "mean_cue_tokens": 7.06
+    },
+    "synth": {
+      "name": "synth",
+      "rows": 32,
+      "nodes": 766,
+      "mean_nodes": 23.9,
+      "max_nodes": 32,
+      "pos_rate": 0.2467,
+      "fact_rate": 0.0966,
+      "rel_rate": 0.1501,
+      "rows_with_pos": 32,
+      "rows_with_fact": 32,
+      "mean_cue_tokens": 5.78
+    },
+    "natural": {
+      "name": "natural",
+      "rows": 96,
+      "nodes": 17116,
+      "mean_nodes": 178.3,
+      "max_nodes": 263,
+      "pos_rate": 0.1142,
+      "fact_rate": 0.0,
+      "rel_rate": 0.1142,
+      "rows_with_pos": 93,
+      "rows_with_fact": 0,
+      "mean_cue_tokens": 15.14
+    },
+    "fact_long": {
+      "name": "fact_long",
+      "rows": 64,
+      "nodes": 1895,
+      "mean_nodes": 29.6,
+      "max_nodes": 41,
+      "pos_rate": 0.1504,
+      "fact_rate": 0.0686,
+      "rel_rate": 0.0818,
+      "rows_with_pos": 64,
+      "rows_with_fact": 64,
+      "mean_cue_tokens": 5.31
+    }
+  },
+  "dev": {
+    "name": "dev",
+    "rows": 192,
+    "nodes": 15388,
+    "mean_nodes": 80.1,
+    "max_nodes": 266,
+    "pos_rate": 0.1194,
+    "fact_rate": 0.0183,
+    "rel_rate": 0.1011,
+    "rows_with_pos": 189,
+    "rows_with_fact": 128,
+    "mean_cue_tokens": 8.16
+  },
+  "leak_check_row_level": {
+    "pair_overlap_before": {
+      "stage_a->probes": 4
+    },
+    "current_overlap_before": {
+      "stage_a->probes": 76
+    },
+    "pair_overlap_after": {},
+    "current_overlap_after": {}
+  }
+}

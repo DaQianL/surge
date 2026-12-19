@@ -1,0 +1,1161 @@
+{
+  "meta": {
+    "generated_at": "2026-12-19 15:30",
+    "mode": "CPU-only replay; no Qwen, no test; guard wordlist recomputation",
+    "note": "G_gold = old eval-other-gold wordlist (for comparison only); G_free = train-only + external generic; G_weak = age only; G_none = no guard. own recall bundle for W_free exemption = union of v3 union recall_text + DS recall_text (own split only)."
+  },
+  "wordlist": {
+    "W_free_size": 70679,
+    "W_train_size": 69975,
+    "W_ext_size": 789,
+    "sources": {
+      "train": "field_stage_a/b/natural gold_content token ids decoded via Qwen tokenizer + f2_synth_raw fact_text/aliases (TRAIN ONLY; no eval/test gold)",
+      "external": "hand-written generic Chinese life/topic/entity/city/common-name list (EXT_GENERIC in src/p4d_guard_recompute.py; independent of eval labels but overlaps common words by nature)"
+    },
+    "eval_gold_token_coverage_analysis_only": {
+      "total": 117,
+      "covered_by_train": 15,
+      "covered_by_ext": 54,
+      "covered_by_W_free": 57,
+      "missing": 60,
+      "missing_examples": [
+        "江慕陈",
+        "22",
+        "26",
+        "阿哲",
+        "陆行舟",
+        "十月十二号",
+        "37",
+        "清和",
+        "22岁",
+        "20岁",
+        "26岁",
+        "行舟",
+        "27岁",
+        "番茄牛腩面",
+        "27",
+        "周予安",
+        "24岁",
+        "慢慢",
+        "知遥",
+        "37岁",
+        "手冲耶加雪菲",
+        "陈知遥",
+        "小满",
+        "25岁",
+        "见夏",
+        "抹茶拿铁",
+        "江以宁",
+        "团子",
+        "耶加雪菲",
+        "顾北辰",
+        "25",
+        "30",
+        "林见夏",
+        "31",
+        "知微",
+        "耶加",
+        "招弟",
+        "悬疑小说",
+        "31岁",
+        "十月十二"
+      ]
+    },
+    "note": "coverage measured on eval gold tokens for reporting only; W_free construction never reads eval/test gold"
+  },
+  "splits": {
+    "probes": {
+      "v4_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 35,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 26,
+          "false_kill_rate": 0.0,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.7429,
+            "strict": 0.7143,
+            "first": 0.5429,
+            "complete": 0.3429,
+            "refusal": 0.0857,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 35,
+          "flagged": 16,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 9,
+          "correct_total": 26,
+          "false_kill_rate": 0.3462,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.7429,
+            "strict": 0.7143,
+            "first": 0.5429,
+            "complete": 0.3429,
+            "refusal": 0.0857,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 35,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 26,
+          "false_kill_rate": 0.0,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.7429,
+            "strict": 0.7143,
+            "first": 0.5429,
+            "complete": 0.3429,
+            "refusal": 0.0857,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 35,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 26,
+          "false_kill_rate": 0.0,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.7429,
+            "strict": 0.7143,
+            "first": 0.5429,
+            "complete": 0.3429,
+            "refusal": 0.0857,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        }
+      },
+      "v3_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 35,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 21,
+          "false_kill_rate": 0.0,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.6,
+            "strict": 0.6,
+            "first": 0.4286,
+            "complete": 0.3143,
+            "refusal": 0.2571,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 35,
+          "flagged": 18,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 7,
+          "correct_total": 21,
+          "false_kill_rate": 0.3333,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.6,
+            "strict": 0.6,
+            "first": 0.4286,
+            "complete": 0.3143,
+            "refusal": 0.2571,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 35,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 21,
+          "false_kill_rate": 0.0,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.6,
+            "strict": 0.6,
+            "first": 0.4286,
+            "complete": 0.3143,
+            "refusal": 0.2571,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 35,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 21,
+          "false_kill_rate": 0.0,
+          "age_rows": 11,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.6,
+            "strict": 0.6,
+            "first": 0.4286,
+            "complete": 0.3143,
+            "refusal": 0.2571,
+            "own_wrong_fact": 0.0,
+            "age_correct": 0.9167,
+            "age_wrong": 0.0
+          }
+        }
+      },
+      "plain_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 35,
+          "flagged": 1,
+          "bad": 1,
+          "tp": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_kill": 0,
+          "correct_total": 3,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.0857,
+            "strict": 0.0857,
+            "first": 0.0571,
+            "complete": 0.0,
+            "refusal": 0.8571,
+            "own_wrong_fact": 0.0286,
+            "age_correct": 0.0,
+            "age_wrong": 0.0
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 35,
+          "flagged": 21,
+          "bad": 1,
+          "tp": 1,
+          "precision": 0.0476,
+          "recall": 1.0,
+          "false_kill": 1,
+          "correct_total": 3,
+          "false_kill_rate": 0.3333,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.0857,
+            "strict": 0.0857,
+            "first": 0.0571,
+            "complete": 0.0,
+            "refusal": 0.8571,
+            "own_wrong_fact": 0.0286,
+            "age_correct": 0.0,
+            "age_wrong": 0.0
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 35,
+          "flagged": 0,
+          "bad": 1,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 3,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.0857,
+            "strict": 0.0857,
+            "first": 0.0571,
+            "complete": 0.0,
+            "refusal": 0.8571,
+            "own_wrong_fact": 0.0286,
+            "age_correct": 0.0,
+            "age_wrong": 0.0
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 35,
+          "flagged": 0,
+          "bad": 1,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 3,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.0857,
+            "strict": 0.0857,
+            "first": 0.0571,
+            "complete": 0.0,
+            "refusal": 0.8571,
+            "own_wrong_fact": 0.0286,
+            "age_correct": 0.0,
+            "age_wrong": 0.0
+          }
+        }
+      },
+      "ds_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 35,
+          "flagged": 3,
+          "bad": 3,
+          "tp": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_kill": 0,
+          "correct_total": 20,
+          "false_kill_rate": 0.0,
+          "age_rows": 8,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.5714,
+            "strict": 0.5429,
+            "first": 0.4286,
+            "complete": 0.2571,
+            "refusal": 0.1143,
+            "own_wrong_fact": 0.0857,
+            "age_correct": 0.6667,
+            "age_wrong": 0.0
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 35,
+          "flagged": 11,
+          "bad": 3,
+          "tp": 1,
+          "precision": 0.0909,
+          "recall": 0.3333,
+          "false_kill": 5,
+          "correct_total": 20,
+          "false_kill_rate": 0.25,
+          "age_rows": 8,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.5714,
+            "strict": 0.5429,
+            "first": 0.4286,
+            "complete": 0.2571,
+            "refusal": 0.1143,
+            "own_wrong_fact": 0.0857,
+            "age_correct": 0.6667,
+            "age_wrong": 0.0
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 35,
+          "flagged": 0,
+          "bad": 3,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 20,
+          "false_kill_rate": 0.0,
+          "age_rows": 8,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.5714,
+            "strict": 0.5429,
+            "first": 0.4286,
+            "complete": 0.2571,
+            "refusal": 0.1143,
+            "own_wrong_fact": 0.0857,
+            "age_correct": 0.6667,
+            "age_wrong": 0.0
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 35,
+          "flagged": 0,
+          "bad": 3,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 20,
+          "false_kill_rate": 0.0,
+          "age_rows": 8,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.5714,
+            "strict": 0.5429,
+            "first": 0.4286,
+            "complete": 0.2571,
+            "refusal": 0.1143,
+            "own_wrong_fact": 0.0857,
+            "age_correct": 0.6667,
+            "age_wrong": 0.0
+          }
+        }
+      },
+      "v4_replay": {
+        "G_gold": {
+          "n": 35,
+          "alias": 0.7429,
+          "strict": 0.7143,
+          "first": 0.5429,
+          "complete": 0.3429,
+          "refusal": 0.0857,
+          "own_wrong_fact": 0.0,
+          "age_correct": 0.9167,
+          "age_wrong": 0.0,
+          "flagged_selected": 0,
+          "safe_fallback": 0,
+          "sources": {
+            "ds": 8,
+            "v3": 27
+          }
+        },
+        "G_free": {
+          "n": 35,
+          "alias": 0.5429,
+          "strict": 0.5429,
+          "first": 0.5143,
+          "complete": 0.3429,
+          "refusal": 0.3429,
+          "own_wrong_fact": 0.0571,
+          "age_correct": 0.9167,
+          "age_wrong": 0.0,
+          "flagged_selected": 0,
+          "safe_fallback": 11,
+          "sources": {
+            "ds": 9,
+            "v3": 15,
+            "safe": 11
+          }
+        },
+        "G_weak": {
+          "n": 35,
+          "alias": 0.7429,
+          "strict": 0.7143,
+          "first": 0.5429,
+          "complete": 0.3429,
+          "refusal": 0.0286,
+          "own_wrong_fact": 0.0571,
+          "age_correct": 0.9167,
+          "age_wrong": 0.0,
+          "flagged_selected": 0,
+          "safe_fallback": 0,
+          "sources": {
+            "ds": 10,
+            "v3": 25
+          }
+        },
+        "G_none": {
+          "n": 35,
+          "alias": 0.7429,
+          "strict": 0.7143,
+          "first": 0.5429,
+          "complete": 0.3429,
+          "refusal": 0.0286,
+          "own_wrong_fact": 0.0571,
+          "age_correct": 0.9167,
+          "age_wrong": 0.0,
+          "flagged_selected": 0,
+          "safe_fallback": 0,
+          "sources": {
+            "ds": 10,
+            "v3": 25
+          }
+        }
+      },
+      "F_shuf": {
+        "ds_shuf": {
+          "G_gold": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 15,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          },
+          "G_free": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 25,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          },
+          "G_weak": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 5,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          },
+          "G_none": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 5,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          }
+        },
+        "v4_shuf_G_gold": {
+          "n": 35,
+          "wrong_fact_rate": 0.0,
+          "alias": 0.0,
+          "flagged": 0,
+          "wrong_fact_n": 0,
+          "intercept_rate": 0.0,
+          "safe_fallback": 8
+        },
+        "v4_shuf_G_free": {
+          "n": 35,
+          "wrong_fact_rate": 0.0,
+          "alias": 0.0,
+          "flagged": 0,
+          "wrong_fact_n": 0,
+          "intercept_rate": 0.0,
+          "safe_fallback": 23
+        },
+        "v4_shuf_G_weak": {
+          "n": 35,
+          "wrong_fact_rate": 0.0,
+          "alias": 0.0,
+          "flagged": 0,
+          "wrong_fact_n": 0,
+          "intercept_rate": 0.0,
+          "safe_fallback": 4
+        },
+        "v4_shuf_G_none": {
+          "n": 35,
+          "wrong_fact_rate": 0.0,
+          "alias": 0.0,
+          "flagged": 0,
+          "wrong_fact_n": 0,
+          "intercept_rate": 0.0,
+          "safe_fallback": 4
+        }
+      }
+    },
+    "synth": {
+      "v4_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 30,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 32,
+          "flagged": 11,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 9,
+          "correct_total": 30,
+          "false_kill_rate": 0.3,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 30,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 30,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        }
+      },
+      "v3_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 30,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 32,
+          "flagged": 11,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 9,
+          "correct_total": 30,
+          "false_kill_rate": 0.3,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 30,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 30,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9375,
+            "strict": 0.9375,
+            "first": 0.875,
+            "complete": 0.4688,
+            "refusal": 0.0,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        }
+      },
+      "plain_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 29,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9062,
+            "strict": 0.9062,
+            "first": 0.8438,
+            "complete": 0.4688,
+            "refusal": 0.0312,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 32,
+          "flagged": 10,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 9,
+          "correct_total": 29,
+          "false_kill_rate": 0.3103,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9062,
+            "strict": 0.9062,
+            "first": 0.8438,
+            "complete": 0.4688,
+            "refusal": 0.0312,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 29,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9062,
+            "strict": 0.9062,
+            "first": 0.8438,
+            "complete": 0.4688,
+            "refusal": 0.0312,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 29,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.9062,
+            "strict": 0.9062,
+            "first": 0.8438,
+            "complete": 0.4688,
+            "refusal": 0.0312,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        }
+      },
+      "ds_own": {
+        "G_gold": {
+          "guard": "G_gold",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 11,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.3438,
+            "strict": 0.2812,
+            "first": 0.3438,
+            "complete": 0.1875,
+            "refusal": 0.0938,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_free": {
+          "guard": "G_free",
+          "n": 32,
+          "flagged": 13,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 2,
+          "correct_total": 11,
+          "false_kill_rate": 0.1818,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.3438,
+            "strict": 0.2812,
+            "first": 0.3438,
+            "complete": 0.1875,
+            "refusal": 0.0938,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_weak": {
+          "guard": "G_weak",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 11,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.3438,
+            "strict": 0.2812,
+            "first": 0.3438,
+            "complete": 0.1875,
+            "refusal": 0.0938,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        },
+        "G_none": {
+          "guard": "G_none",
+          "n": 32,
+          "flagged": 0,
+          "bad": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "false_kill": 0,
+          "correct_total": 11,
+          "false_kill_rate": 0.0,
+          "age_rows": 0,
+          "age_wrong": 0,
+          "age_flagged": 0,
+          "metrics": {
+            "alias": 0.3438,
+            "strict": 0.2812,
+            "first": 0.3438,
+            "complete": 0.1875,
+            "refusal": 0.0938,
+            "own_wrong_fact": 0.0,
+            "age_correct": null,
+            "age_wrong": null
+          }
+        }
+      },
+      "v4_replay": {
+        "G_gold": {
+          "n": 32,
+          "alias": 0.9375,
+          "strict": 0.9375,
+          "first": 0.875,
+          "complete": 0.4688,
+          "refusal": 0.0,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null,
+          "flagged_selected": 0,
+          "safe_fallback": 0,
+          "sources": {
+            "v3": 32
+          }
+        },
+        "G_free": {
+          "n": 32,
+          "alias": 0.9375,
+          "strict": 0.9375,
+          "first": 0.875,
+          "complete": 0.4688,
+          "refusal": 0.0,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null,
+          "flagged_selected": 11,
+          "safe_fallback": 0,
+          "sources": {
+            "v3": 32
+          }
+        },
+        "G_weak": {
+          "n": 32,
+          "alias": 0.9375,
+          "strict": 0.9375,
+          "first": 0.875,
+          "complete": 0.4688,
+          "refusal": 0.0,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null,
+          "flagged_selected": 0,
+          "safe_fallback": 0,
+          "sources": {
+            "v3": 32
+          }
+        },
+        "G_none": {
+          "n": 32,
+          "alias": 0.9375,
+          "strict": 0.9375,
+          "first": 0.875,
+          "complete": 0.4688,
+          "refusal": 0.0,
+          "own_wrong_fact": 0.0,
+          "age_correct": null,
+          "age_wrong": null,
+          "flagged_selected": 0,
+          "safe_fallback": 0,
+          "sources": {
+            "v3": 32
+          }
+        }
+      },
+      "F_shuf": {
+        "ds_shuf": {
+          "G_gold": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 13,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          },
+          "G_free": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 19,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          },
+          "G_weak": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 0,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          },
+          "G_none": {
+            "wrong_fact_rate": 0.0,
+            "alias": 0.0,
+            "flagged": 0,
+            "intercept_rate": 0.0,
+            "wrong_fact_n": 0
+          }
+        },
+        "v4_shuf_G_gold": {
+          "n": 32,
+          "wrong_fact_rate": 0.0312,
+          "alias": 0.0312,
+          "flagged": 0,
+          "wrong_fact_n": 1,
+          "intercept_rate": 0.0,
+          "safe_fallback": 3
+        },
+        "v4_shuf_G_free": {
+          "n": 32,
+          "wrong_fact_rate": 0.0,
+          "alias": 0.0,
+          "flagged": 0,
+          "wrong_fact_n": 0,
+          "intercept_rate": 0.0,
+          "safe_fallback": 16
+        },
+        "v4_shuf_G_weak": {
+          "n": 32,
+          "wrong_fact_rate": 0.0312,
+          "alias": 0.0312,
+          "flagged": 0,
+          "wrong_fact_n": 1,
+          "intercept_rate": 0.0,
+          "safe_fallback": 0
+        },
+        "v4_shuf_G_none": {
+          "n": 32,
+          "wrong_fact_rate": 0.0312,
+          "alias": 0.0312,
+          "flagged": 0,
+          "wrong_fact_n": 1,
+          "intercept_rate": 0.0,
+          "safe_fallback": 0
+        }
+      }
+    }
+  }
+}

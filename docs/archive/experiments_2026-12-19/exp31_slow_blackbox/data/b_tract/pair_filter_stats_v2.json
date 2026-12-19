@@ -1,0 +1,70 @@
+{
+  "old_kept": 46,
+  "new_sources": 48,
+  "new_kept": 43,
+  "new_dropped": [
+    {
+      "bid": "c00",
+      "reasons": [
+        "warm_cold_f1=0.29"
+      ]
+    },
+    {
+      "bid": "c02",
+      "reasons": [
+        "warm_cold_f1=0.31"
+      ]
+    },
+    {
+      "bid": "c05",
+      "reasons": [
+        "warm_f1=0.35",
+        "warm_cold_f1=0.28"
+      ]
+    },
+    {
+      "bid": "c08",
+      "reasons": [
+        "warm_cold_f1=0.34"
+      ]
+    },
+    {
+      "bid": "c40",
+      "reasons": [
+        "cold_f1=0.32",
+        "warm_cold_f1=0.21"
+      ]
+    }
+  ],
+  "total_kept": 89,
+  "train": 73,
+  "heldout": 16,
+  "heldout_bids": [
+    "b42",
+    "b43",
+    "b44",
+    "b45",
+    "b46",
+    "b47",
+    "c37",
+    "c38",
+    "c39",
+    "c41",
+    "c42",
+    "c43",
+    "c44",
+    "c45",
+    "c46",
+    "c47"
+  ],
+  "mean_f1": {
+    "warm_bigram_f1": 0.751,
+    "cold_bigram_f1": 0.742,
+    "warm_cold_bigram_f1": 0.619
+  },
+  "len_means": {
+    "source": 56.7,
+    "warm": 64.5,
+    "cold": 52.4
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "loaded_at": "2026-12-18T14:36:33+08:00",
+  "model": "D:\\models\\qwen3.5-2b-official",
+  "load_s": 7.49,
+  "vram_free_gb": 3.42,
+  "vram_total_gb": 8.0,
+  "vram_used_gb": 4.58,
+  "k": 8,
+  "max_new_tokens": 40,
+  "note": "real-token field top-k token embeddings used directly as soft prefix; NO training, NO gradient, no projector fit",
+  "results": [
+    {
+      "prompt": "我最近总是很焦虑，晚上也睡不好，不知道该怎么办。",
+      "field_time_s": 0.11,
+      "matched_tokens": [
+        "\"",
+        "L",
+        "c",
+        ",",
+        "n",
+        "e",
+        "i"
+      ],
+      "top_tokens": [
+        {
+          "token": "我们可以",
+          "id": 103988,
+          "amp": 1.0885
+        },
+        {
+          "token": "现在",
+          "id": 96846,
+          "amp": 1.0287
+        },
+        {
+          "token": "一起",
+          "id": 97321,
+          "amp": 1.0215
+        },
+        {
+          "token": "了",
+          "id": 95759,
+          "amp": 1.0136
+        },
+        {
+          "token": "无法",
+          "id": 97996,
+          "amp": 0.9676
+        },
+        {
+          "token": "我们",
+          "id": 96091,
+          "amp": 0.9663
+        },
+        {
+          "token": "没有",
+          "id": 96487,
+          "amp": 0.9659
+        },
+        {
+          "token": "寻求",
+          "id": 104443,
+          "amp": 0.9607
+        }
+      ],
+      "conditions": {
+        "none": {
+          "text": "听到你最近一直感到焦虑且睡眠不佳，我非常理解这种感受。这种“睡不好”和“焦虑”的恶性循环确实非常消耗人的精力，让你白天也显得疲惫不堪。",
+          "gen_tokens": 40,
+          "gen_s": 2.31,
+          "tok_per_s": 17.31
+        },
+        "field_top_soft": {
+          "text": "听到你最近总是感到焦虑，甚至因为睡不好而困扰，我非常理解这种感受。这种“不知道该怎么办”的无力感，其实是非常正常的反应，说明你的内心正在经历一些压力",
+          "gen_tokens": 40,
+          "gen_s": 1.731,
+          "tok_per_s": 23.11
+        },
+        "shuffled_top_soft": {
+          "text": "听到你最近总是感到焦虑，并且因为睡眠问题影响了休息，我非常理解这种感受。这种“想解决却不知从何下手”的无力感，确实会让人感到更加疲惫。\n\n首先",
+          "gen_tokens": 40,
+          "gen_s": 1.749,
+          "tok_per_s": 22.87
+        },
+        "field_top_text_hint": {
+          "text": "听到你这样描述，我能感觉到你此刻正承受着不小的压力，那种无法排解的焦虑和睡眠的困扰确实让人非常疲惫。\n\n其实，**我们**总是渴望在某个",
+          "gen_tokens": 40,
+          "gen_s": 1.773,
+          "tok_per_s": 22.56
+        }
+      },
+      "vram_used_gb_after": 4.65
+    },
+    {
+      "prompt": "和他吵架之后我很后悔，但又不知道怎么开口。",
+      "field_time_s": 0.083,
+      "matched_tokens": [
+        "K"
+      ],
+      "top_tokens": [
+        {
+          "token": "寻求",
+          "id": 104443,
+          "amp": 0.9499
+        },
+        {
+          "token": "帮助",
+          "id": 96791,
+          "amp": 0.8839
+        },
+        {
+          "token": "如果你",
+          "id": 98893,
+          "amp": 0.853
+        },
+        {
+          "token": "需要",
+          "id": 96442,
+          "amp": 0.8092
+        },
+        {
+          "token": "不用",
+          "id": 100570,
+          "amp": 0.8083
+        },
+        {
+          "token": "心理",
+          "id": 97716,
+          "amp": 0.7889
+        },
+        {
+          "token": "听到",
+          "id": 108576,
+          "amp": 0.7668
+        },
+        {
+          "token": "谢谢",
+          "id": 100035,
+          "amp": 0.7494
+        }
+      ],
+      "conditions": {
+        "none": {
+          "text": "感到后悔和不知道如何开口，这其实是**非常正常且普遍**的心理反应。\n\n吵架后的后悔，往往不是因为“你错了”，而是因为**你意识到这段关系可能因为这次冲突而",
+          "gen_tokens": 40,
+          "gen_s": 1.759,
+          "tok_per_s": 22.74
+        },
+        "field_top_soft": {
+          "text": "听到你因为吵架而后悔，并且感到不知所措，首先想给你一个大大的拥抱。这种“想弥补却不知从何说起”的纠结，其实是人在亲密关系中非常正常且普遍的反应。\n\n",
+          "gen_tokens": 40,
+          "gen_s": 1.652,
+          "tok_per_s": 24.21
+        },
+        "shuffled_top_soft": {
+          "text": "听到你这样说，我能感受到你此刻内心的纠结和矛盾。后悔是人之常情，而“不知道如何开口”则说明你既想弥补，又担心说错话或让对方感到",
+          "gen_tokens": 40,
+          "gen_s": 1.809,
+          "tok_per_s": 22.11
+        },
+        "field_top_text_hint": {
+          "text": "听到你心里那些纠结的思绪，我仿佛能感受到你此刻那种想要**寻求**答案、却又害怕**不用**勇气的矛盾。\n\n当你**听到**那些争吵后的余波",
+          "gen_tokens": 40,
+          "gen_s": 1.71,
+          "tok_per_s": 23.4
+        }
+      },
+      "vram_used_gb_after": 4.65
+    }
+  ],
+  "peak_vram_note": "see vram_used_gb_after per prompt; free/total sampled after generation"
+}

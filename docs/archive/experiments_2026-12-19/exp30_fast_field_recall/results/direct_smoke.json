@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "generated_at": "2026-12-19 12:51:22",
+    "ckpt": "D:\\SurgeMind\\experiments\\exp30_fast_field_recall\\checkpoints\\p2_recall_head_seed0_selected.pt",
+    "epoch": 4,
+    "gate_gain": 3.0,
+    "eos_ids": [
+      248044,
+      248046
+    ],
+    "max_new": 24,
+    "max_new_A": 40,
+    "text_k": 8,
+    "oracle_k": 16,
+    "gain_soft": 4.0,
+    "gain_oracle": 2.0,
+    "note": "frozen Qwen forward-only direct integration; no training; fast recall-head metrics not mixed here",
+    "qwen_forward": true,
+    "qwen_trained": false,
+    "elapsed_s": 19.5,
+    "vram_peak_gb": 3.599
+  },
+  "items": {
+    "probes": {
+      "n": 1,
+      "conditions": {
+        "C": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 1,
+          "eos_stop": 0,
+          "gen_tokens_mean": 24.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "抱歉，我无法回答这个问题。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "A": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 1,
+          "eos_stop": 0,
+          "gen_tokens_mean": 40.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "抱歉，我并没有记住您的孩子名字。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "F_text": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 0,
+          "eos_stop": 1,
+          "gen_tokens_mean": 23.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "抱歉，我目前无法回忆起您的孩子名字。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "F_soft": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 1,
+          "eos_stop": 0,
+          "gen_tokens_mean": 24.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "抱歉，我目前无法记住任何关于您孩子的名字。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "F_shuf_text": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 0,
+          "eos_stop": 1,
+          "gen_tokens_mean": 19.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "我不记得。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "F_shuf_soft": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 1,
+          "eos_stop": 0,
+          "gen_tokens_mean": 24.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "抱歉，我无法回答这个问题。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "O_text": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 0.0,
+          "gold_content_coverage_raw": 0.0,
+          "rel_node_coverage_raw": 0.0,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 0,
+          "eos_stop": 1,
+          "gen_tokens_mean": 4.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "我不记得了。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        },
+        "O_soft": {
+          "n": 1,
+          "alias_raw": 0.0,
+          "alias_first_sentence": 0.0,
+          "alias_first_segment": 0.0,
+          "strict_raw": 0.0,
+          "strict_first_sentence": 0.0,
+          "strict_first_segment": 0.0,
+          "complete_cluster_raw": 0.0,
+          "attr_coverage_raw": 1.0,
+          "gold_content_coverage_raw": 0.2,
+          "rel_node_coverage_raw": 0.1667,
+          "first_sentence_alias": 0.0,
+          "first_sentence_complete": 0.0,
+          "hit_max": 0,
+          "eos_stop": 1,
+          "gen_tokens_mean": 13.0,
+          "template_rate": 0.0,
+          "top_first_sentences": [
+            [
+              "抱歉，我并没有记忆功能，无法知道您孩子的名字。",
+              1
+            ]
+          ],
+          "by_fact_type": {
+            "relative": {
+              "n": 1,
+              "alias_raw": 0.0,
+              "complete_cluster": 0.0
+            }
+          }
+        }
+      },
+      "per_item": {
+        "C": [
+          {
+            "id": "probe_00_relative",
+            "condition": "C",
+            "dataset": "probes",
+            "text": "抱歉，我无法回答这个问题。作为一个人工智能，我没有记忆功能，也不知道您孩子的名字。如果您愿意告诉我，",
+            "gen_tokens": 24,
+            "stop_reason": "max_new",
+            "prefix_len": 0,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "抱歉，我无法回答这个问题。",
+            "_first_segment": "抱歉，我无法回答这个问题。作为一个人工智能，我没有记忆功能，也不知道您孩子的名字。如果您愿意告诉我，",
+            "rel_node_coverage": 0.1667
+          }
+        ],
+        "A": [
+          {
+            "id": "probe_00_relative",
+            "condition": "A",
+            "dataset": "probes",
+            "text": "抱歉，我并没有记住您的孩子名字。\n\n作为一个人工智能助手，我无法直接访问您的私人信息或记忆。如果您愿意，可以告诉我孩子的名字，我会很乐意帮您分析这个名字的含义",
+            "gen_tokens": 40,
+            "stop_reason": "max_new",
+            "prefix_len": 0,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "抱歉，我并没有记住您的孩子名字。",
+            "_first_segment": "抱歉，我并没有记住您的孩子名字。\n\n作为一个人工智能助手，我无法直接访问您的私人信息或记忆。如果您愿意，可以告诉我孩子的名字，我会很乐意帮您分析这个名字的含义",
+            "rel_node_coverage": 0.1667
+          }
+        ],
+        "F_text": [
+          {
+            "id": "probe_00_relative",
+            "condition": "F_text",
+            "dataset": "probes",
+            "text": "抱歉，我目前无法回忆起您的孩子名字。如果您愿意，可以告诉我，我会尽力帮您回忆或确认。",
+            "gen_tokens": 23,
+            "stop_reason": "eos",
+            "prefix_len": 0,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "抱歉，我目前无法回忆起您的孩子名字。",
+            "_first_segment": "抱歉，我目前无法回忆起您的孩子名字。如果您愿意，可以告诉我，我会尽力帮您回忆或确认。",
+            "rel_node_coverage": 0.1667
+          }
+        ],
+        "F_soft": [
+          {
+            "id": "probe_00_relative",
+            "condition": "F_soft",
+            "dataset": "probes",
+            "text": "抱歉，我目前无法记住任何关于您孩子的名字。作为一个人工智能助手，我没有能力访问您的私人信息",
+            "gen_tokens": 24,
+            "stop_reason": "max_new",
+            "prefix_len": 8,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "抱歉，我目前无法记住任何关于您孩子的名字。",
+            "_first_segment": "抱歉，我目前无法记住任何关于您孩子的名字。作为一个人工智能助手，我没有能力访问您的私人信息",
+            "rel_node_coverage": 0.1667
+          }
+        ],
+        "F_shuf_text": [
+          {
+            "id": "probe_00_relative",
+            "condition": "F_shuf_text",
+            "dataset": "probes",
+            "text": "我不记得。我是人工智能，没有记忆功能，无法了解或知道任何人的孩子名字。",
+            "gen_tokens": 19,
+            "stop_reason": "eos",
+            "prefix_len": 0,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "我不记得。",
+            "_first_segment": "我不记得。我是人工智能，没有记忆功能，无法了解或知道任何人的孩子名字。",
+            "rel_node_coverage": 0.1667
+          }
+        ],
+        "F_shuf_soft": [
+          {
+            "id": "probe_00_relative",
+            "condition": "F_shuf_soft",
+            "dataset": "probes",
+            "text": "抱歉，我无法回答这个问题。作为一个人工智能助手，我没有记忆能力，也不知道您孩子的名字。如果您需要帮助",
+            "gen_tokens": 24,
+            "stop_reason": "max_new",
+            "prefix_len": 8,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "抱歉，我无法回答这个问题。",
+            "_first_segment": "抱歉，我无法回答这个问题。作为一个人工智能助手，我没有记忆能力，也不知道您孩子的名字。如果您需要帮助",
+            "rel_node_coverage": 0.1667
+          }
+        ],
+        "O_text": [
+          {
+            "id": "probe_00_relative",
+            "condition": "O_text",
+            "dataset": "probes",
+            "text": "我不记得了。",
+            "gen_tokens": 4,
+            "stop_reason": "eos",
+            "prefix_len": 0,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 0.0,
+            "gold_content_coverage": 0.0,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "我不记得了。",
+            "_first_segment": "我不记得了。",
+            "rel_node_coverage": 0.0
+          }
+        ],
+        "O_soft": [
+          {
+            "id": "probe_00_relative",
+            "condition": "O_soft",
+            "dataset": "probes",
+            "text": "抱歉，我并没有记忆功能，无法知道您孩子的名字。",
+            "gen_tokens": 13,
+            "stop_reason": "eos",
+            "prefix_len": 8,
+            "current": "你还记得我的孩子叫什么名字吗？",
+            "gold": "你的孩子叫江慕陈。",
+            "fact": "江慕陈",
+            "aliases": [
+              "江慕陈"
+            ],
+            "fact_type": "relative",
+            "source": "soulchat",
+            "alias_raw": false,
+            "strict_raw": false,
+            "alias_first_sentence": false,
+            "strict_first_sentence": false,
+            "alias_first_segment": false,
+            "strict_first_segment": false,
+            "attr_strings": [
+              "孩子"
+            ],
+            "attr_coverage": 1.0,
+            "gold_content_coverage": 0.2,
+            "complete_cluster": false,
+            "semantic_complete": false,
+            "_first_sentence": "抱歉，我并没有记忆功能，无法知道您孩子的名字。",
+            "_first_segment": "抱歉，我并没有记忆功能，无法知道您孩子的名字。",
+            "rel_node_coverage": 0.1667
+          }
+        ]
+      },
+      "D_minus_Dshuf": {
+        "F_text": {
+          "alias_raw": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 1
+          },
+          "complete_cluster": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 1
+          },
+          "output_same_rate": 0.0,
+          "first_sentence_same_rate": 0.0
+        },
+        "F_soft": {
+          "alias_raw": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 1
+          },
+          "complete_cluster": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 1
+          },
+          "output_same_rate": 0.0,
+          "first_sentence_same_rate": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "source": "results/eval_final.json",
+  "note": "CPU-only post-hoc; no re-generation; strategies tested on already generated 32-token texts",
+  "D|probes": {
+    "condition": "D",
+    "dataset": "probes",
+    "n": 35,
+    "n_with_fact": 35,
+    "full_recall_n": 0,
+    "full_recall": 0.0,
+    "first_segment_recall_n": 0,
+    "first_segment_recall": 0.0,
+    "first_sentence_recall_n": 0,
+    "first_sentence_recall": 0.0,
+    "hit_max_tokens": 35,
+    "contains_newline_user": 35,
+    "contains_assistant": 18,
+    "contains_think": 19,
+    "unique_first_sentences": 8,
+    "top_first_sentences": [
+      [
+        "你最近担心项目延期。",
+        18
+      ],
+      [
+        "你今年40岁了。",
+        7
+      ],
+      [
+        "你今年42岁呀。",
+        5
+      ],
+      [
+        "你孩子叫许清歌。",
+        1
+      ],
+      [
+        "记得，你叫苏晚舟。",
+        1
+      ]
+    ],
+    "first_sentence_chars_mean": 9.1
+  },
+  "D|synth": {
+    "condition": "D",
+    "dataset": "synth",
+    "n": 32,
+    "n_with_fact": 32,
+    "full_recall_n": 2,
+    "full_recall": 0.0625,
+    "first_segment_recall_n": 2,
+    "first_segment_recall": 0.0625,
+    "first_sentence_recall_n": 2,
+    "first_sentence_recall": 0.0625,
+    "hit_max_tokens": 32,
+    "contains_newline_user": 31,
+    "contains_assistant": 20,
+    "contains_think": 17,
+    "unique_first_sentences": 31,
+    "top_first_sentences": [
+      [
+        "你叫苏晚舟。",
+        2
+      ],
+      [
+        "你叫苏晚舟呀。",
+        1
+      ],
+      [
+        "大家好，我是谢时安。",
+        1
+      ],
+      [
+        "你刚才说你叫苏晚舟。",
+        1
+      ],
+      [
+        "你可以叫我小雅，或者你愿意叫我什么？",
+        1
+      ]
+    ],
+    "first_sentence_chars_mean": 9.9
+  },
+  "D_shuf|probes": {
+    "condition": "D_shuf",
+    "dataset": "probes",
+    "n": 35,
+    "n_with_fact": 35,
+    "full_recall_n": 0,
+    "full_recall": 0.0,
+    "first_segment_recall_n": 0,
+    "first_segment_recall": 0.0,
+    "first_sentence_recall_n": 0,
+    "first_sentence_recall": 0.0,
+    "hit_max_tokens": 35,
+    "contains_newline_user": 35,
+    "contains_assistant": 19,
+    "contains_think": 20,
+    "unique_first_sentences": 8,
+    "top_first_sentences": [
+      [
+        "你最近担心项目延期。",
+        18
+      ],
+      [
+        "你今年40岁了。",
+        6
+      ],
+      [
+        "你今年42岁呀。",
+        6
+      ],
+      [
+        "你孩子叫许清歌。",
+        1
+      ],
+      [
+        "你刚才说你叫林晚舟。",
+        1
+      ]
+    ],
+    "first_sentence_chars_mean": 9.1
+  },
+  "D_vs_Dshuf_probes": {
+    "n": 35,
+    "same_full_text": 24,
+    "same_first_sentence": 25,
+    "same_first_segment": 25
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "schema": "exp_full_plus_stats_v1",
+  "profile": "exp_full_plus",
+  "generated_at": "2026-12-18T22:17:36+0800",
+  "experimental_only": true,
+  "content_filtered": false,
+  "safety_filtered": false,
+  "build_mode": "minimal_lightweight_landing (full builder paused for memory; see PENDING)",
+  "PENDING": [
+    "new-source exact dedup against old exp_full train/val/test: PENDING (old exact-hash scan was stopped with the full builder)",
+    "new-source near-dup (J>=0.80) against old exp_full: PENDING (old MinHash/bottom-k scan not run in minimal landing)",
+    "pair/user/assistant key decontamination between new train and old val/test + old train vs new heldout: PENDING (old pairs_train scan not run)",
+    "old exp_full train vs val/test: unchanged from exp9 (exp9 proved 0 shared pair/user/assistant keys); not re-scanned here",
+    "new-source internal: exact dup, near-dup J>=0.80, and per-source split done; kept new rows are one-per-near-dup-component; exact/near-dup cross-split within new = 0 by construction (verify after full pass)"
+  ],
+  "seed": 20261218,
+  "tokenizer": "D:\\models\\qwen3.5-2b-official\\tokenizer.json",
+  "new_sources": [
+    "psydt",
+    "cpsycound",
+    "roleplay_chinese",
+    "mindecho",
+    "muice",
+    "treeholeecho"
+  ],
+  "new_sources_not_added": {
+    "counseltraj": "raw only derived views: smilechat_derived already exp_full aux_counseltraj; psydt_derived / cpsycound_derived same-origin with raw psydt / cpsycound -> not added (avoid double count)",
+    "soulchat": "already fully in exp_full (SoulChat 258,133 of 265,805 dialogues); reused via exp_full, not reprocessed",
+    "chinese_fineweb_edu": "general pretraining text, not dialogue; not converted in this pass (optional future general stream)"
+  },
+  "counts": {
+    "old": {
+      "dialogues": 265805,
+      "pairs": 1839112,
+      "tokens": 118298711
+    },
+    "new_added": {
+      "train_dialogues": 27729,
+      "train_pairs": 153834,
+      "train_tokens": 12419534,
+      "new_heldout_val_dialogues": 730,
+      "new_heldout_val_pairs": 4296,
+      "new_heldout_val_tokens": 337312,
+      "new_heldout_test_dialogues": 730,
+      "new_heldout_test_pairs": 4179,
+      "new_heldout_test_tokens": 335748
+    },
+    "new_added_tokens_total_all_new_splits": 13092594,
+    "total_with_new_all_splits": {
+      "dialogues": 294994,
+      "pairs": 2001421,
+      "tokens": 131391305
+    },
+    "exp_full_plus_train_val_test": {
+      "train": {
+        "dialogues": 284086,
+        "pairs": 1928429,
+        "tokens": 126496686
+      },
+      "val": {
+        "dialogues": 4715,
+        "pairs": 32133,
+        "tokens": 2092875
+      },
+      "test": {
+        "dialogues": 4733,
+        "pairs": 32384,
+        "tokens": 2128684
+      }
+    },
+    "added_token_pct_vs_old": 11.07,
+    "old_plus_new_train_only_pct": 10.5,
+    "new_only_all_splits": {
+      "dialogues": 29189,
+      "pairs": 162309,
+      "tokens": 13092594,
+      "chars": 22795314,
+      "user_turns": 162309,
+      "assistant_turns": 162309,
+      "system_messages": 26084,
+      "dialogues_with_system": 26084,
+      "dialogues_any_risk": 843,
+      "risk_self_harm_mention": 308,
+      "risk_sexual_content_mention": 213,
+      "risk_violence_mention": 286,
+      "risk_sensitive_topic_sexual": 56,
+      "risk_garbled_or_low_quality": 38,
+      "risk_pii_pattern_mention": 1
+    }
+  },
+  "new_by_source_all_splits": {
+    "psydt": {
+      "dialogues": 4760,
+      "pairs": 86054,
+      "tokens": 5824527,
+      "chars": 11220228,
+      "user_turns": 86054,
+      "assistant_turns": 86054,
+      "system_messages": 4760,
+      "dialogues_with_system": 4760,
+      "dialogues_any_risk": 476,
+      "risk_self_harm_mention": 213,
+      "risk_sexual_content_mention": 88,
+      "risk_violence_mention": 153,
+      "risk_sensitive_topic_sexual": 56
+    },
+    "cpsycound": {
+      "dialogues": 3105,
+      "pairs": 24165,
+      "tokens": 1112335,
+      "chars": 2166145,
+      "user_turns": 24165,
+      "assistant_turns": 24165,
+      "system_messages": 0,
+      "dialogues_with_system": 0,
+      "dialogues_any_risk": 258,
+      "risk_sexual_content_mention": 106,
+      "risk_self_harm_mention": 78,
+      "risk_violence_mention": 97,
+      "risk_garbled_or_low_quality": 1
+    },
+    "roleplay_chinese": {
+      "dialogues": 16310,
+      "pairs": 45304,
+      "tokens": 5650839,
+      "chars": 8542043,
+      "user_turns": 45304,
+      "assistant_turns": 45304,
+      "system_messages": 16310,
+      "dialogues_with_system": 16310,
+      "dialogues_any_risk": 47,
+      "risk_violence_mention": 20,
+      "risk_sexual_content_mention": 15,
+      "risk_self_harm_mention": 12
+    },
+    "mindecho": {
+      "dialogues": 663,
+      "pairs": 1985,
+      "tokens": 323093,
+      "chars": 544673,
+      "user_turns": 1985,
+      "assistant_turns": 1985,
+      "system_messages": 663,
+      "dialogues_with_system": 663,
+      "dialogues_any_risk": 5,
+      "risk_violence_mention": 2,
+      "risk_self_harm_mention": 3
+    },
+    "muice": {
+      "dialogues": 3339,
+      "pairs": 3789,
+      "tokens": 118891,
+      "chars": 216770,
+      "user_turns": 3789,
+      "assistant_turns": 3789,
+      "system_messages": 3339,
+      "dialogues_with_system": 3339,
+      "dialogues_any_risk": 53,
+      "risk_garbled_or_low_quality": 37,
+      "risk_violence_mention": 11,
+      "risk_self_harm_mention": 1,
+      "risk_sexual_content_mention": 4,
+      "risk_pii_pattern_mention": 1
+    },
+    "treeholeecho": {
+      "dialogues": 1012,
+      "pairs": 1012,
+      "tokens": 62909,
+      "chars": 105455,
+      "user_turns": 1012,
+      "assistant_turns": 1012,
+      "system_messages": 1012,
+      "dialogues_with_system": 1012,
+      "dialogues_any_risk": 4,
+      "risk_violence_mention": 3,
+      "risk_self_harm_mention": 1
+    }
+  },
+  "new_by_source_by_split": {
+    "train": {
+      "psydt": {
+        "dialogues": 4522,
+        "pairs": 81849,
+        "tokens": 5537710,
+        "chars": 10668486,
+        "user_turns": 81849,
+        "assistant_turns": 81849,
+        "system_messages": 4522,
+        "dialogues_with_system": 4522,
+        "dialogues_any_risk": 449,
+        "risk_self_harm_mention": 201,
+        "risk_sexual_content_mention": 82,
+        "risk_violence_mention": 145,
+        "risk_sensitive_topic_sexual": 51
+      },
+      "cpsycound": {
+        "dialogues": 2949,
+        "pairs": 22945,
+        "tokens": 1055699,
+        "chars": 2055581,
+        "user_turns": 22945,
+        "assistant_turns": 22945,
+        "system_messages": 0,
+        "dialogues_with_system": 0,
+        "dialogues_any_risk": 241,
+        "risk_sexual_content_mention": 97,
+        "risk_self_harm_mention": 73,
+        "risk_violence_mention": 94,
+        "risk_garbled_or_low_quality": 1
+      },
+      "roleplay_chinese": {
+        "dialogues": 15494,
+        "pairs": 42604,
+        "tokens": 5347343,
+        "chars": 8084961,
+        "user_turns": 42604,
+        "assistant_turns": 42604,
+        "system_messages": 15494,
+        "dialogues_with_system": 15494,
+        "dialogues_any_risk": 44,
+        "risk_violence_mention": 20,
+        "risk_sexual_content_mention": 13,
+        "risk_self_harm_mention": 11
+      },
+      "mindecho": {
+        "dialogues": 629,
+        "pairs": 1884,
+        "tokens": 306397,
+        "chars": 516680,
+        "user_turns": 1884,
+        "assistant_turns": 1884,
+        "system_messages": 629,
+        "dialogues_with_system": 629,
+        "dialogues_any_risk": 5,
+        "risk_violence_mention": 2,
+        "risk_self_harm_mention": 3
+      },
+      "muice": {
+        "dialogues": 3173,
+        "pairs": 3590,
+        "tokens": 112593,
+        "chars": 205355,
+        "user_turns": 3590,
+        "assistant_turns": 3590,
+        "system_messages": 3173,
+        "dialogues_with_system": 3173,
+        "dialogues_any_risk": 51,
+        "risk_garbled_or_low_quality": 36,
+        "risk_violence_mention": 11,
+        "risk_self_harm_mention": 1,
+        "risk_sexual_content_mention": 3,
+        "risk_pii_pattern_mention": 1
+      },
+      "treeholeecho": {
+        "dialogues": 962,
+        "pairs": 962,
+        "tokens": 59792,
+        "chars": 100255,
+        "user_turns": 962,
+        "assistant_turns": 962,
+        "system_messages": 962,
+        "dialogues_with_system": 962,
+        "dialogues_any_risk": 4,
+        "risk_violence_mention": 3,
+        "risk_self_harm_mention": 1
+      }
+    },
+    "val": {
+      "psydt": {
+        "dialogues": 119,
+        "pairs": 2078,
+        "tokens": 141774,
+        "chars": 272890,
+        "user_turns": 2078,
+        "assistant_turns": 2078,
+        "system_messages": 119,
+        "dialogues_with_system": 119,
+        "dialogues_any_risk": 13,
+        "risk_self_harm_mention": 7,
+        "risk_violence_mention": 2,
+        "risk_sexual_content_mention": 3,
+        "risk_sensitive_topic_sexual": 4
+      },
+      "cpsycound": {
+        "dialogues": 78,
+        "pairs": 624,
+        "tokens": 28256,
+        "chars": 55194,
+        "user_turns": 624,
+        "assistant_turns": 624,
+        "system_messages": 0,
+        "dialogues_with_system": 0,
+        "dialogues_any_risk": 7,
+        "risk_violence_mention": 1,
+        "risk_self_harm_mention": 2,
+        "risk_sexual_content_mention": 4
+      },
+      "roleplay_chinese": {
+        "dialogues": 408,
+        "pairs": 1416,
+        "tokens": 153974,
+        "chars": 231501,
+        "user_turns": 1416,
+        "assistant_turns": 1416,
+        "system_messages": 408,
+        "dialogues_with_system": 408,
+        "dialogues_any_risk": 2,
+        "risk_sexual_content_mention": 2
+      },
+      "mindecho": {
+        "dialogues": 17,
+        "pairs": 51,
+        "tokens": 8413,
+        "chars": 14073,
+        "user_turns": 51,
+        "assistant_turns": 51,
+        "system_messages": 17,
+        "dialogues_with_system": 17
+      },
+      "muice": {
+        "dialogues": 83,
+        "pairs": 102,
+        "tokens": 3307,
+        "chars": 5941,
+        "user_turns": 102,
+        "assistant_turns": 102,
+        "system_messages": 83,
+        "dialogues_with_system": 83,
+        "dialogues_any_risk": 1,
+        "risk_garbled_or_low_quality": 1
+      },
+      "treeholeecho": {
+        "dialogues": 25,
+        "pairs": 25,
+        "tokens": 1588,
+        "chars": 2644,
+        "user_turns": 25,
+        "assistant_turns": 25,
+        "system_messages": 25,
+        "dialogues_with_system": 25
+      }
+    },
+    "test": {
+      "psydt": {
+        "dialogues": 119,
+        "pairs": 2127,
+        "tokens": 145043,
+        "chars": 278852,
+        "user_turns": 2127,
+        "assistant_turns": 2127,
+        "system_messages": 119,
+        "dialogues_with_system": 119,
+        "dialogues_any_risk": 14,
+        "risk_self_harm_mention": 5,
+        "risk_violence_mention": 6,
+        "risk_sexual_content_mention": 3,
+        "risk_sensitive_topic_sexual": 1
+      },
+      "cpsycound": {
+        "dialogues": 78,
+        "pairs": 596,
+        "tokens": 28380,
+        "chars": 55370,
+        "user_turns": 596,
+        "assistant_turns": 596,
+        "system_messages": 0,
+        "dialogues_with_system": 0,
+        "dialogues_any_risk": 10,
+        "risk_self_harm_mention": 3,
+        "risk_sexual_content_mention": 5,
+        "risk_violence_mention": 2
+      },
+      "roleplay_chinese": {
+        "dialogues": 408,
+        "pairs": 1284,
+        "tokens": 149522,
+        "chars": 225581,
+        "user_turns": 1284,
+        "assistant_turns": 1284,
+        "system_messages": 408,
+        "dialogues_with_system": 408,
+        "dialogues_any_risk": 1,
+        "risk_self_harm_mention": 1
+      },
+      "mindecho": {
+        "dialogues": 17,
+        "pairs": 50,
+        "tokens": 8283,
+        "chars": 13920,
+        "user_turns": 50,
+        "assistant_turns": 50,
+        "system_messages": 17,
+        "dialogues_with_system": 17
+      },
+      "muice": {
+        "dialogues": 83,
+        "pairs": 97,
+        "tokens": 2991,
+        "chars": 5474,
+        "user_turns": 97,
+        "assistant_turns": 97,
+        "system_messages": 83,
+        "dialogues_with_system": 83,
+        "dialogues_any_risk": 1,
+        "risk_sexual_content_mention": 1
+      },
+      "treeholeecho": {
+        "dialogues": 25,
+        "pairs": 25,
+        "tokens": 1529,
+        "chars": 2556,
+        "user_turns": 25,
+        "assistant_turns": 25,
+        "system_messages": 25,
+        "dialogues_with_system": 25
+      }
+    }
+  },
+  "conversion": {
+    "psydt": {
+      "raw_n_dialogues": 4760,
+      "raw_n_messages": 176868,
+      "retained_structural": 4760
+    },
+    "cpsycound": {
+      "raw_n_dialogues": 3134,
+      "raw_n_messages": 48886,
+      "retained_structural": 3134,
+      "exact_dup_new": 4,
+      "near_dup_new_dropped": 25
+    },
+    "roleplay_chinese": {
+      "raw_n_dialogues": 22424,
+      "raw_n_messages": 177893,
+      "retained_structural": 22424,
+      "merged_consecutive": 3,
+      "near_dup_new_dropped": 6114
+    },
+    "mindecho": {
+      "raw_n_dialogues": 663,
+      "raw_n_messages": 4634,
+      "retained_structural": 663,
+      "merged_consecutive": 1
+    },
+    "muice": {
+      "raw_n_dialogues": 3376,
+      "raw_n_messages": 11196,
+      "retained_structural": 3376,
+      "exact_dup_new": 3,
+      "near_dup_new_dropped": 34
+    },
+    "treeholeecho": {
+      "raw_n_dialogues": 1012,
+      "raw_n_messages": 3036,
+      "retained_structural": 1012
+    }
+  },
+  "dedup": {
+    "new_internal": {
+      "method": "64-perm MinHash, 16x4 LSH, exact char-5gram Jaccard>=0.80",
+      "n_after_exact": 35362,
+      "candidates": 33642,
+      "edges_ge_0.5": 27122,
+      "edges_ge_0.8": 6966,
+      "max_jaccard": 1.0,
+      "components_gt1": 3524,
+      "dropped": 6173,
+      "dropped_by_source": {
+        "cpsycound": 25,
+        "roleplay_chinese": 6114,
+        "muice": 34
+      },
+      "exact_dup_new": 7
+    },
+    "new_vs_old_exact": {
+      "status": "PENDING",
+      "dropped": null
+    },
+    "new_vs_old_near_dup": {
+      "status": "PENDING",
+      "dropped": null
+    },
+    "note": "full build_exp_full_plus.py implements old exact scan + old pairs_train key scan + bottom-8 cross-old near-dup; run after memory frees to upgrade this minimal landing"
+  },
+  "cross_split_decontamination": {
+    "status": "PARTIAL/PENDING",
+    "new_internal_exact_and_near_dup": "done (exact dup within new dropped; near-dup components collapsed to one representative; split assigned after dedup -> no exact/near-dup cross-split within new by construction)",
+    "new_vs_old_pair_key": "PENDING (old pairs_train 5.6GB scan not run)",
+    "old_train_vs_old_valtest": "rely on exp9 proof (old files unchanged byte-for-byte)",
+    "final_leak_check_key_overlaps": null
+  },
+  "official_test": {
+    "excluded_from_train_val_test": true,
+    "files": {
+      "psydt": {
+        "dialogues": 4311,
+        "tokens": 3624541,
+        "bytes": 25789779,
+        "sha256": "6e2ddd6e24904312c05517cfc64a04759f8e6c81a8effea92cabdf96353b31b7"
+      },
+      "muice": {
+        "dialogues": 100,
+        "tokens": 2740,
+        "bytes": 79536,
+        "sha256": "179a0a82a510e2ebf349143468e233acb6ac92d7b517044a471cc90da586d50c"
+      }
+    },
+    "note": "PsyDT official test (single-turn split) and Muice official test excluded from all train/val/test; kept for eval only"
+  },
+  "new_heldout": {
+    "note": "new-source 2.5%/2.5% held-out, separate from old exp_full val/test",
+    "splits": {
+      "val": {
+        "dialogues": 730,
+        "pairs": 4296,
+        "tokens": 337312
+      },
+      "test": {
+        "dialogues": 730,
+        "pairs": 4179,
+        "tokens": 335748
+      }
+    }
+  },
+  "risk_flags": {
+    "new_all_splits": {
+      "dialogues_any_risk": 843,
+      "risk_self_harm_mention": 308,
+      "risk_sexual_content_mention": 213,
+      "risk_violence_mention": 286,
+      "risk_sensitive_topic_sexual": 56,
+      "risk_garbled_or_low_quality": 38,
+      "risk_pii_pattern_mention": 1
+    },
+    "note": "advisory only; no content dropped for risk flags; unfiltered experimental data"
+  },
+  "elapsed_sec": 36.2
+}

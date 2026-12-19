@@ -1,0 +1,78 @@
+{
+  "schema": "exp31_slow_blackbox_qwen_features_v1",
+  "started_at": "2026-12-19 12:31:17",
+  "qwen": {
+    "model": "D:\\models\\qwen3.5-2b-official",
+    "hidden_size": 2048,
+    "frozen": true,
+    "forward_only": true,
+    "backprop": false,
+    "layer": "last_hidden_state (final layer output before lm_head)",
+    "dtype": "torch.bfloat16",
+    "caps": {
+      "prompt": 256,
+      "target": 64,
+      "history_turns": 8
+    }
+  },
+  "feature_defs": {
+    "z_ctx": "mean(h[:P-1])  context+history, no reply",
+    "z_cur": "h[P-1]  generation-position hidden (current user in context)",
+    "z_reply": "mean(h[P-1:P-1+T])  hidden states predicting reply tokens",
+    "z_reply_last": "h[P-1+T-1]  last reply-predicting hidden"
+  },
+  "splits": {
+    "train": {
+      "n": 4000,
+      "requested": 4000,
+      "dialogues": 94,
+      "prompt_len": {
+        "mean": 214.3,
+        "p95": 252.0,
+        "max": 256
+      },
+      "target_len": {
+        "mean": 30.23,
+        "max": 64
+      },
+      "kept_history_turns_mean": 2.42,
+      "dropped_history_turns_mean": 0.44,
+      "user_truncated_frac": 0.0,
+      "z_ctx_norm_mean": 99.502,
+      "z_reply_norm_mean": 103.557,
+      "z_ctx_vs_z_reply_cos_mean": 0.718,
+      "elapsed_s": 300.6,
+      "peak_alloc_gb": 4.182,
+      "peak_reserved_gb": 4.639,
+      "used_total_gb": 5.4,
+      "features_file": "data\\qwen_features\\features_train.npz"
+    },
+    "val": {
+      "n": 1200,
+      "requested": 1200,
+      "dialogues": 29,
+      "prompt_len": {
+        "mean": 213.85,
+        "p95": 252.0,
+        "max": 256
+      },
+      "target_len": {
+        "mean": 30.66,
+        "max": 64
+      },
+      "kept_history_turns_mean": 2.35,
+      "dropped_history_turns_mean": 0.5,
+      "user_truncated_frac": 0.0,
+      "z_ctx_norm_mean": 99.579,
+      "z_reply_norm_mean": 102.789,
+      "z_ctx_vs_z_reply_cos_mean": 0.719,
+      "elapsed_s": 88.6,
+      "peak_alloc_gb": 4.182,
+      "peak_reserved_gb": 4.797,
+      "used_total_gb": 6.4,
+      "features_file": "data\\qwen_features\\features_val.npz"
+    }
+  },
+  "elapsed_s": 408.7,
+  "stopped_early": false
+}

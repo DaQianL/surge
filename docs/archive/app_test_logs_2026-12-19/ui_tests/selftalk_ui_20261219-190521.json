@@ -1,0 +1,338 @@
+{
+  "started_at": "2026-12-19T19:05:09+08:00",
+  "ok": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "meta: self_talk mode/min_interval/prob/boost passed through",
+      "ok": true,
+      "detail": "{'enabled': True, 'mode': 'both', 'mode_effective': 'both', 'requested': True, 'min_interval': 1.5, 'proactive_prob': 1.0, 'trigger_boost': 2.0, 'max_per_minute': None, 'default_mode': 'both'}"
+    },
+    {
+      "name": "engine state: self_talk enabled mode=both (test config applied)",
+      "ok": true,
+      "detail": "{'enabled': True, 'mode': 'both', 'trigger_boost': 2.0, 'proactive_prob': 1.0, 'min_interval_s': 1.5}"
+    },
+    {
+      "name": "UI self-talk card built + status shows enabled/mode both",
+      "ok": true,
+      "detail": "已启用 · mode both · 候选 0 · events 0 · min_interval 1.5s · 冷却 0.0s · 主动概率 1.00 · self_msgs_fed=0"
+    },
+    {
+      "name": "self-talk item generated (text non-empty, mock, proactive)",
+      "ok": true,
+      "detail": "{'text': '[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。', 'ts': 1797678319.0, 'mode': 'chat', 'product_mode': 'both', 'proactive': True, 'mock': True, 'p_speak_raw': 0.35676, 'p_speak_eff': 0.14575, 'candidate': 1, 'history_written': True, 'self_msgs_fed': 1}"
+    },
+    {
+      "name": "mock monologue marked as [独白 mock] (no real Qwen used)",
+      "ok": true,
+      "detail": "[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。"
+    },
+    {
+      "name": "item has p_speak_raw/eff + candidate tick",
+      "ok": true,
+      "detail": "{'p_speak_raw': 0.35676, 'p_speak_eff': 0.14575, 'candidate': 1}"
+    },
+    {
+      "name": "self-talk written into product history as proactive/self_talk record (user empty)",
+      "ok": true,
+      "detail": "{'turn': 1, 'user': '', 'assistant': '[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。', 'proactive': True, 'kind': 'self_talk', 'mock': True}"
+    },
+    {
+      "name": "proactive bubble appended in chat with 主动/自言自语 marker",
+      "ok": true,
+      "detail": "[('19:05 · 主动 · 自言自语 · MOCK · p_speak=0.15 · 候选 1', '[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，')]"
+    },
+    {
+      "name": "sidebar st_recent shows monologue text + chat·主动 tag + MOCK",
+      "ok": true,
+      "detail": "19:05:19 [chat·主动·MOCK] 「[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。」 · p=0.15 候选1"
+    },
+    {
+      "name": "sidebar st_status shows p_speak/候选/触发/self_msgs_fed",
+      "ok": true,
+      "detail": "已启用 · mode both · MOCK · p_speak raw=0.36 → eff=0.15 · 候选 1 · events 1 · min_interval 1.5s · 冷却 1.2s · 下次允许 2026-12-19T19:05:20+0800 · 主动概率 1.00 · self_msgs_fed=1"
+    },
+    {
+      "name": "state self_talk: count/inner/chat/self_msgs_fed >= 1",
+      "ok": true,
+      "detail": "{'total_count': 1, 'inner_count': 1, 'proactive_count': 1, 'self_msgs_fed': 1}"
+    },
+    {
+      "name": "loop.self_msgs_fed >= 1 (self message written back to strings)",
+      "ok": true,
+      "detail": "{'self_msgs_fed': 1, 'self_msgs': 1, 'turns_fed': 0, 'assistant_msgs_fed': 0, 'user_msgs_fed': 0}"
+    },
+    {
+      "name": "loop.assistant_msgs_fed == 0 (proactive bubble is NOT a user turn reply)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "UI loop row shows self_msgs_fed",
+      "ok": true,
+      "detail": "closed_loop=false · 慢→快 active（applied None） · scale 1.00 · 快→慢 active（feedback_events 3） · applied=3 · trigger=0.977→eff 1.000 · swaps=4 · 回写 user×0 / assistant×0 · turns_fed=0 · ticks_since_msg=1 · n_ticks=3 · self_msgs_fed=1 · last_writeback=:19+0800 · 回写落盘=是 · last_mod=gain_a=1.04/noise_amp=1.49/med_I=0.99/attention_temp=1.09/swap_rate=1.46/trigger_bias=1.77 · chain: user_msg -> on_message(user) -> coupled message tick → assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback → fast salience/trigger/swaps/event -> slow feedback (fast runtime) → slow state -> slow_mod 6 -> fast field (slow_to_fast active) → slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength → state_dict -> coupled_state.json -> restore on next boot + idle ticks continue"
+    },
+    {
+      "name": "self-talk gen did not block UI / worker finished (no inflight, ticks resume)",
+      "ok": true,
+      "detail": "st_inflight=False op=idle"
+    },
+    {
+      "name": "self_talk.jsonl exists in state dir",
+      "ok": true,
+      "detail": "D:\\SurgeMind\\app\\SurgeChat\\data\\ui_selftalk_test\\state\\gui_selftalk_ui\\self_talk.jsonl"
+    },
+    {
+      "name": "idle ticks keep growing after self-talk",
+      "ok": true,
+      "detail": "3->5"
+    },
+    {
+      "name": "no extra self-talk history without new candidate? (history >= previous; self_msgs_fed >=1)",
+      "ok": true,
+      "detail": "{'history': 1, 'self_msgs_fed': 1}"
+    },
+    {
+      "name": "normal user turn works after self-talk (reply non-empty, record saved)",
+      "ok": true,
+      "detail": "{'user': '今天下班有点累，想随便聊聊。', 'assistant': '[mock] 我听到你说的是「今天下班有点累，想随便聊聊。」。这是离线集成测试用的占位回复，没有调用 Qwen，也没有真实生成；用于验证场演化、持久化、上下文与日志链路。', 'turn': 2}"
+    },
+    {
+      "name": "self-talk record preserved + user turn added (history >= 2 with both kinds)",
+      "ok": true,
+      "detail": "{'history': 2, 'selftalk': 1, 'user': 1}"
+    },
+    {
+      "name": "loop: turns_fed/assistant_msgs_fed/user_msgs_fed >= 1 and self_msgs_fed >= 1",
+      "ok": true,
+      "detail": "{'user_msgs_fed': 1, 'assistant_msgs_fed': 1, 'user_msgs': 1, 'assistant_msgs': 1, 'self_msgs': 1, 'self_msgs_fed': 1, 'self_msg_ticks': 1, 'turns_fed': 1, 'feedback_events': 8, 'f2s_applied': 8, 's2f_applied': 8, 'last_trigger': 0.98082, 'last_trigger_eff': 0.99999, 'last_swaps': 49, 'last_mod': {'gain_a': 1.02273, 'noise_amp': 1.49209, 'med_I': 0.99437, 'attention_temp': 1.10681, 'swap_rate': 1.48511, 'trigger_bias': 1.79197}, 'last_feedback': {'fast_to_slow': {'enabled': True, 'trigger': 0.97203, 'trigger_eff': 0.99998, 'salience': 0.97203, 'swaps': 49, 'swaps_delta': 18, 'event': 1.26, 'applied_count': 8, 'last_applied_at': 8, 'slow_delta': 0.53895, 'last_role': 'idle', 'role': 'idle', 'method': \"SlowBlackbox._step(kind='message', features=fb_64d)\"}, 'slow_to_fast': {'slow_mod': {'gain_a': 1.02273, 'noise_amp': 1.49209, 'med_I': 0.99437, 'attention_temp': 1.10681, 'swap_rate': 1.48511, 'trigger_bias': 1.79197}, 'applied_every_tick': True, 'applied_count': 8, 'fields': ['gain_a', 'noise_amp', 'med_I', 'attention_temp', 'swap_rate', 'trigger_bias']}, 'event': 1.26, 'role': 'idle', 'tick_n': 8, 'trigger_raw': 0.97203, 'trigger_eff': 0.99998, 'a_mean': 0.43873, 'a_top': 0.57832, 'energy': 0.19585, 'attn_peak': 0.12749, 'swaps_delta': 18, 'swaps_total': 49, 'p_msg_wins': 0.0, 'cue_match': 0.0, 'fb_norm': 1.26, 'fb_weight': 0.85, 'slow_state_norm': 1.56046, 'slow_delta': 0.53895, 'mod': {'gain_a': 1.02273, 'noise_amp': 1.49209, 'med_I': 0.99437, 'attention_temp': 1.10681, 'swap_rate': 1.48511, 'trigger_bias': 1.79197}, 'enabled': True, 'trigger': 0.97203, 'salience': 0.97203, 'swaps': 49, 'applied_count': 8, 'last_applied_at': 8, 'last_role': 'idle', 'method': \"SlowBlackbox._step(kind='message', features=fb_64d)\"}, 'last_msg': '2026-12-19T19:05:20+0800', 'n_ticks': 8, 'ticks_since_last_msg': 1, 'last_msg_at': '2026-12-19T19:05:20+0800', 'slow_to_fast': {'status': 'active', 'slow_mod_scale': 1.0, 'mod': {'gain_a': 1.02273, 'noise_amp': 1.49209, 'med_I': 0.99437, 'attention_temp': 1.10681, 'swap_rate': 1.48511, 'trigger_bias': 1.79197}, 'note': 'P1 SlowBlackbox -> slow_mod 6 scalars -> fast field each tick (StringCoupledP1); active in coupled runtime.'}, 'fast_to_slow': {'status': 'active', 'events': 8, 'last': {'fast_to_slow': {'enabled': True, 'trigger': 0.97203, 'trigger_eff': 0.99998, 'salience': 0.97203, 'swaps': 49, 'swaps_delta': 18, 'event': 1.26, 'applied_count': 8, 'last_applied_at': 8, 'slow_delta': 0.53895, 'last_role': 'idle', 'role': 'idle', 'method': \"SlowBlackbox._step(kind='message', features=fb_64d)\"}, 'slow_to_fast': {'slow_mod': {'gain_a': 1.02273, 'noise_amp': 1.49209, 'med_I': 0.99437, 'attention_temp': 1.10681, 'swap_rate': 1.48511, 'trigger_bias': 1.79197}, 'applied_every_tick': True, 'applied_count': 8, 'fields': ['gain_a', 'noise_amp', 'med_I', 'attention_temp', 'swap_rate', 'trigger_bias']}, 'event': 1.26, 'role': 'idle', 'tick_n': 8, 'trigger_raw': 0.97203, 'trigger_eff': 0.99998, 'a_mean': 0.43873, 'a_top': 0.57832, 'energy': 0.19585, 'attn_peak': 0.12749, 'swaps_delta': 18, 'swaps_total': 49, 'p_msg_wins': 0.0, 'cue_match': 0.0, 'fb_norm': 1.26, 'fb_weight': 0.85, 'slow_state_norm': 1.56046, 'slow_delta': 0.53895, 'mod': {'gain_a': 1.02273, 'noise_amp': 1.49209, 'med_I': 0.99437, 'attention_temp': 1.10681, 'swap_rate': 1.48511, 'trigger_bias': 1.79197}, 'enabled': True, 'trigger': 0.97203, 'salience': 0.97203, 'swaps': 49, 'applied_count': 8, 'last_applied_at': 8, 'last_role': 'idle', 'method': \"SlowBlackbox._step(kind='message', features=fb_64d)\"}, 'last_fast_to_slow': {'enabled': True, 'trigger': 0.97203, 'trigger_eff': 0.99998, 'salience': 0.97203, 'swaps': 49, 'swaps_delta': 18, 'event': 1.26, 'applied_count': 8, 'last_applied_at': 8, 'slow_delta': 0.53895, 'last_role': 'idle', 'role': 'idle', 'method': \"SlowBlackbox._step(kind='message', features=fb_64d)\"}, 'enabled': True, 'applied_count': 8, 'info_source': 'info', 'note': 'fast runtime reports fast->slow salience/trigger/swap feedback applied to slow state'}, 'closed_loop': True, 'closed_loop_rule': 'f2s_applied>0 (fast->slow feedback active) AND assistant_msgs_fed>0 AND coupled active', 'chain': ['user_msg -> on_message(user) -> coupled message tick', 'assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback', 'fast salience/trigger/swaps/event -> slow feedback (fast runtime)', 'slow state -> slow_mod 6 -> fast field (slow_to_fast active)', 'slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength', 'state_dict -> coupled_state.json -> restore on next boot + idle ticks continue'], 'writeback': {'assistant_msgs_fed': 1, 'last_writeback_at': '2026-12-19T19:05:20+0800', 'saved': True, 'state_path': 'D:\\\\SurgeMind\\\\app\\\\SurgeChat\\\\data\\\\ui_selftalk_test\\\\state\\\\gui_selftalk_ui\\\\coupled_state.json', 'last_save_at': '2026-12-19T19:05:20+0800'}}"
+    },
+    {
+      "name": "chat view still shows the proactive bubble + user turn reply",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "self-talk bubble was written by app once, not duplicated",
+      "ok": true,
+      "detail": "1"
+    }
+  ],
+  "events": [
+    {
+      "t": 9.513,
+      "event": "ready",
+      "meta_self_talk": {
+        "enabled": true,
+        "mode": "both",
+        "mode_effective": "both",
+        "requested": true,
+        "min_interval": 1.5,
+        "proactive_prob": 1.0,
+        "trigger_boost": 2.0,
+        "max_per_minute": null,
+        "default_mode": "both"
+      },
+      "state_self_talk": {
+        "enabled": true,
+        "mode": "both",
+        "min_interval_s": 1.5,
+        "proactive_prob": 1.0,
+        "trigger_boost": 2.0,
+        "due": false,
+        "candidates": [],
+        "p_speak_raw": null,
+        "p_speak_eff": null
+      },
+      "ticks_total": 0,
+      "app_ticks": 0,
+      "history_len": 0
+    },
+    {
+      "t": 9.516,
+      "event": "selftalk_wait_start",
+      "ticks_total": 0,
+      "history": 0,
+      "st_items": 0
+    },
+    {
+      "t": 10.271,
+      "event": "selftalk_first",
+      "waited": 0.76,
+      "item": {
+        "text": "[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。",
+        "ts": 1797678319.0,
+        "mode": "chat",
+        "product_mode": "both",
+        "proactive": true,
+        "mock": true,
+        "p_speak_raw": 0.35676,
+        "p_speak_eff": 0.14575,
+        "candidate": 1,
+        "history_written": true,
+        "self_msgs_fed": 1
+      },
+      "ui_st_recent": "19:05:19 [chat·主动·MOCK] 「[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。」 · p=0.15 候选1",
+      "ui_st_status": "已启用 · mode both · MOCK · p_speak raw=0.36 → eff=0.15 · 候选 1 · events 1 · min_interval 1.5s · 冷却 1.2s · 下次允许 2026-12-19T19:05:20+0800 · 主动概率 1.00 · self_msgs_fed=1",
+      "ui_st_count": "独白 1 条 · inner 1 · chat/主动 1 · 近 1 条已显示 · self_msgs_fed=1",
+      "ui_loop": "closed_loop=false · 慢→快 active（applied None） · scale 1.00 · 快→慢 active（feedback_events 3） · applied=3 · trigger=0.977→eff 1.000 · swaps=4 · 回写 user×0 / assistant×0 · turns_fed=0 · ticks_since_msg=1 · n_ticks=3 · self_msgs_fed=1 · last_writeback=:19+0800 · 回写落盘=是 · last_mod=gain_a=1.04/noise_amp=1.49/med_I=0.99/attention_temp=1.09/swap_rate=1.46/trigger_bias=1.77 · chain: user_msg -> on_message(user) -> coupled message tick → assistant_reply -> on_message(assistant, reply) -> coupled message tick + writeback → fast salience/trigger/swaps/event -> slow feedback (fast runtime) → slow state -> slow_mod 6 -> fast field (slow_to_fast active) → slow state -> slow_tone_signal -> beta_eff -> FiLM L12+L16 residual strength → state_dict -> coupled_state.json -> restore on next boot + idle ticks continue",
+      "bubble_count": 1,
+      "history_len": 1,
+      "history_records": [
+        {
+          "turn": 1,
+          "user": "",
+          "assistant": "[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。",
+          "proactive": true,
+          "kind": "self_talk",
+          "mock": true,
+          "self_talk_id": "st-1797678319493"
+        }
+      ],
+      "state_self_talk": {
+        "enabled": true,
+        "mode": "both",
+        "total_count": 1,
+        "inner_count": 1,
+        "proactive_count": 1,
+        "self_msgs_fed": 1,
+        "p_speak_raw": 0.35676,
+        "p_speak_eff": 0.14575,
+        "candidates": [
+          {
+            "tick": 1,
+            "mode": "quiet_idle",
+            "role": "idle",
+            "candidate": true,
+            "p_speak_raw": 0.35676,
+            "p_speak_eff": 0.14575,
+            "cand_prob": 0.34447,
+            "draw": 0.19393,
+            "refractory": 1.0,
+            "chain_budget": 0.9656,
+            "chain_len": 0,
+            "phase": "idle",
+            "salience": 0.0
+          }
+        ],
+        "events": [
+          {
+            "tick": 3,
+            "mode": "meditation",
+            "role": "idle",
+            "candidate": false,
+            "p_speak_raw": 0.99533,
+            "p_speak_eff": 1.0,
+            "cand_prob": 0.05676,
+            "draw": 0.3223,
+            "refractory": 0.0678,
+            "chain_budget": 0.8411,
+            "chain_len": 1,
+            "phase": "idle",
+            "salience": 0.0
+          }
+        ],
+        "due": false
+      },
+      "loop": {
+        "self_msgs_fed": 1,
+        "self_msgs": 1,
+        "turns_fed": 0,
+        "assistant_msgs_fed": 0,
+        "user_msgs_fed": 0,
+        "feedback_events": 3,
+        "closed_loop": false
+      },
+      "ticks_total": 3,
+      "app_ticks": 2
+    },
+    {
+      "t": 11.054,
+      "event": "ticks_after_selftalk",
+      "ticks_total": 5,
+      "app_ticks": 4,
+      "loop_self_msgs_fed": 1,
+      "history_len": 1
+    },
+    {
+      "t": 11.417,
+      "event": "after_user_turn",
+      "history_len": 2,
+      "selftalk_records": 1,
+      "user_records": 1,
+      "loop": {
+        "self_msgs_fed": 1,
+        "turns_fed": 1,
+        "assistant_msgs_fed": 1,
+        "user_msgs_fed": 1,
+        "closed_loop": true
+      },
+      "ticks_total": 8,
+      "app_ticks": 4,
+      "messages": [
+        [
+          "assistant",
+          "19:05 · 主动 · 自言自语 · MOCK · p_s",
+          "[独白 mock] 心里有点安静，刚才那点小"
+        ],
+        [
+          "user",
+          "",
+          "今天下班有点累，想随便聊聊。"
+        ],
+        [
+          "assistant",
+          "19:05 · 首字 0.03s · 总 0.12s · 5",
+          "[mock] 我听到你说的是「今天下班有点累"
+        ]
+      ]
+    },
+    {
+      "t": 11.417,
+      "event": "selftalk_checks_done",
+      "passed": 23,
+      "total": 23
+    }
+  ],
+  "test_config": {
+    "self_talk_mode": "both",
+    "min_interval_s": 1.5,
+    "proactive_prob": 1.0,
+    "trigger_boost": 2.0,
+    "note": "TEST configuration to exercise self-talk; product defaults are min_interval=20s, proactive_prob=0.35, trigger_boost=1.5"
+  },
+  "st_items": [
+    {
+      "text": "[独白 mock] 心里有点安静，刚才那点小念头慢慢散开了，就先这样待一会儿。",
+      "ts": 1797678319.0,
+      "mode": "chat",
+      "product_mode": "both",
+      "proactive": true,
+      "mock": true,
+      "p_speak_raw": 0.35676,
+      "p_speak_eff": 0.14575,
+      "candidate": 1,
+      "history_written": true,
+      "self_msgs_fed": 1
+    }
+  ],
+  "close": {
+    "turn_count": 2,
+    "param_hash_match": true,
+    "param_hash_verified": true,
+    "mock": true,
+    "backend": "humanlike",
+    "conversation_id": "gui_selftalk_ui"
+  },
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 1,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  }
+}

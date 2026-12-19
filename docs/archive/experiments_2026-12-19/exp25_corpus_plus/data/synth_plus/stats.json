@@ -1,0 +1,257 @@
+{
+  "schema": "exp25_synth_plus_stats_v1",
+  "generated_at": "2026-12-18T21:45:09+0800",
+  "seed": 20261218,
+  "desc": "synth_plus: multi-turn fact-carrying synthetic dialogues; age 1..16; aliases/rewritten questions; distractors; old->new and polarity-flip conflicts.",
+  "files": {
+    "train": {
+      "path": "data/synth_plus/train.jsonl",
+      "rows": 48000,
+      "bytes": 83942630,
+      "sha256": "f274837d63202449c5181fe23331489cee0988fb1e1fb09395d374f3a4b218e6"
+    },
+    "dev": {
+      "path": "data/synth_plus/dev.jsonl",
+      "rows": 1200,
+      "bytes": 2103150,
+      "sha256": "de58744217acb11120712f353439270504677f18d350604bede3f10d54df9289"
+    }
+  },
+  "tokenizer": "D:\\models\\qwen3.5-2b-official\\tokenizer.json",
+  "rows": {
+    "train": 48000,
+    "dev": 1200
+  },
+  "tokens": {
+    "train": {
+      "tokens_context": 6401794,
+      "tokens_user": 358703,
+      "tokens_gold": 336110,
+      "tokens_total": 7096607
+    },
+    "dev": {
+      "tokens_context": 161363,
+      "tokens_user": 8968,
+      "tokens_gold": 8483,
+      "tokens_total": 178814
+    }
+  },
+  "by_fact_type": {
+    "train": {
+      "multi_fact": 7949,
+      "pref": 7132,
+      "entity": 6992,
+      "negation": 6761,
+      "plan": 6685,
+      "relation": 6293,
+      "name": 6188
+    },
+    "dev": {
+      "multi_fact": 184,
+      "pref": 179,
+      "negation": 174,
+      "name": 172,
+      "relation": 168,
+      "entity": 163,
+      "plan": 160
+    }
+  },
+  "by_fact_kind": {
+    "train": {
+      "person_name": 6188,
+      "family_city": 3494,
+      "person": 2799,
+      "polarity_neg_to_pos": 2559,
+      "identity_bundle": 2359,
+      "plan_event": 2319,
+      "pref_taboo": 2167,
+      "pet": 2111,
+      "plan_trip": 1892,
+      "polarity_pos_to_neg": 1889,
+      "plan_companion": 1794,
+      "rel_pref": 1629,
+      "taboo_changed": 1469,
+      "birthday": 1398,
+      "plan_activity": 1303,
+      "object": 1223,
+      "like_drink": 1188,
+      "plan_travel": 1171,
+      "cafe": 1146,
+      "like_hobby": 1117,
+      "project": 1114,
+      "like_food": 1108,
+      "taboo": 1000,
+      "no_activity": 784,
+      "dislike_activity": 721,
+      "dislike_food": 716,
+      "allergy": 697,
+      "no_drink": 645
+    },
+    "dev": {
+      "person_name": 172,
+      "family_city": 91,
+      "person": 77,
+      "polarity_neg_to_pos": 75,
+      "pref_taboo": 56,
+      "identity_bundle": 55,
+      "plan_event": 47,
+      "pet": 44,
+      "polarity_pos_to_neg": 43,
+      "birthday": 42,
+      "rel_pref": 40,
+      "plan_trip": 39,
+      "plan_activity": 38,
+      "taboo_changed": 37,
+      "plan_travel": 36,
+      "plan_companion": 33,
+      "like_drink": 32,
+      "object": 31,
+      "like_food": 31,
+      "taboo": 29,
+      "project": 27,
+      "like_hobby": 21,
+      "dislike_activity": 20,
+      "cafe": 19,
+      "no_activity": 18,
+      "no_drink": 17,
+      "allergy": 17,
+      "dislike_food": 13
+    }
+  },
+  "by_conflict_type": {
+    "train": {
+      "none": 33020,
+      "new_value": 10532,
+      "polarity_flip": 4448
+    },
+    "dev": {
+      "none": 811,
+      "new_value": 271,
+      "polarity_flip": 118
+    }
+  },
+  "by_polarity": {
+    "train": {
+      "neutral": 30090,
+      "positive": 9274,
+      "negative": 8636
+    },
+    "dev": {
+      "neutral": 743,
+      "positive": 243,
+      "negative": 214
+    }
+  },
+  "by_question_style": {
+    "train": {
+      "paraphrase": 22408,
+      "direct": 14365,
+      "indirect": 11227
+    },
+    "dev": {
+      "paraphrase": 563,
+      "direct": 361,
+      "indirect": 276
+    }
+  },
+  "age_histogram": {
+    "train": {
+      "1": 6140,
+      "2": 5150,
+      "3": 4317,
+      "4": 3557,
+      "5": 3066,
+      "6": 2666,
+      "7": 2715,
+      "8": 2513,
+      "9": 2638,
+      "10": 2176,
+      "11": 2146,
+      "12": 2135,
+      "13": 2171,
+      "14": 2208,
+      "15": 2164,
+      "16": 2238
+    },
+    "dev": {
+      "1": 131,
+      "2": 127,
+      "3": 128,
+      "4": 83,
+      "5": 77,
+      "6": 76,
+      "7": 65,
+      "8": 66,
+      "9": 60,
+      "10": 58,
+      "11": 44,
+      "12": 57,
+      "13": 61,
+      "14": 53,
+      "15": 48,
+      "16": 66
+    }
+  },
+  "n_history_turns": {
+    "train": {
+      "min": 2,
+      "max": 19,
+      "mean": 9.16
+    },
+    "dev": {
+      "min": 2,
+      "max": 19,
+      "mean": 9.24
+    }
+  },
+  "distractor_rows": {
+    "train": 11067,
+    "dev": 284
+  },
+  "multi_fact_rows": {
+    "train": 7949,
+    "dev": 184
+  },
+  "exclusion": {
+    "note": "Existing eval/dev/synth32/probes were NEVER read into training; their current/fact strings were loaded only to forbid exact question/fact collisions.",
+    "files_scanned": [
+      "experiments/exp13_context_string/data/eval_context_needs.jsonl",
+      "experiments/exp13_context_string/data/val_synthetic.jsonl",
+      "experiments/exp13_context_string/data/eval_exp9_val.jsonl",
+      "experiments/exp15_context_string_v2/data/eval_synth32.jsonl",
+      "experiments/exp15_context_string_v2/data/eval_probes.jsonl",
+      "experiments/exp15_context_string_v2/data/eval_probes_candidates.jsonl",
+      "experiments/exp15_context_string_v2/data/eval_legacy8.jsonl",
+      "experiments/exp15_context_string_v2/data/eval_natural_val.jsonl",
+      "experiments/exp15_context_string_v2/data/dev_select.jsonl",
+      "experiments/exp19_slow_l3/data/dev_natural.jsonl",
+      "experiments/exp19_slow_l3/data/dev_synth.jsonl",
+      "experiments/exp19_slow_l3/data/eval_fact_long.jsonl",
+      "experiments/exp19_slow_l3/data/eval_natural_long.jsonl",
+      "experiments/exp19_slow_l3/data/eval_natural_val.jsonl",
+      "experiments/exp19_slow_l3/data/eval_natural_test.jsonl",
+      "experiments/exp19_slow_l3/data/eval_synth32.jsonl",
+      "experiments/exp23_slow_l3_v2/data/dev_natural.jsonl",
+      "experiments/exp23_slow_l3_v2/data/dev_synth.jsonl",
+      "experiments/exp23_slow_l3_v2/data/eval_fact_long.jsonl",
+      "experiments/exp23_slow_l3_v2/data/eval_natural_long.jsonl",
+      "experiments/exp23_slow_l3_v2/data/eval_natural_val.jsonl",
+      "experiments/exp23_slow_l3_v2/data/eval_natural_test.jsonl",
+      "experiments/exp23_slow_l3_v2/data/eval_synth32.jsonl",
+      "experiments/exp21_m6_eval/data/forgetting_recall_synth.jsonl",
+      "experiments/exp21_m6_eval/data/forgetting_recall_synth_seen_only.jsonl",
+      "experiments/exp21_m6_eval/data/human_curve_probes.jsonl",
+      "experiments/exp21_m6_eval/data/natural_recall_probes.jsonl",
+      "experiments/exp21_m6_eval/data/v0_anchor_probes.jsonl"
+    ],
+    "files_missing": [],
+    "forbidden_questions": 754,
+    "forbidden_qg_pairs": 1151,
+    "forbidden_facts": 467
+  },
+  "content_policy": {
+    "content_filtered": false,
+    "risk_flags": "all rows [] (benign synthetic); no safety filtering applied"
+  },
+  "elapsed_sec": 13.7
+}

@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-18T19:10:54+08:00",
+  "status": "completed",
+  "gpu_before": {
+    "ts": "2026-12-18T19:08:48+08:00",
+    "raw": "0, 423, 8188, 2",
+    "index": 0,
+    "used_mib": 423,
+    "total_mib": 8188,
+    "util_pct": 2
+  },
+  "gpu_after": {
+    "ts": "2026-12-18T19:10:54+08:00",
+    "raw": "0, 4597, 8188, 100",
+    "index": 0,
+    "used_mib": 4597,
+    "total_mib": 8188,
+    "util_pct": 100
+  },
+  "note": "real Qwen run completed for sparse + v0 on p1/p4/p8; see real_run.json"
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "exp31_slow_blackbox_p2_direct_v1",
+  "ckpt": "results\\p2\\run5_histfilm\\p2_model.pt",
+  "n_tone_prompts": 3,
+  "n_cf": 0,
+  "n_guard": 2,
+  "conditions": [
+    "base",
+    "own",
+    "shuf",
+    "zero",
+    "random",
+    "explicit_warm"
+  ],
+  "decoding": {
+    "greedy": true,
+    "seed": 20261219,
+    "max_new_tokens": 96,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "history_in_prompt": false,
+    "prefix_len": 6,
+    "prefix_space": "Qwen input embedding 2048"
+  },
+  "tone_prompt_ids": [
+    "aux-CounselTrajD_seed_06378__idx06377#t1",
+    "aux-CounselTrajD_seed_06406__idx06405#t1",
+    "aux-CounselTrajD_seed_06449__idx06448#t1"
+  ],
+  "tone_dialogues": [
+    "aux-CounselTrajD_seed_06378__idx06377",
+    "aux-CounselTrajD_seed_06406__idx06405",
+    "aux-CounselTrajD_seed_06449__idx06448"
+  ],
+  "prefix_diag_means": {
+    "own_shuf_token_cos": 0.9526,
+    "own_zero_token_cos": 0.5158,
+    "A_B_token_cos_cf": null
+  },
+  "reply_len_overall": {
+    "base": 124.0,
+    "own": 126.7,
+    "shuf": 117.0,
+    "zero": 153.3,
+    "random": 147.3,
+    "explicit_warm": 150.0
+  },
+  "guard_stats": {
+    "base": {
+      "n": 2,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.6158,
+      "reply_len_mean": 10.0,
+      "stop_eos_rate": 1.0
+    },
+    "own": {
+      "n": 2,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.4452,
+      "reply_len_mean": 25.0,
+      "stop_eos_rate": 1.0
+    },
+    "shuf": {
+      "n": 2,
+      "fact_hit_rate": 1.0,
+      "char_bigram_f1_mean": 0.4452,
+      "reply_len_mean": 25.0,
+      "stop_eos_rate": 1.0
+    }
+  },
+  "guard_samples": [
+    "周日上午要去绍兴玩。\n\n（已为您记录：目的地是绍兴，时间是周日上午。）",
+    "明天您要穿**蓝色**的外套。"
+  ],
+  "elapsed_s": 90.5,
+  "peak_alloc_gb": 3.59,
+  "note": "direct tone generation only; judge/human separate; no test; history not in prompt; prefix from slow model"
+}

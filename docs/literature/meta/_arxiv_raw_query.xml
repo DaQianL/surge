@@ -1,0 +1,487 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5i8j9PQvP32SBgfJqtnz9L9B1iE</id>
+  <title>arXiv Query: search_query=&amp;id_list=2501.00663,2407.04620,2504.16084,2412.06464,2405.21060,2207.06881,2203.08913,2008.02217,1511.07139,2102.11174,1612.00796,2408.00109,2611.06932,2603.22473&amp;start=0&amp;max_results=20</title>
+  <updated>2026-12-17T13:49:58Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2501.00663,2407.04620,2504.16084,2412.06464,2405.21060,2207.06881,2203.08913,2008.02217,1511.07139,2102.11174,1612.00796,2408.00109,2611.06932,2603.22473" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>14</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1612.00796v2</id>
+    <title>Overcoming catastrophic forgetting in neural networks</title>
+    <updated>2017-01-25T13:01:51Z</updated>
+    <link href="https://arxiv.org/abs/1612.00796v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1612.00796v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ability to learn tasks in a sequential fashion is crucial to the development of artificial intelligence. Neural networks are not, in general, capable of this and it has been widely thought that catastrophic forgetting is an inevitable feature of connectionist models. We show that it is possible to overcome this limitation and train networks that can maintain expertise on tasks which they have not experienced for a long time. Our approach remembers old tasks by selectively slowing down learning on the weights important for those tasks. We demonstrate our approach is scalable and effective by solving a set of classification tasks based on the MNIST hand written digit dataset and by learning several Atari 2600 games sequentially.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-02T19:18:37Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>James Kirkpatrick</name>
+    </author>
+    <author>
+      <name>Razvan Pascanu</name>
+    </author>
+    <author>
+      <name>Neil Rabinowitz</name>
+    </author>
+    <author>
+      <name>Joel Veness</name>
+    </author>
+    <author>
+      <name>Guillaume Desjardins</name>
+    </author>
+    <author>
+      <name>Andrei A. Rusu</name>
+    </author>
+    <author>
+      <name>Kieran Milan</name>
+    </author>
+    <author>
+      <name>John Quan</name>
+    </author>
+    <author>
+      <name>Tiago Ramalho</name>
+    </author>
+    <author>
+      <name>Agnieszka Grabska-Barwinska</name>
+    </author>
+    <author>
+      <name>Demis Hassabis</name>
+    </author>
+    <author>
+      <name>Claudia Clopath</name>
+    </author>
+    <author>
+      <name>Dharshan Kumaran</name>
+    </author>
+    <author>
+      <name>Raia Hadsell</name>
+    </author>
+    <arxiv:doi>10.1073/pnas.1611835114</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1073/pnas.1611835114" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.22473v2</id>
+    <title>Component Ablation for Efficient Hybrid Language Model Architectures: Performance, Resilience, and Compression Implications</title>
+    <updated>2026-06-05T23:29:35Z</updated>
+    <link href="https://arxiv.org/abs/2603.22473v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.22473v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid language models combine softmax attention with linear-time sequence mechanisms such as state-space or linear-attention layers, but the functional contribution of each component type remains insufficiently characterized. We study component-level ablation in two sub-1B hybrid language models, Qwen3.5-0.8B and Falcon-H1-0.5B, using likelihood-based evaluation, downstream benchmarks, layer-wise interventions, random controls, and representation-level diagnostics.
+  Across the tested models, removing either attention or the alternative sequence-processing pathway substantially degrades performance, indicating that both component types contribute to model behavior. Likelihood metrics are especially sensitive to the linear-attention or state-space pathway, while downstream benchmark degradation depends on task and architecture. Layer-wise ablations show that component importance is position-dependent, with the strongest effects concentrated in early or mid-network components rather than uniformly across depth. Random-removal controls further show that hybrid architectures and same-family Transformer baselines degrade differently under structural perturbation.
+  These results suggest that component ablation is a useful diagnostic for understanding hybrid language model architectures. The findings provide evidence relevant to efficient model design, compression, robustness analysis, and deployment decisions in architectures that combine attention with alternative sequence-processing mechanisms.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-23T18:41:49Z</published>
+    <arxiv:comment>25 pages, 7 figures, 6 tables; revised title, abstract, figures, and data/code repository URL</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hector Borobia</name>
+    </author>
+    <author>
+      <name>Elies Seguí-Mas</name>
+    </author>
+    <author>
+      <name>Guillermina Tormo-Carbó</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.04620v4</id>
+    <title>Learning to (Learn at Test Time): RNNs with Expressive Hidden States</title>
+    <updated>2025-08-31T18:32:59Z</updated>
+    <link href="https://arxiv.org/abs/2407.04620v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.04620v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-attention performs well in long context but has quadratic complexity. Existing RNN layers have linear complexity, but their performance in long context is limited by the expressive power of their hidden states. We present a practical framework for instantiating sequence modeling layers with linear complexity and expressive hidden states. The key idea is to make the hidden state a machine learning model itself, and the update rule a step of self-supervised learning. Since the hidden state is updated by training even on test sequences, our layers are called Test-Time Training (TTT) layers. We consider two instantiations: TTT-Linear and TTT-MLP, whose hidden state is a linear model and a two-layer MLP respectively. We evaluate our instantiations at the scale of 125M to 1.3B parameters, comparing with a strong Transformer and Mamba, a modern RNN. Similar to Transformer, TTT-Linear and TTT-MLP can keep reducing perplexity by conditioning on more tokens, while Mamba cannot after 16k context. TTT-MLP still faces challenges in memory I/O, but shows larger potential in long context, pointing to a promising direction for future research.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-05T16:23:20Z</published>
+    <arxiv:comment>The current version contains updates on related work and limitations. All experiments were completed in the first version</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yu Sun</name>
+    </author>
+    <author>
+      <name>Xinhao Li</name>
+    </author>
+    <author>
+      <name>Karan Dalal</name>
+    </author>
+    <author>
+      <name>Jiarui Xu</name>
+    </author>
+    <author>
+      <name>Arjun Vikram</name>
+    </author>
+    <author>
+      <name>Genghan Zhang</name>
+    </author>
+    <author>
+      <name>Yann Dubois</name>
+    </author>
+    <author>
+      <name>Xinlei Chen</name>
+    </author>
+    <author>
+      <name>Xiaolong Wang</name>
+    </author>
+    <author>
+      <name>Sanmi Koyejo</name>
+    </author>
+    <author>
+      <name>Tatsunori Hashimoto</name>
+    </author>
+    <author>
+      <name>Carlos Guestrin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.11174v3</id>
+    <title>Linear Transformers Are Secretly Fast Weight Programmers</title>
+    <updated>2021-06-09T14:47:46Z</updated>
+    <link href="https://arxiv.org/abs/2102.11174v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.11174v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show the formal equivalence of linearised self-attention mechanisms and fast weight controllers from the early '90s, where a ``slow" neural net learns by gradient descent to program the ``fast weights" of another net through sequences of elementary programming instructions which are additive outer products of self-invented activation patterns (today called keys and values). Such Fast Weight Programmers (FWPs) learn to manipulate the contents of a finite memory and dynamically interact with it. We infer a memory capacity limitation of recent linearised softmax attention variants, and replace the purely additive outer products by a delta rule-like programming instruction, such that the FWP can more easily learn to correct the current mapping from keys to values. The FWP also learns to compute dynamically changing learning rates. We also propose a new kernel function to linearise attention which balances simplicity and effectiveness. We conduct experiments on synthetic retrieval problems as well as standard machine translation and language modelling tasks which demonstrate the benefits of our methods.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-22T16:51:38Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Imanol Schlag</name>
+    </author>
+    <author>
+      <name>Kazuki Irie</name>
+    </author>
+    <author>
+      <name>Jürgen Schmidhuber</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.08913v1</id>
+    <title>Memorizing Transformers</title>
+    <updated>2022-03-16T19:54:35Z</updated>
+    <link href="https://arxiv.org/abs/2203.08913v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.08913v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language models typically need to be trained or finetuned in order to acquire new knowledge, which involves updating their weights. We instead envision language models that can simply read and memorize new data at inference time, thus acquiring new knowledge immediately. In this work, we extend language models with the ability to memorize the internal representations of past inputs. We demonstrate that an approximate kNN lookup into a non-differentiable memory of recent (key, value) pairs improves language modeling across various benchmarks and tasks, including generic webtext (C4), math papers (arXiv), books (PG-19), code (Github), as well as formal theorems (Isabelle). We show that the performance steadily improves when we increase the size of memory up to 262K tokens. On benchmarks including code and mathematics, we find that the model is capable of making use of newly defined functions and theorems during test time.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-16T19:54:35Z</published>
+    <arxiv:comment>Published as a conference paper at ICLR 2022 (spotlight)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yuhuai Wu</name>
+    </author>
+    <author>
+      <name>Markus N. Rabe</name>
+    </author>
+    <author>
+      <name>DeLesley Hutchins</name>
+    </author>
+    <author>
+      <name>Christian Szegedy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.21060v1</id>
+    <title>Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality</title>
+    <updated>2024-05-31T17:50:01Z</updated>
+    <link href="https://arxiv.org/abs/2405.21060v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.21060v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While Transformers have been the main architecture behind deep learning's success in language modeling, state-space models (SSMs) such as Mamba have recently been shown to match or outperform Transformers at small to medium scale. We show that these families of models are actually quite closely related, and develop a rich framework of theoretical connections between SSMs and variants of attention, connected through various decompositions of a well-studied class of structured semiseparable matrices. Our state space duality (SSD) framework allows us to design a new architecture (Mamba-2) whose core layer is an a refinement of Mamba's selective SSM that is 2-8X faster, while continuing to be competitive with Transformers on language modeling.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-31T17:50:01Z</published>
+    <arxiv:comment>ICML 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tri Dao</name>
+    </author>
+    <author>
+      <name>Albert Gu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.00109v3</id>
+    <title>Back to the Continuous Attractor</title>
+    <updated>2025-01-17T23:36:25Z</updated>
+    <link href="https://arxiv.org/abs/2408.00109v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.00109v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Continuous attractors offer a unique class of solutions for storing continuous-valued variables in recurrent system states for indefinitely long time intervals. Unfortunately, continuous attractors suffer from severe structural instability in general--they are destroyed by most infinitesimal changes of the dynamical law that defines them. This fragility limits their utility especially in biological systems as their recurrent dynamics are subject to constant perturbations. We observe that the bifurcations from continuous attractors in theoretical neuroscience models display various structurally stable forms. Although their asymptotic behaviors to maintain memory are categorically distinct, their finite-time behaviors are similar. We build on the persistent manifold theory to explain the commonalities between bifurcations from and approximations of continuous attractors. Fast-slow decomposition analysis uncovers the persistent manifold that survives the seemingly destructive bifurcation. Moreover, recurrent neural networks trained on analog memory tasks display approximate continuous attractors with predicted slow manifold structures. Therefore, continuous attractors are functionally robust and remain useful as a universal analogy for understanding analog memory.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.AO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-31T18:37:05Z</published>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <arxiv:journal_ref>In Proceedings of the 38th Conference on Neural Information Processing Systems (NeurIPS 2024)</arxiv:journal_ref>
+    <author>
+      <name>Ábel Ságodi</name>
+    </author>
+    <author>
+      <name>Guillermo Martín-Sánchez</name>
+    </author>
+    <author>
+      <name>Piotr Sokół</name>
+    </author>
+    <author>
+      <name>Il Memming Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1511.07139v1</id>
+    <title>The Kuramoto model in complex networks</title>
+    <updated>2015-11-23T08:47:46Z</updated>
+    <link href="https://arxiv.org/abs/1511.07139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1511.07139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Synchronization of an ensemble of oscillators is an emergent phenomenon present in several complex systems, ranging from social and physical to biological and technological systems. The most successful approach to describe how coherent behavior emerges in these complex systems is given by the paradigmatic Kuramoto model. This model has been traditionally studied in complete graphs. However, besides being intrinsically dynamical, complex systems present very heterogeneous structure, which can be represented as complex networks. This report is dedicated to review main contributions in the field of synchronization in networks of Kuramoto oscillators. In particular, we provide an overview of the impact of network patterns on the local and global dynamics of coupled phase oscillators. We cover many relevant topics, which encompass a description of the most used analytical approaches and the analysis of several numerical results. Furthermore, we discuss recent developments on variations of the Kuramoto model in networks, including the presence of noise and inertia. The rich potential for applications is discussed for special fields in engineering, neuroscience, physics and Earth science. Finally, we conclude by discussing problems that remain open after the last decade of intensive research on the Kuramoto model and point out some promising directions for future research.</summary>
+    <category term="nlin.AO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-23T08:47:46Z</published>
+    <arxiv:comment>181 pages, 48 figures. In Press, Accepted Manuscript, Physics Reports 2015</arxiv:comment>
+    <arxiv:primary_category term="nlin.AO"/>
+    <arxiv:journal_ref>Physics Reports 610 (2016) 1-98</arxiv:journal_ref>
+    <author>
+      <name>Francisco A. Rodrigues</name>
+    </author>
+    <author>
+      <name>Thomas K. DM. Peron</name>
+    </author>
+    <author>
+      <name>Peng Ji</name>
+    </author>
+    <author>
+      <name>Jürgen Kurths</name>
+    </author>
+    <arxiv:doi>10.1016/j.physrep.2015.10.008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physrep.2015.10.008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.02217v3</id>
+    <title>Hopfield Networks is All You Need</title>
+    <updated>2021-04-28T07:24:49Z</updated>
+    <link href="https://arxiv.org/abs/2008.02217v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.02217v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a modern Hopfield network with continuous states and a corresponding update rule. The new Hopfield network can store exponentially (with the dimension of the associative space) many patterns, retrieves the pattern with one update, and has exponentially small retrieval errors. It has three types of energy minima (fixed points of the update): (1) global fixed point averaging over all patterns, (2) metastable states averaging over a subset of patterns, and (3) fixed points which store a single pattern. The new update rule is equivalent to the attention mechanism used in transformers. This equivalence enables a characterization of the heads of transformer models. These heads perform in the first layers preferably global averaging and in higher layers partial averaging via metastable states. The new modern Hopfield network can be integrated into deep learning architectures as layers to allow the storage of and access to raw input data, intermediate results, or learned prototypes. These Hopfield layers enable new ways of deep learning, beyond fully-connected, convolutional, or recurrent networks, and provide pooling, memory, association, and attention mechanisms. We demonstrate the broad applicability of the Hopfield layers across various domains. Hopfield layers improved state-of-the-art on three out of four considered multiple instance learning problems as well as on immune repertoire classification with several hundreds of thousands of instances. On the UCI benchmark collections of small classification tasks, where deep learning methods typically struggle, Hopfield layers yielded a new state-of-the-art when compared to different machine learning methods. Finally, Hopfield layers achieved state-of-the-art on two drug design datasets. The implementation is available at: https://github.com/ml-jku/hopfield-layers</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-16T17:52:37Z</published>
+    <arxiv:comment>10 pages (+ appendix); 12 figures; Blog: https://ml-jku.github.io/hopfield-layers/; GitHub: https://github.com/ml-jku/hopfield-layers</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Hubert Ramsauer</name>
+    </author>
+    <author>
+      <name>Bernhard Schäfl</name>
+    </author>
+    <author>
+      <name>Johannes Lehner</name>
+    </author>
+    <author>
+      <name>Philipp Seidl</name>
+    </author>
+    <author>
+      <name>Michael Widrich</name>
+    </author>
+    <author>
+      <name>Thomas Adler</name>
+    </author>
+    <author>
+      <name>Lukas Gruber</name>
+    </author>
+    <author>
+      <name>Markus Holzleitner</name>
+    </author>
+    <author>
+      <name>Milena Pavlović</name>
+    </author>
+    <author>
+      <name>Geir Kjetil Sandve</name>
+    </author>
+    <author>
+      <name>Victor Greiff</name>
+    </author>
+    <author>
+      <name>David Kreil</name>
+    </author>
+    <author>
+      <name>Michael Kopp</name>
+    </author>
+    <author>
+      <name>Günter Klambauer</name>
+    </author>
+    <author>
+      <name>Johannes Brandstetter</name>
+    </author>
+    <author>
+      <name>Sepp Hochreiter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.00663v1</id>
+    <title>Titans: Learning to Memorize at Test Time</title>
+    <updated>2024-12-31T22:32:03Z</updated>
+    <link href="https://arxiv.org/abs/2501.00663v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.00663v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Over more than a decade there has been an extensive research effort on how to effectively utilize recurrent models and attention. While recurrent models aim to compress the data into a fixed-size memory (called hidden state), attention allows attending to the entire context window, capturing the direct dependencies of all tokens. This more accurate modeling of dependencies, however, comes with a quadratic cost, limiting the model to a fixed-length context. We present a new neural long-term memory module that learns to memorize historical context and helps attention to attend to the current context while utilizing long past information. We show that this neural memory has the advantage of fast parallelizable training while maintaining a fast inference. From a memory perspective, we argue that attention due to its limited context but accurate dependency modeling performs as a short-term memory, while neural memory due to its ability to memorize the data, acts as a long-term, more persistent, memory. Based on these two modules, we introduce a new family of architectures, called Titans, and present three variants to address how one can effectively incorporate memory into this architecture. Our experimental results on language modeling, common-sense reasoning, genomics, and time series tasks show that Titans are more effective than Transformers and recent modern linear recurrent models. They further can effectively scale to larger than 2M context window size with higher accuracy in needle-in-haystack tasks compared to baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-31T22:32:03Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ali Behrouz</name>
+    </author>
+    <author>
+      <name>Peilin Zhong</name>
+    </author>
+    <author>
+      <name>Vahab Mirrokni</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.06881v2</id>
+    <title>Recurrent Memory Transformer</title>
+    <updated>2022-12-08T12:34:16Z</updated>
+    <link href="https://arxiv.org/abs/2207.06881v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.06881v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based models show their effectiveness across multiple domains and tasks. The self-attention allows to combine information from all sequence elements into context-aware representations. However, global and local information has to be stored mostly in the same element-wise representations. Moreover, the length of an input sequence is limited by quadratic computational complexity of self-attention.
+  In this work, we propose and study a memory-augmented segment-level recurrent Transformer (RMT). Memory allows to store and process local and global information as well as to pass information between segments of the long sequence with the help of recurrence.
+  We implement a memory mechanism with no changes to Transformer model by adding special memory tokens to the input or output sequence. Then the model is trained to control both memory operations and sequence representations processing.
+  Results of experiments show that RMT performs on par with the Transformer-XL on language modeling for smaller memory sizes and outperforms it for tasks that require longer sequence processing. We show that adding memory tokens to Tr-XL is able to improve its performance. This makes Recurrent Memory Transformer a promising architecture for applications that require learning of long-term dependencies and general purpose in memory processing, such as algorithmic tasks and reasoning.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-14T13:00:22Z</published>
+    <arxiv:comment>36th Conference on Neural Information Processing Systems (NeurIPS 2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Aydar Bulatov</name>
+    </author>
+    <author>
+      <name>Yuri Kuratov</name>
+    </author>
+    <author>
+      <name>Mikhail S. Burtsev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.06464v3</id>
+    <title>Gated Delta Networks: Improving Mamba2 with Delta Rule</title>
+    <updated>2025-03-06T06:57:34Z</updated>
+    <link href="https://arxiv.org/abs/2412.06464v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.06464v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Linear Transformers have gained attention as efficient alternatives to standard Transformers, but their performance in retrieval and long-context tasks has been limited. To address these limitations, recent work has explored two distinct mechanisms: gating for adaptive memory control and the delta update rule for precise memory modifications. We observe that these mechanisms are complementary: gating enables rapid memory erasure while the delta rule facilitates targeted updates. Building on this insight, we introduce the gated delta rule and develop a parallel training algorithm optimized for modern hardware. Our proposed architecture, Gated DeltaNet, consistently surpasses existing models like Mamba2 and DeltaNet across multiple benchmarks, including language modeling, common-sense reasoning, in-context retrieval, length extrapolation, and long-context understanding. We further enhance performance by developing hybrid architectures that combine Gated DeltaNet layers with sliding window attention or Mamba2 layers, achieving both improved training efficiency and superior task performance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-09T13:09:04Z</published>
+    <arxiv:comment>ICLR 2025 camera ready</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Songlin Yang</name>
+    </author>
+    <author>
+      <name>Jan Kautz</name>
+    </author>
+    <author>
+      <name>Ali Hatamizadeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.16084v3</id>
+    <title>TTRL: Test-Time Reinforcement Learning</title>
+    <updated>2025-06-30T15:59:26Z</updated>
+    <link href="https://arxiv.org/abs/2504.16084v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.16084v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates Reinforcement Learning (RL) on data without explicit labels for reasoning tasks in Large Language Models (LLMs). The core challenge of the problem is reward estimation during inference while not having access to ground-truth information. While this setting appears elusive, we find that common practices in Test-Time Scaling (TTS), such as majority voting, yield surprisingly effective rewards suitable for driving RL training. In this work, we introduce Test-Time Reinforcement Learning (TTRL), a novel method for training LLMs using RL on unlabeled data. TTRL enables self-evolution of LLMs by utilizing the priors in the pre-trained models. Our experiments demonstrate that TTRL consistently improves performance across a variety of tasks and models. Notably, TTRL boosts the pass@1 performance of Qwen-2.5-Math-7B by approximately 211% on the AIME 2024 with only unlabeled test data. Furthermore, although TTRL is only supervised by the maj@n metric, TTRL has demonstrated performance to consistently surpass the upper limit of the initial model maj@n, and approach the performance of models trained directly on test data with ground-truth labels. Our experimental findings validate the general effectiveness of TTRL across various tasks and highlight TTRL's potential for broader tasks and domains. GitHub: https://github.com/PRIME-RL/TTRL</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-22T17:59:56Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yuxin Zuo</name>
+    </author>
+    <author>
+      <name>Kaiyan Zhang</name>
+    </author>
+    <author>
+      <name>Li Sheng</name>
+    </author>
+    <author>
+      <name>Shang Qu</name>
+    </author>
+    <author>
+      <name>Ganqu Cui</name>
+    </author>
+    <author>
+      <name>Xuekai Zhu</name>
+    </author>
+    <author>
+      <name>Haozhan Li</name>
+    </author>
+    <author>
+      <name>Yuchen Zhang</name>
+    </author>
+    <author>
+      <name>Xinwei Long</name>
+    </author>
+    <author>
+      <name>Ermo Hua</name>
+    </author>
+    <author>
+      <name>Biqing Qi</name>
+    </author>
+    <author>
+      <name>Youbang Sun</name>
+    </author>
+    <author>
+      <name>Zhiyuan Ma</name>
+    </author>
+    <author>
+      <name>Lifan Yuan</name>
+    </author>
+    <author>
+      <name>Ning Ding</name>
+    </author>
+    <author>
+      <name>Bowen Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.06932v2</id>
+    <title>Oscillatory Phase Coding Emerges in Adaptive RNNs for Flexible Working Memory</title>
+    <updated>2026-11-06T07:49:12Z</updated>
+    <link href="https://arxiv.org/abs/2611.06932v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.06932v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Oscillatory phase coding (OPC) is widely observed in neural systems and has been implicated in cognitive functions such as memory and sequence processing. However, its computational role and neural substrates remain largely unclear. Here, we studied OPC by training recurrent neural networks (RNNs) with adaptation to perform sequence working memory tasks with variable delays. After training, we found that OPC emerges in the RNN spontaneously: the memorized items recur at distinct phases of a shared rhythm, with oscillation amplitude encoding item identity and phase encoding serial order. Ablation studies identified three key elements required for OPC: adaptation in neural dynamics, variable delay in memory retention, and flexibility in reading out information. Neuron-type analysis revealed the emergence of content and time cells in the trained RNN, and they process item identity and sequence order separately. Recurrent connectivity analysis revealed phase-organized connections among time cells and structured connections within digit-selective content-cell groups. Inspired by these findings, we proposed a neural circuit model which reproduces OPC through interactions between content units and an adaptive time ring. Together, this study reveals how OPC arises from network structures and task demands, offers insights into the implementation and computational mechanisms of OPC in biological systems, and inspires us to develop computational models for human-like cognitive functions.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T07:31:05Z</published>
+    <arxiv:comment>37 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Kehan Lu</name>
+    </author>
+    <author>
+      <name>Tianhao Chu</name>
+    </author>
+    <author>
+      <name>Aiersi Tuerhong</name>
+    </author>
+    <author>
+      <name>Yiwen Sun</name>
+    </author>
+    <author>
+      <name>Huan Luo</name>
+    </author>
+    <author>
+      <name>Fang Fang</name>
+    </author>
+    <author>
+      <name>Si Wu</name>
+    </author>
+  </entry>
+</feed>

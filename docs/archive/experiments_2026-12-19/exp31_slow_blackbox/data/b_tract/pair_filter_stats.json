@@ -1,0 +1,26 @@
+{
+  "total": 48,
+  "dropped": [
+    {
+      "bid": "b00",
+      "reasons": [
+        "warm_bigram_f1=0.44"
+      ]
+    },
+    {
+      "bid": "b08",
+      "reasons": [
+        "cold_bigram_f1=0.44"
+      ]
+    }
+  ],
+  "kept": 46,
+  "heldout_bids": [
+    "b42",
+    "b43",
+    "b44",
+    "b45",
+    "b46",
+    "b47"
+  ]
+}

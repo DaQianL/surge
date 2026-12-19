@@ -1,0 +1,38 @@
+{
+  "status": "partial_none_only",
+  "completed_arms": ["none"],
+  "not_run_arms": ["topk_8", "topk_16", "topk_32", "prob_s101"],
+  "note": "Stopped after the none arm (19:40:22) to yield the 8GB GPU to context-string's D training per lead priority; no comparative generation result is claimed.",
+  "started_at": "2026-12-18 19:39:49",
+  "n_items": 12,
+  "arms": [
+    "none",
+    "topk_8",
+    "topk_16",
+    "topk_32",
+    "prob_s101"
+  ],
+  "gen_cfg": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "repetition_penalty": 1.05,
+    "max_new_tokens": 160,
+    "seed_base": 20261218,
+    "sentence_stop_min_tokens": 96,
+    "sentence_stop_min_chars": 80
+  },
+  "items": [
+    "ev_name_01",
+    "ev_pref_01",
+    "ev_plan_01",
+    "ev_ent_01",
+    "exp9val_00",
+    "exp9val_01",
+    "exp9val_02",
+    "exp9val_03",
+    "exp9val_04",
+    "exp9val_05",
+    "exp9val_06",
+    "exp9val_07"
+  ]
+}

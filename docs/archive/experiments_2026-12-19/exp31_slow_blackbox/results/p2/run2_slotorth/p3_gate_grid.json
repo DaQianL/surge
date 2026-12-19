@@ -1,0 +1,466 @@
+{
+  "schema": "exp31_slow_blackbox_p3_gate_grid_v1",
+  "run_dir": "results\\p2\\run2_slotorth",
+  "targets": {
+    "y_tone": "model-relative Delta style median split (probe acc 0.7492)",
+    "y_content": "Delta bow_svd8 own-vs-donor median split (probe acc 0.4858)",
+    "tone_pos_rate_train": 0.5,
+    "content_pos_rate_train": 0.5,
+    "content_target_note": "bow_svd8 is VALIDATED content label (z_reply positive control ridge R2 .3315)"
+  },
+  "linear_probe_acc": {
+    "tone": 0.7492,
+    "content": 0.4858
+  },
+  "grid": [
+    {
+      "tag": "m2.5_mid1.0_s600",
+      "margin": 2.5,
+      "w_mid": 1.0,
+      "steps": 600,
+      "gates": {
+        "tone": {
+          "raw_pre": {
+            "mean": 0.5285,
+            "std": 0.3873,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 54.25,
+            "middle_band_pct": 18.75,
+            "entropy_mean_norm": 0.4537,
+            "brier": 0.2283,
+            "ece_10bin": 0.1685
+          },
+          "raw_cal_platt": {
+            "mean": 0.5384,
+            "std": 0.2221,
+            "min": 0.0312,
+            "max": 0.9773,
+            "high_conf_pct": 5.75,
+            "middle_band_pct": 55.0,
+            "entropy_mean_norm": 0.839,
+            "brier": 0.1991,
+            "ece_10bin": 0.0542
+          },
+          "cal_info_platt": {
+            "a": 0.3,
+            "b": 0.1133
+          },
+          "effective_gain3_cal": {
+            "mean": 0.5645,
+            "std": 0.3729,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 50.42,
+            "middle_band_pct": 20.67,
+            "entropy_mean_norm": 0.4855,
+            "brier": 0.2277,
+            "ece_10bin": 0.1567
+          },
+          "raw_cal_temp": {
+            "mean": 0.5388,
+            "std": 0.2986,
+            "min": 0.003,
+            "max": 0.9979,
+            "high_conf_pct": 22.58,
+            "middle_band_pct": 35.83,
+            "entropy_mean_norm": 0.6955,
+            "brier": 0.2041,
+            "ece_10bin": 0.0783
+          },
+          "cal_info_temp": {
+            "a": 0.5,
+            "b": 0.1022,
+            "note": "temperature a constrained >=0.5; selected by cal Brier"
+          },
+          "raw_cal_iso": {
+            "mean": 0.5341,
+            "std": 0.2342,
+            "min": 0.0001,
+            "max": 0.9999,
+            "high_conf_pct": 5.33,
+            "middle_band_pct": 49.08,
+            "entropy_mean_norm": 0.8175,
+            "brier": 0.199,
+            "ece_10bin": 0.0489
+          },
+          "cal_info_iso": {
+            "method": "isotonic(PAV) on cal; logit(p) clipped"
+          },
+          "effective_gain3_pre": {
+            "mean": 0.5293,
+            "std": 0.4612,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 84.25,
+            "middle_band_pct": 6.58,
+            "entropy_mean_norm": 0.1718,
+            "brier": 0.273,
+            "ece_10bin": 0.2586
+          }
+        }
+      }
+    },
+    {
+      "tag": "m3.5_mid2.0_s600",
+      "margin": 3.5,
+      "w_mid": 2.0,
+      "steps": 600,
+      "gates": {
+        "tone": {
+          "raw_pre": {
+            "mean": 0.4383,
+            "std": 0.4132,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 65.75,
+            "middle_band_pct": 14.42,
+            "entropy_mean_norm": 0.3484,
+            "brier": 0.2347,
+            "ece_10bin": 0.1902
+          },
+          "raw_cal_platt": {
+            "mean": 0.5177,
+            "std": 0.2029,
+            "min": 0.0462,
+            "max": 0.9454,
+            "high_conf_pct": 2.0,
+            "middle_band_pct": 61.08,
+            "entropy_mean_norm": 0.8713,
+            "brier": 0.1933,
+            "ece_10bin": 0.0517
+          },
+          "cal_info_platt": {
+            "a": 0.191,
+            "b": 0.2504
+          },
+          "effective_gain3_cal": {
+            "mean": 0.5321,
+            "std": 0.3625,
+            "min": 0.0001,
+            "max": 0.9998,
+            "high_conf_pct": 44.5,
+            "middle_band_pct": 23.67,
+            "entropy_mean_norm": 0.5309,
+            "brier": 0.2127,
+            "ece_10bin": 0.1343
+          },
+          "raw_cal_temp": {
+            "mean": 0.5022,
+            "std": 0.346,
+            "min": 0.0003,
+            "max": 0.9993,
+            "high_conf_pct": 38.58,
+            "middle_band_pct": 27.5,
+            "entropy_mean_norm": 0.5827,
+            "brier": 0.2051,
+            "ece_10bin": 0.1175
+          },
+          "cal_info_temp": {
+            "a": 0.5,
+            "b": 0.4379,
+            "note": "temperature a constrained >=0.5; selected by cal Brier"
+          },
+          "raw_cal_iso": {
+            "mean": 0.5111,
+            "std": 0.2181,
+            "min": 0.0001,
+            "max": 0.9999,
+            "high_conf_pct": 3.67,
+            "middle_band_pct": 54.58,
+            "entropy_mean_norm": 0.8492,
+            "brier": 0.1927,
+            "ece_10bin": 0.043
+          },
+          "cal_info_iso": {
+            "method": "isotonic(PAV) on cal; logit(p) clipped"
+          },
+          "effective_gain3_pre": {
+            "mean": 0.4341,
+            "std": 0.4667,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 87.5,
+            "middle_band_pct": 5.33,
+            "entropy_mean_norm": 0.1307,
+            "brier": 0.2718,
+            "ece_10bin": 0.2604
+          }
+        }
+      }
+    },
+    {
+      "tag": "m4.0_mid2.0_s900",
+      "margin": 4.0,
+      "w_mid": 2.0,
+      "steps": 900,
+      "gates": {
+        "tone": {
+          "raw_pre": {
+            "mean": 0.5284,
+            "std": 0.4172,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 66.08,
+            "middle_band_pct": 14.42,
+            "entropy_mean_norm": 0.3458,
+            "brier": 0.2061,
+            "ece_10bin": 0.1577
+          },
+          "raw_cal_platt": {
+            "mean": 0.5129,
+            "std": 0.2268,
+            "min": 0.025,
+            "max": 0.9781,
+            "high_conf_pct": 7.33,
+            "middle_band_pct": 56.75,
+            "entropy_mean_norm": 0.8352,
+            "brier": 0.1778,
+            "ece_10bin": 0.0484
+          },
+          "cal_info_platt": {
+            "a": 0.2062,
+            "b": -0.0615
+          },
+          "effective_gain3_cal": {
+            "mean": 0.5099,
+            "std": 0.3751,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 49.83,
+            "middle_band_pct": 21.92,
+            "entropy_mean_norm": 0.4934,
+            "brier": 0.1891,
+            "ece_10bin": 0.1067
+          },
+          "raw_cal_temp": {
+            "mean": 0.5072,
+            "std": 0.3509,
+            "min": 0.0001,
+            "max": 0.9999,
+            "high_conf_pct": 40.0,
+            "middle_band_pct": 27.42,
+            "entropy_mean_norm": 0.5661,
+            "brier": 0.183,
+            "ece_10bin": 0.0814
+          },
+          "cal_info_temp": {
+            "a": 0.5,
+            "b": -0.1837,
+            "note": "temperature a constrained >=0.5; selected by cal Brier"
+          },
+          "raw_cal_iso": {
+            "mean": 0.5116,
+            "std": 0.2439,
+            "min": 0.0001,
+            "max": 0.9999,
+            "high_conf_pct": 9.58,
+            "middle_band_pct": 49.75,
+            "entropy_mean_norm": 0.801,
+            "brier": 0.1788,
+            "ece_10bin": 0.0492
+          },
+          "cal_info_iso": {
+            "method": "isotonic(PAV) on cal; logit(p) clipped"
+          },
+          "effective_gain3_pre": {
+            "mean": 0.5268,
+            "std": 0.4706,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 87.67,
+            "middle_band_pct": 4.5,
+            "entropy_mean_norm": 0.1311,
+            "brier": 0.2379,
+            "ece_10bin": 0.2257
+          }
+        }
+      }
+    },
+    {
+      "tag": "m4.0_mid3.0_s900",
+      "margin": 4.0,
+      "w_mid": 3.0,
+      "steps": 900,
+      "gates": {
+        "tone": {
+          "raw_pre": {
+            "mean": 0.5003,
+            "std": 0.4172,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 65.67,
+            "middle_band_pct": 12.83,
+            "entropy_mean_norm": 0.3529,
+            "brier": 0.2549,
+            "ece_10bin": 0.2175
+          },
+          "raw_cal_platt": {
+            "mean": 0.5325,
+            "std": 0.1938,
+            "min": 0.0665,
+            "max": 0.953,
+            "high_conf_pct": 1.25,
+            "middle_band_pct": 63.5,
+            "entropy_mean_norm": 0.881,
+            "brier": 0.2028,
+            "ece_10bin": 0.0536
+          },
+          "cal_info_platt": {
+            "a": 0.1849,
+            "b": 0.1774
+          },
+          "effective_gain3_cal": {
+            "mean": 0.5614,
+            "std": 0.3554,
+            "min": 0.0004,
+            "max": 0.9999,
+            "high_conf_pct": 43.58,
+            "middle_band_pct": 23.67,
+            "entropy_mean_norm": 0.5426,
+            "brier": 0.2294,
+            "ece_10bin": 0.1599
+          },
+          "raw_cal_temp": {
+            "mean": 0.5266,
+            "std": 0.3435,
+            "min": 0.0006,
+            "max": 0.9996,
+            "high_conf_pct": 38.17,
+            "middle_band_pct": 26.42,
+            "entropy_mean_norm": 0.5883,
+            "brier": 0.2213,
+            "ece_10bin": 0.1404
+          },
+          "cal_info_temp": {
+            "a": 0.5,
+            "b": 0.2315,
+            "note": "temperature a constrained >=0.5; selected by cal Brier"
+          },
+          "raw_cal_iso": {
+            "mean": 0.5249,
+            "std": 0.212,
+            "min": 0.0001,
+            "max": 0.9999,
+            "high_conf_pct": 4.42,
+            "middle_band_pct": 65.92,
+            "entropy_mean_norm": 0.8551,
+            "brier": 0.2033,
+            "ece_10bin": 0.032
+          },
+          "cal_info_iso": {
+            "method": "isotonic(PAV) on cal; logit(p) clipped"
+          },
+          "effective_gain3_pre": {
+            "mean": 0.5041,
+            "std": 0.4723,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 88.25,
+            "middle_band_pct": 4.75,
+            "entropy_mean_norm": 0.1264,
+            "brier": 0.2955,
+            "ece_10bin": 0.2871
+          }
+        }
+      }
+    },
+    {
+      "tag": "m2.5_mid2.0_s900",
+      "margin": 2.5,
+      "w_mid": 2.0,
+      "steps": 900,
+      "gates": {
+        "tone": {
+          "raw_pre": {
+            "mean": 0.4404,
+            "std": 0.34,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 29.5,
+            "middle_band_pct": 12.25,
+            "entropy_mean_norm": 0.585,
+            "brier": 0.2406,
+            "ece_10bin": 0.1697
+          },
+          "raw_cal_platt": {
+            "mean": 0.5138,
+            "std": 0.1433,
+            "min": 0.0613,
+            "max": 0.9866,
+            "high_conf_pct": 1.58,
+            "middle_band_pct": 83.33,
+            "entropy_mean_norm": 0.9354,
+            "brier": 0.2157,
+            "ece_10bin": 0.0523
+          },
+          "cal_info_platt": {
+            "a": 0.1998,
+            "b": 0.0429
+          },
+          "effective_gain3_cal": {
+            "mean": 0.4991,
+            "std": 0.2703,
+            "min": 0.0003,
+            "max": 1.0,
+            "high_conf_pct": 19.08,
+            "middle_band_pct": 54.33,
+            "entropy_mean_norm": 0.7499,
+            "brier": 0.2177,
+            "ece_10bin": 0.0803
+          },
+          "raw_cal_temp": {
+            "mean": 0.4968,
+            "std": 0.2503,
+            "min": 0.001,
+            "max": 1.0,
+            "high_conf_pct": 15.58,
+            "middle_band_pct": 60.25,
+            "entropy_mean_norm": 0.7888,
+            "brier": 0.2148,
+            "ece_10bin": 0.066
+          },
+          "cal_info_temp": {
+            "a": 0.5,
+            "b": 0.06,
+            "note": "temperature a constrained >=0.5; selected by cal Brier"
+          },
+          "raw_cal_iso": {
+            "mean": 0.5153,
+            "std": 0.1762,
+            "min": 0.0001,
+            "max": 0.9999,
+            "high_conf_pct": 5.67,
+            "middle_band_pct": 82.67,
+            "entropy_mean_norm": 0.8945,
+            "brier": 0.2155,
+            "ece_10bin": 0.0629
+          },
+          "cal_info_iso": {
+            "method": "isotonic(PAV) on cal; logit(p) clipped"
+          },
+          "effective_gain3_pre": {
+            "mean": 0.3624,
+            "std": 0.4455,
+            "min": 0.0,
+            "max": 1.0,
+            "high_conf_pct": 90.08,
+            "middle_band_pct": 2.92,
+            "entropy_mean_norm": 0.1757,
+            "brier": 0.3134,
+            "ece_10bin": 0.3038
+          }
+        }
+      }
+    }
+  ],
+  "note": "CPU; self-supervised proxies; raw_pre/raw_cal/eff reported; no gain substitution; Platt vs temp-constrained vs isotonic; cal split last 15% train dialogues; val held out",
+  "tone_pass_configs": [],
+  "content_probe_acc": 0.4858,
+  "content_target_learnable": false,
+  "g4_tone_pass": false,
+  "content_gate_status": "TARGET UNLEARNABLE / TOOL INVALID (h linear probe acc 0.4858 < 0.60)",
+  "g4_content_pass": false,
+  "g4_pass": false,
+  "elapsed_s": 17.5
+}

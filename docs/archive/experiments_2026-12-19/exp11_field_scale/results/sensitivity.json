@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-18T18:57:33+08:00",
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "protocol": "sparse k (hub_gamma=1.0, slow_to_fast=0.35, cand swaps); idle 600 ticks x 4 seeds; 8 prompts x 4 seeds settle 5/20",
+  "rows": [
+    {
+      "name": "med0.05_k16",
+      "med_I": 0.05,
+      "topk": 16,
+      "idle_mean_p": 0.01,
+      "idle_frac_gt_0.9": 0.0,
+      "idle_max_p": 0.0112,
+      "s5_hit8": 3.94,
+      "s5_rel8": 2.78,
+      "s20_hit8": 3.41,
+      "s20_rel8": 2.44
+    },
+    {
+      "name": "med0.10_k16",
+      "med_I": 0.1,
+      "topk": 16,
+      "idle_mean_p": 0.0311,
+      "idle_frac_gt_0.9": 0.0,
+      "idle_max_p": 0.8827,
+      "s5_hit8": 4.0,
+      "s5_rel8": 2.72,
+      "s20_hit8": 3.38,
+      "s20_rel8": 2.5
+    },
+    {
+      "name": "med0.15_k16",
+      "med_I": 0.15,
+      "topk": 16,
+      "idle_mean_p": 0.1855,
+      "idle_frac_gt_0.9": 0.0921,
+      "idle_max_p": 0.9873,
+      "s5_hit8": 3.97,
+      "s5_rel8": 2.53,
+      "s20_hit8": 3.34,
+      "s20_rel8": 2.47
+    },
+    {
+      "name": "med0.20_k16",
+      "med_I": 0.2,
+      "topk": 16,
+      "idle_mean_p": 0.3741,
+      "idle_frac_gt_0.9": 0.2125,
+      "idle_max_p": 0.9896,
+      "s5_hit8": 3.94,
+      "s5_rel8": 2.38,
+      "s20_hit8": 3.19,
+      "s20_rel8": 2.47
+    },
+    {
+      "name": "med0.25_k16",
+      "med_I": 0.25,
+      "topk": 16,
+      "idle_mean_p": 0.5345,
+      "idle_frac_gt_0.9": 0.3904,
+      "idle_max_p": 0.9897,
+      "s5_hit8": 3.97,
+      "s5_rel8": 2.31,
+      "s20_hit8": 3.06,
+      "s20_rel8": 2.28
+    },
+    {
+      "name": "med0.10_k12",
+      "med_I": 0.1,
+      "topk": 12,
+      "idle_mean_p": 0.011,
+      "idle_frac_gt_0.9": 0.0,
+      "idle_max_p": 0.1338,
+      "s5_hit8": 4.13,
+      "s5_rel8": 2.16,
+      "s20_hit8": 3.53,
+      "s20_rel8": 2.06
+    },
+    {
+      "name": "med0.10_k24",
+      "med_I": 0.1,
+      "topk": 24,
+      "idle_mean_p": 0.0102,
+      "idle_frac_gt_0.9": 0.0,
+      "idle_max_p": 0.0461,
+      "s5_hit8": 4.03,
+      "s5_rel8": 2.56,
+      "s20_hit8": 3.25,
+      "s20_rel8": 2.72
+    }
+  ],
+  "elapsed_s": 41.9
+}

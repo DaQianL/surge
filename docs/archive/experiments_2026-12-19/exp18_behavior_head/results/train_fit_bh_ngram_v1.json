@@ -1,0 +1,16 @@
+{
+  "n": 48000,
+  "ckpt": "checkpoints\\bh_ngram_v1.pt",
+  "note": "train-set fit on the 48,000 training pairs (same data used for training); for train-val gap only; not model selection",
+  "act11": {
+    "acc": 0.6022,
+    "macro_f1": 0.5793
+  },
+  "strategy5": {
+    "acc": 0.7106,
+    "macro_f1": 0.6689
+  },
+  "strategy5_from_acts": {
+    "macro_f1": 0.681
+  }
+}

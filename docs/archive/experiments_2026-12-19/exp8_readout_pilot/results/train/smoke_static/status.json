@@ -1,0 +1,28 @@
+{
+  "run": "smoke_static",
+  "mode": "static",
+  "state": "running",
+  "started_at": "2026-12-18 18:25:21",
+  "args": {
+    "mode": "static",
+    "field_tag": "",
+    "train_n": 128,
+    "epochs": 1,
+    "batch_max": 4,
+    "token_budget": 400,
+    "lr": 0.01,
+    "wd": 0.0,
+    "head_hidden": 32,
+    "residual_std": 0.001,
+    "static_init": "",
+    "out": "smoke_static",
+    "seed": 0,
+    "eval_every": 6,
+    "val_n": 32,
+    "max_steps": 12,
+    "max_prompt_tok": 128,
+    "max_target_tok": 80,
+    "hash_base": false,
+    "save_every": 0
+  }
+}

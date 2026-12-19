@@ -1,0 +1,569 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        4
+      ]
+    ],
+    "date-time": "2026-10-04T02:46:06Z",
+    "timestamp": 1791081966521,
+    "version": "4.1.0"
+  },
+  "reference-count": 35,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "7",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2013,
+            7,
+            25
+          ]
+        ],
+        "date-time": "2013-07-25T00:00:00Z",
+        "timestamp": 1374710400000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "www.ploscompbiol.org"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "PLoS Comput Biol"
+  ],
+  "DOI": "10.1371/journal.pcbi.1003146",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2013,
+        7,
+        25
+      ]
+    ],
+    "date-time": "2013-07-25T18:09:06Z",
+    "timestamp": 1374775746000
+  },
+  "page": "e1003146",
+  "update-policy": "https://doi.org/10.1371/journal.pcbi.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 83,
+  "title": [
+    "Efficient Partitioning of Memory Systems and Its Importance for Memory Consolidation"
+  ],
+  "prefix": "10.1371",
+  "volume": "9",
+  "author": [
+    {
+      "given": "Alex",
+      "family": "Roxin",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stefano",
+      "family": "Fusi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "340",
+  "published-online": {
+    "date-parts": [
+      [
+        2013,
+        7,
+        25
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "crossref",
+      "first-page": "11",
+      "DOI": "10.1136/jnnp.20.1.11",
+      "article-title": "Loss of recent memory after bilateral hippocampal lesions",
+      "volume": "20",
+      "author": "WB Scoville",
+      "year": "1957",
+      "journal-title": "J Neurol Neurosurg Psychiatr"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "crossref",
+      "first-page": "259",
+      "DOI": "10.1146/annurev-neuro-061010-113720",
+      "article-title": "The cognitive neuroscience of human memory since H.M",
+      "volume": "34",
+      "author": "LR Squire",
+      "year": "2011",
+      "journal-title": "Annu Rev Neurosci"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "crossref",
+      "first-page": "957",
+      "DOI": "10.1162/neco.1994.6.5.957",
+      "article-title": "Learning in neural networks with material synapses",
+      "volume": "6",
+      "author": "DJ Amit",
+      "year": "1994",
+      "journal-title": "Neural Computation"
+    },
+    {
+      "key": "ref4",
+      "first-page": "305",
+      "article-title": "Hebbian spike-driven synaptic plasticity for learning patterns of mean firing rates",
+      "volume": "17",
+      "author": "S Fusi",
+      "year": "2002",
+      "journal-title": "Biological Cybernetics"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "crossref",
+      "first-page": "485",
+      "DOI": "10.1038/nn1859",
+      "article-title": "Limits on the memory storage capacity of bounded synapses",
+      "volume": "10",
+      "author": "S Fusi",
+      "year": "2007",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "crossref",
+      "first-page": "109",
+      "DOI": "10.1016/S0079-7421(08)60536-8",
+      "article-title": "Catastrophic interference in connectionist networks: the sequential learning problem",
+      "volume": "24",
+      "author": "M Mc Closkey",
+      "year": "1989",
+      "journal-title": "G H Bower (ed) The Psychology of Learning and Motivation"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Carpenter G, Grossberg S (1991) Pattern Recognition by Self-Organizing Neural Networks. MIT Press.",
+      "DOI": "10.7551/mitpress/5271.001.0001"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "crossref",
+      "first-page": "419",
+      "DOI": "10.1037/0033-295X.102.3.419",
+      "article-title": "Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory",
+      "volume": "102",
+      "author": "JL McClelland",
+      "year": "1995",
+      "journal-title": "Psychol Rev"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "crossref",
+      "first-page": "409",
+      "DOI": "10.1111/j.1467-9280.1991.tb00175.x",
+      "article-title": "On the form of forgetting",
+      "volume": "2",
+      "author": "JT Wixted",
+      "year": "1991",
+      "journal-title": "Psychological Science"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "crossref",
+      "first-page": "731",
+      "DOI": "10.3758/BF03211316",
+      "article-title": "Genuine power curves in forgetting: a quantitative analysis of individual subject forgetting functions",
+      "volume": "25",
+      "author": "JT Wixted",
+      "year": "1997",
+      "journal-title": "Mem Cognit"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "crossref",
+      "first-page": "599",
+      "DOI": "10.1016/j.neuron.2005.02.001",
+      "article-title": "Cascade models of synaptically stored memories",
+      "volume": "45",
+      "author": "S Fusi",
+      "year": "2005",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "crossref",
+      "first-page": "565",
+      "DOI": "10.1162/089976603321192086",
+      "article-title": "Spike-driven synaptic dynamics generating working memory states",
+      "volume": "15",
+      "author": "DJ Amit",
+      "year": "2003",
+      "journal-title": "Neural Comput"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "crossref",
+      "first-page": "864",
+      "DOI": "10.1037/0033-295X.111.4.864",
+      "article-title": "On Common Ground: Jost&apos;s (1897) law of forgetting and Ribot&apos;s (1881) law of retrograde amnesia",
+      "volume": "111",
+      "author": "JT Wixted",
+      "year": "2004",
+      "journal-title": "Psychol Rev"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "crossref",
+      "first-page": "4090",
+      "DOI": "10.1523/JNEUROSCI.19-10-04090.1999",
+      "article-title": "Reactivation of hippocampal cell assemblies: effects of behavioral state, experience, and EEG dynamics",
+      "volume": "19",
+      "author": "HS Kudrimoti",
+      "year": "1999",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "crossref",
+      "first-page": "1183",
+      "DOI": "10.1016/S0896-6273(02)01096-6",
+      "article-title": "Memory of sequential experience in the hippocampus during slow wave sleep",
+      "volume": "36",
+      "author": "AK Lee",
+      "year": "2002",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "crossref",
+      "first-page": "680",
+      "DOI": "10.1038/nature04587",
+      "article-title": "Reverse replay of behavioural sequences in hippocampal place cells during the awake state",
+      "volume": "440",
+      "author": "DJ Foster",
+      "year": "2006",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "crossref",
+      "first-page": "1241",
+      "DOI": "10.1038/nn1961",
+      "article-title": "Forward and reverse hippocampal place-cell sequences during ripples",
+      "volume": "10",
+      "author": "K Diba",
+      "year": "2007",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "crossref",
+      "first-page": "100",
+      "DOI": "10.1038/nn1825",
+      "article-title": "Coordinated memory replay in the visual cortex and hippocampus during sleep",
+      "volume": "10",
+      "author": "D Ji",
+      "year": "2007",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "crossref",
+      "first-page": "220",
+      "DOI": "10.1016/j.tins.2010.01.006",
+      "article-title": "Play it again: reactivation of waking experience and memory",
+      "volume": "33",
+      "author": "J O'Neill",
+      "year": "2010",
+      "journal-title": "Trends Neurosci"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "crossref",
+      "first-page": "710",
+      "DOI": "10.1016/j.conb.2006.09.002",
+      "article-title": "The role of acetylcholine in learning and memory",
+      "volume": "16",
+      "author": "ME Hasselmo",
+      "year": "2006",
+      "journal-title": "Curr Opin Neurobiol"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "crossref",
+      "first-page": "16012",
+      "DOI": "10.1523/JNEUROSCI.3281-11.2011",
+      "article-title": "Presynaptic gating of postsynaptically expressed plasticity at mature thalamocortical synapses",
+      "volume": "30",
+      "author": "JA Blundon",
+      "year": "2011",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "crossref",
+      "first-page": "216",
+      "DOI": "10.1016/j.conb.2012.11.011",
+      "article-title": "Cortical circuits for the control of attention",
+      "volume": "23",
+      "author": "EK Miller",
+      "year": "2013",
+      "journal-title": "Curr Opin Neurobiol"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "crossref",
+      "first-page": "3252",
+      "DOI": "10.1523/JNEUROSCI.13-08-03252.1993",
+      "article-title": "A novel slow (&lt;1 hz) oscillation of neocortical neurons in vivo: depolarizing and hyperpolarizing components",
+      "volume": "13",
+      "author": "M Steriade",
+      "year": "1993",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref24",
+      "first-page": "2",
+      "article-title": "Working memory performance correlates with prefrontal-hippocampal theta interactions but not with prefrontal neuron firing rates",
+      "volume": "4",
+      "author": "JM Hyman",
+      "year": "2010",
+      "journal-title": "Front Integr Neurosci"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "crossref",
+      "first-page": "921",
+      "DOI": "10.1016/j.neuron.2010.05.013",
+      "article-title": "Coherent theta os-cillations and reorganization of spike timing in the hippocampal-prefrontal network upon learning",
+      "volume": "66",
+      "author": "K Benchenane",
+      "year": "2010",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "crossref",
+      "first-page": "286",
+      "DOI": "10.1038/nn1202",
+      "article-title": "Off-line replay maintains declarative memories in a model of hippocampal-neocortical interactions",
+      "volume": "7",
+      "author": "S Kli",
+      "year": "2004",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "crossref",
+      "first-page": "36",
+      "DOI": "10.3389/fncom.2011.00036",
+      "article-title": "The construction of semantic memory: grammar-based rep-resentations learned from relational episodic information",
+      "volume": "5",
+      "author": "FP Battaglia",
+      "year": "2011",
+      "journal-title": "Front Comput Neurosci"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "crossref",
+      "first-page": "695",
+      "DOI": "10.1016/j.neuron.2010.01.034",
+      "article-title": "Hippocampal replay is not a simple function of experience",
+      "volume": "65",
+      "author": "AS Gupta",
+      "year": "2010",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "crossref",
+      "first-page": "10464",
+      "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+      "article-title": "Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type",
+      "volume": "18",
+      "author": "GQ Bi",
+      "year": "1998",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "crossref",
+      "first-page": "195",
+      "DOI": "10.1037/0033-295X.99.2.195",
+      "article-title": "Memory and the Hippocampus: A synthesis from findings with rates, monkeys and humans",
+      "volume": "99",
+      "author": "LR Squire",
+      "year": "1992",
+      "journal-title": "Psychol Rev"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "crossref",
+      "first-page": "930",
+      "DOI": "10.1523/JNEUROSCI.4545-08.2009",
+      "article-title": "Medial temporal lobe activity during retrieval of semantic memory is related to the age of the memory",
+      "volume": "29",
+      "author": "CN Smith",
+      "year": "2009",
+      "journal-title": "J Neurosci"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "crossref",
+      "first-page": "919",
+      "DOI": "10.1038/nn.2337",
+      "article-title": "Replay of rule-learning related neural patterns in the prefrontal cortex during sleep",
+      "volume": "12",
+      "author": "A Peyrache",
+      "year": "2009",
+      "journal-title": "Nat Neurosci"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "crossref",
+      "first-page": "309",
+      "DOI": "10.1007/s10827-009-0154-6",
+      "article-title": "Principal component analysis of ensemble recordings reveals cell assemblies at high temporal resolution",
+      "volume": "29",
+      "author": "A Peyrache",
+      "year": "2010",
+      "journal-title": "J Comput Neurosci"
+    },
+    {
+      "key": "ref34",
+      "doi-asserted-by": "crossref",
+      "first-page": "960",
+      "DOI": "10.1038/222960a0",
+      "article-title": "Non-holographic associative memory",
+      "volume": "222",
+      "author": "DJ Willshaw",
+      "year": "1969",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1209/0295-5075/6/2/002",
+      "article-title": "The enhanced storage capacity in neural networks with low activity level",
+      "volume": "6",
+      "author": "MV Tsodyks",
+      "year": "1988",
+      "journal-title": "Europhysics Letters (EPL)"
+    }
+  ],
+  "container-title": [
+    "PLoS Computational Biology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://dx.plos.org/10.1371/journal.pcbi.1003146",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2020,
+        7,
+        31
+      ]
+    ],
+    "date-time": "2020-07-31T15:25:11Z",
+    "timestamp": 1596209111000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pcbi.1003146"
+    }
+  },
+  "subtitle": [],
+  "editor": [
+    {
+      "given": "Jeff",
+      "family": "Beck",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "editor"
+        }
+      ]
+    }
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2013,
+        7,
+        25
+      ]
+    ]
+  },
+  "references-count": 35,
+  "journal-issue": {
+    "issue": "7",
+    "published-online": {
+      "date-parts": [
+        [
+          2013,
+          7,
+          25
+        ]
+      ]
+    }
+  },
+  "URL": "https://doi.org/10.1371/journal.pcbi.1003146",
+  "relation": {},
+  "ISSN": [
+    "1553-7358"
+  ],
+  "issn-type": [
+    {
+      "value": "1553-7358",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2013,
+        7,
+        25
+      ]
+    ]
+  }
+}

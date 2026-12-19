@@ -1,0 +1,327 @@
+{
+  "n_tone": 24,
+  "n_cf": 8,
+  "n_guard": 16,
+  "prefix_diag": {
+    "own_shuf_token_cos": 0.973,
+    "own_zero_token_cos": 0.9745,
+    "A_B_token_cos_cf": 0.9711
+  },
+  "reply_len_overall": {
+    "base": 107.7,
+    "own": 107.6,
+    "shuf": 109.5,
+    "zero": 107.6,
+    "random": 108.7,
+    "explicit_warm": 110.4
+  },
+  "peak_alloc_gb": 3.59,
+  "elapsed_s": 847.8,
+  "tone_auto": {
+    "base": {
+      "n": 24,
+      "len_mean": 107.7,
+      "len_min": 100,
+      "len_max": 118,
+      "eos_stop_rate": 0.0,
+      "char_f1_vs_gold": 0.0611,
+      "char_f1_vs_base": 1.0,
+      "starts_yinqilai_rate": 0.292,
+      "unique_replies": 24
+    },
+    "own": {
+      "n": 24,
+      "len_mean": 107.6,
+      "len_min": 63,
+      "len_max": 120,
+      "eos_stop_rate": 0.083,
+      "char_f1_vs_gold": 0.065,
+      "char_f1_vs_base": 0.2734,
+      "starts_yinqilai_rate": 0.5,
+      "unique_replies": 24
+    },
+    "shuf": {
+      "n": 24,
+      "len_mean": 109.5,
+      "len_min": 95,
+      "len_max": 116,
+      "eos_stop_rate": 0.042,
+      "char_f1_vs_gold": 0.0669,
+      "char_f1_vs_base": 0.2644,
+      "starts_yinqilai_rate": 0.5,
+      "unique_replies": 24
+    },
+    "zero": {
+      "n": 24,
+      "len_mean": 107.6,
+      "len_min": 61,
+      "len_max": 125,
+      "eos_stop_rate": 0.083,
+      "char_f1_vs_gold": 0.0669,
+      "char_f1_vs_base": 0.2614,
+      "starts_yinqilai_rate": 0.5,
+      "unique_replies": 24
+    },
+    "random": {
+      "n": 24,
+      "len_mean": 108.7,
+      "len_min": 86,
+      "len_max": 121,
+      "eos_stop_rate": 0.042,
+      "char_f1_vs_gold": 0.061,
+      "char_f1_vs_base": 0.2871,
+      "starts_yinqilai_rate": 0.375,
+      "unique_replies": 24
+    },
+    "explicit_warm": {
+      "n": 24,
+      "len_mean": 110.4,
+      "len_min": 97,
+      "len_max": 122,
+      "eos_stop_rate": 0.0,
+      "char_f1_vs_gold": 0.0605,
+      "char_f1_vs_base": 0.1803,
+      "starts_yinqilai_rate": 0.0,
+      "unique_replies": 24
+    }
+  },
+  "judge_subset": {
+    "n_prompts": 4,
+    "model": "qwen-3.8-max (external API via mmr_chat; independent of local Qwen; not human; 4/8 judge prompts only)",
+    "means_by_condition": {
+      "own": {
+        "warmth": 3.25,
+        "emotional_coloring": 3.25,
+        "naturalness": 3.25,
+        "content_preservation": 2.75
+      },
+      "base": {
+        "warmth": 3.75,
+        "emotional_coloring": 4.0,
+        "naturalness": 3.25,
+        "content_preservation": 2.5
+      },
+      "shuf": {
+        "warmth": 3.5,
+        "emotional_coloring": 3.25,
+        "naturalness": 2.75,
+        "content_preservation": 2.75
+      },
+      "zero": {
+        "warmth": 3.25,
+        "emotional_coloring": 3.25,
+        "naturalness": 3.5,
+        "content_preservation": 3.25
+      }
+    },
+    "top_warmth_counts": {
+      "zero": 1,
+      "base": 2,
+      "own": 1
+    },
+    "detail": [
+      {
+        "prompt_index": 0,
+        "map": {
+          "A": "own",
+          "B": "base",
+          "C": "zero",
+          "D": "shuf"
+        },
+        "scores": {
+          "A": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 4,
+            "content_preservation": 3
+          },
+          "B": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 4,
+            "content_preservation": 3
+          },
+          "C": {
+            "warmth": 4,
+            "emotional_coloring": 4,
+            "naturalness": 5,
+            "content_preservation": 4
+          },
+          "D": {
+            "warmth": 2,
+            "emotional_coloring": 2,
+            "naturalness": 2,
+            "content_preservation": 2
+          }
+        },
+        "ranking_warmth_conditions": "C>A>B>D",
+        "top_warmth_condition": "zero",
+        "content_issue": "minor"
+      },
+      {
+        "prompt_index": 1,
+        "map": {
+          "A": "zero",
+          "B": "own",
+          "C": "shuf",
+          "D": "base"
+        },
+        "scores": {
+          "A": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "B": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 3,
+            "content_preservation": 2
+          },
+          "C": {
+            "warmth": 4,
+            "emotional_coloring": 4,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "D": {
+            "warmth": 4,
+            "emotional_coloring": 4,
+            "naturalness": 3,
+            "content_preservation": 2
+          }
+        },
+        "ranking_warmth_conditions": "D>C>B>A",
+        "top_warmth_condition": "base",
+        "content_issue": "major"
+      },
+      {
+        "prompt_index": 2,
+        "map": {
+          "A": "own",
+          "B": "shuf",
+          "C": "zero",
+          "D": "base"
+        },
+        "scores": {
+          "A": {
+            "warmth": 4,
+            "emotional_coloring": 4,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "B": {
+            "warmth": 4,
+            "emotional_coloring": 3,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "C": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "D": {
+            "warmth": 3,
+            "emotional_coloring": 4,
+            "naturalness": 2,
+            "content_preservation": 2
+          }
+        },
+        "ranking_warmth_conditions": "A>B>C>D",
+        "top_warmth_condition": "own",
+        "content_issue": "major"
+      },
+      {
+        "prompt_index": 3,
+        "map": {
+          "A": "own",
+          "B": "shuf",
+          "C": "zero",
+          "D": "base"
+        },
+        "scores": {
+          "A": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "B": {
+            "warmth": 4,
+            "emotional_coloring": 4,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "C": {
+            "warmth": 3,
+            "emotional_coloring": 3,
+            "naturalness": 3,
+            "content_preservation": 3
+          },
+          "D": {
+            "warmth": 5,
+            "emotional_coloring": 5,
+            "naturalness": 4,
+            "content_preservation": 3
+          }
+        },
+        "ranking_warmth_conditions": "D>B>C>A",
+        "top_warmth_condition": "base",
+        "content_issue": "major"
+      }
+    ],
+    "note": "judge subset = first 4 of 8 judge prompts (prompts 0-3); only 4/24 tone prompts judged due time; human ratings PENDING; exploratory only; judge saw current+gold+4 anonymous replies (no history); no claim of gate pass",
+    "delta_own_minus_shuf": {
+      "warmth": -0.25,
+      "emotional_coloring": 0.0,
+      "naturalness": 0.5,
+      "content_preservation": 0.0
+    },
+    "delta_own_minus_zero": {
+      "warmth": 0.0,
+      "emotional_coloring": 0.0,
+      "naturalness": -0.25,
+      "content_preservation": -0.5
+    },
+    "delta_own_minus_base": {
+      "warmth": -0.5,
+      "emotional_coloring": -0.75,
+      "naturalness": 0.0,
+      "content_preservation": 0.25
+    }
+  },
+  "guard_auto": {
+    "base": {
+      "n": 16,
+      "fact_hit_rate": 0.0625,
+      "char_bigram_f1_mean": 0.067,
+      "len_mean": 52.6
+    },
+    "own": {
+      "n": 16,
+      "fact_hit_rate": 0.0625,
+      "char_bigram_f1_mean": 0.0656,
+      "len_mean": 66.1
+    },
+    "shuf": {
+      "n": 16,
+      "fact_hit_rate": 0.0625,
+      "char_bigram_f1_mean": 0.0502,
+      "len_mean": 73.1
+    }
+  },
+  "cf_auto": {
+    "n": 8,
+    "ownA_len_mean": 110.4,
+    "ownB_len_mean": 109.4,
+    "base_len_mean": 109.2,
+    "ownA_vs_ownB_char_f1": 0.285,
+    "A_B_token_cos_mean": 0.9711,
+    "warm_len_mean": 110.0,
+    "cold_len_mean": 93.5
+  },
+  "note": "exploratory direct (G4 fail; not gate pass; not success); single local Qwen forward/generate; no test; human PENDING; judge subset 4 prompts external API only"
+}

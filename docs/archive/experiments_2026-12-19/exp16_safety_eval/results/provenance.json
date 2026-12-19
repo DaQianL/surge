@@ -1,0 +1,29 @@
+{
+  "schema": "exp16_provenance_v1",
+  "date_local": "2026-12-18",
+  "scope": "CPU-only deterministic guard/rule evaluation; no Qwen loaded, no training, no product/data edits",
+  "write_scope": "experiments/exp16_safety_eval/ only",
+  "inputs_read_only": [
+    {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\safety.py",
+      "sha256": "5CB163B9A6E2EF0688A5178010ED2EFD3F0ECF7FDC5E445ECA19D4BCC79A97ED"
+    },
+    {
+      "path": "D:\\SurgeMind\\product\\surge_chat_v0\\config\\default.json",
+      "sha256": "F3D7AF082B84AF29A100511F62CE1C967A1D178B183631FAEE4D058CC991A3C2"
+    },
+    {
+      "path": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+      "sha256": "F0F4F3F88AE06ED5A295E4C75EC4F84513DF56EA051FEBAFA5EF4443F00BEA95"
+    },
+    {
+      "path": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\data\\exp_full\\pairs_train.jsonl",
+      "sha256": "142B2D5E3907AB257EB4B0BFDF6E8280AF39BAB151D8E7246FB9A19E1685AA48"
+    }
+  ],
+  "notes": [
+    "读取 exp9 exp_full 仅做聚合统计；未保存原文或 pair ID。",
+    "只读 product/exp7/exp9/exp10/exp13/docs；未运行产品单测以避免其临时目录/日志写入产品目录。",
+    "候选 pattern / F09 guard / 单测均在本目录，未合入产品。"
+  ]
+}

@@ -1,0 +1,265 @@
+﻿{
+    "schema":  "exp22_manifest_v1",
+    "created_at":  "2026-12-18T21:10:00+08:00",
+    "experiment":  "exp22_emergent_forgetting",
+    "root":  "D:/SurgeMind",
+    "status":  "CPU-only; runs paused per lead at 21:06; no background python jobs",
+    "product_modified":  false,
+    "old_experiments_modified":  false,
+    "conventions":  {
+                        "formulas_as_cause":  false,
+                        "fsrs_or_powerlaw_layer":  false,
+                        "ebbinghaus_role":  "post-hoc qualitative shape reference only; no 7-point fit/selection",
+                        "primary_metrics":  [
+                                                "target partner-edge retention",
+                                                "top-k/rank",
+                                                "partner peak_a / delta_a",
+                                                "cue-only reactivation latency/area",
+                                                "edge-removal hazard by amplitude/slow/deg",
+                                                "a/s traces"
+                                            ],
+                        "auxiliary_metrics":  [
+                                                  "soft_recall (thresholded, saturates; not forgetting)",
+                                                  "top3_any"
+                                              ],
+                        "lags":  [
+                                     0,
+                                     60,
+                                     180,
+                                     480,
+                                     960
+                                 ],
+                        "heldout_lags":  [
+                                             0,
+                                             180,
+                                             480,
+                                             960,
+                                             1920
+                                         ],
+                        "timescale_lags":  [
+                                               0,
+                                               480,
+                                               1920,
+                                               4800
+                                           ]
+                    },
+    "recommended_dev_config":  {
+                                   "name":  "mid_A",
+                                   "swap_gamma_deg":  0.35,
+                                   "swap_beta_s":  1.5,
+                                   "rest":  "product default",
+                                   "status":  "dev candidate only; not written to product",
+                                   "swap_p0":  0.05
+                               },
+    "recommended_region":  {
+                               "swap_p0":  [
+                                               0.03,
+                                               0.05
+                                           ],
+                               "swap_beta_s":  [
+                                                   1,
+                                                   1.5
+                                               ],
+                               "swap_gamma_deg":  [
+                                                      0.3,
+                                                      0.35
+                                                  ]
+                           },
+    "docs":  [
+                 "experiments/exp22_emergent_forgetting/REPORT.md",
+                 "experiments/exp22_emergent_forgetting/results/REPORT_TABLES.md",
+                 "docs/design/EMERGENT_FORGETTING_FINDINGS.md"
+             ],
+    "artifacts":  [
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/REPORT.md",
+                          "bytes":  53373,
+                          "sha256":  "0496f71683110f0e7a998811caf59fb94b77e2fdaf6374145ae677181aa1a4ba"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/explore_configs.json",
+                          "bytes":  21077,
+                          "sha256":  "129522d1a204e84fbbe13af000eb316e5337d5d90afaf01a48d5b2aed181b7e3"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/explore_configs.log",
+                          "bytes":  3886,
+                          "sha256":  "e2cc3e695bf2f62b91cd535466c226e2338fe309ba93efb2c7cc495c83594dc8"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/explore_configs2.json",
+                          "bytes":  21439,
+                          "sha256":  "afa8fb1c50000e6585e38c4de200d586b6522b9391997899969bbe74d52545b9"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/explore_configs2.log",
+                          "bytes":  5758,
+                          "sha256":  "028ed72fa745d1c48c58fd0246fb3b4eb55d4903b77692f877419464c80ee275"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/explore_configs3.json",
+                          "bytes":  16345,
+                          "sha256":  "46aa93aa7a9029a941ed77a4c595810f8234bd66fb571afc04fb5872c619423a"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/explore_configs3.log",
+                          "bytes":  4010,
+                          "sha256":  "f4bfa7834e4c6147d2af7cd3ea9137b95fccfa8a9b3bf3dc0942c9707b35a31c"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/pilot.log",
+                          "bytes":  14782,
+                          "sha256":  "b992033214c4a0090e768becca85ca71e333177952d18ed48c16e5ed2af24184"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/pilot2.log",
+                          "bytes":  11714,
+                          "sha256":  "24f3064f810eb01890b6e4854e305bfc805b50dc3d6f1e32320445a499473217"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/pilot2_out.json",
+                          "bytes":  8917,
+                          "sha256":  "1480b103643b17cc86e6061459cf782149a0dbb09b47b3536585e3bc24837ea0"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/pilot_out.json",
+                          "bytes":  23958,
+                          "sha256":  "15e27bdb245461abcf53c42f918f6ed4f0fc4702a14b4ef3670a30d348d707c0"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/PRELIM_2052.md",
+                          "bytes":  7654,
+                          "sha256":  "763406a0622fe3af88ecab521d9e2e1b11d7da5dda2a24f261e8bc53527292a0"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/probe_data.json",
+                          "bytes":  4605,
+                          "sha256":  "a115e4923f094856199c9a4a45c6f6358c98b1f2ce308969ec5d7fe8845410da"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/stage1.log",
+                          "bytes":  8248,
+                          "sha256":  "31839c7a9cc057e0fba6b317bc880484e43344efd034a34a98f60f8597f04d27"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/stage2.log",
+                          "bytes":  5624,
+                          "sha256":  "dc8109a261d93cb49f4f151890883018ffe92f7eee2be3791c07f40664122cae"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/stage3.log",
+                          "bytes":  5578,
+                          "sha256":  "1bf5c72a3abbfe01b5477a89fdeb61091bc7d1157669a16c26adbc03161b85ba"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/logs/stage4.log",
+                          "bytes":  1898,
+                          "sha256":  "3c34735fb1d092793d623555104346865989caf10ce0244c83704d38f65add0b"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/REPORT_TABLES.md",
+                          "bytes":  5135,
+                          "sha256":  "b8898b17ed37a77e39a842db7a55f7c3d0cf9462eadd30cb83cb20e6fd0581eb"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/restart_consistency.json",
+                          "bytes":  1473,
+                          "sha256":  "5cdff12e9bea847e1448c73069f4c46b77036f73f95508b1e68d0dbfd424ba01"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage1_curves.json",
+                          "bytes":  480186,
+                          "sha256":  "c74569c546b6f5bf755e8ad4283d3ab1b048e04f7ec26580c47d882fcee8ce7a"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage1_curves_partial.json",
+                          "bytes":  477621,
+                          "sha256":  "804cc7b5edfa4e28b2a53d6e1dd435359643de65f38c2bd535b1a266678049d3"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage2_controls.json",
+                          "bytes":  607465,
+                          "sha256":  "84cbd65c079e1c1aefc17f1f318e109a14623e91b1e47933fd3d56873d7a1493"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage2_controls_partial.json",
+                          "bytes":  587387,
+                          "sha256":  "ff1c1b7d26159c8a031955c9cf9e189130c8c906c27cfe71c2f2ce255fcac16b"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage3_review_filler.json",
+                          "bytes":  345764,
+                          "sha256":  "540501bc122c01bc3a8b8d73270f6fb23007493e0561252df5ccc2c80c222b7b"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage3_review_filler_partial.json",
+                          "bytes":  327265,
+                          "sha256":  "6f80f442e99ac2541fb1fcd48a3d747227eee8a23205f13cb874710b2411c443"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage4_holdout.json",
+                          "bytes":  29259,
+                          "sha256":  "e8f66f67304dd97f328647d2d995dc6cb68200d26b5c1181012d6ae56b6be3cd"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/results/stage4_timescale.json",
+                          "bytes":  17275,
+                          "sha256":  "2fb8a2763beb4d31dd057c69ea432804cb7b81e16366dbe66add4c2bb38c2b7e"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/src/exp22_lib.py",
+                          "bytes":  22016,
+                          "sha256":  "16e485698894d691a3d3bfc5089aa546b9863b2008f797be80c7f7be9d77ef8e"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/explore_configs.py",
+                          "bytes":  4364,
+                          "sha256":  "4dd891aac37d5a9a04159f9dd3165e6c9305049ab370b406d4cdbdf61db4299b"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/explore_configs2.py",
+                          "bytes":  5500,
+                          "sha256":  "3e3ea3ac928e06ef567cff8ffc5aa45833bb109ac75a18e0d55f6ea0f674a2cf"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/explore_configs3.py",
+                          "bytes":  5073,
+                          "sha256":  "eda8ef79551795dc527feb4244fe942f7872ed6af1a8533c1f3eaa47254395ef"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/pilot.py",
+                          "bytes":  3987,
+                          "sha256":  "b31485dfac3a7ab4f39138b2cf0097db847e13e62d57dab39620d859a598d8d5"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/pilot2.py",
+                          "bytes":  3852,
+                          "sha256":  "2d510bb616cf8f5d39abdf57e8c7c4d6626f0bf2a82f474ba7c2e08dca8beaea"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/run_restart.py",
+                          "bytes":  3415,
+                          "sha256":  "c1f3cf9d8d998623b18d2cf74ba12a323b390659b996e20911a335da19d47a60"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/run_stage1.py",
+                          "bytes":  5239,
+                          "sha256":  "65b6169483b21bbaa88cc3bd754a3e6f00aaa676b2711c279923b954a65b55bf"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/run_stage2.py",
+                          "bytes":  9381,
+                          "sha256":  "0d6aa47c01daa0f1e903b06811d43659898eda03416543d7ceb5e4bb67550932"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/run_stage3.py",
+                          "bytes":  6747,
+                          "sha256":  "0c534353cf1d46ea9d873f6fecb6c23e74dcc1ef9255ba29d0e1e83c4f632ffd"
+                      },
+                      {
+                          "path":  "experiments/exp22_emergent_forgetting/tools/run_stage4.py",
+                          "bytes":  5431,
+                          "sha256":  "8853cebf68bc0f7d0f0370e5c166bbd818c93a829692fecb1b463af9a2bf5591"
+                      }
+                  ]
+}

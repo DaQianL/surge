@@ -1,0 +1,177 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss_epoch_mean": 0.8169489968383666,
+      "steps": 808,
+      "val": {
+        "loss_total": 0.7929940883149492,
+        "feat_cos_loss": 0.11676377929905628,
+        "len": 0.835212822924269,
+        "q": 0.3612453988257875,
+        "style": 0.5333995229386269,
+        "cont": 0.13177474825940233,
+        "next_feat_cosine": 0.8832362205424207,
+        "len_acc": 0.6524417336950911,
+        "qmark_acc": 0.8700623309358637,
+        "style_acc": 0.814554990606105,
+        "cont_acc": 0.9525801678921314,
+        "dialogues": 1500
+      },
+      "epoch_time_s": 20.00164610000502,
+      "elapsed_s": 22.198601600000984
+    },
+    {
+      "epoch": 2,
+      "train_loss_epoch_mean": 0.7860802020324339,
+      "steps": 1616,
+      "val": {
+        "loss_total": 0.7861871579860119,
+        "feat_cos_loss": 0.1161992591112218,
+        "len": 0.8302762229391869,
+        "q": 0.35459692554270966,
+        "style": 0.5282237561459237,
+        "cont": 0.12731631274553054,
+        "next_feat_cosine": 0.8838007437421921,
+        "len_acc": 0.6541044572566418,
+        "qmark_acc": 0.8699997536679531,
+        "style_acc": 0.814554990606105,
+        "cont_acc": 0.9534931360407078,
+        "dialogues": 1500
+      },
+      "epoch_time_s": 20.294685199995,
+      "elapsed_s": 42.5107594000001
+    },
+    {
+      "epoch": 3,
+      "train_loss_epoch_mean": 0.7787180180006689,
+      "steps": 2424,
+      "val": {
+        "loss_total": 0.7802419624430068,
+        "feat_cos_loss": 0.11585925503614102,
+        "len": 0.8219432564491921,
+        "q": 0.35410567991277003,
+        "style": 0.5249121392026861,
+        "cont": 0.12558149150077333,
+        "next_feat_cosine": 0.8841407565360374,
+        "len_acc": 0.6551851325846733,
+        "qmark_acc": 0.8698787866754735,
+        "style_acc": 0.8139064273935683,
+        "cont_acc": 0.9525138583589108,
+        "dialogues": 1500
+      },
+      "epoch_time_s": 20.733378800003265,
+      "elapsed_s": 63.251652200000535
+    },
+    {
+      "epoch": 4,
+      "train_loss_epoch_mean": 0.7743390490217964,
+      "steps": 3232,
+      "val": {
+        "loss_total": 0.7796557735889516,
+        "feat_cos_loss": 0.11552216223579773,
+        "len": 0.8214031394491804,
+        "q": 0.35459570745204355,
+        "style": 0.5265438664466777,
+        "cont": 0.12274864537918821,
+        "next_feat_cosine": 0.8844778398250012,
+        "len_acc": 0.6565682177848005,
+        "qmark_acc": 0.8701848539900272,
+        "style_acc": 0.814744050198413,
+        "cont_acc": 0.9549311640414786,
+        "dialogues": 1500
+      },
+      "epoch_time_s": 20.208827300004486,
+      "elapsed_s": 83.46868520000135
+    },
+    {
+      "epoch": 5,
+      "train_loss_epoch_mean": 0.7710336651099791,
+      "steps": 4040,
+      "val": {
+        "loss_total": 0.7756922866435761,
+        "feat_cos_loss": 0.11533406186611095,
+        "len": 0.8162049727236971,
+        "q": 0.3531226395292485,
+        "style": 0.5234565449521896,
+        "cont": 0.12297119010002056,
+        "next_feat_cosine": 0.8846659368657052,
+        "len_acc": 0.6599740221145305,
+        "qmark_acc": 0.8699938807081669,
+        "style_acc": 0.8141012356636372,
+        "cont_acc": 0.9552369548919353,
+        "dialogues": 1500
+      },
+      "epoch_time_s": 20.7625945999971,
+      "elapsed_s": 104.23606029999792
+    }
+  ],
+  "config": {
+    "experiment": "SurgeMind exp1 third-layer black-box P0",
+    "run_name": "p0_mlp_h512_e5_s2",
+    "model": "mlp",
+    "args": {
+      "model": "mlp",
+      "run_name": "p0_mlp_h512_e5_s2",
+      "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+      "epochs": 5,
+      "batch_size": 32,
+      "eval_batch_size": 32,
+      "hidden": 512,
+      "rank": 8,
+      "lr": 0.001,
+      "core_lr": 0.0003,
+      "slow_lr": 1e-05,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "seed": 2,
+      "device": "auto",
+      "no_noise": false,
+      "max_train_dialogues": 0,
+      "max_val_dialogues": 1500,
+      "exclude_train_topics": "",
+      "eval_every": 400,
+      "w_feat": 1.0,
+      "w_len": 0.5,
+      "w_q": 0.2,
+      "w_style": 0.3,
+      "w_cont": 0.2,
+      "comment": "",
+      "weights": {
+        "feat": 1.0,
+        "len": 0.5,
+        "q": 0.2,
+        "style": 0.3,
+        "cont": 0.2
+      }
+    },
+    "data_path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_turns.npz",
+    "param_count": 466635,
+    "param_groups": [
+      {
+        "name": "mlp_baseline",
+        "lr": 0.001,
+        "n_params": 466635,
+        "weight_decay": 0.01
+      }
+    ],
+    "device": "cpu",
+    "torch": "2.14.1+cpu",
+    "cuda": false,
+    "gpu": null,
+    "environment": {
+      "python": "3.12.10",
+      "numpy": "1.26.4",
+      "platform": "Windows-11-10.0.26300-SP0"
+    },
+    "data_stats": {
+      "train_dialogues": 25831,
+      "val_dialogues": 3229,
+      "test_dialogues": 3230,
+      "messages_total": 380859,
+      "exclude_train_topics": []
+    },
+    "started_at": "2026-12-17T22:52:35+08:00",
+    "comment": ""
+  }
+}

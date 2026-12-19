@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "backend": "field_real_v1_512_sparse",
+  "kind": "sparse_field",
+  "n_tokens": 512,
+  "t": 120,
+  "swap_count": 0,
+  "seed": 0,
+  "rng_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": {
+        "__bigint_hex__": "3214a040cf2b019e3fc447189940f2f1"
+      },
+      "inc": {
+        "__bigint_hex__": "418ddadb3af71a82588133bc447873a9"
+      }
+    },
+    "has_uint32": 0,
+    "uinteger": 0
+  },
+  "data_npz": "D:\\SurgeMind\\product\\surge_chat_v0\\data\\real_tokens_v1_512.npz",
+  "data_sha256": "4564ae763fe5652042b73712c11424ac6640ab7f75ef203778caf9f531eceb9b",
+  "sparse_mechanics": {
+    "attention_mode": "sparse",
+    "topk": 16,
+    "cand_kc": 8,
+    "cand_ks": 8,
+    "cand_mode": "c_plus_sem",
+    "swap_pairs": "cand"
+  },
+  "sparse_mechanics_sha256": "2926b8623aded49e708009143784e90d0864e729045344267caf2d0ccd4c8216",
+  "candidate_stats": {
+    "attention_mode": "sparse",
+    "topk": 16,
+    "candidate_pairs": 5625,
+    "cand_indeg_mean": 16.0,
+    "cand_indeg_max": 112,
+    "hub_w_min": 0.1504,
+    "hub_w_max": 8.5,
+    "swap_pairs": "cand"
+  },
+  "state_sha256": "1e66960c22e7994c5061f606dd259385fe1b62ea729fd7d2fc45757149b91f4c",
+  "saved_at": "2026-12-18T19:05:02+08:00"
+}

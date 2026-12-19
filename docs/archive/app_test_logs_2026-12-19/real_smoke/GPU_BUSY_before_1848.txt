@@ -1,0 +1,15 @@
+﻿SurgeChat real-Qwen smoke: SKIPPED / PENDING ROOT ACCEPTANCE
+checked_at: 2026-12-18 18:44:47 +08:00
+
+Reason: GPU is occupied by another process (not this app / not this subagent); 8GB card would not fit a second Qwen (~3.5-4.6GB).
+
+nvidia-smi GPU:
+NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 7820 MiB, 137 MiB, 97 %
+
+nvidia-smi compute apps:
+25628, C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\python.exe, [N/A]
+
+Suggested real smoke command (run ONLY when nvidia-smi shows the card idle, e.g. used < ~1.5GB):
+D:\SurgeMind\.venv\Scripts\python.exe -X utf8 main.py --auto-test --auto-turns 2 --auto-hold-ms 9000 --conversation gui_real_smoke_<stamp> --state-dir D:\SurgeMind\app\SurgeChat\data\real_smoke_state --logs-dir D:\SurgeMind\app\SurgeChat\data\real_smoke_logs --measured-runtime-file D:\SurgeMind\app\SurgeChat\data\real_smoke_measured.json
+Evidence to inspect afterwards: logs/auto/auto_real_*.json, logs/gui/app_*.log, data/real_smoke_state/gui_real_smoke_*/session.json (param_hash_match, guard), data/real_smoke_measured.json (VRAM/params).
+For a screenshot: while auto_hold_start is in the log, run tools\capture_window.py screenshots\05_real_smoke.png

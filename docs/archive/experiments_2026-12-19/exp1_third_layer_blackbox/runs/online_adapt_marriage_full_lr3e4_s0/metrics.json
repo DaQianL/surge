@@ -1,0 +1,120 @@
+{
+  "status": "completed",
+  "run_name": "online_adapt_marriage_full_lr3e4_s0",
+  "updates": 43,
+  "wall_s": 7.122494697570801,
+  "before": {
+    "future": {
+      "loss_total": 0.7101493667472493,
+      "feat_cos_loss": 0.11133469878272577,
+      "len": 0.6980719512159174,
+      "q": 0.3561536886475303,
+      "style": 0.5339548100124706,
+      "cont": 0.09180753949013623,
+      "next_feat_cosine": 0.8886653211983767,
+      "len_acc": 0.6997974867170508,
+      "qmark_acc": 0.86017261039127,
+      "style_acc": 0.8050295629284598,
+      "cont_acc": 0.9658997004682367
+    },
+    "other_val": {
+      "loss_total": 0.6920240929252223,
+      "feat_cos_loss": 0.11326011348711817,
+      "len": 0.667276636550301,
+      "q": 0.3376498834082955,
+      "style": 0.5288310976404893,
+      "cont": 0.09473176143671337,
+      "next_feat_cosine": 0.886739897100549,
+      "len_acc": 0.7163077435995403,
+      "qmark_acc": 0.8629402361418071,
+      "style_acc": 0.7975827141811973,
+      "cont_acc": 0.9648040093873677
+    }
+  },
+  "after": {
+    "future": {
+      "loss_total": 0.7118682346560739,
+      "feat_cos_loss": 0.11077778447758067,
+      "len": 0.7022251974452626,
+      "q": 0.3555166030471975,
+      "style": 0.534917801618576,
+      "cont": 0.09199593029916286,
+      "next_feat_cosine": 0.8892222182317213,
+      "len_acc": 0.6959255717017434,
+      "qmark_acc": 0.8603260219097137,
+      "style_acc": 0.8046743355014108,
+      "cont_acc": 0.9649436257102273
+    },
+    "other_val": {
+      "loss_total": 0.6980843794973273,
+      "feat_cos_loss": 0.11409699877626017,
+      "len": 0.6731309200588026,
+      "q": 0.34124914752809626,
+      "style": 0.534764438867569,
+      "cont": 0.0937137403770497,
+      "next_feat_cosine": 0.8859030102428637,
+      "len_acc": 0.7099257864450154,
+      "qmark_acc": 0.8627867886894628,
+      "style_acc": 0.7979500764294675,
+      "cont_acc": 0.9652728030556127
+    }
+  },
+  "delta": {
+    "future_loss": 0.001718867908824584,
+    "future_loss_pct": 0.24204315166789225,
+    "future_cos": 0.0005568970333446055,
+    "future_len_acc": -0.00387191501530737,
+    "future_cont_acc": -0.0009560747580094064,
+    "other_val_loss": 0.006060286572105,
+    "other_val_loss_pct": 0.8757334656497084
+  },
+  "config": {
+    "run_name": "online_adapt_marriage_full_lr3e4_s0",
+    "pretrained_run": "p0_gru_h256_holdout_marriage_e5_s0_retry1",
+    "topic": "婚恋",
+    "heldout_topic_dialogues": 1360,
+    "stream_dialogues": 680,
+    "future_eval_dialogues": 680,
+    "other_val_eval_dialogues": 600,
+    "args": {
+      "run_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs\\p0_gru_h256_holdout_marriage_e5_s0_retry1",
+      "run_name": "online_adapt_marriage_full_lr3e4_s0",
+      "runs_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\runs",
+      "data": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\processed\\soulchat_turns.npz",
+      "topic": "婚恋",
+      "online_batch": 16,
+      "lr_fast": 0.0003,
+      "lr_core": 0.0001,
+      "lr_slow": 1e-05,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "eval_every": 5,
+      "seed": 0,
+      "device": "cpu",
+      "comment": ""
+    },
+    "param_count": 501195,
+    "param_groups": [
+      {
+        "name": "L2_fast_io_noise_heads",
+        "lr": 0.0003,
+        "n_params": 102347,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "L2_recurrent_core",
+        "lr": 0.0001,
+        "n_params": 394752,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "L3_low_rank_slow",
+        "lr": 1e-05,
+        "n_params": 4096,
+        "weight_decay": 0.01
+      }
+    ],
+    "started_at": "2026-12-17T22:44:49+08:00"
+  },
+  "finished_at": "2026-12-17T22:44:55+08:00"
+}

@@ -1,0 +1,168 @@
+{
+  "schema": "exp21_trials_forgetting_v1",
+  "created_at": "2026-12-18T20:44:50+08:00",
+  "purpose": "forgetting / state-signal retention protocol on hand-written fields (CPU) + future Qwen/StringCore A/C/D conditions",
+  "dataset": "data/forgetting_recall_synth.jsonl",
+  "sealed_test_policy": "dev may be inspected/debugged; test is final evaluation only; no test-driven tuning",
+  "state_experiments": {
+    "task_s1_retention": {
+      "items": "per-backend eligible seen items with in-vocab field_anchors (v0: 5; sparse512: 67)",
+      "ages": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "filler_turns": "age filler turns after target intro; generic cue 你还记得吗？",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "backends": [
+        "field_real",
+        "field_real_v1_512_sparse"
+      ],
+      "workers": 1
+    },
+    "task_s2s3_review_interference": {
+      "items": "balanced subset (max 15; per-backend eligible age>=2)",
+      "conditions": [
+        "none",
+        "review",
+        "similar_other"
+      ],
+      "review_at": "max(1, age//2)",
+      "distractor_at": "max(1, age//2)",
+      "seeds": [
+        0,
+        1
+      ],
+      "backends": [
+        "field_real",
+        "field_real_v1_512_sparse"
+      ],
+      "workers": 1
+    },
+    "task_s3c_conflict": {
+      "items": "anchored seen items scheduled new_conflict (per-backend eligible)",
+      "conditions": [
+        "scheduled_conflict",
+        "clean_target"
+      ],
+      "seeds": [
+        0,
+        1
+      ],
+      "backends": [
+        "field_real",
+        "field_real_v1_512_sparse"
+      ]
+    },
+    "task_s4_idle_decay": {
+      "items": "6 dev anchored seen items per backend (pref 2 / plan 2 / entity 2)",
+      "horizons": [
+        0,
+        100,
+        300,
+        600
+      ],
+      "meditation": [
+        true,
+        false
+      ],
+      "seeds": [
+        0
+      ],
+      "backends": [
+        "field_real",
+        "field_real_v1_512_sparse"
+      ]
+    },
+    "task_s5_restart": {
+      "items": "up to 4 dev anchored seen items per backend",
+      "seed": 0,
+      "backends": [
+        "field_real",
+        "field_real_v1_512_sparse"
+      ],
+      "protocol": "intro+2 fillers -> export_state -> load_state -> 2 fillers + cue; compare to uninterrupted run"
+    },
+    "v0_anchor_companion": {
+      "file": "data/v0_anchor_probes.jsonl",
+      "n": 20,
+      "note": "post-hoc dev-only diagnostic probe for v0-128 vocabulary coverage; S1 + S2S3 on field_real only; not part of 160 main set"
+    }
+  },
+  "state_metrics": [
+    "a_max_anchor",
+    "s_max_anchor",
+    "u_max_anchor",
+    "recall_p_max_anchor",
+    "phi/psi (per anchor)",
+    "any_topk (top-8)",
+    "topk_slots/topk_frac (top-k fact-word share)",
+    "top1_is_fact",
+    "ret_a/ret_s/ret_u (normalized to post-intro excess over resting baseline)",
+    "dist_* (distractor anchors)",
+    "after_cue top-k hit (generic cue 你还记得吗？)"
+  ],
+  "honesty": [
+    "state signal on 128/512 hand-written tokens, not Qwen generation recall",
+    "Qwen tokenizer not loaded: drive matching uses raw_text substring fallback",
+    "vocabulary OOV: names/foods/dates mostly have no anchors; entity anchors may be role-only (anchor_kind=role)",
+    "text history is not trimmed in any state fixture; this does not measure text-history truncation"
+  ],
+  "field_snapshot": {
+    "note": "product defaults, read-only snapshot; no product tuning in exp21",
+    "drive_ticks": 20,
+    "settle_ticks": 20,
+    "drive_strength": 3.0,
+    "max_matched_tokens": 8,
+    "meditation_during_turn": true,
+    "idle_self_talk": false,
+    "backends": {
+      "field_real": {
+        "kind": "real_field",
+        "dynamics": {
+          "lam": 3.0,
+          "sigma_a": 0.05,
+          "med_I": 0.5,
+          "med_theta": 0.86,
+          "med_w": 0.025,
+          "speak_theta": 1.1,
+          "speak_w": 0.02,
+          "recall_theta": 0.85,
+          "recall_w": 0.04,
+          "lambda_attn": 0.35,
+          "lam_s": 0.008,
+          "swap_p0": 0.004
+        },
+        "data_npz": "data/real_tokens_v0.npz"
+      },
+      "field_real_v1_512_sparse": {
+        "kind": "sparse_field",
+        "dynamics": {
+          "attention_mode": "sparse",
+          "topk": 16,
+          "cand_kc": 8,
+          "cand_ks": 8,
+          "cand_mode": "c_plus_sem",
+          "sem_gate_floor": 0.1,
+          "hub_gamma": 1.0,
+          "hub_med_extra": 0.0,
+          "hub_clip": 10.0,
+          "slow_to_fast": 0.35,
+          "med_I": 0.1,
+          "med_theta": 0.86,
+          "med_w": 0.025,
+          "swaps_on": true,
+          "swap_pairs": "cand",
+          "swap_p0": 0.004
+        },
+        "data_npz": "data/real_tokens_v1_512.npz"
+      }
+    }
+  }
+}

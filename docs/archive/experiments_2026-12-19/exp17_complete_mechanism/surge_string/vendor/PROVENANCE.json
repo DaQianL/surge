@@ -1,0 +1,11 @@
+{
+  "product_safety": {
+    "source_path": "D:\\SurgeMind\\product\\surge_chat_v0\\surge_chat\\safety.py",
+    "snapshot_path": "surge_string/vendor/product_safety_snapshot.py",
+    "vendored_path": "surge_string/safety.py",
+    "source_sha256": "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50",
+    "vendored_sha256": "8c45b979f60201fd766fce5217d7980a4199663790605c4ee774d8de548f5e20",
+    "synced_at": "2026-12-18T20:47:41+08:00",
+    "note": "vendored = verbatim product snapshot + exp17 logic_sha256() helper; re-run scripts/sync_product_safety.py after product safety.py changes; tests compare against the pinned snapshot and report live drift."
+  }
+}

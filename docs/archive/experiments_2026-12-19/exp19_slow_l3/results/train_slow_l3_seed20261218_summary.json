@@ -1,0 +1,93 @@
+{
+  "mode": "slow",
+  "best": {
+    "score": 2.834070584144412,
+    "step": 150,
+    "nat": {
+      "nll_reply": 2.8645621203029568,
+      "reply_tokens": 2337,
+      "nll_all": 2.723030086076284,
+      "nll_fact": null,
+      "n": 64
+    },
+    "synth": {
+      "nll_reply": 2.6627755841383567,
+      "reply_tokens": 416,
+      "nll_all": 2.0438434174832176,
+      "nll_fact": 5.164196296691895,
+      "n": 64
+    }
+  },
+  "step": 150,
+  "params": {
+    "slow": 2445352
+  },
+  "total_trainable_params": 2445352,
+  "args": {
+    "mode": "slow",
+    "out": "checkpoints\\slow_l3_seed20261218.pt",
+    "data_dir": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\data",
+    "batch": 4,
+    "max_steps": 150,
+    "lr": 0.0015,
+    "wd": 0.01,
+    "eval_every": 25,
+    "patience": 10,
+    "seed": 20261218,
+    "device": "cuda",
+    "max_mem": 256,
+    "resume": "",
+    "smoke": false,
+    "fake": false,
+    "fake_hidden": 64,
+    "limit_train": 0,
+    "limit_dev": 0,
+    "_n_train_nat": 9000,
+    "_n_train_synth": 1600
+  },
+  "train_rows": 10600,
+  "epochs_completed": 0,
+  "elapsed_s": 522.5,
+  "out": "checkpoints\\slow_l3_seed20261218.pt",
+  "slow_describe": {
+    "params": 2445352,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "tau_messages": [
+      0.768,
+      1.555,
+      3.0449,
+      6.1699,
+      12.2062,
+      24.3434,
+      48.8902,
+      97.4409
+    ],
+    "tau_turns": [
+      0.384,
+      0.7775,
+      1.5224,
+      3.085,
+      6.1031,
+      12.1717,
+      24.4451,
+      48.7204
+    ],
+    "alpha_per_message": [
+      0.72805,
+      0.47432,
+      0.27994,
+      0.14962,
+      0.07866,
+      0.04025,
+      0.02025,
+      0.01021
+    ],
+    "prefix_shape": [
+      6,
+      2048
+    ],
+    "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+  }
+}

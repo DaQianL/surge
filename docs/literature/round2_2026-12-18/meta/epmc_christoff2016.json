@@ -1,0 +1,310 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/nrn.2016.113\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 5,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "27654862",
+        "source": "MED",
+        "pmid": "27654862",
+        "doi": "10.1038/nrn.2016.113",
+        "title": "Mind-wandering as spontaneous thought: a dynamic framework.",
+        "authorString": "Christoff K, Irving ZC, Fox KC, Spreng RN, Andrews-Hanna JR.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Christoff K",
+              "lastName": "Christoff",
+              "firstName": "Kalina",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychology, University of British Columbia, 2136 West Mall, Vancouver, British Columbia, V6T 1Z4, Canada."
+                  },
+                  {
+                    "affiliation": "Centre for Brain Health, University of British Columbia, 2211 Wesbrook Mall, Vancouver, British Columbia, V6T 2B5, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Irving ZC",
+              "lastName": "Irving",
+              "firstName": "Zachary C",
+              "initials": "ZC",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6621-5202"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departments of Philosophy and Psychology, University of California, Berkeley, California 94720, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fox KC",
+              "lastName": "Fox",
+              "firstName": "Kieran C R",
+              "initials": "KC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychology, University of British Columbia, 2136 West Mall, Vancouver, British Columbia, V6T 1Z4, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Spreng RN",
+              "lastName": "Spreng",
+              "firstName": "R Nathan",
+              "initials": "RN",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1530-8916"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Brain and Cognition, Department of Human Development, Cornell University."
+                  },
+                  {
+                    "affiliation": "Human Neuroscience Institute, Cornell University, Ithaca, New York 14853, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Andrews-Hanna JR",
+              "lastName": "Andrews-Hanna",
+              "firstName": "Jessica R",
+              "initials": "JR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Cognitive Science, University of Colorado Boulder, UCB 594, Boulder, Colorado 80309-0594, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6621-5202"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1530-8916"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "11",
+          "volume": "17",
+          "journalIssueId": 2464221,
+          "dateOfPublication": "2016 Nov",
+          "monthOfPublication": 11,
+          "yearOfPublication": 2016,
+          "journal": {
+            "medlineAbbreviation": "Nat Rev Neurosci",
+            "title": "Nature reviews. Neuroscience",
+            "essn": "1471-0048",
+            "issn": "1471-003X",
+            "nlmid": "100962781",
+            "isoabbreviation": "Nat Rev Neurosci"
+          },
+          "printPublicationDate": "2016-11-01"
+        },
+        "pubYear": "2016",
+        "pageInfo": "718-731",
+        "abstractText": "Most research on mind-wandering has characterized it as a mental state with contents that are task unrelated or stimulus independent. However, the dynamics of mind-wandering - how mental states change over time - have remained largely neglected. Here, we introduce a dynamic framework for understanding mind-wandering and its relationship to the recruitment of large-scale brain networks. We propose that mind-wandering is best understood as a member of a family of spontaneous-thought phenomena that also includes creative thought and dreaming. This dynamic framework can shed new light on mental disorders that are marked by alterations in spontaneous thought, including depression, anxiety and attention deficit hyperactivity disorder.",
+        "affiliation": "Department of Psychology, University of British Columbia, 2136 West Mall, Vancouver, British Columbia, V6T 1Z4, Canada.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DG",
+                    "qualifierName": "diagnostic imaging"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Nerve Net",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DG",
+                    "qualifierName": "diagnostic imaging"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Magnetic Resonance Imaging",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Fantasy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Thinking",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Attention",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mental Disorders",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DG",
+                    "qualifierName": "diagnostic imaging"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PP",
+                    "qualifierName": "physiopathology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PX",
+                    "qualifierName": "psychology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/nrn.2016.113"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 899,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2017-05-31",
+        "dateOfCreation": "2016-09-23",
+        "dateOfRevision": "2026-10-10",
+        "electronicPublicationDate": "2016-09-22",
+        "firstPublicationDate": "2016-09-22",
+        "firstIndexDate": "2016-09-24",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

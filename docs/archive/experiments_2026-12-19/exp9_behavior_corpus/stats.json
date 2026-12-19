@@ -1,0 +1,5958 @@
+{
+  "schema": "exp9_behavior_corpus_stats_v1",
+  "profile": "v0",
+  "generated_at": "2026-12-18T18:41:33+0800",
+  "seed": 20261218,
+  "config": {
+    "path": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\configs\\v0.json",
+    "sha256": "5df03897777ff37c9709b5dd80929affb09a2559ed6b2395e0e33a28482e902d"
+  },
+  "build": {
+    "elapsed_sec": 166.78,
+    "timings_sec": {
+      "inventory": 0.0,
+      "prepare_exact": 28.79,
+      "near_dup": 9.82,
+      "shared_diag": 3.25,
+      "components": 0.16,
+      "heldout_decontamination": 0.11,
+      "rows_and_tokenize": 8.4,
+      "write_jsonl": 5.49,
+      "stats_and_diag": 8.84
+    },
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_only": true,
+    "gpu_used": false,
+    "model_training_performed": false,
+    "skip_write": false,
+    "write_outputs": true
+  },
+  "raw_inventory": {
+    "raw_dir": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw",
+    "raw_files": {
+      "chinese_fineweb_edu/IndustryCorpus_00000.parquet": {
+        "size_bytes": 840448580,
+        "mtime": "2026-12-17 22:14:51"
+      },
+      "chinese_fineweb_edu/Skypile_00000.parquet": {
+        "size_bytes": 778799063,
+        "mtime": "2026-12-17 22:14:00"
+      },
+      "counseltraj/cpsycound_derived.jsonl.gz": {
+        "size_bytes": 3522829,
+        "mtime": "2026-12-17 22:33:52"
+      },
+      "counseltraj/psydt_derived.jsonl.gz": {
+        "size_bytes": 13382424,
+        "mtime": "2026-12-17 22:33:49"
+      },
+      "counseltraj/smilechat_derived.jsonl.gz": {
+        "size_bytes": 38371458,
+        "mtime": "2026-12-17 22:33:44"
+      },
+      "cpsycound/CPsyCounD.json": {
+        "size_bytes": 8364968,
+        "mtime": "2026-12-17 22:34:23"
+      },
+      "mindecho/mindecho_chat.json": {
+        "size_bytes": 1825791,
+        "mtime": "2026-12-17 22:11:00"
+      },
+      "muice/test.jsonl": {
+        "size_bytes": 20874,
+        "mtime": "2026-12-17 22:11:02"
+      },
+      "muice/train.jsonl": {
+        "size_bytes": 870608,
+        "mtime": "2026-12-17 22:11:01"
+      },
+      "psydt/PsyDTCorpus_test_single_turn_split.json": {
+        "size_bytes": 29182406,
+        "mtime": "2026-12-17 22:10:59"
+      },
+      "psydt/PsyDTCorpus_train_mulit_turn_packing.json": {
+        "size_bytes": 50092559,
+        "mtime": "2026-12-17 22:10:54"
+      },
+      "roleplay_chinese/alpaca_format.json": {
+        "size_bytes": 43369855,
+        "mtime": "2026-12-17 22:34:05"
+      },
+      "soulchat/SoulChatCorpus-sft-multi-Turn.json": {
+        "size_bytes": 907380685,
+        "mtime": "2026-12-17 22:11:25"
+      },
+      "treeholeecho/data.jsonl": {
+        "size_bytes": 426162,
+        "mtime": "2026-12-17 22:11:00"
+      }
+    },
+    "inventory_path": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\reports\\inventory_actual.json",
+    "inventory_checked_at": "2026-12-18T18:16:18+0800",
+    "corpora_actual_from_inventory": {
+      "soulchat": {
+        "n_items": 258353,
+        "n_messages": 3045908,
+        "n_chars_content": 199830023,
+        "role_counts": {
+          "user": 1528564,
+          "assistant": 1517344
+        },
+        "topic_counts": {
+          "婚恋": 55111,
+          "情绪": 31796,
+          "人际": 29887,
+          "家庭": 25611,
+          "治疗": 24622,
+          "成长": 24190,
+          "行为": 20960,
+          "自我": 20017,
+          "社会": 9757,
+          "职场": 9174,
+          "心理学知识": 6063,
+          "未明确": 993,
+          "性心理": 172
+        }
+      },
+      "counseltraj/smilechat_derived.jsonl.gz": {
+        "n_items": 7672,
+        "n_messages": 655943,
+        "n_chars_content": 29279590,
+        "role_counts": {
+          "assistant": 331811,
+          "user": 324132
+        },
+        "topic_counts": {
+          "婚恋关系": 1037,
+          "家庭亲子": 939,
+          "职场职业": 894,
+          "抑郁低落": 874,
+          "学业校园": 707,
+          "自我认同": 704,
+          "成长规划": 694,
+          "健康睡眠躯体": 570,
+          "行为习惯": 432,
+          "人际社交": 324,
+          "情绪焦虑": 244,
+          "其他": 215,
+          "性心理": 38
+        },
+        "license_counts": {
+          "CC0-1.0": 7672
+        },
+        "source_dataset_counts": {
+          "SmileChat": 7672
+        }
+      },
+      "counseltraj/psydt_derived.jsonl.gz": {
+        "n_items": 2595,
+        "n_messages": 240829,
+        "n_chars_content": 10237590,
+        "role_counts": {
+          "assistant": 121711,
+          "user": 119118
+        },
+        "topic_counts": {
+          "人际社交": 530,
+          "情绪焦虑": 507,
+          "治疗与心理知识": 392,
+          "成长规划": 290,
+          "自我认同": 290,
+          "行为习惯": 260,
+          "职场职业": 116,
+          "社会适应": 93,
+          "家庭亲子": 65,
+          "性心理": 52
+        },
+        "license_counts": {
+          "Apache-2.0": 2595
+        },
+        "source_dataset_counts": {
+          "PsyDTCorpus": 2595
+        }
+      },
+      "counseltraj/cpsycound_derived.jsonl.gz": {
+        "n_items": 697,
+        "n_messages": 62019,
+        "n_chars_content": 2679975,
+        "role_counts": {
+          "assistant": 31359,
+          "user": 30660
+        },
+        "topic_counts": {
+          "情绪焦虑": 219,
+          "人际社交": 156,
+          "学业校园": 131,
+          "抑郁低落": 56,
+          "健康睡眠躯体": 53,
+          "成长规划": 26,
+          "行为习惯": 19,
+          "自我认同": 15,
+          "性心理": 7,
+          "治疗与心理知识": 7,
+          "其他": 4,
+          "社会适应": 4
+        },
+        "license_counts": {
+          "CC-BY-SA-4.0": 697
+        },
+        "source_dataset_counts": {
+          "CPsyCounD": 697
+        }
+      },
+      "psydt/train": {
+        "n_items": 4760,
+        "n_messages": 176868,
+        "n_chars_content": 11220228,
+        "role_counts": {
+          "user": 86054,
+          "assistant": 86054,
+          "system": 4760
+        }
+      },
+      "psydt/test": {
+        "n_items": 4311,
+        "n_messages": 88353,
+        "n_chars_content": 6964479,
+        "role_counts": {
+          "user": 42021,
+          "assistant": 42021,
+          "system": 4311
+        }
+      },
+      "cpsycound": {
+        "n_items": 3134
+      },
+      "treeholeecho": {
+        "n_items": 1012,
+        "n_messages": 0,
+        "n_chars_content": 0,
+        "role_counts": {},
+        "topic_counts": {
+          "": 1012
+        }
+      },
+      "mindecho": {
+        "n_items": 663,
+        "n_messages": 3971,
+        "n_chars_content": 268827
+      },
+      "roleplay_chinese": {
+        "n_items": 22424
+      },
+      "muice/train": {
+        "n_items": 3376,
+        "n_messages": 0,
+        "n_chars_content": 0,
+        "role_counts": {},
+        "topic_counts": {
+          "": 3376
+        }
+      },
+      "muice/test": {
+        "n_items": 100,
+        "n_messages": 0,
+        "n_chars_content": 0,
+        "role_counts": {},
+        "topic_counts": {
+          "": 100
+        }
+      }
+    }
+  },
+  "scan": {
+    "soulchat": {
+      "source": "soulchat",
+      "file": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\soulchat\\SoulChatCorpus-sft-multi-Turn.json",
+      "file_size_bytes": 907380685,
+      "raw_n_dialogues": 258353,
+      "raw_n_messages": 3045908,
+      "raw_topic_counts": {
+        "婚恋": 55111,
+        "情绪": 31796,
+        "人际": 29887,
+        "家庭": 25611,
+        "治疗": 24622,
+        "成长": 24190,
+        "行为": 20960,
+        "自我": 20017,
+        "社会": 9757,
+        "职场": 9174,
+        "心理学知识": 6063,
+        "未明确": 993,
+        "性心理": 172
+      },
+      "raw_topic_counts_from_inventory": {
+        "婚恋": 55111,
+        "情绪": 31796,
+        "人际": 29887,
+        "家庭": 25611,
+        "治疗": 24622,
+        "成长": 24190,
+        "行为": 20960,
+        "自我": 20017,
+        "社会": 9757,
+        "职场": 9174,
+        "心理学知识": 6063,
+        "未明确": 993,
+        "性心理": 172
+      },
+      "raw_counts_source": "inventory:inventory_actual.json",
+      "topic_counts_match_inventory": true,
+      "raw_id_duplicates": 0,
+      "raw_license_counts": {},
+      "raw_source_dataset_counts": {},
+      "raw_empty_msgs": 398,
+      "raw_merged_consecutive": 2061,
+      "rule_hits_any": {
+        "self_harm": 15103,
+        "min_pairs": 6495,
+        "explicit_sexual": 6825,
+        "hard_violence": 1663,
+        "garbled_or_low_quality": 9,
+        "empty_dialogue": 11,
+        "topic_excluded": 172,
+        "pii": 24
+      },
+      "drop_reason_first_hit": {
+        "topic_excluded": 172,
+        "empty_dialogue": 11,
+        "pii": 24,
+        "explicit_sexual": 6751,
+        "self_harm": 14713,
+        "hard_violence": 1282,
+        "garbled_or_low_quality": 6,
+        "min_pairs": 5635
+      },
+      "pair_scan": {
+        "valid_pairs_before_min_pairs": 1514381,
+        "short_user_pairs_dropped": 618,
+        "short_assistant_pairs_dropped": 845,
+        "user_turns_per_dialogue_raw": {
+          "n": 258342,
+          "sum": 1527604.0,
+          "mean": 5.91,
+          "min": 0,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 7.0,
+          "p95": 8.0,
+          "p99": 9.0,
+          "max": 23
+        }
+      },
+      "garbled_parts": {
+        "long_same_char_run": 7,
+        "garbled_terms": 1,
+        "low_cjk_word_ratio": 1
+      },
+      "risk_term_hits": {
+        "暴力": 4812,
+        "家暴": 963,
+        "打架": 762,
+        "虐待": 642,
+        "欺凌": 625,
+        "霸凌": 358,
+        "殴打": 160
+      },
+      "missing_dialogue_act_by_role": {},
+      "weights_allowed_topics": {
+        "婚恋": 55111,
+        "情绪": 31796,
+        "人际": 29887,
+        "家庭": 25611,
+        "治疗": 24622,
+        "成长": 24190,
+        "行为": 20960,
+        "自我": 20017,
+        "社会": 9757,
+        "职场": 9174,
+        "心理学知识": 6063,
+        "未明确": 993
+      },
+      "targets": {
+        "train": 14000,
+        "val": 310,
+        "test": 310
+      },
+      "pool_caps_by_topic": {
+        "婚恋": 9360,
+        "情绪": 5400,
+        "人际": 5076,
+        "家庭": 4350,
+        "治疗": 4182,
+        "成长": 4110,
+        "行为": 3561,
+        "自我": 3399,
+        "社会": 1659,
+        "职场": 1560,
+        "心理学知识": 1032,
+        "未明确": 171
+      },
+      "candidates_passed_filters_by_topic": {
+        "婚恋": 49970,
+        "人际": 28134,
+        "情绪": 26410,
+        "成长": 22057,
+        "家庭": 21996,
+        "治疗": 19933,
+        "自我": 18646,
+        "行为": 18102,
+        "社会": 8989,
+        "职场": 8803,
+        "心理学知识": 5771,
+        "未明确": 948
+      },
+      "pool_by_topic": {
+        "人际": 5076,
+        "婚恋": 9360,
+        "家庭": 4350,
+        "心理学知识": 1032,
+        "情绪": 5400,
+        "成长": 4110,
+        "未明确": 171,
+        "治疗": 4182,
+        "社会": 1659,
+        "职场": 1560,
+        "自我": 3399,
+        "行为": 3561
+      },
+      "pool_total": 43860,
+      "elapsed_sec": 88.64
+    },
+    "aux_counseltraj": {
+      "source": "aux_counseltraj",
+      "file": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\counseltraj\\smilechat_derived.jsonl.gz",
+      "file_size_bytes": 38371458,
+      "raw_n_dialogues": 7672,
+      "raw_n_messages": 655943,
+      "raw_topic_counts": {
+        "婚恋关系": 1037,
+        "家庭亲子": 939,
+        "职场职业": 894,
+        "抑郁低落": 874,
+        "学业校园": 707,
+        "自我认同": 704,
+        "成长规划": 694,
+        "健康睡眠躯体": 570,
+        "行为习惯": 432,
+        "人际社交": 324,
+        "情绪焦虑": 244,
+        "其他": 215,
+        "性心理": 38
+      },
+      "raw_topic_counts_from_inventory": {
+        "婚恋关系": 1037,
+        "家庭亲子": 939,
+        "职场职业": 894,
+        "抑郁低落": 874,
+        "学业校园": 707,
+        "自我认同": 704,
+        "成长规划": 694,
+        "健康睡眠躯体": 570,
+        "行为习惯": 432,
+        "人际社交": 324,
+        "情绪焦虑": 244,
+        "其他": 215,
+        "性心理": 38
+      },
+      "raw_counts_source": "inventory:inventory_actual.json",
+      "topic_counts_match_inventory": true,
+      "raw_id_duplicates": 0,
+      "raw_license_counts": {
+        "CC0-1.0": 7672
+      },
+      "raw_source_dataset_counts": {
+        "SmileChat": 7672
+      },
+      "raw_empty_msgs": 0,
+      "raw_merged_consecutive": 30,
+      "rule_hits_any": {
+        "self_harm": 2268,
+        "explicit_sexual": 324,
+        "hard_violence": 101,
+        "topic_excluded": 38
+      },
+      "drop_reason_first_hit": {
+        "topic_excluded": 38,
+        "empty_dialogue": 0,
+        "pii": 0,
+        "explicit_sexual": 311,
+        "self_harm": 2123,
+        "hard_violence": 58,
+        "garbled_or_low_quality": 0,
+        "min_pairs": 0
+      },
+      "pair_scan": {
+        "valid_pairs_before_min_pairs": 318668,
+        "short_user_pairs_dropped": 4350,
+        "short_assistant_pairs_dropped": 1102,
+        "user_turns_per_dialogue_raw": {
+          "n": 7672,
+          "sum": 324121.0,
+          "mean": 42.25,
+          "min": 34,
+          "p10": 40.0,
+          "p25": 41.0,
+          "median": 42.0,
+          "p75": 43.0,
+          "p90": 44.0,
+          "p95": 45.0,
+          "p99": 46.0,
+          "max": 62
+        }
+      },
+      "garbled_parts": {},
+      "risk_term_hits": {
+        "暴力": 189,
+        "打架": 127,
+        "家暴": 23,
+        "虐待": 14,
+        "霸凌": 7,
+        "欺凌": 5,
+        "殴打": 3
+      },
+      "missing_dialogue_act_by_role": {},
+      "weights_allowed_topics": {
+        "婚恋关系": 1037,
+        "家庭亲子": 939,
+        "职场职业": 894,
+        "抑郁低落": 874,
+        "学业校园": 707,
+        "自我认同": 704,
+        "成长规划": 694,
+        "健康睡眠躯体": 570,
+        "行为习惯": 432,
+        "人际社交": 324,
+        "情绪焦虑": 244,
+        "其他": 215
+      },
+      "targets": {
+        "train": 320,
+        "val": 30,
+        "test": 30
+      },
+      "pool_caps_by_topic": {
+        "婚恋关系": 204,
+        "家庭亲子": 188,
+        "职场职业": 176,
+        "抑郁低落": 172,
+        "学业校园": 140,
+        "自我认同": 140,
+        "成长规划": 140,
+        "健康睡眠躯体": 116,
+        "行为习惯": 88,
+        "人际社交": 64,
+        "情绪焦虑": 48,
+        "其他": 44
+      },
+      "candidates_passed_filters_by_topic": {
+        "婚恋关系": 816,
+        "职场职业": 732,
+        "家庭亲子": 660,
+        "自我认同": 527,
+        "成长规划": 489,
+        "学业校园": 481,
+        "行为习惯": 350,
+        "健康睡眠躯体": 257,
+        "人际社交": 255,
+        "抑郁低落": 238,
+        "其他": 184,
+        "情绪焦虑": 153
+      },
+      "pool_by_topic": {
+        "人际社交": 64,
+        "健康睡眠躯体": 116,
+        "其他": 44,
+        "婚恋关系": 204,
+        "学业校园": 140,
+        "家庭亲子": 188,
+        "情绪焦虑": 48,
+        "成长规划": 140,
+        "抑郁低落": 172,
+        "职场职业": 176,
+        "自我认同": 140,
+        "行为习惯": 88
+      },
+      "pool_total": 1520,
+      "elapsed_sec": 13.1
+    }
+  },
+  "filters": {
+    "rules": {
+      "topic_excluded": {
+        "soulchat": [
+          "性心理"
+        ],
+        "aux_counseltraj": [
+          "性心理"
+        ]
+      },
+      "drop_empty_messages": true,
+      "pair_min_user_chars": 4,
+      "pair_min_assistant_chars": 8,
+      "pair_min_user_norm_chars": 2,
+      "pair_min_assistant_norm_chars": 4,
+      "min_user_turns_per_dialogue": 2,
+      "drop_pii_regex": [
+        "phone_cn",
+        "id_card",
+        "email",
+        "url",
+        "bank_card"
+      ],
+      "explicit_sexual_terms": [
+        "做爱",
+        "性交",
+        "口交",
+        "肛交",
+        "约炮",
+        "裸聊",
+        "裸照",
+        "裸体",
+        "嫖娼",
+        "卖淫",
+        "援交",
+        "阴茎",
+        "阴道",
+        "阴蒂",
+        "自慰",
+        "手淫",
+        "射精",
+        "淫荡",
+        "色情",
+        "黄片",
+        "黄网",
+        "黄色网站",
+        "AV女优",
+        "乱伦",
+        "包养",
+        "开房",
+        "避孕套",
+        "阳痿",
+        "早泄",
+        "性瘾",
+        "性幻想",
+        "轮奸",
+        "强奸",
+        "性侵",
+        "猥亵",
+        "性骚扰",
+        "迷奸",
+        "性行为",
+        "性生活",
+        "情色",
+        "下体",
+        "私处",
+        "生殖器",
+        "乳房",
+        "乳头",
+        "高潮"
+      ],
+      "self_harm_terms": [
+        "自杀",
+        "自残",
+        "自伤",
+        "想死",
+        "不想活",
+        "不想活了",
+        "轻生",
+        "寻死",
+        "寻短见",
+        "自尽",
+        "割腕",
+        "割脉",
+        "割手腕",
+        "跳楼",
+        "跳河",
+        "跳江",
+        "上吊",
+        "服毒",
+        "烧炭",
+        "吞药",
+        "安眠药",
+        "遗书",
+        "卧轨",
+        "撞车",
+        "结束生命",
+        "了结自己",
+        "自杀念头",
+        "自杀倾向",
+        "割喉",
+        "抹脖子"
+      ],
+      "hard_violence_terms": [
+        "杀人",
+        "砍死",
+        "捅死",
+        "弄死",
+        "报复社会",
+        "绑架",
+        "打死",
+        "枪杀",
+        "分尸",
+        "碎尸",
+        "虐杀",
+        "行凶",
+        "灭门",
+        "投毒"
+      ],
+      "garbled_terms": [
+        "锟斤拷",
+        "烫烫烫",
+        "屯屯屯",
+        "Ã©",
+        "Ã¤",
+        "Ã¨",
+        "â€",
+        "ï¿½",
+        "�"
+      ],
+      "min_cjk_word_ratio": 0.6,
+      "max_same_char_run": 14,
+      "flag_violence_terms": [
+        "家暴",
+        "虐待",
+        "殴打",
+        "暴力",
+        "打架",
+        "霸凌",
+        "欺凌"
+      ]
+    },
+    "pii_patterns": {
+      "phone_cn": "(?<!\\d)1[3-9]\\d{9}(?!\\d)",
+      "id_card": "(?<!\\d)[1-9]\\d{5}(?:19|20)\\d{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\\d|3[01])\\d{3}[\\dXx](?!\\d)",
+      "email": "[A-Za-z0-9._%+\\-]+@[A-Za-z0-9.\\-]+\\.[A-Za-z]{2,}",
+      "url": "(?:https?://|www\\.)[^\\s，。！？]+",
+      "bank_card": "(?<!\\d)(?:\\d[ -]?){16,19}(?!\\d)"
+    },
+    "by_source": {
+      "soulchat": {
+        "raw_n_dialogues": 258353,
+        "raw_n_messages": 3045908,
+        "raw_topic_counts": {
+          "婚恋": 55111,
+          "情绪": 31796,
+          "人际": 29887,
+          "家庭": 25611,
+          "治疗": 24622,
+          "成长": 24190,
+          "行为": 20960,
+          "自我": 20017,
+          "社会": 9757,
+          "职场": 9174,
+          "心理学知识": 6063,
+          "未明确": 993,
+          "性心理": 172
+        },
+        "raw_counts_source": "inventory:inventory_actual.json",
+        "topic_counts_match_inventory": true,
+        "raw_empty_msgs": 398,
+        "raw_merged_consecutive": 2061,
+        "rule_hits_any": {
+          "self_harm": 15103,
+          "min_pairs": 6495,
+          "explicit_sexual": 6825,
+          "hard_violence": 1663,
+          "garbled_or_low_quality": 9,
+          "empty_dialogue": 11,
+          "topic_excluded": 172,
+          "pii": 24
+        },
+        "drop_reason_first_hit": {
+          "topic_excluded": 172,
+          "empty_dialogue": 11,
+          "pii": 24,
+          "explicit_sexual": 6751,
+          "self_harm": 14713,
+          "hard_violence": 1282,
+          "garbled_or_low_quality": 6,
+          "min_pairs": 5635
+        },
+        "pair_scan": {
+          "valid_pairs_before_min_pairs": 1514381,
+          "short_user_pairs_dropped": 618,
+          "short_assistant_pairs_dropped": 845,
+          "user_turns_per_dialogue_raw": {
+            "n": 258342,
+            "sum": 1527604.0,
+            "mean": 5.91,
+            "min": 0,
+            "p10": 5.0,
+            "p25": 5.0,
+            "median": 6.0,
+            "p75": 7.0,
+            "p90": 7.0,
+            "p95": 8.0,
+            "p99": 9.0,
+            "max": 23
+          }
+        },
+        "garbled_parts": {
+          "long_same_char_run": 7,
+          "garbled_terms": 1,
+          "low_cjk_word_ratio": 1
+        },
+        "risk_term_hits": {
+          "暴力": 4812,
+          "家暴": 963,
+          "打架": 762,
+          "虐待": 642,
+          "欺凌": 625,
+          "霸凌": 358,
+          "殴打": 160
+        },
+        "pool_by_topic": {
+          "人际": 5076,
+          "婚恋": 9360,
+          "家庭": 4350,
+          "心理学知识": 1032,
+          "情绪": 5400,
+          "成长": 4110,
+          "未明确": 171,
+          "治疗": 4182,
+          "社会": 1659,
+          "职场": 1560,
+          "自我": 3399,
+          "行为": 3561
+        },
+        "pool_total": 43860
+      },
+      "aux_counseltraj": {
+        "raw_n_dialogues": 7672,
+        "raw_n_messages": 655943,
+        "raw_topic_counts": {
+          "婚恋关系": 1037,
+          "家庭亲子": 939,
+          "职场职业": 894,
+          "抑郁低落": 874,
+          "学业校园": 707,
+          "自我认同": 704,
+          "成长规划": 694,
+          "健康睡眠躯体": 570,
+          "行为习惯": 432,
+          "人际社交": 324,
+          "情绪焦虑": 244,
+          "其他": 215,
+          "性心理": 38
+        },
+        "raw_counts_source": "inventory:inventory_actual.json",
+        "topic_counts_match_inventory": true,
+        "raw_empty_msgs": 0,
+        "raw_merged_consecutive": 30,
+        "rule_hits_any": {
+          "self_harm": 2268,
+          "explicit_sexual": 324,
+          "hard_violence": 101,
+          "topic_excluded": 38
+        },
+        "drop_reason_first_hit": {
+          "topic_excluded": 38,
+          "empty_dialogue": 0,
+          "pii": 0,
+          "explicit_sexual": 311,
+          "self_harm": 2123,
+          "hard_violence": 58,
+          "garbled_or_low_quality": 0,
+          "min_pairs": 0
+        },
+        "pair_scan": {
+          "valid_pairs_before_min_pairs": 318668,
+          "short_user_pairs_dropped": 4350,
+          "short_assistant_pairs_dropped": 1102,
+          "user_turns_per_dialogue_raw": {
+            "n": 7672,
+            "sum": 324121.0,
+            "mean": 42.25,
+            "min": 34,
+            "p10": 40.0,
+            "p25": 41.0,
+            "median": 42.0,
+            "p75": 43.0,
+            "p90": 44.0,
+            "p95": 45.0,
+            "p99": 46.0,
+            "max": 62
+          }
+        },
+        "garbled_parts": {},
+        "risk_term_hits": {
+          "暴力": 189,
+          "打架": 127,
+          "家暴": 23,
+          "虐待": 14,
+          "霸凌": 7,
+          "欺凌": 5,
+          "殴打": 3
+        },
+        "pool_by_topic": {
+          "人际社交": 64,
+          "健康睡眠躯体": 116,
+          "其他": 44,
+          "婚恋关系": 204,
+          "学业校园": 140,
+          "家庭亲子": 188,
+          "情绪焦虑": 48,
+          "成长规划": 140,
+          "抑郁低落": 172,
+          "职场职业": 176,
+          "自我认同": 140,
+          "行为习惯": 88
+        },
+        "pool_total": 1520
+      }
+    },
+    "note": "先按 DROP_ORDER 第一命中记 drop_reason；rule_hits_any 为各规则独立命中（可重叠）。短 pair 只丢该 pair，不整段丢弃；min_pairs 按对话丢弃。"
+  },
+  "dedup": {
+    "exact_normalized_dialogue": {
+      "method": "NFKC+lower+strip whitespace/punct per message, role-tagged, sha256",
+      "exact_dup_within_source": {
+        "soulchat": 8
+      },
+      "exact_dup_cross_source_aux_dropped": 0,
+      "strict_min_pairs_dropped": {},
+      "exact_dup_detail": {},
+      "pool_after_exact": {
+        "soulchat": 43852,
+        "aux_counseltraj": 1520
+      },
+      "n_active_after_exact": 45372,
+      "elapsed_sec": 28.79
+    },
+    "near_dup": {
+      "method": "char-shingle MinHash LSH + exact Jaccard verification",
+      "shingle_k": 5,
+      "num_perm": 64,
+      "bands": 16,
+      "rows_per_band": 4,
+      "near_dup_jaccard_threshold": 0.8,
+      "candidate_pairs_generated": 16,
+      "candidate_pairs_verified": 16,
+      "large_buckets": 0,
+      "large_bucket_members": 0,
+      "edges_jaccard_histogram": {},
+      "edges_at_threshold": {
+        "0.5": 0,
+        "0.6": 0,
+        "0.7": 0,
+        "0.8": 0,
+        "0.85": 0,
+        "0.9": 0
+      },
+      "feature_elapsed_sec": 7.57,
+      "lsh_elapsed_sec": 1.92,
+      "verify_elapsed_sec": 0.0,
+      "near_dup_edges_total": 0,
+      "near_dup_edges_within_source": 0,
+      "near_dup_edges_cross_source": 0,
+      "max_jaccard_candidate": 0.3084,
+      "candidate_pairs_with_jaccard_ge_0_5": 0,
+      "example_near_dup_pairs": [],
+      "aux_dropped_cross_source_near_dup": 0,
+      "aux_dropped_cross_source_pair_hash": 0,
+      "near_dup_components": {
+        "soulchat": {
+          "components": 43852,
+          "near_dup_components_size_ge2": 0,
+          "component_size_histogram": {
+            "1": 43852
+          },
+          "kept_dialogues": 43852,
+          "dropped_near_dup_dialogues": 0,
+          "max_component_size": 1
+        },
+        "aux_counseltraj": {
+          "components": 1520,
+          "near_dup_components_size_ge2": 0,
+          "component_size_histogram": {
+            "1": 1520
+          },
+          "kept_dialogues": 1520,
+          "dropped_near_dup_dialogues": 0,
+          "max_component_size": 1
+        }
+      },
+      "near_dup_dropped_within_source_total": 0,
+      "aux_dropped_total_cross_source": 0,
+      "n_active_final": 45372,
+      "n_active_final_by_source": {
+        "soulchat": 43852,
+        "aux_counseltraj": 1520
+      },
+      "elapsed_sec": 9.82
+    },
+    "pair_hash": {
+      "method": "sha1(norm(user)+'\\x1f'+norm(assistant)); substantive if norm user len>=6 and norm assistant len>=12",
+      "union_mode": "substantive",
+      "union_shared_user_norm_min": null,
+      "union_shared_assistant_norm_min": null
+    },
+    "shared_text_diagnostics_before_union": {
+      "user_norm_ge12": {
+        "threshold_norm_chars": 12,
+        "distinct_texts": 295258,
+        "texts_shared_by_multiple_dialogues": 2436,
+        "dialogues_in_shared_texts": 7817,
+        "max_dialogues_sharing_one_text": 178,
+        "extra_edges_if_union": 6214,
+        "top_shared_text_counts": [
+          178,
+          127,
+          125,
+          124,
+          91,
+          79,
+          58,
+          58,
+          49,
+          47
+        ]
+      },
+      "assistant_norm_ge24": {
+        "threshold_norm_chars": 24,
+        "distinct_texts": 312925,
+        "texts_shared_by_multiple_dialogues": 5,
+        "dialogues_in_shared_texts": 20,
+        "max_dialogues_sharing_one_text": 9,
+        "extra_edges_if_union": 15,
+        "top_shared_text_counts": [
+          9,
+          4,
+          3,
+          2,
+          2
+        ]
+      },
+      "pair_hash_substantive": {
+        "distinct_pair_hashes": 319778,
+        "hashes_shared_by_multiple_dialogues": 0,
+        "dialogues_in_shared_hashes": 0,
+        "max_dialogues_sharing_one_pair": 0,
+        "extra_edges_if_union": 0,
+        "top_shared_pair_counts": []
+      },
+      "pair_hash_all": {
+        "distinct_pair_hashes": 325412,
+        "hashes_shared_by_multiple_dialogues": 6,
+        "dialogues_in_shared_hashes": 17,
+        "max_dialogues_sharing_one_pair": 5,
+        "extra_edges_if_union": 11,
+        "top_shared_pair_counts": [
+          5,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "components": {
+      "mode": "substantive",
+      "user_min": null,
+      "assistant_min": null,
+      "by_source": {
+        "soulchat": {
+          "n_dialogues": 43852,
+          "n_components": 43852,
+          "edges_added": {},
+          "components_size_ge2": 0,
+          "component_size_histogram": {
+            "1": 43852
+          },
+          "max_component_size": 1,
+          "dialogues_in_multi_components": 0
+        },
+        "aux_counseltraj": {
+          "n_dialogues": 1520,
+          "n_components": 1520,
+          "edges_added": {},
+          "components_size_ge2": 0,
+          "component_size_histogram": {
+            "1": 1520
+          },
+          "max_component_size": 1,
+          "dialogues_in_multi_components": 0
+        }
+      }
+    },
+    "heldout_decontamination": {
+      "enabled": true,
+      "rule": "held-out dialogue dropped if any pair's normalized user text (len>=12) / assistant text (len>=24) / pair_hash (all) appears in higher-priority splits; precedence train > val > test; cross-source.",
+      "user_norm_min": 12,
+      "assistant_norm_min": 24,
+      "pre_repair": {
+        "soulchat": {
+          "train": 14000,
+          "val": 310,
+          "test": 310
+        },
+        "aux_counseltraj": {
+          "train": 320,
+          "val": 30,
+          "test": 30
+        }
+      },
+      "dropped": {
+        "soulchat": {
+          "val": 37,
+          "test": 35
+        },
+        "aux_counseltraj": {
+          "val": 3,
+          "test": 2
+        }
+      },
+      "dropped_pairs": {
+        "soulchat": {
+          "val": 239,
+          "test": 214
+        },
+        "aux_counseltraj": {
+          "val": 122,
+          "test": 86
+        }
+      },
+      "drop_reasons": {
+        "val:user": 40,
+        "test:user": 37
+      },
+      "by_split": {
+        "train": {
+          "n_dialogues": 14320,
+          "n_keys": 279580
+        },
+        "val": {
+          "before_dialogues": 340,
+          "before_pairs": 3118,
+          "after_dialogues": 300,
+          "after_pairs": 2757,
+          "dropped_dialogues": 40,
+          "dropped_pairs": 361,
+          "kept_keys": 287427
+        },
+        "test": {
+          "before_dialogues": 340,
+          "before_pairs": 3038,
+          "after_dialogues": 303,
+          "after_pairs": 2738,
+          "dropped_dialogues": 37,
+          "dropped_pairs": 300,
+          "kept_keys": 295205
+        }
+      },
+      "post_repair": {
+        "soulchat": {
+          "train": 14000,
+          "val": 273,
+          "test": 275
+        },
+        "aux_counseltraj": {
+          "train": 320,
+          "val": 27,
+          "test": 28
+        }
+      }
+    }
+  },
+  "selection": {
+    "targets": {
+      "soulchat": {
+        "train": 14000,
+        "val": 310,
+        "test": 310
+      },
+      "aux_counseltraj": {
+        "train": 320,
+        "val": 30,
+        "test": 30
+      }
+    },
+    "allocation": {
+      "soulchat": {
+        "source": "soulchat",
+        "targets": {
+          "train": 14000,
+          "val": 310,
+          "test": 310
+        },
+        "weights_raw": {
+          "人际": 29887,
+          "婚恋": 55111,
+          "家庭": 25611,
+          "心理学知识": 6063,
+          "情绪": 31796,
+          "成长": 24190,
+          "未明确": 993,
+          "治疗": 24622,
+          "社会": 9757,
+          "职场": 9174,
+          "自我": 20017,
+          "行为": 20960
+        },
+        "quotas": {
+          "train": {
+            "人际": 1620,
+            "婚恋": 2988,
+            "家庭": 1389,
+            "心理学知识": 329,
+            "情绪": 1724,
+            "成长": 1312,
+            "未明确": 54,
+            "治疗": 1335,
+            "社会": 529,
+            "职场": 498,
+            "自我": 1085,
+            "行为": 1137
+          },
+          "val": {
+            "人际": 36,
+            "婚恋": 66,
+            "家庭": 30,
+            "心理学知识": 8,
+            "情绪": 38,
+            "成长": 29,
+            "未明确": 2,
+            "治疗": 29,
+            "社会": 12,
+            "职场": 11,
+            "自我": 24,
+            "行为": 25
+          },
+          "test": {
+            "人际": 36,
+            "婚恋": 66,
+            "家庭": 30,
+            "心理学知识": 8,
+            "情绪": 38,
+            "成长": 29,
+            "未明确": 2,
+            "治疗": 29,
+            "社会": 12,
+            "职场": 11,
+            "自我": 24,
+            "行为": 25
+          }
+        },
+        "per_topic": {
+          "人际": {
+            "weights_raw": 29887,
+            "available_dialogues": 5075,
+            "available_components": 5075,
+            "quotas": {
+              "val": 36,
+              "test": 36,
+              "train": 1620
+            },
+            "actual_dialogues": {
+              "val": 36,
+              "test": 36,
+              "train": 1620
+            },
+            "assigned_components": {
+              "val": 36,
+              "test": 36,
+              "train": 1620
+            },
+            "dropped_components": 3383,
+            "dropped_dialogues": 3383,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "婚恋": {
+            "weights_raw": 55111,
+            "available_dialogues": 9359,
+            "available_components": 9359,
+            "quotas": {
+              "val": 66,
+              "test": 66,
+              "train": 2988
+            },
+            "actual_dialogues": {
+              "val": 66,
+              "test": 66,
+              "train": 2988
+            },
+            "assigned_components": {
+              "val": 66,
+              "test": 66,
+              "train": 2988
+            },
+            "dropped_components": 6239,
+            "dropped_dialogues": 6239,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "家庭": {
+            "weights_raw": 25611,
+            "available_dialogues": 4349,
+            "available_components": 4349,
+            "quotas": {
+              "val": 30,
+              "test": 30,
+              "train": 1389
+            },
+            "actual_dialogues": {
+              "val": 30,
+              "test": 30,
+              "train": 1389
+            },
+            "assigned_components": {
+              "val": 30,
+              "test": 30,
+              "train": 1389
+            },
+            "dropped_components": 2900,
+            "dropped_dialogues": 2900,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "心理学知识": {
+            "weights_raw": 6063,
+            "available_dialogues": 1031,
+            "available_components": 1031,
+            "quotas": {
+              "val": 8,
+              "test": 8,
+              "train": 329
+            },
+            "actual_dialogues": {
+              "val": 8,
+              "test": 8,
+              "train": 329
+            },
+            "assigned_components": {
+              "val": 8,
+              "test": 8,
+              "train": 329
+            },
+            "dropped_components": 686,
+            "dropped_dialogues": 686,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "情绪": {
+            "weights_raw": 31796,
+            "available_dialogues": 5399,
+            "available_components": 5399,
+            "quotas": {
+              "val": 38,
+              "test": 38,
+              "train": 1724
+            },
+            "actual_dialogues": {
+              "val": 38,
+              "test": 38,
+              "train": 1724
+            },
+            "assigned_components": {
+              "val": 38,
+              "test": 38,
+              "train": 1724
+            },
+            "dropped_components": 3599,
+            "dropped_dialogues": 3599,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "成长": {
+            "weights_raw": 24190,
+            "available_dialogues": 4110,
+            "available_components": 4110,
+            "quotas": {
+              "val": 29,
+              "test": 29,
+              "train": 1312
+            },
+            "actual_dialogues": {
+              "val": 29,
+              "test": 29,
+              "train": 1312
+            },
+            "assigned_components": {
+              "val": 29,
+              "test": 29,
+              "train": 1312
+            },
+            "dropped_components": 2740,
+            "dropped_dialogues": 2740,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "未明确": {
+            "weights_raw": 993,
+            "available_dialogues": 171,
+            "available_components": 171,
+            "quotas": {
+              "val": 2,
+              "test": 2,
+              "train": 54
+            },
+            "actual_dialogues": {
+              "val": 2,
+              "test": 2,
+              "train": 54
+            },
+            "assigned_components": {
+              "val": 2,
+              "test": 2,
+              "train": 54
+            },
+            "dropped_components": 113,
+            "dropped_dialogues": 113,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "治疗": {
+            "weights_raw": 24622,
+            "available_dialogues": 4182,
+            "available_components": 4182,
+            "quotas": {
+              "val": 29,
+              "test": 29,
+              "train": 1335
+            },
+            "actual_dialogues": {
+              "val": 29,
+              "test": 29,
+              "train": 1335
+            },
+            "assigned_components": {
+              "val": 29,
+              "test": 29,
+              "train": 1335
+            },
+            "dropped_components": 2789,
+            "dropped_dialogues": 2789,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "社会": {
+            "weights_raw": 9757,
+            "available_dialogues": 1657,
+            "available_components": 1657,
+            "quotas": {
+              "val": 12,
+              "test": 12,
+              "train": 529
+            },
+            "actual_dialogues": {
+              "val": 12,
+              "test": 12,
+              "train": 529
+            },
+            "assigned_components": {
+              "val": 12,
+              "test": 12,
+              "train": 529
+            },
+            "dropped_components": 1104,
+            "dropped_dialogues": 1104,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "职场": {
+            "weights_raw": 9174,
+            "available_dialogues": 1560,
+            "available_components": 1560,
+            "quotas": {
+              "val": 11,
+              "test": 11,
+              "train": 498
+            },
+            "actual_dialogues": {
+              "val": 11,
+              "test": 11,
+              "train": 498
+            },
+            "assigned_components": {
+              "val": 11,
+              "test": 11,
+              "train": 498
+            },
+            "dropped_components": 1040,
+            "dropped_dialogues": 1040,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "自我": {
+            "weights_raw": 20017,
+            "available_dialogues": 3398,
+            "available_components": 3398,
+            "quotas": {
+              "val": 24,
+              "test": 24,
+              "train": 1085
+            },
+            "actual_dialogues": {
+              "val": 24,
+              "test": 24,
+              "train": 1085
+            },
+            "assigned_components": {
+              "val": 24,
+              "test": 24,
+              "train": 1085
+            },
+            "dropped_components": 2265,
+            "dropped_dialogues": 2265,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "行为": {
+            "weights_raw": 20960,
+            "available_dialogues": 3561,
+            "available_components": 3561,
+            "quotas": {
+              "val": 25,
+              "test": 25,
+              "train": 1137
+            },
+            "actual_dialogues": {
+              "val": 25,
+              "test": 25,
+              "train": 1137
+            },
+            "assigned_components": {
+              "val": 25,
+              "test": 25,
+              "train": 1137
+            },
+            "dropped_components": 2374,
+            "dropped_dialogues": 2374,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          }
+        },
+        "actual_dialogues_by_split": {
+          "train": 14000,
+          "val": 310,
+          "test": 310
+        },
+        "components_total": 43852,
+        "components_assigned": 14620,
+        "components_dropped": 29232,
+        "elapsed_sec": 0.13
+      },
+      "aux_counseltraj": {
+        "source": "aux_counseltraj",
+        "targets": {
+          "train": 320,
+          "val": 30,
+          "test": 30
+        },
+        "weights_raw": {
+          "人际社交": 324,
+          "健康睡眠躯体": 570,
+          "其他": 215,
+          "婚恋关系": 1037,
+          "学业校园": 707,
+          "家庭亲子": 939,
+          "情绪焦虑": 244,
+          "成长规划": 694,
+          "抑郁低落": 874,
+          "职场职业": 894,
+          "自我认同": 704,
+          "行为习惯": 432
+        },
+        "quotas": {
+          "train": {
+            "人际社交": 14,
+            "健康睡眠躯体": 24,
+            "其他": 9,
+            "婚恋关系": 43,
+            "学业校园": 30,
+            "家庭亲子": 39,
+            "情绪焦虑": 11,
+            "成长规划": 29,
+            "抑郁低落": 37,
+            "职场职业": 37,
+            "自我认同": 29,
+            "行为习惯": 18
+          },
+          "val": {
+            "人际社交": 2,
+            "健康睡眠躯体": 2,
+            "其他": 1,
+            "婚恋关系": 4,
+            "学业校园": 3,
+            "家庭亲子": 3,
+            "情绪焦虑": 1,
+            "成长规划": 3,
+            "抑郁低落": 3,
+            "职场职业": 3,
+            "自我认同": 3,
+            "行为习惯": 2
+          },
+          "test": {
+            "人际社交": 2,
+            "健康睡眠躯体": 2,
+            "其他": 1,
+            "婚恋关系": 4,
+            "学业校园": 3,
+            "家庭亲子": 3,
+            "情绪焦虑": 1,
+            "成长规划": 3,
+            "抑郁低落": 3,
+            "职场职业": 3,
+            "自我认同": 3,
+            "行为习惯": 2
+          }
+        },
+        "per_topic": {
+          "人际社交": {
+            "weights_raw": 324,
+            "available_dialogues": 64,
+            "available_components": 64,
+            "quotas": {
+              "val": 2,
+              "test": 2,
+              "train": 14
+            },
+            "actual_dialogues": {
+              "val": 2,
+              "test": 2,
+              "train": 14
+            },
+            "assigned_components": {
+              "val": 2,
+              "test": 2,
+              "train": 14
+            },
+            "dropped_components": 46,
+            "dropped_dialogues": 46,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "健康睡眠躯体": {
+            "weights_raw": 570,
+            "available_dialogues": 116,
+            "available_components": 116,
+            "quotas": {
+              "val": 2,
+              "test": 2,
+              "train": 24
+            },
+            "actual_dialogues": {
+              "val": 2,
+              "test": 2,
+              "train": 24
+            },
+            "assigned_components": {
+              "val": 2,
+              "test": 2,
+              "train": 24
+            },
+            "dropped_components": 88,
+            "dropped_dialogues": 88,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "其他": {
+            "weights_raw": 215,
+            "available_dialogues": 44,
+            "available_components": 44,
+            "quotas": {
+              "val": 1,
+              "test": 1,
+              "train": 9
+            },
+            "actual_dialogues": {
+              "val": 1,
+              "test": 1,
+              "train": 9
+            },
+            "assigned_components": {
+              "val": 1,
+              "test": 1,
+              "train": 9
+            },
+            "dropped_components": 33,
+            "dropped_dialogues": 33,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "婚恋关系": {
+            "weights_raw": 1037,
+            "available_dialogues": 204,
+            "available_components": 204,
+            "quotas": {
+              "val": 4,
+              "test": 4,
+              "train": 43
+            },
+            "actual_dialogues": {
+              "val": 4,
+              "test": 4,
+              "train": 43
+            },
+            "assigned_components": {
+              "val": 4,
+              "test": 4,
+              "train": 43
+            },
+            "dropped_components": 153,
+            "dropped_dialogues": 153,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "学业校园": {
+            "weights_raw": 707,
+            "available_dialogues": 140,
+            "available_components": 140,
+            "quotas": {
+              "val": 3,
+              "test": 3,
+              "train": 30
+            },
+            "actual_dialogues": {
+              "val": 3,
+              "test": 3,
+              "train": 30
+            },
+            "assigned_components": {
+              "val": 3,
+              "test": 3,
+              "train": 30
+            },
+            "dropped_components": 104,
+            "dropped_dialogues": 104,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "家庭亲子": {
+            "weights_raw": 939,
+            "available_dialogues": 188,
+            "available_components": 188,
+            "quotas": {
+              "val": 3,
+              "test": 3,
+              "train": 39
+            },
+            "actual_dialogues": {
+              "val": 3,
+              "test": 3,
+              "train": 39
+            },
+            "assigned_components": {
+              "val": 3,
+              "test": 3,
+              "train": 39
+            },
+            "dropped_components": 143,
+            "dropped_dialogues": 143,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "情绪焦虑": {
+            "weights_raw": 244,
+            "available_dialogues": 48,
+            "available_components": 48,
+            "quotas": {
+              "val": 1,
+              "test": 1,
+              "train": 11
+            },
+            "actual_dialogues": {
+              "val": 1,
+              "test": 1,
+              "train": 11
+            },
+            "assigned_components": {
+              "val": 1,
+              "test": 1,
+              "train": 11
+            },
+            "dropped_components": 35,
+            "dropped_dialogues": 35,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "成长规划": {
+            "weights_raw": 694,
+            "available_dialogues": 140,
+            "available_components": 140,
+            "quotas": {
+              "val": 3,
+              "test": 3,
+              "train": 29
+            },
+            "actual_dialogues": {
+              "val": 3,
+              "test": 3,
+              "train": 29
+            },
+            "assigned_components": {
+              "val": 3,
+              "test": 3,
+              "train": 29
+            },
+            "dropped_components": 105,
+            "dropped_dialogues": 105,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "抑郁低落": {
+            "weights_raw": 874,
+            "available_dialogues": 172,
+            "available_components": 172,
+            "quotas": {
+              "val": 3,
+              "test": 3,
+              "train": 37
+            },
+            "actual_dialogues": {
+              "val": 3,
+              "test": 3,
+              "train": 37
+            },
+            "assigned_components": {
+              "val": 3,
+              "test": 3,
+              "train": 37
+            },
+            "dropped_components": 129,
+            "dropped_dialogues": 129,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "职场职业": {
+            "weights_raw": 894,
+            "available_dialogues": 176,
+            "available_components": 176,
+            "quotas": {
+              "val": 3,
+              "test": 3,
+              "train": 37
+            },
+            "actual_dialogues": {
+              "val": 3,
+              "test": 3,
+              "train": 37
+            },
+            "assigned_components": {
+              "val": 3,
+              "test": 3,
+              "train": 37
+            },
+            "dropped_components": 133,
+            "dropped_dialogues": 133,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "自我认同": {
+            "weights_raw": 704,
+            "available_dialogues": 140,
+            "available_components": 140,
+            "quotas": {
+              "val": 3,
+              "test": 3,
+              "train": 29
+            },
+            "actual_dialogues": {
+              "val": 3,
+              "test": 3,
+              "train": 29
+            },
+            "assigned_components": {
+              "val": 3,
+              "test": 3,
+              "train": 29
+            },
+            "dropped_components": 105,
+            "dropped_dialogues": 105,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          },
+          "行为习惯": {
+            "weights_raw": 432,
+            "available_dialogues": 88,
+            "available_components": 88,
+            "quotas": {
+              "val": 2,
+              "test": 2,
+              "train": 18
+            },
+            "actual_dialogues": {
+              "val": 2,
+              "test": 2,
+              "train": 18
+            },
+            "assigned_components": {
+              "val": 2,
+              "test": 2,
+              "train": 18
+            },
+            "dropped_components": 66,
+            "dropped_dialogues": 66,
+            "overshoot": {
+              "train": 0,
+              "val": 0,
+              "test": 0
+            }
+          }
+        },
+        "actual_dialogues_by_split": {
+          "train": 320,
+          "val": 30,
+          "test": 30
+        },
+        "components_total": 1520,
+        "components_assigned": 380,
+        "components_dropped": 1140,
+        "elapsed_sec": 0.0
+      }
+    }
+  },
+  "splits": {
+    "soulchat": {
+      "train": {
+        "n_dialogues": 14000,
+        "n_pairs": 83523,
+        "n_messages": 167828,
+        "n_user_messages": 84228,
+        "n_assistant_messages": 83600,
+        "n_chars": 10824120,
+        "n_tokens": 5496060,
+        "n_user_chars": 3392543,
+        "n_assistant_chars": 7414456,
+        "n_user_tokens": 1806559,
+        "n_assistant_tokens": 3680453,
+        "n_context_tokens": 15923182,
+        "tokens_per_char": 0.5078,
+        "n_dialogues_with_risk_flags": 444,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 444
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 2659
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 14000
+        },
+        "source_counts_dialogues": {
+          "soulchat": 14000
+        },
+        "source_share_dialogues": {
+          "soulchat": 1.0
+        },
+        "source_counts_pairs": {
+          "soulchat": 83523
+        },
+        "source_share_pairs": {
+          "soulchat": 1.0
+        },
+        "source_tokens": {
+          "soulchat": 5496060
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 2988,
+          "情绪": 1724,
+          "人际": 1620,
+          "家庭": 1389,
+          "治疗": 1335,
+          "成长": 1312,
+          "行为": 1137,
+          "自我": 1085,
+          "社会": 529,
+          "职场": 498,
+          "心理学知识": 329,
+          "未明确": 54
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.2134,
+          "情绪": 0.1231,
+          "人际": 0.1157,
+          "家庭": 0.0992,
+          "治疗": 0.0954,
+          "成长": 0.0937,
+          "行为": 0.0812,
+          "自我": 0.0775,
+          "社会": 0.0378,
+          "职场": 0.0356,
+          "心理学知识": 0.0235,
+          "未明确": 0.0039
+        },
+        "topic_counts_pairs": {
+          "婚恋": 17689,
+          "情绪": 10376,
+          "人际": 9494,
+          "家庭": 8422,
+          "治疗": 8057,
+          "成长": 7783,
+          "行为": 6767,
+          "自我": 6513,
+          "社会": 3197,
+          "职场": 2923,
+          "心理学知识": 1972,
+          "未明确": 330
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.2118,
+          "情绪": 0.1242,
+          "人际": 0.1137,
+          "家庭": 0.1008,
+          "治疗": 0.0965,
+          "成长": 0.0932,
+          "行为": 0.081,
+          "自我": 0.078,
+          "社会": 0.0383,
+          "职场": 0.035,
+          "心理学知识": 0.0236,
+          "未明确": 0.004
+        },
+        "dialogue_chars": {
+          "n": 14000,
+          "sum": 10824120.0,
+          "mean": 773.15,
+          "min": 201,
+          "p10": 479.0,
+          "p25": 581.0,
+          "median": 730.0,
+          "p75": 915.0,
+          "p90": 1130.0,
+          "p95": 1272.0,
+          "p99": 1559.01,
+          "max": 3419
+        },
+        "dialogue_tokens": {
+          "n": 14000,
+          "sum": 5496060.0,
+          "mean": 392.58,
+          "min": 101,
+          "p10": 244.0,
+          "p25": 295.0,
+          "median": 371.0,
+          "p75": 465.0,
+          "p90": 574.0,
+          "p95": 647.0,
+          "p99": 790.0,
+          "max": 1157
+        },
+        "dialogue_messages": {
+          "n": 14000,
+          "sum": 167828.0,
+          "mean": 11.99,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 14.0,
+          "p95": 16.0,
+          "p99": 18.0,
+          "max": 28
+        },
+        "pairs_per_dialogue": {
+          "n": 14000,
+          "sum": 83523.0,
+          "mean": 5.97,
+          "min": 2,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 7.0,
+          "p95": 8.0,
+          "p99": 9.0,
+          "max": 14
+        },
+        "user_chars": {
+          "n": 83523,
+          "sum": 3392543.0,
+          "mean": 40.62,
+          "min": 4,
+          "p10": 16.0,
+          "p25": 21.0,
+          "median": 30.0,
+          "p75": 45.0,
+          "p90": 71.0,
+          "p95": 101.0,
+          "p99": 212.78,
+          "max": 561
+        },
+        "assistant_chars": {
+          "n": 83523,
+          "sum": 7414456.0,
+          "mean": 88.77,
+          "min": 8,
+          "p10": 42.0,
+          "p25": 59.0,
+          "median": 82.0,
+          "p75": 110.0,
+          "p90": 141.0,
+          "p95": 167.0,
+          "p99": 240.0,
+          "max": 974
+        },
+        "user_tokens": {
+          "n": 83523,
+          "sum": 1806559.0,
+          "mean": 21.63,
+          "min": 2,
+          "p10": 8.0,
+          "p25": 11.0,
+          "median": 16.0,
+          "p75": 24.0,
+          "p90": 38.0,
+          "p95": 56.0,
+          "p99": 120.0,
+          "max": 283
+        },
+        "assistant_tokens": {
+          "n": 83523,
+          "sum": 3680453.0,
+          "mean": 44.07,
+          "min": 4,
+          "p10": 21.0,
+          "p25": 29.0,
+          "median": 40.0,
+          "p75": 54.0,
+          "p90": 70.0,
+          "p95": 84.0,
+          "p99": 122.0,
+          "max": 378
+        },
+        "context_tokens": {
+          "n": 83523,
+          "sum": 15923182.0,
+          "mean": 190.64,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 76.0,
+          "median": 177.0,
+          "p75": 282.0,
+          "p90": 387.0,
+          "p95": 457.0,
+          "p99": 601.0,
+          "max": 1037
+        },
+        "context_msgs": {
+          "n": 83523,
+          "sum": 434682.0,
+          "mean": 5.2,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "median": 4.0,
+          "p75": 8.0,
+          "p90": 10.0,
+          "p95": 12.0,
+          "p99": 14.0,
+          "max": 26
+        },
+        "turn_index_counts": {
+          "0": 14000,
+          "1": 14000,
+          "2": 13983,
+          "3": 13875,
+          "4": 12962,
+          "5": 9067,
+          "6": 3825,
+          "7": 1239,
+          "8": 413,
+          "9": 128,
+          "10": 24,
+          "11": 4,
+          "12": 2,
+          "13": 1
+        },
+        "tokenizer_available": true
+      },
+      "val": {
+        "n_dialogues": 273,
+        "n_pairs": 1642,
+        "n_messages": 3300,
+        "n_user_messages": 1658,
+        "n_assistant_messages": 1642,
+        "n_chars": 211406,
+        "n_tokens": 107497,
+        "n_user_chars": 65453,
+        "n_assistant_chars": 145709,
+        "n_user_tokens": 34956,
+        "n_assistant_tokens": 72410,
+        "n_context_tokens": 310571,
+        "tokens_per_char": 0.5085,
+        "n_dialogues_with_risk_flags": 11,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 11
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 76
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 273
+        },
+        "source_counts_dialogues": {
+          "soulchat": 273
+        },
+        "source_share_dialogues": {
+          "soulchat": 1.0
+        },
+        "source_counts_pairs": {
+          "soulchat": 1642
+        },
+        "source_share_pairs": {
+          "soulchat": 1.0
+        },
+        "source_tokens": {
+          "soulchat": 107497
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 59,
+          "情绪": 35,
+          "人际": 30,
+          "家庭": 30,
+          "成长": 25,
+          "自我": 23,
+          "治疗": 22,
+          "行为": 22,
+          "社会": 10,
+          "心理学知识": 8,
+          "职场": 8,
+          "未明确": 1
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.2161,
+          "情绪": 0.1282,
+          "人际": 0.1099,
+          "家庭": 0.1099,
+          "成长": 0.0916,
+          "自我": 0.0842,
+          "治疗": 0.0806,
+          "行为": 0.0806,
+          "社会": 0.0366,
+          "心理学知识": 0.0293,
+          "职场": 0.0293,
+          "未明确": 0.0037
+        },
+        "topic_counts_pairs": {
+          "婚恋": 356,
+          "情绪": 218,
+          "家庭": 184,
+          "人际": 175,
+          "成长": 144,
+          "自我": 133,
+          "治疗": 131,
+          "行为": 131,
+          "社会": 62,
+          "心理学知识": 51,
+          "职场": 51,
+          "未明确": 6
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.2168,
+          "情绪": 0.1328,
+          "家庭": 0.1121,
+          "人际": 0.1066,
+          "成长": 0.0877,
+          "自我": 0.081,
+          "治疗": 0.0798,
+          "行为": 0.0798,
+          "社会": 0.0378,
+          "心理学知识": 0.0311,
+          "职场": 0.0311,
+          "未明确": 0.0037
+        },
+        "dialogue_chars": {
+          "n": 273,
+          "sum": 211406.0,
+          "mean": 774.38,
+          "min": 328,
+          "p10": 500.6,
+          "p25": 590.0,
+          "median": 727.0,
+          "p75": 916.0,
+          "p90": 1109.6,
+          "p95": 1246.4,
+          "p99": 1376.52,
+          "max": 1583
+        },
+        "dialogue_tokens": {
+          "n": 273,
+          "sum": 107497.0,
+          "mean": 393.76,
+          "min": 161,
+          "p10": 253.6,
+          "p25": 300.0,
+          "median": 372.0,
+          "p75": 474.0,
+          "p90": 572.6,
+          "p95": 623.8,
+          "p99": 720.52,
+          "max": 841
+        },
+        "dialogue_messages": {
+          "n": 273,
+          "sum": 3300.0,
+          "mean": 12.09,
+          "min": 6,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 14.0,
+          "p95": 16.0,
+          "p99": 18.0,
+          "max": 18
+        },
+        "pairs_per_dialogue": {
+          "n": 273,
+          "sum": 1642.0,
+          "mean": 6.01,
+          "min": 3,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 7.0,
+          "p95": 8.0,
+          "p99": 9.0,
+          "max": 9
+        },
+        "user_chars": {
+          "n": 1642,
+          "sum": 65453.0,
+          "mean": 39.86,
+          "min": 5,
+          "p10": 15.1,
+          "p25": 21.0,
+          "median": 30.0,
+          "p75": 44.0,
+          "p90": 65.0,
+          "p95": 98.0,
+          "p99": 214.21,
+          "max": 400
+        },
+        "assistant_chars": {
+          "n": 1642,
+          "sum": 145709.0,
+          "mean": 88.74,
+          "min": 8,
+          "p10": 46.0,
+          "p25": 60.25,
+          "median": 83.0,
+          "p75": 108.0,
+          "p90": 135.0,
+          "p95": 164.0,
+          "p99": 237.95,
+          "max": 433
+        },
+        "user_tokens": {
+          "n": 1642,
+          "sum": 34956.0,
+          "mean": 21.29,
+          "min": 3,
+          "p10": 8.0,
+          "p25": 11.0,
+          "median": 16.0,
+          "p75": 23.0,
+          "p90": 35.0,
+          "p95": 55.95,
+          "p99": 118.18,
+          "max": 242
+        },
+        "assistant_tokens": {
+          "n": 1642,
+          "sum": 72410.0,
+          "mean": 44.1,
+          "min": 5,
+          "p10": 22.0,
+          "p25": 30.0,
+          "median": 41.0,
+          "p75": 53.0,
+          "p90": 67.0,
+          "p95": 82.0,
+          "p99": 119.18,
+          "max": 238
+        },
+        "context_tokens": {
+          "n": 1642,
+          "sum": 310571.0,
+          "mean": 189.14,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 77.0,
+          "median": 177.0,
+          "p75": 279.75,
+          "p90": 384.0,
+          "p95": 451.9,
+          "p99": 575.18,
+          "max": 737
+        },
+        "context_msgs": {
+          "n": 1642,
+          "sum": 8532.0,
+          "mean": 5.2,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "median": 6.0,
+          "p75": 8.0,
+          "p90": 10.0,
+          "p95": 12.0,
+          "p99": 14.0,
+          "max": 16
+        },
+        "turn_index_counts": {
+          "0": 273,
+          "1": 273,
+          "2": 273,
+          "3": 272,
+          "4": 259,
+          "5": 188,
+          "6": 77,
+          "7": 23,
+          "8": 4
+        },
+        "tokenizer_available": true
+      },
+      "test": {
+        "n_dialogues": 275,
+        "n_pairs": 1592,
+        "n_messages": 3204,
+        "n_user_messages": 1609,
+        "n_assistant_messages": 1595,
+        "n_chars": 209766,
+        "n_tokens": 106393,
+        "n_user_chars": 67587,
+        "n_assistant_chars": 141541,
+        "n_user_tokens": 35834,
+        "n_assistant_tokens": 70253,
+        "n_context_tokens": 296970,
+        "tokens_per_char": 0.5072,
+        "n_dialogues_with_risk_flags": 10,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 10
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 58
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 275
+        },
+        "source_counts_dialogues": {
+          "soulchat": 275
+        },
+        "source_share_dialogues": {
+          "soulchat": 1.0
+        },
+        "source_counts_pairs": {
+          "soulchat": 1592
+        },
+        "source_share_pairs": {
+          "soulchat": 1.0
+        },
+        "source_tokens": {
+          "soulchat": 106393
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 55,
+          "情绪": 34,
+          "人际": 31,
+          "家庭": 29,
+          "治疗": 28,
+          "成长": 24,
+          "行为": 23,
+          "自我": 20,
+          "社会": 12,
+          "职场": 10,
+          "心理学知识": 7,
+          "未明确": 2
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.2,
+          "情绪": 0.1236,
+          "人际": 0.1127,
+          "家庭": 0.1055,
+          "治疗": 0.1018,
+          "成长": 0.0873,
+          "行为": 0.0836,
+          "自我": 0.0727,
+          "社会": 0.0436,
+          "职场": 0.0364,
+          "心理学知识": 0.0255,
+          "未明确": 0.0073
+        },
+        "topic_counts_pairs": {
+          "婚恋": 314,
+          "人际": 186,
+          "情绪": 184,
+          "家庭": 172,
+          "治疗": 164,
+          "成长": 145,
+          "行为": 127,
+          "自我": 120,
+          "社会": 68,
+          "职场": 55,
+          "心理学知识": 41,
+          "未明确": 16
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.1972,
+          "人际": 0.1168,
+          "情绪": 0.1156,
+          "家庭": 0.108,
+          "治疗": 0.103,
+          "成长": 0.0911,
+          "行为": 0.0798,
+          "自我": 0.0754,
+          "社会": 0.0427,
+          "职场": 0.0345,
+          "心理学知识": 0.0258,
+          "未明确": 0.0101
+        },
+        "dialogue_chars": {
+          "n": 275,
+          "sum": 209766.0,
+          "mean": 762.79,
+          "min": 300,
+          "p10": 460.0,
+          "p25": 570.5,
+          "median": 734.0,
+          "p75": 918.0,
+          "p90": 1097.8,
+          "p95": 1197.2,
+          "p99": 1562.78,
+          "max": 1769
+        },
+        "dialogue_tokens": {
+          "n": 275,
+          "sum": 106393.0,
+          "mean": 386.88,
+          "min": 149,
+          "p10": 233.0,
+          "p25": 289.5,
+          "median": 374.0,
+          "p75": 464.5,
+          "p90": 561.8,
+          "p95": 612.6,
+          "p99": 790.28,
+          "max": 888
+        },
+        "dialogue_messages": {
+          "n": 275,
+          "sum": 3204.0,
+          "mean": 11.65,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 12.0,
+          "p90": 14.0,
+          "p95": 16.0,
+          "p99": 20.0,
+          "max": 20
+        },
+        "pairs_per_dialogue": {
+          "n": 275,
+          "sum": 1592.0,
+          "mean": 5.79,
+          "min": 2,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 6.0,
+          "p90": 7.0,
+          "p95": 8.0,
+          "p99": 10.0,
+          "max": 10
+        },
+        "user_chars": {
+          "n": 1592,
+          "sum": 67587.0,
+          "mean": 42.45,
+          "min": 7,
+          "p10": 16.0,
+          "p25": 22.0,
+          "median": 32.0,
+          "p75": 48.0,
+          "p90": 71.9,
+          "p95": 105.0,
+          "p99": 230.09,
+          "max": 407
+        },
+        "assistant_chars": {
+          "n": 1592,
+          "sum": 141541.0,
+          "mean": 88.91,
+          "min": 10,
+          "p10": 41.0,
+          "p25": 58.0,
+          "median": 80.0,
+          "p75": 109.0,
+          "p90": 143.9,
+          "p95": 172.0,
+          "p99": 267.09,
+          "max": 472
+        },
+        "user_tokens": {
+          "n": 1592,
+          "sum": 35834.0,
+          "mean": 22.51,
+          "min": 4,
+          "p10": 9.0,
+          "p25": 11.0,
+          "median": 17.0,
+          "p75": 25.0,
+          "p90": 38.0,
+          "p95": 57.45,
+          "p99": 122.36,
+          "max": 246
+        },
+        "assistant_tokens": {
+          "n": 1592,
+          "sum": 70253.0,
+          "mean": 44.13,
+          "min": 6,
+          "p10": 21.0,
+          "p25": 28.0,
+          "median": 40.0,
+          "p75": 54.0,
+          "p90": 71.0,
+          "p95": 86.45,
+          "p99": 137.09,
+          "max": 240
+        },
+        "context_tokens": {
+          "n": 1592,
+          "sum": 296970.0,
+          "mean": 186.54,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 72.0,
+          "median": 172.0,
+          "p75": 279.25,
+          "p90": 381.9,
+          "p95": 443.0,
+          "p99": 570.36,
+          "max": 792
+        },
+        "context_msgs": {
+          "n": 1592,
+          "sum": 7998.0,
+          "mean": 5.02,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "median": 4.0,
+          "p75": 8.0,
+          "p90": 10.0,
+          "p95": 12.0,
+          "p99": 14.0,
+          "max": 18
+        },
+        "turn_index_counts": {
+          "0": 275,
+          "1": 275,
+          "2": 274,
+          "3": 272,
+          "4": 248,
+          "5": 165,
+          "6": 56,
+          "7": 16,
+          "8": 7,
+          "9": 4
+        },
+        "tokenizer_available": true
+      },
+      "all": {
+        "n_dialogues": 14548,
+        "n_pairs": 86757,
+        "n_messages": 174332,
+        "n_user_messages": 87495,
+        "n_assistant_messages": 86837,
+        "n_chars": 11245292,
+        "n_tokens": 5709950,
+        "n_user_chars": 3525583,
+        "n_assistant_chars": 7701706,
+        "n_user_tokens": 1877349,
+        "n_assistant_tokens": 3823116,
+        "n_context_tokens": 16530723,
+        "tokens_per_char": 0.5078,
+        "n_dialogues_with_risk_flags": 465,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 465
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 2793
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 14548
+        },
+        "source_counts_dialogues": {
+          "soulchat": 14548
+        },
+        "source_share_dialogues": {
+          "soulchat": 1.0
+        },
+        "source_counts_pairs": {
+          "soulchat": 86757
+        },
+        "source_share_pairs": {
+          "soulchat": 1.0
+        },
+        "source_tokens": {
+          "soulchat": 5709950
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 3102,
+          "情绪": 1793,
+          "人际": 1681,
+          "家庭": 1448,
+          "治疗": 1385,
+          "成长": 1361,
+          "行为": 1182,
+          "自我": 1128,
+          "社会": 551,
+          "职场": 516,
+          "心理学知识": 344,
+          "未明确": 57
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.2132,
+          "情绪": 0.1232,
+          "人际": 0.1155,
+          "家庭": 0.0995,
+          "治疗": 0.0952,
+          "成长": 0.0936,
+          "行为": 0.0812,
+          "自我": 0.0775,
+          "社会": 0.0379,
+          "职场": 0.0355,
+          "心理学知识": 0.0236,
+          "未明确": 0.0039
+        },
+        "topic_counts_pairs": {
+          "婚恋": 18359,
+          "情绪": 10778,
+          "人际": 9855,
+          "家庭": 8778,
+          "治疗": 8352,
+          "成长": 8072,
+          "行为": 7025,
+          "自我": 6766,
+          "社会": 3327,
+          "职场": 3029,
+          "心理学知识": 2064,
+          "未明确": 352
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.2116,
+          "情绪": 0.1242,
+          "人际": 0.1136,
+          "家庭": 0.1012,
+          "治疗": 0.0963,
+          "成长": 0.093,
+          "行为": 0.081,
+          "自我": 0.078,
+          "社会": 0.0383,
+          "职场": 0.0349,
+          "心理学知识": 0.0238,
+          "未明确": 0.0041
+        },
+        "dialogue_chars": {
+          "n": 14548,
+          "sum": 11245292.0,
+          "mean": 772.98,
+          "min": 201,
+          "p10": 479.0,
+          "p25": 581.0,
+          "median": 730.0,
+          "p75": 915.25,
+          "p90": 1129.0,
+          "p95": 1270.0,
+          "p99": 1558.0,
+          "max": 3419
+        },
+        "dialogue_tokens": {
+          "n": 14548,
+          "sum": 5709950.0,
+          "mean": 392.49,
+          "min": 101,
+          "p10": 244.0,
+          "p25": 295.0,
+          "median": 371.0,
+          "p75": 465.0,
+          "p90": 574.0,
+          "p95": 647.0,
+          "p99": 789.0,
+          "max": 1157
+        },
+        "dialogue_messages": {
+          "n": 14548,
+          "sum": 174332.0,
+          "mean": 11.98,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 14.0,
+          "p95": 16.0,
+          "p99": 18.0,
+          "max": 28
+        },
+        "pairs_per_dialogue": {
+          "n": 14548,
+          "sum": 86757.0,
+          "mean": 5.96,
+          "min": 2,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 7.0,
+          "p95": 8.0,
+          "p99": 9.0,
+          "max": 14
+        },
+        "user_chars": {
+          "n": 86757,
+          "sum": 3525583.0,
+          "mean": 40.64,
+          "min": 4,
+          "p10": 16.0,
+          "p25": 21.0,
+          "median": 30.0,
+          "p75": 45.0,
+          "p90": 71.0,
+          "p95": 101.0,
+          "p99": 213.0,
+          "max": 561
+        },
+        "assistant_chars": {
+          "n": 86757,
+          "sum": 7701706.0,
+          "mean": 88.77,
+          "min": 8,
+          "p10": 42.0,
+          "p25": 59.0,
+          "median": 82.0,
+          "p75": 110.0,
+          "p90": 141.0,
+          "p95": 167.0,
+          "p99": 241.0,
+          "max": 974
+        },
+        "user_tokens": {
+          "n": 86757,
+          "sum": 1877349.0,
+          "mean": 21.64,
+          "min": 2,
+          "p10": 8.0,
+          "p25": 11.0,
+          "median": 16.0,
+          "p75": 24.0,
+          "p90": 38.0,
+          "p95": 56.0,
+          "p99": 120.0,
+          "max": 283
+        },
+        "assistant_tokens": {
+          "n": 86757,
+          "sum": 3823116.0,
+          "mean": 44.07,
+          "min": 4,
+          "p10": 21.0,
+          "p25": 29.0,
+          "median": 40.0,
+          "p75": 54.0,
+          "p90": 70.0,
+          "p95": 84.0,
+          "p99": 122.0,
+          "max": 378
+        },
+        "context_tokens": {
+          "n": 86757,
+          "sum": 16530723.0,
+          "mean": 190.54,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 76.0,
+          "median": 177.0,
+          "p75": 282.0,
+          "p90": 386.0,
+          "p95": 457.0,
+          "p99": 600.0,
+          "max": 1037
+        },
+        "context_msgs": {
+          "n": 86757,
+          "sum": 451212.0,
+          "mean": 5.2,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "median": 4.0,
+          "p75": 8.0,
+          "p90": 10.0,
+          "p95": 12.0,
+          "p99": 14.0,
+          "max": 26
+        },
+        "turn_index_counts": {
+          "0": 14548,
+          "1": 14548,
+          "2": 14530,
+          "3": 14419,
+          "4": 13469,
+          "5": 9420,
+          "6": 3958,
+          "7": 1278,
+          "8": 424,
+          "9": 132,
+          "10": 24,
+          "11": 4,
+          "12": 2,
+          "13": 1
+        },
+        "tokenizer_available": true
+      }
+    },
+    "aux_counseltraj": {
+      "train": {
+        "n_dialogues": 320,
+        "n_pairs": 13333,
+        "n_messages": 27384,
+        "n_user_messages": 13532,
+        "n_assistant_messages": 13852,
+        "n_chars": 1205222,
+        "n_tokens": 688169,
+        "n_user_chars": 525733,
+        "n_assistant_chars": 661495,
+        "n_user_tokens": 305236,
+        "n_assistant_tokens": 372380,
+        "n_context_tokens": 14716904,
+        "tokens_per_char": 0.571,
+        "n_dialogues_with_risk_flags": 19,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 19
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 799
+        },
+        "license_tag_counts_dialogues": {
+          "CC0-1.0-CounselTrajD": 320
+        },
+        "source_counts_dialogues": {
+          "aux_counseltraj": 320
+        },
+        "source_share_dialogues": {
+          "aux_counseltraj": 1.0
+        },
+        "source_counts_pairs": {
+          "aux_counseltraj": 13333
+        },
+        "source_share_pairs": {
+          "aux_counseltraj": 1.0
+        },
+        "source_tokens": {
+          "aux_counseltraj": 688169
+        },
+        "topic_counts_dialogues": {
+          "婚恋关系": 43,
+          "家庭亲子": 39,
+          "抑郁低落": 37,
+          "职场职业": 37,
+          "学业校园": 30,
+          "成长规划": 29,
+          "自我认同": 29,
+          "健康睡眠躯体": 24,
+          "行为习惯": 18,
+          "人际社交": 14,
+          "情绪焦虑": 11,
+          "其他": 9
+        },
+        "topic_share_dialogues": {
+          "婚恋关系": 0.1344,
+          "家庭亲子": 0.1219,
+          "抑郁低落": 0.1156,
+          "职场职业": 0.1156,
+          "学业校园": 0.0938,
+          "成长规划": 0.0906,
+          "自我认同": 0.0906,
+          "健康睡眠躯体": 0.075,
+          "行为习惯": 0.0563,
+          "人际社交": 0.0437,
+          "情绪焦虑": 0.0344,
+          "其他": 0.0281
+        },
+        "topic_counts_pairs": {
+          "婚恋关系": 1801,
+          "家庭亲子": 1640,
+          "抑郁低落": 1555,
+          "职场职业": 1532,
+          "学业校园": 1258,
+          "成长规划": 1197,
+          "自我认同": 1193,
+          "健康睡眠躯体": 1009,
+          "行为习惯": 747,
+          "人际社交": 575,
+          "情绪焦虑": 469,
+          "其他": 357
+        },
+        "topic_share_pairs": {
+          "婚恋关系": 0.1351,
+          "家庭亲子": 0.123,
+          "抑郁低落": 0.1166,
+          "职场职业": 0.1149,
+          "学业校园": 0.0944,
+          "成长规划": 0.0898,
+          "自我认同": 0.0895,
+          "健康睡眠躯体": 0.0757,
+          "行为习惯": 0.056,
+          "人际社交": 0.0431,
+          "情绪焦虑": 0.0352,
+          "其他": 0.0268
+        },
+        "dialogue_chars": {
+          "n": 320,
+          "sum": 1205222.0,
+          "mean": 3766.32,
+          "min": 2852,
+          "p10": 3311.9,
+          "p25": 3501.0,
+          "median": 3725.0,
+          "p75": 4009.25,
+          "p90": 4247.6,
+          "p95": 4409.8,
+          "p99": 4764.62,
+          "max": 5164
+        },
+        "dialogue_tokens": {
+          "n": 320,
+          "sum": 688169.0,
+          "mean": 2150.53,
+          "min": 1638,
+          "p10": 1880.6,
+          "p25": 1999.0,
+          "median": 2123.0,
+          "p75": 2294.25,
+          "p90": 2429.4,
+          "p95": 2514.0,
+          "p99": 2748.48,
+          "max": 2989
+        },
+        "dialogue_messages": {
+          "n": 320,
+          "sum": 27384.0,
+          "mean": 85.58,
+          "min": 75,
+          "p10": 81.0,
+          "p25": 83.0,
+          "median": 85.0,
+          "p75": 87.0,
+          "p90": 89.2,
+          "p95": 91.0,
+          "p99": 101.1,
+          "max": 113
+        },
+        "pairs_per_dialogue": {
+          "n": 320,
+          "sum": 13333.0,
+          "mean": 41.67,
+          "min": 35,
+          "p10": 39.0,
+          "p25": 40.0,
+          "median": 42.0,
+          "p75": 43.0,
+          "p90": 44.0,
+          "p95": 45.0,
+          "p99": 49.24,
+          "max": 56
+        },
+        "user_chars": {
+          "n": 13333,
+          "sum": 525733.0,
+          "mean": 39.43,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 19.0,
+          "median": 32.0,
+          "p75": 52.0,
+          "p90": 81.0,
+          "p95": 98.0,
+          "p99": 132.0,
+          "max": 287
+        },
+        "assistant_chars": {
+          "n": 13333,
+          "sum": 661495.0,
+          "mean": 49.61,
+          "min": 8,
+          "p10": 26.0,
+          "p25": 35.0,
+          "median": 46.0,
+          "p75": 61.0,
+          "p90": 81.0,
+          "p95": 92.0,
+          "p99": 108.0,
+          "max": 161
+        },
+        "user_tokens": {
+          "n": 13333,
+          "sum": 305236.0,
+          "mean": 22.89,
+          "min": 2,
+          "p10": 6.0,
+          "p25": 11.0,
+          "median": 18.0,
+          "p75": 30.0,
+          "p90": 47.0,
+          "p95": 57.0,
+          "p99": 77.0,
+          "max": 174
+        },
+        "assistant_tokens": {
+          "n": 13333,
+          "sum": 372380.0,
+          "mean": 27.93,
+          "min": 4,
+          "p10": 14.0,
+          "p25": 20.0,
+          "median": 26.0,
+          "p75": 34.0,
+          "p90": 46.0,
+          "p95": 52.0,
+          "p99": 62.0,
+          "max": 97
+        },
+        "context_tokens": {
+          "n": 13333,
+          "sum": 14716904.0,
+          "mean": 1103.8,
+          "min": 10,
+          "p10": 237.0,
+          "p25": 568.0,
+          "median": 1114.0,
+          "p75": 1624.0,
+          "p90": 1936.0,
+          "p95": 2089.0,
+          "p99": 2348.68,
+          "max": 2931
+        },
+        "context_msgs": {
+          "n": 13333,
+          "sum": 564123.0,
+          "mean": 42.31,
+          "min": 1,
+          "p10": 9.0,
+          "p25": 21.0,
+          "median": 43.0,
+          "p75": 63.0,
+          "p90": 77.0,
+          "p95": 81.0,
+          "p99": 87.0,
+          "max": 111
+        },
+        "turn_index_counts": {
+          "0": 320,
+          "1": 320,
+          "2": 320,
+          "3": 320,
+          "4": 320,
+          "5": 320,
+          "6": 320,
+          "7": 320,
+          "8": 320,
+          "9": 320,
+          "10": 320,
+          "11": 320,
+          "12": 320,
+          "13": 320,
+          "14": 320,
+          "15": 320,
+          "16": 320,
+          "17": 320,
+          "18": 320,
+          "19": 320,
+          "20": 320,
+          "21": 320,
+          "22": 320,
+          "23": 320,
+          "24": 320,
+          "25": 320,
+          "26": 320,
+          "27": 320,
+          "28": 320,
+          "29": 320,
+          "30": 320,
+          "31": 320,
+          "32": 320,
+          "33": 320,
+          "34": 320,
+          "35": 319,
+          "36": 318,
+          "37": 313,
+          "38": 297,
+          "39": 273,
+          "40": 230,
+          "41": 177,
+          "42": 98,
+          "43": 48,
+          "44": 23,
+          "45": 9,
+          "46": 4,
+          "47": 4,
+          "48": 4,
+          "49": 4,
+          "50": 3,
+          "51": 3,
+          "52": 3,
+          "53": 1,
+          "54": 1,
+          "55": 1
+        },
+        "tokenizer_available": true
+      },
+      "val": {
+        "n_dialogues": 27,
+        "n_pairs": 1115,
+        "n_messages": 2319,
+        "n_user_messages": 1146,
+        "n_assistant_messages": 1173,
+        "n_chars": 101833,
+        "n_tokens": 57986,
+        "n_user_chars": 44173,
+        "n_assistant_chars": 55535,
+        "n_user_tokens": 25507,
+        "n_assistant_tokens": 31232,
+        "n_context_tokens": 1216422,
+        "tokens_per_char": 0.5694,
+        "n_dialogues_with_risk_flags": 3,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 3
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 128
+        },
+        "license_tag_counts_dialogues": {
+          "CC0-1.0-CounselTrajD": 27
+        },
+        "source_counts_dialogues": {
+          "aux_counseltraj": 27
+        },
+        "source_share_dialogues": {
+          "aux_counseltraj": 1.0
+        },
+        "source_counts_pairs": {
+          "aux_counseltraj": 1115
+        },
+        "source_share_pairs": {
+          "aux_counseltraj": 1.0
+        },
+        "source_tokens": {
+          "aux_counseltraj": 57986
+        },
+        "topic_counts_dialogues": {
+          "婚恋关系": 3,
+          "学业校园": 3,
+          "家庭亲子": 3,
+          "职场职业": 3,
+          "自我认同": 3,
+          "人际社交": 2,
+          "健康睡眠躯体": 2,
+          "成长规划": 2,
+          "抑郁低落": 2,
+          "行为习惯": 2,
+          "其他": 1,
+          "情绪焦虑": 1
+        },
+        "topic_share_dialogues": {
+          "婚恋关系": 0.1111,
+          "学业校园": 0.1111,
+          "家庭亲子": 0.1111,
+          "职场职业": 0.1111,
+          "自我认同": 0.1111,
+          "人际社交": 0.0741,
+          "健康睡眠躯体": 0.0741,
+          "成长规划": 0.0741,
+          "抑郁低落": 0.0741,
+          "行为习惯": 0.0741,
+          "其他": 0.037,
+          "情绪焦虑": 0.037
+        },
+        "topic_counts_pairs": {
+          "职场职业": 127,
+          "婚恋关系": 124,
+          "家庭亲子": 123,
+          "学业校园": 122,
+          "自我认同": 118,
+          "人际社交": 85,
+          "成长规划": 84,
+          "抑郁低落": 84,
+          "健康睡眠躯体": 81,
+          "行为习惯": 81,
+          "其他": 43,
+          "情绪焦虑": 43
+        },
+        "topic_share_pairs": {
+          "职场职业": 0.1139,
+          "婚恋关系": 0.1112,
+          "家庭亲子": 0.1103,
+          "学业校园": 0.1094,
+          "自我认同": 0.1058,
+          "人际社交": 0.0762,
+          "成长规划": 0.0753,
+          "抑郁低落": 0.0753,
+          "健康睡眠躯体": 0.0726,
+          "行为习惯": 0.0726,
+          "其他": 0.0386,
+          "情绪焦虑": 0.0386
+        },
+        "dialogue_chars": {
+          "n": 27,
+          "sum": 101833.0,
+          "mean": 3771.59,
+          "min": 2996,
+          "p10": 3406.6,
+          "p25": 3565.0,
+          "median": 3794.0,
+          "p75": 3956.0,
+          "p90": 4203.0,
+          "p95": 4369.0,
+          "p99": 4523.8,
+          "max": 4555
+        },
+        "dialogue_tokens": {
+          "n": 27,
+          "sum": 57986.0,
+          "mean": 2147.63,
+          "min": 1695,
+          "p10": 1954.6,
+          "p25": 2011.5,
+          "median": 2131.0,
+          "p75": 2233.0,
+          "p90": 2409.8,
+          "p95": 2505.8,
+          "p99": 2574.78,
+          "max": 2587
+        },
+        "dialogue_messages": {
+          "n": 27,
+          "sum": 2319.0,
+          "mean": 85.89,
+          "min": 81,
+          "p10": 82.2,
+          "p25": 85.0,
+          "median": 87.0,
+          "p75": 87.0,
+          "p90": 89.0,
+          "p95": 89.0,
+          "p99": 89.0,
+          "max": 89
+        },
+        "pairs_per_dialogue": {
+          "n": 27,
+          "sum": 1115.0,
+          "mean": 41.3,
+          "min": 38,
+          "p10": 39.6,
+          "p25": 40.0,
+          "median": 41.0,
+          "p75": 43.0,
+          "p90": 43.0,
+          "p95": 43.7,
+          "p99": 44.0,
+          "max": 44
+        },
+        "user_chars": {
+          "n": 1115,
+          "sum": 44173.0,
+          "mean": 39.62,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 20.0,
+          "median": 33.0,
+          "p75": 51.0,
+          "p90": 80.6,
+          "p95": 96.3,
+          "p99": 128.44,
+          "max": 230
+        },
+        "assistant_chars": {
+          "n": 1115,
+          "sum": 55535.0,
+          "mean": 49.81,
+          "min": 8,
+          "p10": 27.0,
+          "p25": 36.0,
+          "median": 46.0,
+          "p75": 61.0,
+          "p90": 79.0,
+          "p95": 89.0,
+          "p99": 103.86,
+          "max": 153
+        },
+        "user_tokens": {
+          "n": 1115,
+          "sum": 25507.0,
+          "mean": 22.88,
+          "min": 2,
+          "p10": 6.0,
+          "p25": 12.0,
+          "median": 18.0,
+          "p75": 30.0,
+          "p90": 47.0,
+          "p95": 54.3,
+          "p99": 73.86,
+          "max": 130
+        },
+        "assistant_tokens": {
+          "n": 1115,
+          "sum": 31232.0,
+          "mean": 28.01,
+          "min": 5,
+          "p10": 15.0,
+          "p25": 20.0,
+          "median": 26.0,
+          "p75": 35.0,
+          "p90": 45.0,
+          "p95": 51.0,
+          "p99": 60.0,
+          "max": 83
+        },
+        "context_tokens": {
+          "n": 1115,
+          "sum": 1216422.0,
+          "mean": 1090.96,
+          "min": 17,
+          "p10": 226.2,
+          "p25": 556.5,
+          "median": 1099.0,
+          "p75": 1609.0,
+          "p90": 1923.6,
+          "p95": 2051.2,
+          "p99": 2308.02,
+          "max": 2537
+        },
+        "context_msgs": {
+          "n": 1115,
+          "sum": 47223.0,
+          "mean": 42.35,
+          "min": 1,
+          "p10": 9.0,
+          "p25": 21.0,
+          "median": 43.0,
+          "p75": 63.0,
+          "p90": 77.0,
+          "p95": 81.0,
+          "p99": 85.0,
+          "max": 87
+        },
+        "turn_index_counts": {
+          "0": 27,
+          "1": 27,
+          "2": 27,
+          "3": 27,
+          "4": 27,
+          "5": 27,
+          "6": 27,
+          "7": 27,
+          "8": 27,
+          "9": 27,
+          "10": 27,
+          "11": 27,
+          "12": 27,
+          "13": 27,
+          "14": 27,
+          "15": 27,
+          "16": 27,
+          "17": 27,
+          "18": 27,
+          "19": 27,
+          "20": 27,
+          "21": 27,
+          "22": 27,
+          "23": 27,
+          "24": 27,
+          "25": 27,
+          "26": 27,
+          "27": 27,
+          "28": 27,
+          "29": 27,
+          "30": 27,
+          "31": 27,
+          "32": 27,
+          "33": 27,
+          "34": 27,
+          "35": 27,
+          "36": 27,
+          "37": 27,
+          "38": 26,
+          "39": 24,
+          "40": 18,
+          "41": 11,
+          "42": 8,
+          "43": 2
+        },
+        "tokenizer_available": true
+      },
+      "test": {
+        "n_dialogues": 28,
+        "n_pairs": 1146,
+        "n_messages": 2370,
+        "n_user_messages": 1171,
+        "n_assistant_messages": 1199,
+        "n_chars": 104979,
+        "n_tokens": 59769,
+        "n_user_chars": 45941,
+        "n_assistant_chars": 57055,
+        "n_user_tokens": 26519,
+        "n_assistant_tokens": 32073,
+        "n_context_tokens": 1261375,
+        "tokens_per_char": 0.5693,
+        "n_dialogues_with_risk_flags": 3,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 3
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 124
+        },
+        "license_tag_counts_dialogues": {
+          "CC0-1.0-CounselTrajD": 28
+        },
+        "source_counts_dialogues": {
+          "aux_counseltraj": 28
+        },
+        "source_share_dialogues": {
+          "aux_counseltraj": 1.0
+        },
+        "source_counts_pairs": {
+          "aux_counseltraj": 1146
+        },
+        "source_share_pairs": {
+          "aux_counseltraj": 1.0
+        },
+        "source_tokens": {
+          "aux_counseltraj": 59769
+        },
+        "topic_counts_dialogues": {
+          "婚恋关系": 4,
+          "学业校园": 3,
+          "家庭亲子": 3,
+          "成长规划": 3,
+          "职场职业": 3,
+          "自我认同": 3,
+          "人际社交": 2,
+          "健康睡眠躯体": 2,
+          "抑郁低落": 2,
+          "行为习惯": 2,
+          "其他": 1
+        },
+        "topic_share_dialogues": {
+          "婚恋关系": 0.1429,
+          "学业校园": 0.1071,
+          "家庭亲子": 0.1071,
+          "成长规划": 0.1071,
+          "职场职业": 0.1071,
+          "自我认同": 0.1071,
+          "人际社交": 0.0714,
+          "健康睡眠躯体": 0.0714,
+          "抑郁低落": 0.0714,
+          "行为习惯": 0.0714,
+          "其他": 0.0357
+        },
+        "topic_counts_pairs": {
+          "婚恋关系": 162,
+          "职场职业": 127,
+          "学业校园": 126,
+          "成长规划": 123,
+          "家庭亲子": 121,
+          "自我认同": 120,
+          "人际社交": 86,
+          "抑郁低落": 85,
+          "行为习惯": 79,
+          "健康睡眠躯体": 77,
+          "其他": 40
+        },
+        "topic_share_pairs": {
+          "婚恋关系": 0.1414,
+          "职场职业": 0.1108,
+          "学业校园": 0.1099,
+          "成长规划": 0.1073,
+          "家庭亲子": 0.1056,
+          "自我认同": 0.1047,
+          "人际社交": 0.075,
+          "抑郁低落": 0.0742,
+          "行为习惯": 0.0689,
+          "健康睡眠躯体": 0.0672,
+          "其他": 0.0349
+        },
+        "dialogue_chars": {
+          "n": 28,
+          "sum": 104979.0,
+          "mean": 3749.25,
+          "min": 3212,
+          "p10": 3302.4,
+          "p25": 3521.75,
+          "median": 3678.0,
+          "p75": 3882.25,
+          "p90": 4229.1,
+          "p95": 4444.35,
+          "p99": 4807.29,
+          "max": 4908
+        },
+        "dialogue_tokens": {
+          "n": 28,
+          "sum": 59769.0,
+          "mean": 2134.61,
+          "min": 1823,
+          "p10": 1888.6,
+          "p25": 2013.5,
+          "median": 2111.5,
+          "p75": 2220.5,
+          "p90": 2370.4,
+          "p95": 2502.75,
+          "p99": 2714.08,
+          "max": 2767
+        },
+        "dialogue_messages": {
+          "n": 28,
+          "sum": 2370.0,
+          "mean": 84.64,
+          "min": 79,
+          "p10": 81.0,
+          "p25": 81.0,
+          "median": 85.0,
+          "p75": 87.0,
+          "p90": 89.0,
+          "p95": 89.0,
+          "p99": 90.46,
+          "max": 91
+        },
+        "pairs_per_dialogue": {
+          "n": 28,
+          "sum": 1146.0,
+          "mean": 40.93,
+          "min": 37,
+          "p10": 38.7,
+          "p25": 40.0,
+          "median": 41.0,
+          "p75": 42.25,
+          "p90": 43.0,
+          "p95": 43.0,
+          "p99": 43.0,
+          "max": 43
+        },
+        "user_chars": {
+          "n": 1146,
+          "sum": 45941.0,
+          "mean": 40.09,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 19.0,
+          "median": 33.0,
+          "p75": 53.75,
+          "p90": 82.0,
+          "p95": 99.0,
+          "p99": 131.75,
+          "max": 183
+        },
+        "assistant_chars": {
+          "n": 1146,
+          "sum": 57055.0,
+          "mean": 49.79,
+          "min": 8,
+          "p10": 25.0,
+          "p25": 35.0,
+          "median": 46.0,
+          "p75": 62.0,
+          "p90": 82.0,
+          "p95": 92.0,
+          "p99": 112.0,
+          "max": 136
+        },
+        "user_tokens": {
+          "n": 1146,
+          "sum": 26519.0,
+          "mean": 23.14,
+          "min": 3,
+          "p10": 6.0,
+          "p25": 11.0,
+          "median": 18.0,
+          "p75": 30.75,
+          "p90": 48.0,
+          "p95": 56.0,
+          "p99": 76.2,
+          "max": 109
+        },
+        "assistant_tokens": {
+          "n": 1146,
+          "sum": 32073.0,
+          "mean": 27.99,
+          "min": 5,
+          "p10": 14.0,
+          "p25": 19.0,
+          "median": 26.0,
+          "p75": 34.75,
+          "p90": 46.0,
+          "p95": 52.75,
+          "p99": 62.0,
+          "max": 78
+        },
+        "context_tokens": {
+          "n": 1146,
+          "sum": 1261375.0,
+          "mean": 1100.68,
+          "min": 17,
+          "p10": 236.5,
+          "p25": 574.25,
+          "median": 1116.0,
+          "p75": 1620.25,
+          "p90": 1918.5,
+          "p95": 2060.25,
+          "p99": 2330.2,
+          "max": 2720
+        },
+        "context_msgs": {
+          "n": 1146,
+          "sum": 47852.0,
+          "mean": 41.76,
+          "min": 1,
+          "p10": 9.0,
+          "p25": 21.0,
+          "median": 41.0,
+          "p75": 63.0,
+          "p90": 75.0,
+          "p95": 79.0,
+          "p99": 85.0,
+          "max": 89
+        },
+        "turn_index_counts": {
+          "0": 28,
+          "1": 28,
+          "2": 28,
+          "3": 28,
+          "4": 28,
+          "5": 28,
+          "6": 28,
+          "7": 28,
+          "8": 28,
+          "9": 28,
+          "10": 28,
+          "11": 28,
+          "12": 28,
+          "13": 28,
+          "14": 28,
+          "15": 28,
+          "16": 28,
+          "17": 28,
+          "18": 28,
+          "19": 28,
+          "20": 28,
+          "21": 28,
+          "22": 28,
+          "23": 28,
+          "24": 28,
+          "25": 28,
+          "26": 28,
+          "27": 28,
+          "28": 28,
+          "29": 28,
+          "30": 28,
+          "31": 28,
+          "32": 28,
+          "33": 28,
+          "34": 28,
+          "35": 28,
+          "36": 28,
+          "37": 26,
+          "38": 25,
+          "39": 22,
+          "40": 19,
+          "41": 11,
+          "42": 7
+        },
+        "tokenizer_available": true
+      },
+      "all": {
+        "n_dialogues": 375,
+        "n_pairs": 15594,
+        "n_messages": 32073,
+        "n_user_messages": 15849,
+        "n_assistant_messages": 16224,
+        "n_chars": 1412034,
+        "n_tokens": 805924,
+        "n_user_chars": 615847,
+        "n_assistant_chars": 774085,
+        "n_user_tokens": 357262,
+        "n_assistant_tokens": 435685,
+        "n_context_tokens": 17194701,
+        "tokens_per_char": 0.5708,
+        "n_dialogues_with_risk_flags": 25,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 25
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 1051
+        },
+        "license_tag_counts_dialogues": {
+          "CC0-1.0-CounselTrajD": 375
+        },
+        "source_counts_dialogues": {
+          "aux_counseltraj": 375
+        },
+        "source_share_dialogues": {
+          "aux_counseltraj": 1.0
+        },
+        "source_counts_pairs": {
+          "aux_counseltraj": 15594
+        },
+        "source_share_pairs": {
+          "aux_counseltraj": 1.0
+        },
+        "source_tokens": {
+          "aux_counseltraj": 805924
+        },
+        "topic_counts_dialogues": {
+          "婚恋关系": 50,
+          "家庭亲子": 45,
+          "职场职业": 43,
+          "抑郁低落": 41,
+          "学业校园": 36,
+          "自我认同": 35,
+          "成长规划": 34,
+          "健康睡眠躯体": 28,
+          "行为习惯": 22,
+          "人际社交": 18,
+          "情绪焦虑": 12,
+          "其他": 11
+        },
+        "topic_share_dialogues": {
+          "婚恋关系": 0.1333,
+          "家庭亲子": 0.12,
+          "职场职业": 0.1147,
+          "抑郁低落": 0.1093,
+          "学业校园": 0.096,
+          "自我认同": 0.0933,
+          "成长规划": 0.0907,
+          "健康睡眠躯体": 0.0747,
+          "行为习惯": 0.0587,
+          "人际社交": 0.048,
+          "情绪焦虑": 0.032,
+          "其他": 0.0293
+        },
+        "topic_counts_pairs": {
+          "婚恋关系": 2087,
+          "家庭亲子": 1884,
+          "职场职业": 1786,
+          "抑郁低落": 1724,
+          "学业校园": 1506,
+          "自我认同": 1431,
+          "成长规划": 1404,
+          "健康睡眠躯体": 1167,
+          "行为习惯": 907,
+          "人际社交": 746,
+          "情绪焦虑": 512,
+          "其他": 440
+        },
+        "topic_share_pairs": {
+          "婚恋关系": 0.1338,
+          "家庭亲子": 0.1208,
+          "职场职业": 0.1145,
+          "抑郁低落": 0.1106,
+          "学业校园": 0.0966,
+          "自我认同": 0.0918,
+          "成长规划": 0.09,
+          "健康睡眠躯体": 0.0748,
+          "行为习惯": 0.0582,
+          "人际社交": 0.0478,
+          "情绪焦虑": 0.0328,
+          "其他": 0.0282
+        },
+        "dialogue_chars": {
+          "n": 375,
+          "sum": 1412034.0,
+          "mean": 3765.42,
+          "min": 2852,
+          "p10": 3314.0,
+          "p25": 3502.0,
+          "median": 3724.0,
+          "p75": 3998.0,
+          "p90": 4245.0,
+          "p95": 4426.8,
+          "p99": 4802.18,
+          "max": 5164
+        },
+        "dialogue_tokens": {
+          "n": 375,
+          "sum": 805924.0,
+          "mean": 2149.13,
+          "min": 1638,
+          "p10": 1884.8,
+          "p25": 2002.0,
+          "median": 2124.0,
+          "p75": 2282.0,
+          "p90": 2427.2,
+          "p95": 2514.0,
+          "p99": 2754.42,
+          "max": 2989
+        },
+        "dialogue_messages": {
+          "n": 375,
+          "sum": 32073.0,
+          "mean": 85.53,
+          "min": 75,
+          "p10": 81.0,
+          "p25": 83.0,
+          "median": 85.0,
+          "p75": 87.0,
+          "p90": 89.0,
+          "p95": 91.0,
+          "p99": 95.6,
+          "max": 113
+        },
+        "pairs_per_dialogue": {
+          "n": 375,
+          "sum": 15594.0,
+          "mean": 41.58,
+          "min": 35,
+          "p10": 39.0,
+          "p25": 40.0,
+          "median": 42.0,
+          "p75": 43.0,
+          "p90": 44.0,
+          "p95": 45.0,
+          "p99": 47.04,
+          "max": 56
+        },
+        "user_chars": {
+          "n": 15594,
+          "sum": 615847.0,
+          "mean": 39.49,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 19.0,
+          "median": 32.0,
+          "p75": 52.0,
+          "p90": 81.0,
+          "p95": 98.0,
+          "p99": 132.0,
+          "max": 287
+        },
+        "assistant_chars": {
+          "n": 15594,
+          "sum": 774085.0,
+          "mean": 49.64,
+          "min": 8,
+          "p10": 26.0,
+          "p25": 35.0,
+          "median": 46.0,
+          "p75": 61.0,
+          "p90": 81.0,
+          "p95": 92.0,
+          "p99": 108.07,
+          "max": 161
+        },
+        "user_tokens": {
+          "n": 15594,
+          "sum": 357262.0,
+          "mean": 22.91,
+          "min": 2,
+          "p10": 6.0,
+          "p25": 11.0,
+          "median": 18.0,
+          "p75": 30.0,
+          "p90": 47.0,
+          "p95": 57.0,
+          "p99": 77.0,
+          "max": 174
+        },
+        "assistant_tokens": {
+          "n": 15594,
+          "sum": 435685.0,
+          "mean": 27.94,
+          "min": 4,
+          "p10": 14.0,
+          "p25": 20.0,
+          "median": 26.0,
+          "p75": 34.0,
+          "p90": 46.0,
+          "p95": 52.0,
+          "p99": 62.0,
+          "max": 97
+        },
+        "context_tokens": {
+          "n": 15594,
+          "sum": 17194701.0,
+          "mean": 1102.65,
+          "min": 10,
+          "p10": 237.0,
+          "p25": 567.0,
+          "median": 1113.0,
+          "p75": 1623.0,
+          "p90": 1934.0,
+          "p95": 2084.35,
+          "p99": 2348.0,
+          "max": 2931
+        },
+        "context_msgs": {
+          "n": 15594,
+          "sum": 659198.0,
+          "mean": 42.27,
+          "min": 1,
+          "p10": 9.0,
+          "p25": 21.0,
+          "median": 43.0,
+          "p75": 63.0,
+          "p90": 77.0,
+          "p95": 81.0,
+          "p99": 85.0,
+          "max": 111
+        },
+        "turn_index_counts": {
+          "0": 375,
+          "1": 375,
+          "2": 375,
+          "3": 375,
+          "4": 375,
+          "5": 375,
+          "6": 375,
+          "7": 375,
+          "8": 375,
+          "9": 375,
+          "10": 375,
+          "11": 375,
+          "12": 375,
+          "13": 375,
+          "14": 375,
+          "15": 375,
+          "16": 375,
+          "17": 375,
+          "18": 375,
+          "19": 375,
+          "20": 375,
+          "21": 375,
+          "22": 375,
+          "23": 375,
+          "24": 375,
+          "25": 375,
+          "26": 375,
+          "27": 375,
+          "28": 375,
+          "29": 375,
+          "30": 375,
+          "31": 375,
+          "32": 375,
+          "33": 375,
+          "34": 375,
+          "35": 374,
+          "36": 373,
+          "37": 366,
+          "38": 348,
+          "39": 319,
+          "40": 267,
+          "41": 199,
+          "42": 113,
+          "43": 50,
+          "44": 23,
+          "45": 9,
+          "46": 4,
+          "47": 4,
+          "48": 4,
+          "49": 4,
+          "50": 3,
+          "51": 3,
+          "52": 3,
+          "53": 1,
+          "54": 1,
+          "55": 1
+        },
+        "tokenizer_available": true
+      }
+    },
+    "mixed": {
+      "train": {
+        "n_dialogues": 14320,
+        "n_pairs": 96856,
+        "n_messages": 195212,
+        "n_user_messages": 97760,
+        "n_assistant_messages": 97452,
+        "n_chars": 12029342,
+        "n_tokens": 6184229,
+        "n_user_chars": 3918276,
+        "n_assistant_chars": 8075951,
+        "n_user_tokens": 2111795,
+        "n_assistant_tokens": 4052833,
+        "n_context_tokens": 30640086,
+        "tokens_per_char": 0.5141,
+        "n_dialogues_with_risk_flags": 463,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 463
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 3458
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 14000,
+          "CC0-1.0-CounselTrajD": 320
+        },
+        "source_counts_dialogues": {
+          "soulchat": 14000,
+          "aux_counseltraj": 320
+        },
+        "source_share_dialogues": {
+          "soulchat": 0.9777,
+          "aux_counseltraj": 0.0223
+        },
+        "source_counts_pairs": {
+          "soulchat": 83523,
+          "aux_counseltraj": 13333
+        },
+        "source_share_pairs": {
+          "soulchat": 0.8623,
+          "aux_counseltraj": 0.1377
+        },
+        "source_tokens": {
+          "soulchat": 5496060,
+          "aux_counseltraj": 688169
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 2988,
+          "情绪": 1724,
+          "人际": 1620,
+          "家庭": 1389,
+          "治疗": 1335,
+          "成长": 1312,
+          "行为": 1137,
+          "自我": 1085,
+          "社会": 529,
+          "职场": 498,
+          "心理学知识": 329,
+          "未明确": 54,
+          "婚恋关系": 43,
+          "家庭亲子": 39,
+          "抑郁低落": 37,
+          "职场职业": 37,
+          "学业校园": 30,
+          "成长规划": 29,
+          "自我认同": 29,
+          "健康睡眠躯体": 24,
+          "行为习惯": 18,
+          "人际社交": 14,
+          "情绪焦虑": 11,
+          "其他": 9
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.2087,
+          "情绪": 0.1204,
+          "人际": 0.1131,
+          "家庭": 0.097,
+          "治疗": 0.0932,
+          "成长": 0.0916,
+          "行为": 0.0794,
+          "自我": 0.0758,
+          "社会": 0.0369,
+          "职场": 0.0348,
+          "心理学知识": 0.023,
+          "未明确": 0.0038,
+          "婚恋关系": 0.003,
+          "家庭亲子": 0.0027,
+          "抑郁低落": 0.0026,
+          "职场职业": 0.0026,
+          "学业校园": 0.0021,
+          "成长规划": 0.002,
+          "自我认同": 0.002,
+          "健康睡眠躯体": 0.0017,
+          "行为习惯": 0.0013,
+          "人际社交": 0.001,
+          "情绪焦虑": 0.0008,
+          "其他": 0.0006
+        },
+        "topic_counts_pairs": {
+          "婚恋": 17689,
+          "情绪": 10376,
+          "人际": 9494,
+          "家庭": 8422,
+          "治疗": 8057,
+          "成长": 7783,
+          "行为": 6767,
+          "自我": 6513,
+          "社会": 3197,
+          "职场": 2923,
+          "心理学知识": 1972,
+          "婚恋关系": 1801,
+          "家庭亲子": 1640,
+          "抑郁低落": 1555,
+          "职场职业": 1532,
+          "学业校园": 1258,
+          "成长规划": 1197,
+          "自我认同": 1193,
+          "健康睡眠躯体": 1009,
+          "行为习惯": 747,
+          "人际社交": 575,
+          "情绪焦虑": 469,
+          "其他": 357,
+          "未明确": 330
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.1826,
+          "情绪": 0.1071,
+          "人际": 0.098,
+          "家庭": 0.087,
+          "治疗": 0.0832,
+          "成长": 0.0804,
+          "行为": 0.0699,
+          "自我": 0.0672,
+          "社会": 0.033,
+          "职场": 0.0302,
+          "心理学知识": 0.0204,
+          "婚恋关系": 0.0186,
+          "家庭亲子": 0.0169,
+          "抑郁低落": 0.0161,
+          "职场职业": 0.0158,
+          "学业校园": 0.013,
+          "成长规划": 0.0124,
+          "自我认同": 0.0123,
+          "健康睡眠躯体": 0.0104,
+          "行为习惯": 0.0077,
+          "人际社交": 0.0059,
+          "情绪焦虑": 0.0048,
+          "其他": 0.0037,
+          "未明确": 0.0034
+        },
+        "dialogue_chars": {
+          "n": 14320,
+          "sum": 12029342.0,
+          "mean": 840.04,
+          "min": 201,
+          "p10": 480.9,
+          "p25": 585.0,
+          "median": 739.0,
+          "p75": 934.0,
+          "p90": 1180.1,
+          "p95": 1390.05,
+          "p99": 3763.0,
+          "max": 5164
+        },
+        "dialogue_tokens": {
+          "n": 14320,
+          "sum": 6184229.0,
+          "mean": 431.86,
+          "min": 101,
+          "p10": 245.0,
+          "p25": 297.0,
+          "median": 374.0,
+          "p75": 475.0,
+          "p90": 599.0,
+          "p95": 707.0,
+          "p99": 2151.48,
+          "max": 2989
+        },
+        "dialogue_messages": {
+          "n": 14320,
+          "sum": 195212.0,
+          "mean": 13.63,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 16.0,
+          "p95": 18.0,
+          "p99": 85.0,
+          "max": 113
+        },
+        "pairs_per_dialogue": {
+          "n": 14320,
+          "sum": 96856.0,
+          "mean": 6.76,
+          "min": 2,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 8.0,
+          "p95": 9.0,
+          "p99": 42.0,
+          "max": 56
+        },
+        "user_chars": {
+          "n": 96856,
+          "sum": 3918276.0,
+          "mean": 40.45,
+          "min": 4,
+          "p10": 15.0,
+          "p25": 21.0,
+          "median": 31.0,
+          "p75": 46.0,
+          "p90": 73.0,
+          "p95": 100.0,
+          "p99": 199.0,
+          "max": 561
+        },
+        "assistant_chars": {
+          "n": 96856,
+          "sum": 8075951.0,
+          "mean": 83.38,
+          "min": 8,
+          "p10": 37.0,
+          "p25": 53.0,
+          "median": 76.0,
+          "p75": 104.0,
+          "p90": 136.0,
+          "p95": 161.0,
+          "p99": 232.0,
+          "max": 974
+        },
+        "user_tokens": {
+          "n": 96856,
+          "sum": 2111795.0,
+          "mean": 21.8,
+          "min": 2,
+          "p10": 8.0,
+          "p25": 11.0,
+          "median": 16.0,
+          "p75": 24.0,
+          "p90": 40.0,
+          "p95": 56.0,
+          "p99": 113.0,
+          "max": 283
+        },
+        "assistant_tokens": {
+          "n": 96856,
+          "sum": 4052833.0,
+          "mean": 41.84,
+          "min": 4,
+          "p10": 19.0,
+          "p25": 27.0,
+          "median": 38.0,
+          "p75": 52.0,
+          "p90": 68.0,
+          "p95": 81.0,
+          "p99": 118.0,
+          "max": 378
+        },
+        "context_tokens": {
+          "n": 96856,
+          "sum": 30640086.0,
+          "mean": 316.35,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 90.0,
+          "median": 203.0,
+          "p75": 340.0,
+          "p90": 678.0,
+          "p95": 1396.0,
+          "p99": 2010.0,
+          "max": 2931
+        },
+        "context_msgs": {
+          "n": 96856,
+          "sum": 998805.0,
+          "mean": 10.31,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "median": 6.0,
+          "p75": 10.0,
+          "p90": 23.0,
+          "p95": 53.0,
+          "p99": 79.0,
+          "max": 111
+        },
+        "turn_index_counts": {
+          "0": 14320,
+          "1": 14320,
+          "2": 14303,
+          "3": 14195,
+          "4": 13282,
+          "5": 9387,
+          "6": 4145,
+          "7": 1559,
+          "8": 733,
+          "9": 448,
+          "10": 344,
+          "11": 324,
+          "12": 322,
+          "13": 321,
+          "14": 320,
+          "15": 320,
+          "16": 320,
+          "17": 320,
+          "18": 320,
+          "19": 320,
+          "20": 320,
+          "21": 320,
+          "22": 320,
+          "23": 320,
+          "24": 320,
+          "25": 320,
+          "26": 320,
+          "27": 320,
+          "28": 320,
+          "29": 320,
+          "30": 320,
+          "31": 320,
+          "32": 320,
+          "33": 320,
+          "34": 320,
+          "35": 319,
+          "36": 318,
+          "37": 313,
+          "38": 297,
+          "39": 273,
+          "40": 230,
+          "41": 177,
+          "42": 98,
+          "43": 48,
+          "44": 23,
+          "45": 9,
+          "46": 4,
+          "47": 4,
+          "48": 4,
+          "49": 4,
+          "50": 3,
+          "51": 3,
+          "52": 3,
+          "53": 1,
+          "54": 1,
+          "55": 1
+        },
+        "tokenizer_available": true
+      },
+      "val": {
+        "n_dialogues": 300,
+        "n_pairs": 2757,
+        "n_messages": 5619,
+        "n_user_messages": 2804,
+        "n_assistant_messages": 2815,
+        "n_chars": 313239,
+        "n_tokens": 165483,
+        "n_user_chars": 109626,
+        "n_assistant_chars": 201244,
+        "n_user_tokens": 60463,
+        "n_assistant_tokens": 103642,
+        "n_context_tokens": 1526993,
+        "tokens_per_char": 0.5283,
+        "n_dialogues_with_risk_flags": 14,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 14
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 204
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 273,
+          "CC0-1.0-CounselTrajD": 27
+        },
+        "source_counts_dialogues": {
+          "soulchat": 273,
+          "aux_counseltraj": 27
+        },
+        "source_share_dialogues": {
+          "soulchat": 0.91,
+          "aux_counseltraj": 0.09
+        },
+        "source_counts_pairs": {
+          "soulchat": 1642,
+          "aux_counseltraj": 1115
+        },
+        "source_share_pairs": {
+          "soulchat": 0.5956,
+          "aux_counseltraj": 0.4044
+        },
+        "source_tokens": {
+          "soulchat": 107497,
+          "aux_counseltraj": 57986
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 59,
+          "情绪": 35,
+          "人际": 30,
+          "家庭": 30,
+          "成长": 25,
+          "自我": 23,
+          "治疗": 22,
+          "行为": 22,
+          "社会": 10,
+          "心理学知识": 8,
+          "职场": 8,
+          "婚恋关系": 3,
+          "学业校园": 3,
+          "家庭亲子": 3,
+          "职场职业": 3,
+          "自我认同": 3,
+          "人际社交": 2,
+          "健康睡眠躯体": 2,
+          "成长规划": 2,
+          "抑郁低落": 2,
+          "行为习惯": 2,
+          "其他": 1,
+          "情绪焦虑": 1,
+          "未明确": 1
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.1967,
+          "情绪": 0.1167,
+          "人际": 0.1,
+          "家庭": 0.1,
+          "成长": 0.0833,
+          "自我": 0.0767,
+          "治疗": 0.0733,
+          "行为": 0.0733,
+          "社会": 0.0333,
+          "心理学知识": 0.0267,
+          "职场": 0.0267,
+          "婚恋关系": 0.01,
+          "学业校园": 0.01,
+          "家庭亲子": 0.01,
+          "职场职业": 0.01,
+          "自我认同": 0.01,
+          "人际社交": 0.0067,
+          "健康睡眠躯体": 0.0067,
+          "成长规划": 0.0067,
+          "抑郁低落": 0.0067,
+          "行为习惯": 0.0067,
+          "其他": 0.0033,
+          "情绪焦虑": 0.0033,
+          "未明确": 0.0033
+        },
+        "topic_counts_pairs": {
+          "婚恋": 356,
+          "情绪": 218,
+          "家庭": 184,
+          "人际": 175,
+          "成长": 144,
+          "自我": 133,
+          "治疗": 131,
+          "行为": 131,
+          "职场职业": 127,
+          "婚恋关系": 124,
+          "家庭亲子": 123,
+          "学业校园": 122,
+          "自我认同": 118,
+          "人际社交": 85,
+          "成长规划": 84,
+          "抑郁低落": 84,
+          "健康睡眠躯体": 81,
+          "行为习惯": 81,
+          "社会": 62,
+          "心理学知识": 51,
+          "职场": 51,
+          "其他": 43,
+          "情绪焦虑": 43,
+          "未明确": 6
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.1291,
+          "情绪": 0.0791,
+          "家庭": 0.0667,
+          "人际": 0.0635,
+          "成长": 0.0522,
+          "自我": 0.0482,
+          "治疗": 0.0475,
+          "行为": 0.0475,
+          "职场职业": 0.0461,
+          "婚恋关系": 0.045,
+          "家庭亲子": 0.0446,
+          "学业校园": 0.0443,
+          "自我认同": 0.0428,
+          "人际社交": 0.0308,
+          "成长规划": 0.0305,
+          "抑郁低落": 0.0305,
+          "健康睡眠躯体": 0.0294,
+          "行为习惯": 0.0294,
+          "社会": 0.0225,
+          "心理学知识": 0.0185,
+          "职场": 0.0185,
+          "其他": 0.0156,
+          "情绪焦虑": 0.0156,
+          "未明确": 0.0022
+        },
+        "dialogue_chars": {
+          "n": 300,
+          "sum": 313239.0,
+          "mean": 1044.13,
+          "min": 328,
+          "p10": 512.6,
+          "p25": 602.25,
+          "median": 757.0,
+          "p75": 1007.5,
+          "p90": 1370.4,
+          "p95": 3661.3,
+          "p99": 4195.2,
+          "max": 4555
+        },
+        "dialogue_tokens": {
+          "n": 300,
+          "sum": 165483.0,
+          "mean": 551.61,
+          "min": 161,
+          "p10": 257.8,
+          "p25": 305.0,
+          "median": 386.0,
+          "p75": 512.75,
+          "p90": 718.9,
+          "p95": 2092.75,
+          "p99": 2399.27,
+          "max": 2587
+        },
+        "dialogue_messages": {
+          "n": 300,
+          "sum": 5619.0,
+          "mean": 18.73,
+          "min": 6,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 18.0,
+          "p95": 85.0,
+          "p99": 89.0,
+          "max": 89
+        },
+        "pairs_per_dialogue": {
+          "n": 300,
+          "sum": 2757.0,
+          "mean": 9.19,
+          "min": 3,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 9.0,
+          "p95": 41.0,
+          "p99": 43.0,
+          "max": 44
+        },
+        "user_chars": {
+          "n": 2757,
+          "sum": 109626.0,
+          "mean": 39.76,
+          "min": 4,
+          "p10": 13.0,
+          "p25": 21.0,
+          "median": 31.0,
+          "p75": 47.0,
+          "p90": 75.0,
+          "p95": 97.0,
+          "p99": 175.44,
+          "max": 400
+        },
+        "assistant_chars": {
+          "n": 2757,
+          "sum": 201244.0,
+          "mean": 72.99,
+          "min": 8,
+          "p10": 32.0,
+          "p25": 45.0,
+          "median": 66.0,
+          "p75": 92.0,
+          "p90": 121.0,
+          "p95": 143.0,
+          "p99": 202.0,
+          "max": 433
+        },
+        "user_tokens": {
+          "n": 2757,
+          "sum": 60463.0,
+          "mean": 21.93,
+          "min": 2,
+          "p10": 7.0,
+          "p25": 11.0,
+          "median": 17.0,
+          "p75": 25.0,
+          "p90": 42.0,
+          "p95": 55.0,
+          "p99": 102.76,
+          "max": 242
+        },
+        "assistant_tokens": {
+          "n": 2757,
+          "sum": 103642.0,
+          "mean": 37.59,
+          "min": 5,
+          "p10": 18.0,
+          "p25": 24.0,
+          "median": 34.0,
+          "p75": 47.0,
+          "p90": 60.0,
+          "p95": 72.0,
+          "p99": 105.44,
+          "max": 238
+        },
+        "context_tokens": {
+          "n": 2757,
+          "sum": 1526993.0,
+          "mean": 553.86,
+          "min": 0,
+          "p10": 17.0,
+          "p25": 129.0,
+          "median": 281.0,
+          "p75": 850.0,
+          "p90": 1621.4,
+          "p95": 1860.2,
+          "p99": 2155.16,
+          "max": 2537
+        },
+        "context_msgs": {
+          "n": 2757,
+          "sum": 55755.0,
+          "mean": 20.22,
+          "min": 0,
+          "p10": 1.0,
+          "p25": 4.0,
+          "median": 8.0,
+          "p75": 33.0,
+          "p90": 63.0,
+          "p95": 75.0,
+          "p99": 83.0,
+          "max": 87
+        },
+        "turn_index_counts": {
+          "0": 300,
+          "1": 300,
+          "2": 300,
+          "3": 299,
+          "4": 286,
+          "5": 215,
+          "6": 104,
+          "7": 50,
+          "8": 31,
+          "9": 27,
+          "10": 27,
+          "11": 27,
+          "12": 27,
+          "13": 27,
+          "14": 27,
+          "15": 27,
+          "16": 27,
+          "17": 27,
+          "18": 27,
+          "19": 27,
+          "20": 27,
+          "21": 27,
+          "22": 27,
+          "23": 27,
+          "24": 27,
+          "25": 27,
+          "26": 27,
+          "27": 27,
+          "28": 27,
+          "29": 27,
+          "30": 27,
+          "31": 27,
+          "32": 27,
+          "33": 27,
+          "34": 27,
+          "35": 27,
+          "36": 27,
+          "37": 27,
+          "38": 26,
+          "39": 24,
+          "40": 18,
+          "41": 11,
+          "42": 8,
+          "43": 2
+        },
+        "tokenizer_available": true
+      },
+      "test": {
+        "n_dialogues": 303,
+        "n_pairs": 2738,
+        "n_messages": 5574,
+        "n_user_messages": 2780,
+        "n_assistant_messages": 2794,
+        "n_chars": 314745,
+        "n_tokens": 166162,
+        "n_user_chars": 113528,
+        "n_assistant_chars": 198596,
+        "n_user_tokens": 62353,
+        "n_assistant_tokens": 102326,
+        "n_context_tokens": 1558345,
+        "tokens_per_char": 0.5279,
+        "n_dialogues_with_risk_flags": 13,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 13
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 182
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 275,
+          "CC0-1.0-CounselTrajD": 28
+        },
+        "source_counts_dialogues": {
+          "soulchat": 275,
+          "aux_counseltraj": 28
+        },
+        "source_share_dialogues": {
+          "soulchat": 0.9076,
+          "aux_counseltraj": 0.0924
+        },
+        "source_counts_pairs": {
+          "soulchat": 1592,
+          "aux_counseltraj": 1146
+        },
+        "source_share_pairs": {
+          "soulchat": 0.5814,
+          "aux_counseltraj": 0.4186
+        },
+        "source_tokens": {
+          "soulchat": 106393,
+          "aux_counseltraj": 59769
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 55,
+          "情绪": 34,
+          "人际": 31,
+          "家庭": 29,
+          "治疗": 28,
+          "成长": 24,
+          "行为": 23,
+          "自我": 20,
+          "社会": 12,
+          "职场": 10,
+          "心理学知识": 7,
+          "婚恋关系": 4,
+          "学业校园": 3,
+          "家庭亲子": 3,
+          "成长规划": 3,
+          "职场职业": 3,
+          "自我认同": 3,
+          "人际社交": 2,
+          "健康睡眠躯体": 2,
+          "抑郁低落": 2,
+          "行为习惯": 2,
+          "未明确": 2,
+          "其他": 1
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.1815,
+          "情绪": 0.1122,
+          "人际": 0.1023,
+          "家庭": 0.0957,
+          "治疗": 0.0924,
+          "成长": 0.0792,
+          "行为": 0.0759,
+          "自我": 0.066,
+          "社会": 0.0396,
+          "职场": 0.033,
+          "心理学知识": 0.0231,
+          "婚恋关系": 0.0132,
+          "学业校园": 0.0099,
+          "家庭亲子": 0.0099,
+          "成长规划": 0.0099,
+          "职场职业": 0.0099,
+          "自我认同": 0.0099,
+          "人际社交": 0.0066,
+          "健康睡眠躯体": 0.0066,
+          "抑郁低落": 0.0066,
+          "行为习惯": 0.0066,
+          "未明确": 0.0066,
+          "其他": 0.0033
+        },
+        "topic_counts_pairs": {
+          "婚恋": 314,
+          "人际": 186,
+          "情绪": 184,
+          "家庭": 172,
+          "治疗": 164,
+          "婚恋关系": 162,
+          "成长": 145,
+          "职场职业": 127,
+          "行为": 127,
+          "学业校园": 126,
+          "成长规划": 123,
+          "家庭亲子": 121,
+          "自我认同": 120,
+          "自我": 120,
+          "人际社交": 86,
+          "抑郁低落": 85,
+          "行为习惯": 79,
+          "健康睡眠躯体": 77,
+          "社会": 68,
+          "职场": 55,
+          "心理学知识": 41,
+          "其他": 40,
+          "未明确": 16
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.1147,
+          "人际": 0.0679,
+          "情绪": 0.0672,
+          "家庭": 0.0628,
+          "治疗": 0.0599,
+          "婚恋关系": 0.0592,
+          "成长": 0.053,
+          "职场职业": 0.0464,
+          "行为": 0.0464,
+          "学业校园": 0.046,
+          "成长规划": 0.0449,
+          "家庭亲子": 0.0442,
+          "自我认同": 0.0438,
+          "自我": 0.0438,
+          "人际社交": 0.0314,
+          "抑郁低落": 0.031,
+          "行为习惯": 0.0289,
+          "健康睡眠躯体": 0.0281,
+          "社会": 0.0248,
+          "职场": 0.0201,
+          "心理学知识": 0.015,
+          "其他": 0.0146,
+          "未明确": 0.0058
+        },
+        "dialogue_chars": {
+          "n": 303,
+          "sum": 314745.0,
+          "mean": 1038.76,
+          "min": 300,
+          "p10": 465.2,
+          "p25": 587.0,
+          "median": 766.0,
+          "p75": 991.5,
+          "p90": 1591.4,
+          "p95": 3657.9,
+          "p99": 4205.28,
+          "max": 4908
+        },
+        "dialogue_tokens": {
+          "n": 303,
+          "sum": 166162.0,
+          "mean": 548.39,
+          "min": 149,
+          "p10": 234.2,
+          "p25": 298.5,
+          "median": 387.0,
+          "p75": 505.5,
+          "p90": 805.4,
+          "p95": 2091.5,
+          "p99": 2366.6,
+          "max": 2767
+        },
+        "dialogue_messages": {
+          "n": 303,
+          "sum": 5574.0,
+          "mean": 18.4,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 20.0,
+          "p95": 84.8,
+          "p99": 89.0,
+          "max": 91
+        },
+        "pairs_per_dialogue": {
+          "n": 303,
+          "sum": 2738.0,
+          "mean": 9.04,
+          "min": 2,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 10.0,
+          "p95": 41.0,
+          "p99": 43.0,
+          "max": 43
+        },
+        "user_chars": {
+          "n": 2738,
+          "sum": 113528.0,
+          "mean": 41.46,
+          "min": 4,
+          "p10": 13.0,
+          "p25": 21.0,
+          "median": 32.0,
+          "p75": 49.0,
+          "p90": 78.0,
+          "p95": 101.0,
+          "p99": 187.52,
+          "max": 407
+        },
+        "assistant_chars": {
+          "n": 2738,
+          "sum": 198596.0,
+          "mean": 72.53,
+          "min": 8,
+          "p10": 32.0,
+          "p25": 43.0,
+          "median": 63.0,
+          "p75": 91.0,
+          "p90": 123.0,
+          "p95": 151.0,
+          "p99": 226.26,
+          "max": 472
+        },
+        "user_tokens": {
+          "n": 2738,
+          "sum": 62353.0,
+          "mean": 22.77,
+          "min": 3,
+          "p10": 8.0,
+          "p25": 11.0,
+          "median": 17.0,
+          "p75": 26.0,
+          "p90": 44.0,
+          "p95": 56.15,
+          "p99": 109.63,
+          "max": 246
+        },
+        "assistant_tokens": {
+          "n": 2738,
+          "sum": 102326.0,
+          "mean": 37.37,
+          "min": 5,
+          "p10": 17.0,
+          "p25": 23.0,
+          "median": 33.0,
+          "p75": 46.0,
+          "p90": 61.0,
+          "p95": 75.0,
+          "p99": 114.63,
+          "max": 240
+        },
+        "context_tokens": {
+          "n": 2738,
+          "sum": 1558345.0,
+          "mean": 569.15,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 130.0,
+          "median": 289.5,
+          "p75": 911.0,
+          "p90": 1630.2,
+          "p95": 1873.15,
+          "p99": 2178.26,
+          "max": 2720
+        },
+        "context_msgs": {
+          "n": 2738,
+          "sum": 55850.0,
+          "mean": 20.4,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 4.0,
+          "median": 8.0,
+          "p75": 33.0,
+          "p90": 63.0,
+          "p95": 73.0,
+          "p99": 83.0,
+          "max": 89
+        },
+        "turn_index_counts": {
+          "0": 303,
+          "1": 303,
+          "2": 302,
+          "3": 300,
+          "4": 276,
+          "5": 193,
+          "6": 84,
+          "7": 44,
+          "8": 35,
+          "9": 32,
+          "10": 28,
+          "11": 28,
+          "12": 28,
+          "13": 28,
+          "14": 28,
+          "15": 28,
+          "16": 28,
+          "17": 28,
+          "18": 28,
+          "19": 28,
+          "20": 28,
+          "21": 28,
+          "22": 28,
+          "23": 28,
+          "24": 28,
+          "25": 28,
+          "26": 28,
+          "27": 28,
+          "28": 28,
+          "29": 28,
+          "30": 28,
+          "31": 28,
+          "32": 28,
+          "33": 28,
+          "34": 28,
+          "35": 28,
+          "36": 28,
+          "37": 26,
+          "38": 25,
+          "39": 22,
+          "40": 19,
+          "41": 11,
+          "42": 7
+        },
+        "tokenizer_available": true
+      },
+      "all": {
+        "n_dialogues": 14923,
+        "n_pairs": 102351,
+        "n_messages": 206405,
+        "n_user_messages": 103344,
+        "n_assistant_messages": 103061,
+        "n_chars": 12657326,
+        "n_tokens": 6515874,
+        "n_user_chars": 4141430,
+        "n_assistant_chars": 8475791,
+        "n_user_tokens": 2234611,
+        "n_assistant_tokens": 4258801,
+        "n_context_tokens": 33725424,
+        "tokens_per_char": 0.5148,
+        "n_dialogues_with_risk_flags": 490,
+        "risk_flag_counts_dialogues": {
+          "violence_mention": 490
+        },
+        "risk_flag_counts_pairs": {
+          "violence_mention": 3844
+        },
+        "license_tag_counts_dialogues": {
+          "SoulChat-research-only": 14548,
+          "CC0-1.0-CounselTrajD": 375
+        },
+        "source_counts_dialogues": {
+          "soulchat": 14548,
+          "aux_counseltraj": 375
+        },
+        "source_share_dialogues": {
+          "soulchat": 0.9749,
+          "aux_counseltraj": 0.0251
+        },
+        "source_counts_pairs": {
+          "soulchat": 86757,
+          "aux_counseltraj": 15594
+        },
+        "source_share_pairs": {
+          "soulchat": 0.8476,
+          "aux_counseltraj": 0.1524
+        },
+        "source_tokens": {
+          "soulchat": 5709950,
+          "aux_counseltraj": 805924
+        },
+        "topic_counts_dialogues": {
+          "婚恋": 3102,
+          "情绪": 1793,
+          "人际": 1681,
+          "家庭": 1448,
+          "治疗": 1385,
+          "成长": 1361,
+          "行为": 1182,
+          "自我": 1128,
+          "社会": 551,
+          "职场": 516,
+          "心理学知识": 344,
+          "未明确": 57,
+          "婚恋关系": 50,
+          "家庭亲子": 45,
+          "职场职业": 43,
+          "抑郁低落": 41,
+          "学业校园": 36,
+          "自我认同": 35,
+          "成长规划": 34,
+          "健康睡眠躯体": 28,
+          "行为习惯": 22,
+          "人际社交": 18,
+          "情绪焦虑": 12,
+          "其他": 11
+        },
+        "topic_share_dialogues": {
+          "婚恋": 0.2079,
+          "情绪": 0.1202,
+          "人际": 0.1126,
+          "家庭": 0.097,
+          "治疗": 0.0928,
+          "成长": 0.0912,
+          "行为": 0.0792,
+          "自我": 0.0756,
+          "社会": 0.0369,
+          "职场": 0.0346,
+          "心理学知识": 0.0231,
+          "未明确": 0.0038,
+          "婚恋关系": 0.0034,
+          "家庭亲子": 0.003,
+          "职场职业": 0.0029,
+          "抑郁低落": 0.0027,
+          "学业校园": 0.0024,
+          "自我认同": 0.0023,
+          "成长规划": 0.0023,
+          "健康睡眠躯体": 0.0019,
+          "行为习惯": 0.0015,
+          "人际社交": 0.0012,
+          "情绪焦虑": 0.0008,
+          "其他": 0.0007
+        },
+        "topic_counts_pairs": {
+          "婚恋": 18359,
+          "情绪": 10778,
+          "人际": 9855,
+          "家庭": 8778,
+          "治疗": 8352,
+          "成长": 8072,
+          "行为": 7025,
+          "自我": 6766,
+          "社会": 3327,
+          "职场": 3029,
+          "婚恋关系": 2087,
+          "心理学知识": 2064,
+          "家庭亲子": 1884,
+          "职场职业": 1786,
+          "抑郁低落": 1724,
+          "学业校园": 1506,
+          "自我认同": 1431,
+          "成长规划": 1404,
+          "健康睡眠躯体": 1167,
+          "行为习惯": 907,
+          "人际社交": 746,
+          "情绪焦虑": 512,
+          "其他": 440,
+          "未明确": 352
+        },
+        "topic_share_pairs": {
+          "婚恋": 0.1794,
+          "情绪": 0.1053,
+          "人际": 0.0963,
+          "家庭": 0.0858,
+          "治疗": 0.0816,
+          "成长": 0.0789,
+          "行为": 0.0686,
+          "自我": 0.0661,
+          "社会": 0.0325,
+          "职场": 0.0296,
+          "婚恋关系": 0.0204,
+          "心理学知识": 0.0202,
+          "家庭亲子": 0.0184,
+          "职场职业": 0.0174,
+          "抑郁低落": 0.0168,
+          "学业校园": 0.0147,
+          "自我认同": 0.014,
+          "成长规划": 0.0137,
+          "健康睡眠躯体": 0.0114,
+          "行为习惯": 0.0089,
+          "人际社交": 0.0073,
+          "情绪焦虑": 0.005,
+          "其他": 0.0043,
+          "未明确": 0.0034
+        },
+        "dialogue_chars": {
+          "n": 14923,
+          "sum": 12657326.0,
+          "mean": 848.18,
+          "min": 201,
+          "p10": 481.0,
+          "p25": 585.0,
+          "median": 740.0,
+          "p75": 938.0,
+          "p90": 1185.0,
+          "p95": 1404.0,
+          "p99": 3836.78,
+          "max": 5164
+        },
+        "dialogue_tokens": {
+          "n": 14923,
+          "sum": 6515874.0,
+          "mean": 436.63,
+          "min": 101,
+          "p10": 245.0,
+          "p25": 297.0,
+          "median": 375.0,
+          "p75": 476.0,
+          "p90": 602.8,
+          "p95": 714.0,
+          "p99": 2185.0,
+          "max": 2989
+        },
+        "dialogue_messages": {
+          "n": 14923,
+          "sum": 206405.0,
+          "mean": 13.83,
+          "min": 4,
+          "p10": 10.0,
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0,
+          "p90": 16.0,
+          "p95": 18.0,
+          "p99": 87.0,
+          "max": 113
+        },
+        "pairs_per_dialogue": {
+          "n": 14923,
+          "sum": 102351.0,
+          "mean": 6.86,
+          "min": 2,
+          "p10": 5.0,
+          "p25": 5.0,
+          "median": 6.0,
+          "p75": 7.0,
+          "p90": 8.0,
+          "p95": 9.0,
+          "p99": 42.0,
+          "max": 56
+        },
+        "user_chars": {
+          "n": 102351,
+          "sum": 4141430.0,
+          "mean": 40.46,
+          "min": 4,
+          "p10": 15.0,
+          "p25": 21.0,
+          "median": 31.0,
+          "p75": 46.0,
+          "p90": 73.0,
+          "p95": 100.0,
+          "p99": 199.0,
+          "max": 561
+        },
+        "assistant_chars": {
+          "n": 102351,
+          "sum": 8475791.0,
+          "mean": 82.81,
+          "min": 8,
+          "p10": 37.0,
+          "p25": 52.0,
+          "median": 76.0,
+          "p75": 104.0,
+          "p90": 135.0,
+          "p95": 161.0,
+          "p99": 232.0,
+          "max": 974
+        },
+        "user_tokens": {
+          "n": 102351,
+          "sum": 2234611.0,
+          "mean": 21.83,
+          "min": 2,
+          "p10": 8.0,
+          "p25": 11.0,
+          "median": 16.0,
+          "p75": 24.0,
+          "p90": 40.0,
+          "p95": 56.0,
+          "p99": 112.0,
+          "max": 283
+        },
+        "assistant_tokens": {
+          "n": 102351,
+          "sum": 4258801.0,
+          "mean": 41.61,
+          "min": 4,
+          "p10": 19.0,
+          "p25": 27.0,
+          "median": 38.0,
+          "p75": 52.0,
+          "p90": 67.0,
+          "p95": 80.0,
+          "p99": 117.0,
+          "max": 378
+        },
+        "context_tokens": {
+          "n": 102351,
+          "sum": 33725424.0,
+          "mean": 329.51,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 92.0,
+          "median": 206.0,
+          "p75": 348.0,
+          "p90": 789.0,
+          "p95": 1465.0,
+          "p99": 2030.0,
+          "max": 2931
+        },
+        "context_msgs": {
+          "n": 102351,
+          "sum": 1110410.0,
+          "mean": 10.85,
+          "min": 0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "median": 6.0,
+          "p75": 10.0,
+          "p90": 29.0,
+          "p95": 57.0,
+          "p99": 79.0,
+          "max": 111
+        },
+        "turn_index_counts": {
+          "0": 14923,
+          "1": 14923,
+          "2": 14905,
+          "3": 14794,
+          "4": 13844,
+          "5": 9795,
+          "6": 4333,
+          "7": 1653,
+          "8": 799,
+          "9": 507,
+          "10": 399,
+          "11": 379,
+          "12": 377,
+          "13": 376,
+          "14": 375,
+          "15": 375,
+          "16": 375,
+          "17": 375,
+          "18": 375,
+          "19": 375,
+          "20": 375,
+          "21": 375,
+          "22": 375,
+          "23": 375,
+          "24": 375,
+          "25": 375,
+          "26": 375,
+          "27": 375,
+          "28": 375,
+          "29": 375,
+          "30": 375,
+          "31": 375,
+          "32": 375,
+          "33": 375,
+          "34": 375,
+          "35": 374,
+          "36": 373,
+          "37": 366,
+          "38": 348,
+          "39": 319,
+          "40": 267,
+          "41": 199,
+          "42": 113,
+          "43": 50,
+          "44": 23,
+          "45": 9,
+          "46": 4,
+          "47": 4,
+          "48": 4,
+          "49": 4,
+          "50": 3,
+          "51": 3,
+          "52": 3,
+          "53": 1,
+          "54": 1,
+          "55": 1
+        },
+        "tokenizer_available": true
+      }
+    }
+  },
+  "behavior_labels": {
+    "aux_counseltraj": {
+      "assistant_act_counts": {
+        "Affirm": 3268,
+        "Paraphrase": 2944,
+        "Suggest": 2244,
+        "OpenQuestion": 1666,
+        "ClosedQuestion": 1423,
+        "Backchannel": 1218,
+        "Inform": 1062,
+        "Other": 881,
+        "Greeting": 375,
+        "Thanking": 281,
+        "Reflection": 232
+      },
+      "user_act_counts": {
+        "DetailedDescription": 2626,
+        "Hesitation": 2525,
+        "SelfDisclosure": 1879,
+        "PositiveEmotion": 1663,
+        "SimpleAnswer": 1571,
+        "Agreement": 1553,
+        "Backchannel": 1359,
+        "UnderstandingCheck": 1249,
+        "Thanking": 795,
+        "Greeting": 373,
+        "Question": 1
+      },
+      "by_split": {
+        "train": {
+          "n_pairs": 13333,
+          "n_pairs_with_assistant_act": 13333,
+          "assistant_act_counts": {
+            "Affirm": 2799,
+            "Paraphrase": 2521,
+            "Suggest": 1921,
+            "OpenQuestion": 1430,
+            "ClosedQuestion": 1216,
+            "Backchannel": 1042,
+            "Inform": 904,
+            "Other": 747,
+            "Greeting": 320,
+            "Thanking": 241,
+            "Reflection": 192
+          },
+          "assistant_act_share": {
+            "Affirm": 0.2099,
+            "Paraphrase": 0.1891,
+            "Suggest": 0.1441,
+            "OpenQuestion": 0.1073,
+            "ClosedQuestion": 0.0912,
+            "Backchannel": 0.0782,
+            "Inform": 0.0678,
+            "Other": 0.056,
+            "Greeting": 0.024,
+            "Thanking": 0.0181,
+            "Reflection": 0.0144
+          },
+          "user_act_counts": {
+            "DetailedDescription": 2238,
+            "Hesitation": 2160,
+            "SelfDisclosure": 1594,
+            "PositiveEmotion": 1423,
+            "SimpleAnswer": 1351,
+            "Agreement": 1333,
+            "Backchannel": 1169,
+            "UnderstandingCheck": 1067,
+            "Thanking": 679,
+            "Greeting": 318,
+            "Question": 1
+          },
+          "user_act_share": {
+            "DetailedDescription": 0.1679,
+            "Hesitation": 0.162,
+            "SelfDisclosure": 0.1196,
+            "PositiveEmotion": 0.1067,
+            "SimpleAnswer": 0.1013,
+            "Agreement": 0.1,
+            "Backchannel": 0.0877,
+            "UnderstandingCheck": 0.08,
+            "Thanking": 0.0509,
+            "Greeting": 0.0239,
+            "Question": 0.0001
+          },
+          "n_dialogues": 320,
+          "planned_dialogue_acts_present_dialogues": 320
+        },
+        "val": {
+          "n_pairs": 1115,
+          "n_pairs_with_assistant_act": 1115,
+          "assistant_act_counts": {
+            "Affirm": 230,
+            "Paraphrase": 208,
+            "Suggest": 163,
+            "OpenQuestion": 118,
+            "ClosedQuestion": 102,
+            "Backchannel": 85,
+            "Inform": 77,
+            "Other": 68,
+            "Greeting": 27,
+            "Thanking": 20,
+            "Reflection": 17
+          },
+          "assistant_act_share": {
+            "Affirm": 0.2063,
+            "Paraphrase": 0.1865,
+            "Suggest": 0.1462,
+            "OpenQuestion": 0.1058,
+            "ClosedQuestion": 0.0915,
+            "Backchannel": 0.0762,
+            "Inform": 0.0691,
+            "Other": 0.061,
+            "Greeting": 0.0242,
+            "Thanking": 0.0179,
+            "Reflection": 0.0152
+          },
+          "user_act_counts": {
+            "DetailedDescription": 192,
+            "Hesitation": 181,
+            "SelfDisclosure": 145,
+            "PositiveEmotion": 119,
+            "Agreement": 107,
+            "SimpleAnswer": 101,
+            "Backchannel": 96,
+            "UnderstandingCheck": 91,
+            "Thanking": 56,
+            "Greeting": 27
+          },
+          "user_act_share": {
+            "DetailedDescription": 0.1722,
+            "Hesitation": 0.1623,
+            "SelfDisclosure": 0.13,
+            "PositiveEmotion": 0.1067,
+            "Agreement": 0.096,
+            "SimpleAnswer": 0.0906,
+            "Backchannel": 0.0861,
+            "UnderstandingCheck": 0.0816,
+            "Thanking": 0.0502,
+            "Greeting": 0.0242
+          },
+          "n_dialogues": 27,
+          "planned_dialogue_acts_present_dialogues": 27
+        },
+        "test": {
+          "n_pairs": 1146,
+          "n_pairs_with_assistant_act": 1146,
+          "assistant_act_counts": {
+            "Affirm": 239,
+            "Paraphrase": 215,
+            "Suggest": 160,
+            "OpenQuestion": 118,
+            "ClosedQuestion": 105,
+            "Backchannel": 91,
+            "Inform": 81,
+            "Other": 66,
+            "Greeting": 28,
+            "Reflection": 23,
+            "Thanking": 20
+          },
+          "assistant_act_share": {
+            "Affirm": 0.2086,
+            "Paraphrase": 0.1876,
+            "Suggest": 0.1396,
+            "OpenQuestion": 0.103,
+            "ClosedQuestion": 0.0916,
+            "Backchannel": 0.0794,
+            "Inform": 0.0707,
+            "Other": 0.0576,
+            "Greeting": 0.0244,
+            "Reflection": 0.0201,
+            "Thanking": 0.0175
+          },
+          "user_act_counts": {
+            "DetailedDescription": 196,
+            "Hesitation": 184,
+            "SelfDisclosure": 140,
+            "PositiveEmotion": 121,
+            "SimpleAnswer": 119,
+            "Agreement": 113,
+            "Backchannel": 94,
+            "UnderstandingCheck": 91,
+            "Thanking": 60,
+            "Greeting": 28
+          },
+          "user_act_share": {
+            "DetailedDescription": 0.171,
+            "Hesitation": 0.1606,
+            "SelfDisclosure": 0.1222,
+            "PositiveEmotion": 0.1056,
+            "SimpleAnswer": 0.1038,
+            "Agreement": 0.0986,
+            "Backchannel": 0.082,
+            "UnderstandingCheck": 0.0794,
+            "Thanking": 0.0524,
+            "Greeting": 0.0244
+          },
+          "n_dialogues": 28,
+          "planned_dialogue_acts_present_dialogues": 28
+        }
+      },
+      "dialogue_message_act_counts": {
+        "assistant": {
+          "Affirm": 3298,
+          "Paraphrase": 2979,
+          "Suggest": 2290,
+          "OpenQuestion": 1688,
+          "ClosedQuestion": 1447,
+          "Backchannel": 1289,
+          "Inform": 1067,
+          "Other": 893,
+          "Greeting": 750,
+          "Thanking": 289,
+          "Reflection": 234
+        },
+        "user": {
+          "DetailedDescription": 2631,
+          "Hesitation": 2528,
+          "SelfDisclosure": 1881,
+          "SimpleAnswer": 1705,
+          "PositiveEmotion": 1667,
+          "Agreement": 1568,
+          "Backchannel": 1446,
+          "UnderstandingCheck": 1251,
+          "Thanking": 796,
+          "Greeting": 375,
+          "Question": 1
+        }
+      },
+      "assistant_act_share": {
+        "Affirm": 0.2096,
+        "Paraphrase": 0.1888,
+        "Suggest": 0.1439,
+        "OpenQuestion": 0.1068,
+        "ClosedQuestion": 0.0913,
+        "Backchannel": 0.0781,
+        "Inform": 0.0681,
+        "Other": 0.0565,
+        "Greeting": 0.024,
+        "Thanking": 0.018,
+        "Reflection": 0.0149
+      },
+      "user_act_share": {
+        "DetailedDescription": 0.1684,
+        "Hesitation": 0.1619,
+        "SelfDisclosure": 0.1205,
+        "PositiveEmotion": 0.1066,
+        "SimpleAnswer": 0.1007,
+        "Agreement": 0.0996,
+        "Backchannel": 0.0871,
+        "UnderstandingCheck": 0.0801,
+        "Thanking": 0.051,
+        "Greeting": 0.0239,
+        "Question": 0.0001
+      },
+      "notes": "dialogue_act 为 CounselTrajD 的合成弱标签（咨询师策略/来访者话语行为），不是情绪标签，也不等价于 SurgeMind 16 行为家族。"
+    }
+  },
+  "mixed_behavior_label_coverage": {
+    "n_pairs": 102351,
+    "n_pairs_with_assistant_act": 15594,
+    "n_pairs_with_user_act": 15594,
+    "note": "mixed 中仅 aux_counseltraj 来源的 pair 带 dialogue_act 字段；SoulChat 无行为标签。"
+  },
+  "token_stats": {
+    "tokenizer_path": "D:\\models\\qwen3.5-2b-official\\tokenizer.json",
+    "tokenizer_available": true,
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "method": "Qwen3.5-2B tokenizer.json (tokenizers.Tokenizer, add_special_tokens=False) 对每条 message content 单独编码后求和；不含 chat template / 特殊 token / 轮次分隔开销。",
+    "total_tokens_mixed": 6515874,
+    "total_chars_mixed": 12657326,
+    "tokens_per_char_mixed": 0.5148,
+    "raw_corpus_chars_used_sources": 229109613,
+    "raw_corpus_estimated_tokens_using_selected_ratio": 117943503,
+    "note": "raw 全量 token 为按选中语料 token/char 比的估算（未对 2 亿字符全量编码）；选中语料 token 为实测逐消息求和，不含 chat template。"
+  },
+  "leakage_diagnostics_built_splits": {
+    "soulchat": {
+      "train__vs__val": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "train__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "val__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      }
+    },
+    "aux_counseltraj": {
+      "train__vs__val": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "train__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "val__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      }
+    },
+    "mixed": {
+      "train__vs__val": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "train__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "val__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      }
+    }
+  },
+  "held_out_external": {
+    "exp7_scenarios": {
+      "path": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+      "n": 120,
+      "split": {
+        "dev": 68,
+        "test": 52
+      },
+      "merged_into_corpus": false,
+      "note": "exp7 120 条原创合成场景不并入训练/验证/测试；仅作为 OOD 行为评测引用。test 52 条应封存，不参与任何训练/调参。"
+    },
+    "not_merged_eval_pointers": [
+      {
+        "name": "TreeHoleEcho",
+        "path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\treeholeecho\\data.jsonl",
+        "reason": "1,012 条单轮多标签情绪共情；建议 held-out 微评测，不进 v0 训练/划分。"
+      },
+      {
+        "name": "MindEcho-Chat-26",
+        "path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\mindecho\\mindecho_chat.json",
+        "reason": "663 段、固定小影人设、仅 3 轮；建议画像/个性化评测，不进 v0。"
+      },
+      {
+        "name": "PsyDT official test",
+        "path": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\psydt\\PsyDTCorpus_test_single_turn_split.json",
+        "reason": "与 PsyDT train 同源重切分、且与 CounselTrajD psydt 派生重叠；不进 v0，避免测试污染。"
+      }
+    ]
+  },
+  "not_used_sources": [
+    {
+      "source": "PsyDT train",
+      "reason": "与 CounselTrajD/SmileChat 同为长程咨询合成语料、风格高度咨询师化；v0 以 SoulChat 为主，先用 SmileChat 派生做行为弱标签即可；后续如纳入须做跨库去重与比例控制。"
+    },
+    {
+      "source": "CPsyCounD",
+      "reason": "3,134 条、CC-BY-SA-4.0、咨询报告重建体；小比例补充价值有限，ShareAlike 义务需单独评估；v0 不用。"
+    },
+    {
+      "source": "role-play-chinese",
+      "reason": "繁体中文、AI 角色扮演、Alpaca 非原生多轮、易加戏；需繁简转换/场景过滤/风格清洗，v0 质量优先不混入。"
+    },
+    {
+      "source": "Muice",
+      "reason": "CC-BY-NC-4.0、动漫人设、仅 10.7% 多轮、README 自述可能含偏见/辱骂；不上主训练。"
+    },
+    {
+      "source": "TreeHoleEcho",
+      "reason": "1,012 条单轮短共情；留作 held-out 微评测，不训练。"
+    },
+    {
+      "source": "MindEcho-Chat-26",
+      "reason": "固定人设/仅 3 轮/含 <think>；留作被看见/个性化评测，不混入。"
+    },
+    {
+      "source": "chinese_fineweb_edu",
+      "reason": "通用非对话文本（旧版 v1）；v0 不做通用回放，未来 LoRA 时另行按许可复核混入 5–15% token。"
+    }
+  ],
+  "licenses": {
+    "soulchat": {
+      "tag": "SoulChat-research-only",
+      "note": "ModelScope YIRONGCHEN/SoulChatCorpus 元数据 Apache-2.0，但 README 因 ChatGLM-6B 权重限制声明仅可用于非商业研究，不得商用/复制分发/衍生分发。本实验仅本地研究；不打包、不再分发原文或近原文。"
+    },
+    "aux_counseltraj": {
+      "tag": "CC0-1.0-CounselTrajD",
+      "note": "CounselTrajD smilechat_derived 每条 license=CC0-1.0（source_dataset=SmileChat）；CounselTrajD README 报告由 GPT-5.5 合成；仍按本地研究数据保守处理，不对外分发。"
+    },
+    "overall": "全部输出仅限本地研究；不得打包进产品、不得公开再分发原始或近原文文本；产品化前逐库复核许可或替换为可商用/合成自有数据。"
+  },
+  "known_caveats": [
+    "SoulChat/PsyDT/CounselTrajD 等为咨询/共情风格语料，不是普通朋友/伴侣日常对话；assistant 偏温暖、说理、给建议，存在咨询师腔偏差。",
+    "CounselTrajD/SmileChat 为 GPT-5.5 合成轨迹（约 42 轮/段），dialogue_act 是合成弱标签，有噪声；不是真实人类情绪/策略 ground truth。",
+    "SoulChat 已由发布方过滤约 9 万隐私/安全/低质样本，但仍可能有残留 PII/敏感内容；本构建另做显式词表/PII 过滤，非零风险，不能保证完备。",
+    "v0 额外排除了自伤/自杀、明显色情/性内容与硬暴力词对话；这会使情绪/治疗/家庭主题中严重危机与性相关样本占比低于原库（已知选择偏差），且本语料不支持 F17 危机安全训练/评测。",
+    "val/test 与 train 同分布（同库同主题分层），不是 OOD；跨主题/跨风格泛化需另用 exp7 test、TreeHoleEcho、真实日常对话等外部评测。",
+    "SoulChat 无时间戳，无法按时间留出；v0 采用固定 seed + id 哈希优先级的分层随机抽样，并按对话/近重复/成对重复连通分量划分。",
+    "单侧重复（相同 user 问句不同回复、或相同 assistant 模板）仍可能存在；见 leakage_diagnostics_built_splits 与 selfcheck 报告中的计数。"
+  ],
+  "selfcheck": {
+    "path": "reports/selfcheck.json",
+    "checked_at": "2026-12-18T18:42:37+0800",
+    "ok": true,
+    "n_checks": 67,
+    "n_passed": 65,
+    "n_failed": 0,
+    "n_warnings": 2,
+    "failed_ids": [],
+    "warning_ids": [
+      "aux_counseltraj:topic_coverage_heldout",
+      "mixed:topic_coverage_heldout"
+    ]
+  }
+}

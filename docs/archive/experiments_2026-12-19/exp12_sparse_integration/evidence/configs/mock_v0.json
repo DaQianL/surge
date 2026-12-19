@@ -1,0 +1,15 @@
+{
+  "conversation_id": "exp12_cli_v0",
+  "model": {
+    "max_new_tokens": 32
+  },
+  "context": {
+    "max_context_tokens": 2048,
+    "reserve_output_tokens": 32
+  },
+  "runtime": {
+    "state_dir": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\mock_state_v0",
+    "logs_dir": "D:\\SurgeMind\\experiments\\exp12_sparse_integration\\evidence\\mock_logs_v0",
+    "measured_runtime_file": ""
+  }
+}

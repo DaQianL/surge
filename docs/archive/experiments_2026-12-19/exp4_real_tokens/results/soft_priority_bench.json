@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-18T14:35:24+08:00",
+  "idle": [
+    {
+      "seed": 0,
+      "max_a": 1.142,
+      "mean_speak_p": 0.053,
+      "max_speak_p": 0.882,
+      "frac_p_gt_0.9": 0.0
+    },
+    {
+      "seed": 1,
+      "max_a": 1.162,
+      "mean_speak_p": 0.294,
+      "max_speak_p": 0.949,
+      "frac_p_gt_0.9": 0.009
+    },
+    {
+      "seed": 2,
+      "max_a": 0.904,
+      "mean_speak_p": 0.01,
+      "max_speak_p": 0.01,
+      "frac_p_gt_0.9": 0.0
+    },
+    {
+      "seed": 3,
+      "max_a": 1.17,
+      "mean_speak_p": 0.223,
+      "max_speak_p": 0.961,
+      "frac_p_gt_0.9": 0.032
+    }
+  ],
+  "seeded": [
+    {
+      "seed": 0,
+      "max_a": 1.145,
+      "mean_speak_p": 0.131,
+      "max_speak_p": 0.896,
+      "frac_p_gt_0.9": 0.0
+    },
+    {
+      "seed": 1,
+      "max_a": 1.136,
+      "mean_speak_p": 0.09,
+      "max_speak_p": 0.85,
+      "frac_p_gt_0.9": 0.0
+    },
+    {
+      "seed": 2,
+      "max_a": 1.068,
+      "mean_speak_p": 0.012,
+      "max_speak_p": 0.178,
+      "frac_p_gt_0.9": 0.0
+    },
+    {
+      "seed": 3,
+      "max_a": 1.116,
+      "mean_speak_p": 0.073,
+      "max_speak_p": 0.686,
+      "frac_p_gt_0.9": 0.0
+    },
+    {
+      "seed": 4,
+      "max_a": 1.118,
+      "mean_speak_p": 0.081,
+      "max_speak_p": 0.708,
+      "frac_p_gt_0.9": 0.0
+    }
+  ],
+  "message": [
+    {
+      "seed": 0,
+      "max_a_after_msg": 2.142,
+      "max_speak_p": 0.99,
+      "mean_speak_p": 0.119,
+      "top_at_t112": "感觉"
+    },
+    {
+      "seed": 1,
+      "max_a_after_msg": 2.105,
+      "max_speak_p": 0.99,
+      "mean_speak_p": 0.43,
+      "top_at_t112": "寻求"
+    },
+    {
+      "seed": 2,
+      "max_a_after_msg": 2.099,
+      "max_speak_p": 0.99,
+      "mean_speak_p": 0.074,
+      "top_at_t112": "好的"
+    }
+  ],
+  "timing": {
+    "ticks": 500,
+    "seconds": 1.144,
+    "ms_per_tick": 2.288
+  }
+}

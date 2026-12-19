@@ -1,0 +1,129 @@
+{
+  "counseltraj_smilechat": {
+    "dialogues": 7672,
+    "messages": 655943,
+    "chars": 29279590,
+    "user_turns_mean": 42.24869655891554,
+    "roles": {
+      "assistant": 331811,
+      "user": 324132
+    },
+    "topics": {
+      "学业校园": 707,
+      "行为习惯": 432,
+      "职场职业": 894,
+      "抑郁低落": 874,
+      "情绪焦虑": 244,
+      "家庭亲子": 939,
+      "成长规划": 694,
+      "健康睡眠躯体": 570,
+      "人际社交": 324,
+      "其他": 215,
+      "婚恋关系": 1037,
+      "自我认同": 704,
+      "性心理": 38
+    },
+    "top_dialogue_acts": {
+      "Affirm": 67579,
+      "Paraphrase": 60524,
+      "Backchannel": 55536,
+      "DetailedDescription": 53456,
+      "Hesitation": 51387,
+      "Suggest": 46974,
+      "SelfDisclosure": 40122,
+      "SimpleAnswer": 34828,
+      "OpenQuestion": 34299,
+      "PositiveEmotion": 32992,
+      "Agreement": 31749,
+      "ClosedQuestion": 29548
+    }
+  },
+  "counseltraj_psydt": {
+    "dialogues": 2595,
+    "messages": 240829,
+    "chars": 10237590,
+    "user_turns_mean": 45.902890173410405,
+    "roles": {
+      "assistant": 121711,
+      "user": 119118
+    },
+    "topics": {
+      "行为习惯": 260,
+      "职场职业": 116,
+      "情绪焦虑": 507,
+      "家庭亲子": 65,
+      "成长规划": 290,
+      "人际社交": 530,
+      "自我认同": 290,
+      "性心理": 52,
+      "社会适应": 93,
+      "治疗与心理知识": 392
+    },
+    "top_dialogue_acts": {
+      "Affirm": 24511,
+      "Paraphrase": 24233,
+      "Hesitation": 20975,
+      "DetailedDescription": 19503,
+      "Backchannel": 18456,
+      "SelfDisclosure": 17895,
+      "Suggest": 17451,
+      "OpenQuestion": 14363,
+      "PositiveEmotion": 11934,
+      "ClosedQuestion": 11468,
+      "SimpleAnswer": 11016,
+      "UnderstandingCheck": 10154
+    }
+  },
+  "counseltraj_cpsycound": {
+    "dialogues": 697,
+    "messages": 62019,
+    "chars": 2679975,
+    "user_turns_mean": 43.98852223816356,
+    "roles": {
+      "assistant": 31359,
+      "user": 30660
+    },
+    "topics": {
+      "学业校园": 131,
+      "行为习惯": 19,
+      "抑郁低落": 56,
+      "情绪焦虑": 219,
+      "成长规划": 26,
+      "健康睡眠躯体": 53,
+      "人际社交": 156,
+      "其他": 4,
+      "自我认同": 15,
+      "性心理": 7,
+      "社会适应": 4,
+      "治疗与心理知识": 7
+    },
+    "top_dialogue_acts": {
+      "Affirm": 5998,
+      "Paraphrase": 5713,
+      "Backchannel": 5294,
+      "DetailedDescription": 5053,
+      "Hesitation": 4439,
+      "Suggest": 4378,
+      "SelfDisclosure": 3869,
+      "SimpleAnswer": 3517,
+      "OpenQuestion": 3453,
+      "PositiveEmotion": 3267,
+      "Agreement": 2920,
+      "ClosedQuestion": 2799
+    }
+  },
+  "roleplay_chinese": {
+    "records": 22424,
+    "total_input_chars": 8803439,
+    "total_output_chars": 1116687,
+    "total_system_chars": 4334167,
+    "note": "Alpaca instruction/input/output/system; input contains scene + current dialogue; not native multi-turn messages"
+  },
+  "cpsycound": {
+    "records": 3134,
+    "messages_approx": 48886,
+    "chars": 2192230,
+    "history_pairs_mean": 6.799298021697511,
+    "history_pairs_max": 29
+  }
+}

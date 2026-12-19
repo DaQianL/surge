@@ -1,0 +1,108 @@
+{
+  "dialogues": 1012,
+  "messages_including_system": 2024,
+  "messages_by_role": {
+    "user": 1012,
+    "assistant": 1012
+  },
+  "chars_by_role": {
+    "user": 15977,
+    "assistant": 27746
+  },
+  "total_chars_including_system": 43723,
+  "total_chars_excluding_system": 43723,
+  "empty_messages": 0,
+  "user_turns_per_dialogue": {
+    "mean": 1.0,
+    "median": 1.0,
+    "p90": 1.0,
+    "p99": 1.0,
+    "max": 1,
+    "multi_turn_ge2_fraction": 0.0
+  },
+  "message_chars_by_role": {
+    "user": {
+      "mean": 15.787549407114625,
+      "median": 13.0,
+      "p90": 27.0,
+      "p99": 34.0,
+      "max": 38,
+      "count": 1012
+    },
+    "assistant": {
+      "mean": 27.41699604743083,
+      "median": 27.0,
+      "p90": 37.0,
+      "p99": 53.0,
+      "max": 87,
+      "count": 1012
+    }
+  },
+  "dialogue_chars": {
+    "mean": 43.20454545454545,
+    "median": 40.0,
+    "p90": 63.0,
+    "p99": 84.0,
+    "max": 112
+  },
+  "unique_chars": 1494,
+  "char_unigram_entropy_bits": 8.241165116616186,
+  "exact_duplicate_dialogues": 0,
+  "exact_duplicate_fraction": 0.0,
+  "top_chars": {
+    "。": 2068,
+    "了": 2049,
+    "的": 1427,
+    "你": 1312,
+    "不": 1141,
+    "是": 870,
+    "一": 798,
+    "在": 734,
+    "，": 646,
+    "人": 601,
+    "没": 598,
+    "个": 499,
+    "说": 451,
+    "被": 381,
+    "有": 374,
+    "都": 350,
+    "到": 314,
+    "想": 311,
+    "看": 309,
+    "我": 302,
+    "来": 302,
+    "上": 299,
+    "还": 275,
+    "么": 265,
+    "里": 261,
+    "道": 257,
+    "知": 253,
+    "自": 248,
+    "但": 244,
+    "时": 243
+  },
+  "topics": {
+    "emotion_diary": 979,
+    "empathy": 19,
+    "wakeup": 14
+  },
+  "labels": {
+    "焦虑": 124,
+    "无力感": 104,
+    "职场压抑": 102,
+    "孤独": 96,
+    "委屈": 82,
+    "挫败": 80,
+    "迷茫": 78,
+    "自我否定": 73,
+    "愤怒": 69,
+    "羞耻": 65,
+    "亲情冲突": 64,
+    "同辈压力": 61,
+    "绝望": 58,
+    "愧疚": 55,
+    "empathy": 1
+  },
+  "dataset_sha256": "7d58c549d54bdf80bd27d4535e078a59c99aa4be2a86a628b74c39ed367953b4",
+  "file": "data/raw/treeholeecho/data.jsonl"
+}

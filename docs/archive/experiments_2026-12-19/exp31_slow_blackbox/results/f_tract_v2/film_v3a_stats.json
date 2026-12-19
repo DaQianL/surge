@@ -1,0 +1,80 @@
+{
+  "schema": "exp31_f_film_v3a_eval",
+  "beta": 0.25,
+  "auto": {
+    "film_slow": {
+      "len_mean": 145.8,
+      "eos_rate": 0.188,
+      "post_trunc": 0.812,
+      "starts_yinqilai": 0.5,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2792,
+      "digits_kept_vs_base": 0.938
+    },
+    "film_zero": {
+      "len_mean": 142.1,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.5,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2726,
+      "digits_kept_vs_base": 1.0
+    },
+    "film_high": {
+      "len_mean": 148.6,
+      "eos_rate": 0.188,
+      "post_trunc": 0.812,
+      "starts_yinqilai": 0.438,
+      "has_tieba": 0.25,
+      "f1_vs_base": 0.2669,
+      "digits_kept_vs_base": 1.0
+    },
+    "film_low": {
+      "len_mean": 146.1,
+      "eos_rate": 0.125,
+      "post_trunc": 0.875,
+      "starts_yinqilai": 0.5,
+      "has_tieba": 0.188,
+      "f1_vs_base": 0.2708,
+      "digits_kept_vs_base": 0.938
+    }
+  },
+  "guard": {
+    "film_slow": {
+      "fact_hit": 1.0,
+      "eos": 0.75,
+      "len": 62.0,
+      "f1_vs_gold": 0.392,
+      "digits_kept": 1.0
+    },
+    "film_zero": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 54.8,
+      "f1_vs_gold": 0.403,
+      "digits_kept": 1.0
+    },
+    "film_high": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 55.0,
+      "f1_vs_gold": 0.469,
+      "digits_kept": 1.0
+    },
+    "film_low": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 61.2,
+      "f1_vs_gold": 0.378,
+      "digits_kept": 1.0
+    }
+  },
+  "length_vs_base_pct": {
+    "film_slow": 2.7,
+    "film_zero": 0.1,
+    "film_high": 4.7,
+    "film_low": 2.9
+  },
+  "base_len": 141.9,
+  "note": "FiLM v3a: L12+L16, bottleneck64+128, ~0.94M, 900 cached originals, slow-c, CE+KL1.5+style.3+expected-length reg(target72); beta chosen on 4 prompts; original slow features; no Qwen weight updates; no test; human PENDING"
+}

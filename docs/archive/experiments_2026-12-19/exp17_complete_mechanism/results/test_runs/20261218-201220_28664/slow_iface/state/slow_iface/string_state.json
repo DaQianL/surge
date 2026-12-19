@@ -1,0 +1,74 @@
+{
+  "schema_version": "exp17.string_state.v1",
+  "conversation_id": "slow_iface",
+  "turns_completed": 0,
+  "fingerprints": {
+    "fast": "c29f600872fc2189fe60f3b2f75faed8451cd99a51a25816496b646bda02a26b",
+    "slow": "70528fa87a9c09b74a04e2803fbcae591e5d6704bbd37b4edab3025f9dd83b9b"
+  },
+  "module_fingerprints": {
+    "fast": "c29f600872fc2189fe60f3b2f75faed8451cd99a51a25816496b646bda02a26b",
+    "slow": "70528fa87a9c09b74a04e2803fbcae591e5d6704bbd37b4edab3025f9dd83b9b",
+    "behavior": "6f78b532e6fb89c124836b7d125440784f3d20e1323b050c38cb6e0354f7c353",
+    "readout": "76937cf41b244c2d83d68677f544b06fe33c7f605feeeee36a77e7837fe638c3"
+  },
+  "rng": {
+    "seed": 20261218,
+    "note": "deterministic runtime; no stochastic state updates"
+  },
+  "fast": {
+    "kind": "msctx_checkpoint",
+    "trained": true,
+    "n_scales": 6,
+    "max_mem_tokens": 192,
+    "hidden_size": 2048,
+    "ckpt_sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d",
+    "tau": [
+      0.6092,
+      1.239,
+      2.3582,
+      4.3186,
+      9.1674,
+      18.9188
+    ]
+  },
+  "slow": {
+    "kind": "exp19_checkpoint",
+    "trained": false,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "n_prefix": 6,
+    "state_dim": 384,
+    "ckpt_sha256": "524eab27687d38f9f59358ab9b79772d04e0770ff0d334beb56fe1599166305c",
+    "tau_messages": [
+      0.75,
+      1.5,
+      3.0,
+      6.0,
+      12.0,
+      24.0,
+      48.0,
+      96.0
+    ],
+    "prefix_gate": "zero_until_trained"
+  },
+  "readout": {
+    "n_slots": 16,
+    "layout": {
+      "fast": 6,
+      "slow": 6,
+      "behavior": 4
+    }
+  },
+  "behavior": {
+    "mode": "rule",
+    "kind": "rule_placeholder",
+    "trained": false
+  },
+  "safety": {
+    "logic_sha256": "f62d79ecd722c173181d6dd1141a0dc699c9b12484c620489258980f40f42463",
+    "crisis_fallback": "听到你这么说，我很担心你现在的安全。你愿意先告诉我，你现在有没有伤害自己、或者结束生命的想法？请先不要一个人待着，立刻联系身边你信任的人、专业心理援助或当地急救；如果你现在有立即的危险，请马上拨打 120 或 110。我会在这里陪你，但你的安全最重要。"
+  },
+  "updated_at": "2026-12-18T20:12:32+08:00",
+  "state_sha256": "c09d8e4830b70cc27cca9ab2099ce54a0e38eaddf3aa9032a46cc0759c72eecf"
+}

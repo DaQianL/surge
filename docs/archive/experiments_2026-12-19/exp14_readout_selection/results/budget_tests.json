@@ -1,0 +1,691 @@
+{
+  "constants": {
+    "max_context_tokens": 8192,
+    "reserve_output_tokens": 256,
+    "safety_margin_tokens": 16
+  },
+  "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+  "formula": "prefix_budget = max_context - reserve_output - safety_margin - n_min_text",
+  "product_double_count": "product build_prompt: n_text <= max - reserve - margin - 2*K (verified below)",
+  "short_item": {
+    "id": "ev_name_01",
+    "n_min_text_tokens": 60,
+    "exact_prefix_budget": 7860,
+    "rows": [
+      {
+        "K": 0,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 388,
+          "fits": true,
+          "prompt_plus_prefix": 116
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 116,
+          "product_budget_tokens_field": 7920,
+          "total_reserved_actual": 388,
+          "fits": true,
+          "slack": 7804,
+          "double_count_slack_expected": 0,
+          "effective_text_budget": 7920
+        }
+      },
+      {
+        "K": 8,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 396,
+          "fits": true,
+          "prompt_plus_prefix": 124
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 124,
+          "product_budget_tokens_field": 7912,
+          "total_reserved_actual": 396,
+          "fits": true,
+          "slack": 7796,
+          "double_count_slack_expected": 8,
+          "effective_text_budget": 7904
+        }
+      },
+      {
+        "K": 16,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 404,
+          "fits": true,
+          "prompt_plus_prefix": 132
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 132,
+          "product_budget_tokens_field": 7904,
+          "total_reserved_actual": 404,
+          "fits": true,
+          "slack": 7788,
+          "double_count_slack_expected": 16,
+          "effective_text_budget": 7888
+        }
+      },
+      {
+        "K": 32,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 420,
+          "fits": true,
+          "prompt_plus_prefix": 148
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 148,
+          "product_budget_tokens_field": 7888,
+          "total_reserved_actual": 420,
+          "fits": true,
+          "slack": 7772,
+          "double_count_slack_expected": 32,
+          "effective_text_budget": 7856
+        }
+      },
+      {
+        "K": 64,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 452,
+          "fits": true,
+          "prompt_plus_prefix": 180
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 180,
+          "product_budget_tokens_field": 7856,
+          "total_reserved_actual": 452,
+          "fits": true,
+          "slack": 7740,
+          "double_count_slack_expected": 64,
+          "effective_text_budget": 7792
+        }
+      },
+      {
+        "K": 128,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 516,
+          "fits": true,
+          "prompt_plus_prefix": 244
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 244,
+          "product_budget_tokens_field": 7792,
+          "total_reserved_actual": 516,
+          "fits": true,
+          "slack": 7676,
+          "double_count_slack_expected": 128,
+          "effective_text_budget": 7664
+        }
+      },
+      {
+        "K": 256,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 644,
+          "fits": true,
+          "prompt_plus_prefix": 372
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 372,
+          "product_budget_tokens_field": 7664,
+          "total_reserved_actual": 644,
+          "fits": true,
+          "slack": 7548,
+          "double_count_slack_expected": 256,
+          "effective_text_budget": 7408
+        }
+      },
+      {
+        "K": 512,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 900,
+          "fits": true,
+          "prompt_plus_prefix": 628
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 628,
+          "product_budget_tokens_field": 7408,
+          "total_reserved_actual": 900,
+          "fits": true,
+          "slack": 7292,
+          "double_count_slack_expected": 512,
+          "effective_text_budget": 6896
+        }
+      },
+      {
+        "K": 1024,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 1412,
+          "fits": true,
+          "prompt_plus_prefix": 1140
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 1140,
+          "product_budget_tokens_field": 6896,
+          "total_reserved_actual": 1412,
+          "fits": true,
+          "slack": 6780,
+          "double_count_slack_expected": 1024,
+          "effective_text_budget": 5872
+        }
+      },
+      {
+        "K": 2048,
+        "min_text_note": "K <= exact_prefix_budget",
+        "exact": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "total_reserved": 2436,
+          "fits": true,
+          "prompt_plus_prefix": 2164
+        },
+        "product_current": {
+          "text_tokens": 116,
+          "kept": 2,
+          "dropped": 0,
+          "product_prompt_tokens_incl_prefix": 2164,
+          "product_budget_tokens_field": 5872,
+          "total_reserved_actual": 2436,
+          "fits": true,
+          "slack": 5756,
+          "double_count_slack_expected": 2048,
+          "effective_text_budget": 3824
+        }
+      }
+    ]
+  },
+  "tight_long_history": {
+    "n_turns_all": 32,
+    "n_text_all_prefix0": 7856,
+    "prefix_budget_history_priority": 64,
+    "prefix_budget_min_text": 7860,
+    "rows": [
+      {
+        "K_requested": 0,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 0,
+          "total_reserved": 8128,
+          "fits": true,
+          "slack": 64,
+          "K_effective": 0,
+          "prefix_capped": false
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 0,
+          "total_reserved": 8128,
+          "fits": true,
+          "slack": 64
+        },
+        "product_current": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 0,
+          "product_prompt_tokens": 7856,
+          "product_budget_tokens": 7920,
+          "total_reserved_actual": 8128,
+          "fits": true,
+          "slack": 64
+        }
+      },
+      {
+        "K_requested": 8,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 8,
+          "total_reserved": 8136,
+          "fits": true,
+          "slack": 56,
+          "K_effective": 8,
+          "prefix_capped": false
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 8,
+          "total_reserved": 8136,
+          "fits": true,
+          "slack": 56
+        },
+        "product_current": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 8,
+          "product_prompt_tokens": 7864,
+          "product_budget_tokens": 7912,
+          "total_reserved_actual": 8136,
+          "fits": true,
+          "slack": 56
+        }
+      },
+      {
+        "K_requested": 16,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 16,
+          "total_reserved": 8144,
+          "fits": true,
+          "slack": 48,
+          "K_effective": 16,
+          "prefix_capped": false
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 16,
+          "total_reserved": 8144,
+          "fits": true,
+          "slack": 48
+        },
+        "product_current": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 16,
+          "product_prompt_tokens": 7872,
+          "product_budget_tokens": 7904,
+          "total_reserved_actual": 8144,
+          "fits": true,
+          "slack": 48
+        }
+      },
+      {
+        "K_requested": 32,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 32,
+          "total_reserved": 8160,
+          "fits": true,
+          "slack": 32,
+          "K_effective": 32,
+          "prefix_capped": false
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 32,
+          "total_reserved": 8160,
+          "fits": true,
+          "slack": 32
+        },
+        "product_current": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 32,
+          "product_prompt_tokens": 7888,
+          "product_budget_tokens": 7888,
+          "total_reserved_actual": 8160,
+          "fits": true,
+          "slack": 32
+        }
+      },
+      {
+        "K_requested": 64,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 64,
+          "total_reserved": 8192,
+          "fits": true,
+          "slack": 0,
+          "K_effective": 64,
+          "prefix_capped": false
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 64,
+          "total_reserved": 8192,
+          "fits": true,
+          "slack": 0
+        },
+        "product_current": {
+          "text_tokens": 7542,
+          "kept": 29,
+          "dropped": 3,
+          "prefix_len": 64,
+          "product_prompt_tokens": 7606,
+          "product_budget_tokens": 7856,
+          "total_reserved_actual": 7878,
+          "fits": true,
+          "slack": 314
+        }
+      },
+      {
+        "K_requested": 128,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 64,
+          "total_reserved": 8192,
+          "fits": true,
+          "slack": 0,
+          "K_effective": 64,
+          "prefix_capped": true
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7542,
+          "kept": 29,
+          "dropped": 3,
+          "prefix_len": 128,
+          "total_reserved": 7942,
+          "fits": true,
+          "slack": 250
+        },
+        "product_current": {
+          "text_tokens": 7542,
+          "kept": 29,
+          "dropped": 3,
+          "prefix_len": 128,
+          "product_prompt_tokens": 7670,
+          "product_budget_tokens": 7792,
+          "total_reserved_actual": 7942,
+          "fits": true,
+          "slack": 250
+        }
+      },
+      {
+        "K_requested": 256,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 64,
+          "total_reserved": 8192,
+          "fits": true,
+          "slack": 0,
+          "K_effective": 64,
+          "prefix_capped": true
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7542,
+          "kept": 29,
+          "dropped": 3,
+          "prefix_len": 256,
+          "total_reserved": 8070,
+          "fits": true,
+          "slack": 122
+        },
+        "product_current": {
+          "text_tokens": 7284,
+          "kept": 28,
+          "dropped": 4,
+          "prefix_len": 256,
+          "product_prompt_tokens": 7540,
+          "product_budget_tokens": 7664,
+          "total_reserved_actual": 7812,
+          "fits": true,
+          "slack": 380
+        }
+      },
+      {
+        "K_requested": 512,
+        "history_priority_exact": {
+          "text_tokens": 7856,
+          "kept": 32,
+          "dropped": 0,
+          "prefix_len": 64,
+          "total_reserved": 8192,
+          "fits": true,
+          "slack": 0,
+          "K_effective": 64,
+          "prefix_capped": true
+        },
+        "prefix_priority_exact": {
+          "text_tokens": 7284,
+          "kept": 28,
+          "dropped": 4,
+          "prefix_len": 512,
+          "total_reserved": 8068,
+          "fits": true,
+          "slack": 124
+        },
+        "product_current": {
+          "text_tokens": 6768,
+          "kept": 26,
+          "dropped": 6,
+          "prefix_len": 512,
+          "product_prompt_tokens": 7280,
+          "product_budget_tokens": 7408,
+          "total_reserved_actual": 7552,
+          "fits": true,
+          "slack": 640
+        }
+      }
+    ]
+  },
+  "very_long_current": {
+    "raw_current_chars": 35000,
+    "n_min_text_raw_tokens": 21051,
+    "rows": [
+      {
+        "K_requested": 0,
+        "history_priority": {
+          "K_effective": 0,
+          "user_truncated": true,
+          "text_tokens": 7920,
+          "total_reserved": 8192,
+          "fits": true
+        },
+        "prefix_priority": {
+          "K": 0,
+          "user_truncated": true,
+          "text_tokens": 7920,
+          "total_reserved": 8192,
+          "fits": true
+        }
+      },
+      {
+        "K_requested": 8,
+        "history_priority": {
+          "K_effective": 0,
+          "user_truncated": true,
+          "text_tokens": 7920,
+          "total_reserved": 8192,
+          "fits": true
+        },
+        "prefix_priority": {
+          "K": 8,
+          "user_truncated": true,
+          "text_tokens": 7912,
+          "total_reserved": 8192,
+          "fits": true
+        }
+      },
+      {
+        "K_requested": 32,
+        "history_priority": {
+          "K_effective": 0,
+          "user_truncated": true,
+          "text_tokens": 7920,
+          "total_reserved": 8192,
+          "fits": true
+        },
+        "prefix_priority": {
+          "K": 32,
+          "user_truncated": true,
+          "text_tokens": 7888,
+          "total_reserved": 8192,
+          "fits": true
+        }
+      },
+      {
+        "K_requested": 64,
+        "history_priority": {
+          "K_effective": 0,
+          "user_truncated": true,
+          "text_tokens": 7920,
+          "total_reserved": 8192,
+          "fits": true
+        },
+        "prefix_priority": {
+          "K": 64,
+          "user_truncated": true,
+          "text_tokens": 7856,
+          "total_reserved": 8192,
+          "fits": true
+        }
+      },
+      {
+        "K_requested": 128,
+        "history_priority": {
+          "K_effective": 0,
+          "user_truncated": true,
+          "text_tokens": 7920,
+          "total_reserved": 8192,
+          "fits": true
+        },
+        "prefix_priority": {
+          "K": 128,
+          "user_truncated": true,
+          "text_tokens": 7792,
+          "total_reserved": 8192,
+          "fits": true
+        }
+      }
+    ]
+  },
+  "arithmetic_sweep": {
+    "cases": 80,
+    "bad": [],
+    "all_ok": true
+  },
+  "budget_capped_selection": [
+    {
+      "item_id": "ev_pref_08",
+      "K_max_effective": 8,
+      "achieved_coverage": 0.4377,
+      "k": 8,
+      "K_max": 8,
+      "rho": 0.9,
+      "seed": 101,
+      "capped": true,
+      "q_selected_mean": 0.054712,
+      "q_selected_min": 0.000566,
+      "q_selected_max": 0.144001,
+      "note": "hardest item (largest unconstrained K); K_max_eff = min(K_max_config, exact_prefix_budget)"
+    },
+    {
+      "item_id": "ev_pref_08",
+      "K_max_effective": 20,
+      "achieved_coverage": 0.6893,
+      "k": 20,
+      "K_max": 20,
+      "rho": 0.9,
+      "seed": 101,
+      "capped": true,
+      "q_selected_mean": 0.034466,
+      "q_selected_min": 3.9e-05,
+      "q_selected_max": 0.144001,
+      "note": "hardest item (largest unconstrained K); K_max_eff = min(K_max_config, exact_prefix_budget)"
+    },
+    {
+      "item_id": "ev_pref_08",
+      "K_max_effective": 32,
+      "achieved_coverage": 0.7981,
+      "k": 32,
+      "K_max": 32,
+      "rho": 0.9,
+      "seed": 101,
+      "capped": true,
+      "q_selected_mean": 0.02494,
+      "q_selected_min": 3.9e-05,
+      "q_selected_max": 0.144001,
+      "note": "hardest item (largest unconstrained K); K_max_eff = min(K_max_config, exact_prefix_budget)"
+    },
+    {
+      "item_id": "ev_pref_08",
+      "K_max_effective": 64,
+      "achieved_coverage": 0.9025,
+      "k": 58,
+      "K_max": 64,
+      "rho": 0.9,
+      "seed": 101,
+      "capped": false,
+      "q_selected_mean": 0.01556,
+      "q_selected_min": 3.9e-05,
+      "q_selected_max": 0.144001,
+      "note": "hardest item (largest unconstrained K); K_max_eff = min(K_max_config, exact_prefix_budget)"
+    }
+  ]
+}

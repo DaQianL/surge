@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "hist_act_empathic",
+    "hist_act_suggest",
+    "hist_act_question",
+    "hist_act_companion",
+    "hist_act_inform",
+    "last_act_empathic",
+    "last_act_suggest",
+    "last_act_question",
+    "last_act_companion",
+    "last_act_inform",
+    "n_past_asst",
+    "user_question_rate"
+  ],
+  "note": "behavior summary state: eval-only reply-act weak classifier distribution over past assistant turns; not exp15/exp23 slow L3 state; not emotion truth"
+}

@@ -1,0 +1,44 @@
+{
+  "source": "D:\\SurgeMind\\experiments\\exp1_third_layer_blackbox\\data\\raw\\soulchat\\SoulChatCorpus-sft-multi-Turn.json",
+  "source_sha256": "c604f4a8a0bed0498f26f9405045b37c36b61e6f81b4f7e288aef87281a6cdb1",
+  "feature": "hashed UTF-8 byte unigram + bigram log1p counts, L2 normalized, float16 storage",
+  "feature_dim": 192,
+  "every_nth_dialogue": 8,
+  "split_rule": "((id//8) % 10): 0->test,1->val,else train",
+  "counts": {
+    "seen": 258353,
+    "kept": 32290,
+    "skipped_bad": 5
+  },
+  "dialogues": 32290,
+  "messages": 380859,
+  "split_dialogues": {
+    "train": 25831,
+    "val": 3229,
+    "test": 3230
+  },
+  "split_messages": {
+    "train": 304538,
+    "val": 38044,
+    "test": 38277
+  },
+  "roles": {
+    "0": "user",
+    "1": "assistant"
+  },
+  "style_buckets": {
+    "0": "no affect marks",
+    "1": "1",
+    "2": "2-3",
+    "3": ">=4 exclamation/question/ellipsis/emoji"
+  },
+  "length_buckets": [
+    "<=4",
+    "5-15",
+    "16-40",
+    "41-100",
+    ">100 chars"
+  ],
+  "built_at": "2026-12-17 22:28:27",
+  "elapsed_s": 13.087142944335938
+}

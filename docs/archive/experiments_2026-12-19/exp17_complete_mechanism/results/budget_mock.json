@@ -1,0 +1,430 @@
+{
+  "created_at": "2026-12-18T20:24:14+08:00",
+  "backend": "mock",
+  "mock": true,
+  "module_info": {
+    "fast": {
+      "module": "FastContext",
+      "kind": "msctx_checkpoint",
+      "trained": true,
+      "param_count": 659512,
+      "n_scales": 6,
+      "max_mem_tokens": 192,
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+        "sha256": "7a5c4547195590dbb6c04c53bd1f4833df75a8425cc8545bf52a058e7fa56b7d",
+        "config": {
+          "hidden_size": 2048,
+          "d_attn": 32,
+          "n_scales": 6,
+          "tau_init": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            16.0
+          ],
+          "summary_dim": 32,
+          "use_summary": true,
+          "use_attn": true,
+          "max_mem_tokens": 192
+        },
+        "ignored_config_keys": [],
+        "step": 700,
+        "val_nll": 0.03792795834702729,
+        "trained_params": 659512,
+        "note": "MS-Ctx readout trained offline with teacher-forced NLL through frozen Qwen + 0.15 * attention coverage aux on training fact positions; Qwen weights frozen, no LoRA, inference is forward-only.",
+        "trained": true,
+        "tau_learned": [
+          0.6092,
+          1.239,
+          2.3582,
+          4.3186,
+          9.1674,
+          18.9188
+        ]
+      },
+      "tau": [
+        0.6092,
+        1.239,
+        2.3582,
+        4.3186,
+        9.1674,
+        18.9188
+      ],
+      "notes": [],
+      "state_representation": "bounded frozen token-embedding memory + age/role; no raw text"
+    },
+    "slow": {
+      "module": "SlowL3",
+      "kind": "exp19_checkpoint",
+      "trained": false,
+      "param_count": 2445352,
+      "state_dim": 384,
+      "n_channels": 8,
+      "channel_dim": 48,
+      "n_prefix_slots": 6,
+      "tau_messages": [
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0,
+        96.0
+      ],
+      "tau_turns": [
+        0.375,
+        0.75,
+        1.5,
+        3.0,
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ],
+      "prefix_gate": "zero_until_trained",
+      "checkpoint": {
+        "path": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+        "sha256": "e5e429f1a84cfa0c43d840d134778f800c54c8cc8b2a1f19877b7c3e22a67d9b",
+        "trained": false,
+        "step": 0,
+        "val_nll": null,
+        "val_nll_reply": null,
+        "trained_params": 2445352,
+        "tau_messages": [
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0,
+          96.0
+        ],
+        "tau_turns": [
+          0.375,
+          0.75,
+          1.5,
+          3.0,
+          6.0,
+          12.0,
+          24.0,
+          48.0
+        ],
+        "schema": "exp19_slow_l3_ckpt_v1",
+        "note": "UNTRAINED init only (for interface/smoke integration); replace with slow_l3_seed20261218.pt after training"
+      },
+      "impl": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\surge_string\\vendor\\slow_l3_exp19.py",
+      "notes": [
+        "exp19 checkpoint is marked trained=False (untrained/smoke); its prefix is gated to zero"
+      ],
+      "state_representation": "384-d multi-timescale recurrent state h[K=8,d_c=48]; independent of fast memory"
+    },
+    "behavior": {
+      "module": "BehaviorHead",
+      "kind": "rule_placeholder",
+      "trained": false,
+      "param_count": 0,
+      "checkpoint": null,
+      "policies": [
+        "empathic_affirm",
+        "suggest_guide",
+        "question_explore",
+        "companion_backchannel",
+        "inform_provide"
+      ],
+      "tendencies": [
+        "approach",
+        "avoid",
+        "proactive",
+        "quiet",
+        "close",
+        "alert",
+        "ask",
+        "suggest",
+        "soothe"
+      ],
+      "notes": [
+        "RULE PLACEHOLDER: hand-written heuristic driver; not trained; drives a short system hint + fast-prefix gain; functional, not emotion truth"
+      ]
+    },
+    "readout": {
+      "module": "FusedReadout",
+      "kind": "concat_fast_slow_behavior",
+      "trained": false,
+      "param_count": 270880,
+      "layout_full": {
+        "fast": 6,
+        "slow": 6,
+        "behavior": 4,
+        "total": 16
+      },
+      "requested_n_slots": 16,
+      "behavior_proj_trained": false,
+      "behavior_proj_checkpoint": null,
+      "notes": [
+        "behaviour-slot projector is zero-init (untrained); its slots are exactly zero until an offline-trained projector is supplied"
+      ],
+      "state_representation": "continuous soft-prefix vectors; no token-id selection"
+    }
+  },
+  "budget_before": {
+    "measured_at": "2026-12-18T20:24:14+08:00",
+    "mock": true,
+    "limit_total_params": 3000000000,
+    "qwen": {
+      "model_path": "mock:no-qwen-weights",
+      "checkpoint_params": 2274069824,
+      "runtime_loaded_params": 0,
+      "frozen": true,
+      "trained_by_exp17": false,
+      "mock": true,
+      "note": "2.274B = full official Qwen3.5-2B checkpoint (vision+MTP+text), frozen and NOT trained; budget base is conservative. runtime_loaded_params = text decoder only; 0 in mock."
+    },
+    "ours": {
+      "modules": {
+        "fast_readout": 659512,
+        "slow_l3": 2445352,
+        "behavior_head": 0,
+        "readout_fusion": 270880
+      },
+      "total_params": 3375744,
+      "trainable_at_runtime": 0,
+      "trained_flags": {
+        "fast_readout": true,
+        "slow_l3": false,
+        "behavior_head": false,
+        "readout_fusion": false
+      },
+      "provenance": {
+        "fast_readout": "msctx_checkpoint",
+        "slow_l3": "exp19_checkpoint",
+        "behavior_head": "rule_placeholder",
+        "readout_fusion": "concat_fast_slow_behavior"
+      }
+    },
+    "conservative_total_params": 2277445568,
+    "runtime_loaded_total_params": 3375744,
+    "headroom_params": 722554432,
+    "within_budget": true,
+    "qwen_counted_in_ours": false,
+    "budget_formula": "ours (fast+slow+behavior+fusion) + frozen official Qwen checkpoint <= 3,000,000,000; ours <= 725,930,176",
+    "state_bytes": {
+      "in_memory": {
+        "fast_mem_emb_bytes": 0,
+        "fast_mem_age_bytes": 0,
+        "slow_h_bytes": 1536,
+        "total_state_bytes": 1536
+      },
+      "files": {
+        "history_archive_20261218-202414_fresh.jsonl": 7802,
+        "session.json": 5633,
+        "string_state.json": 3991,
+        "string_state.npz": 2850,
+        "total": 20276
+      }
+    },
+    "runtime_forward_only": true,
+    "config": {
+      "hidden_size": 2048,
+      "state_root": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\budget_state_mock",
+      "log_root": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\logs\\sessions",
+      "conversation_id": "budget_mock",
+      "backend": "mock",
+      "mode": "string",
+      "n_slots": 16,
+      "readout_mode": "full",
+      "fast_enabled": true,
+      "slow_enabled": true,
+      "behavior_enabled": true,
+      "fast_checkpoint": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\checkpoints\\msctx_d_exp13.pt",
+      "slow_checkpoint": "D:\\SurgeMind\\experiments\\exp19_slow_l3\\checkpoints\\slow_l3_untrained.pt",
+      "behavior_checkpoint": null,
+      "behavior_mode": "rule",
+      "behavior_impl": null,
+      "slow_impl": null,
+      "slow_untrained_prefix": "zero",
+      "max_mem_tokens": null,
+      "system_prompt": "你是一个真诚、自然的中文对话伙伴。请直接、简洁地回答用户；如果对话历史或上下文状态里提供了相关信息，请依据它回答，不要编造。",
+      "max_new_tokens": 32,
+      "max_context_tokens": 8192,
+      "seed": 20261218,
+      "do_sample": false,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "sentence_stop": false,
+      "safety_enabled": true,
+      "crisis_allow_state_writeback": true,
+      "runtime_guard": true,
+      "verify_param_hash": true,
+      "store_prompt": true,
+      "strict_state_fingerprint": true,
+      "slow_dim": 48,
+      "slow_scales": 8,
+      "slow_tau_init": [
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0,
+        32.0,
+        64.0,
+        128.0
+      ],
+      "behavior_slots": 4,
+      "behavior_feature_dim": 16,
+      "behavior_hidden": 32,
+      "behavior_slot_ckpt": null,
+      "tag": "",
+      "verbose": false
+    },
+    "notes": [
+      "运行时无梯度、无优化器、无每消息反传；参数哈希前后自检（模块 + 真实 Qwen）。",
+      "Qwen 2.274B 只计入总量、不计入 ours；完全冻结，exp17 不训练/不微调 Qwen/LoRA。",
+      "untrained/placeholder 模块参数量照实计入 ours，并在 trained_flags 标 false。"
+    ]
+  },
+  "turn_timing_ms": {
+    "safety": 0.061,
+    "embed_user": 1.629,
+    "fast_readout": 0.333,
+    "slow_user": 2.829,
+    "slow_readout": 1.882,
+    "behavior": 0.556,
+    "readout_fusion": 47.38,
+    "prompt": 0.168,
+    "generate": 79.737,
+    "writeback": 29.227,
+    "persist": 27.95,
+    "total": 196.323
+  },
+  "turn_vram": {
+    "cuda": true,
+    "device": "cpu",
+    "allocated_gb": 0.0,
+    "peak_allocated_gb": 0.0,
+    "reserved_gb": 0.0,
+    "used_gb": 0.0,
+    "free_gb": 0.0,
+    "total_gb": 0.0,
+    "note": "mock backend: no Qwen weights loaded; not real generation VRAM"
+  },
+  "generation": {
+    "gen_tokens": 77,
+    "prompt_tokens": 143,
+    "text_tokens": 143,
+    "prefix_len": 0,
+    "first_token_s": 0.0002,
+    "gen_s": 0.0002,
+    "tok_per_s": 0.0,
+    "mock": true,
+    "stop_reason": "mock",
+    "prefix_len_requested": 0,
+    "prefix_len_actual": 0
+  },
+  "budget_after": {
+    "ours": {
+      "modules": {
+        "fast_readout": 659512,
+        "slow_l3": 2445352,
+        "behavior_head": 0,
+        "readout_fusion": 270880
+      },
+      "total_params": 3375744,
+      "trainable_at_runtime": 0,
+      "trained_flags": {
+        "fast_readout": true,
+        "slow_l3": false,
+        "behavior_head": false,
+        "readout_fusion": false
+      },
+      "provenance": {
+        "fast_readout": "msctx_checkpoint",
+        "slow_l3": "exp19_checkpoint",
+        "behavior_head": "rule_placeholder",
+        "readout_fusion": "concat_fast_slow_behavior"
+      }
+    },
+    "conservative_total_params": 2277445568,
+    "within_budget": true,
+    "runtime_loaded_total_params": 3375744,
+    "state_bytes": {
+      "in_memory": {
+        "fast_mem_emb_bytes": 704512,
+        "fast_mem_age_bytes": 688,
+        "slow_h_bytes": 1536,
+        "total_state_bytes": 706736
+      },
+      "files": {
+        "history.jsonl": 8100,
+        "history_archive_20261218-202414_fresh.jsonl": 7802,
+        "session.json": 5633,
+        "string_state.json": 3991,
+        "string_state.npz": 708050,
+        "total": 733576
+      }
+    }
+  },
+  "state_files": {
+    "history.jsonl": 8100,
+    "history_archive_20261218-202414_fresh.jsonl": 7802,
+    "session.json": 5633,
+    "string_state.json": 3991,
+    "string_state.npz": 708050,
+    "total": 733576
+  },
+  "param_hash_check": {
+    "match": true,
+    "modules": {
+      "behavior_head": {
+        "before": null,
+        "after": null,
+        "match": true
+      },
+      "fast_readout": {
+        "before": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+        "after": "9d77d174466fc840c3733dc7024d77cf43b002687be77cb165250c32c92722e5",
+        "match": true
+      },
+      "readout_fusion": {
+        "before": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+        "after": "9b3ac464bfa2cff277665a7b3fd961b591fbc534e20518d08710019e1b928a2d",
+        "match": true
+      },
+      "slow_l3": {
+        "before": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+        "after": "92aa2300a63e7264f892ba3c15f5362846537916c4803cbf45608001a0ed9bb1",
+        "match": true
+      }
+    },
+    "qwen": {
+      "before": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6",
+      "after": "bd193b63c49e4567774ae5bda36cf3f5b8c00b1c8a6ec73f750424cff97072e6",
+      "match": true
+    },
+    "combined_before": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+    "combined_after": "edec5a3980839dff0a3e569eb379375ae3eab1984fca6f2cdf1cdcffaaa2c86a",
+    "verified": true
+  },
+  "guard": {
+    "guard_enabled": true,
+    "guard_active": true,
+    "backward_calls_blocked": 0,
+    "autograd_grad_calls_blocked": 0,
+    "optimizer_steps_blocked": 0,
+    "tracked_model_calls": 1,
+    "grad_enabled_model_calls": 0,
+    "ok": true
+  },
+  "close_state": {
+    "state_sha256": "51ac269d81a6354dac497bb077126239d1a3683b5e67f8e682a196b431c9a407",
+    "turn_count": 1,
+    "turns_completed_in_state": 1,
+    "param_hash_verified": true,
+    "state_dir": "D:\\SurgeMind\\experiments\\exp17_complete_mechanism\\results\\budget_state_mock\\budget_mock"
+  }
+}

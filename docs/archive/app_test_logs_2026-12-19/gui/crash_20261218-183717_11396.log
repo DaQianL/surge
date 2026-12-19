@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\SurgeMind\app\SurgeChat\main.py", line 78, in main
+    return run_app(args)
+           ^^^^^^^^^^^^^
+  File "D:\SurgeMind\app\SurgeChat\surgechat\app.py", line 1345, in run_app
+    app = SurgeChatApp(root, args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SurgeMind\app\SurgeChat\surgechat\app.py", line 145, in __init__
+    self._build_ui()
+  File "D:\SurgeMind\app\SurgeChat\surgechat\app.py", line 248, in _build_ui
+    self.wave_strip.pack(fill="x", padx=0, pady=(0, 0))
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\Lib\tkinter\__init__.py", line 2483, in pack_configure
+    self.tk.call(
+_tkinter.TclError: bad argument "0": must be name of window

@@ -1,0 +1,192 @@
+{
+  "schema": "exp_full_manifest_v1",
+  "profile": "exp_full",
+  "experimental_only": true,
+  "content_filtered": false,
+  "generated_at": "2026-12-18T19:31:57+0800",
+  "warnings": [
+    "EXPERIMENTAL-ONLY / UNFILTERED: 含自伤/自杀、性/色情、硬暴力、性心理、PII 等敏感/危机内容；仅限本地研究；不得再分发/商用；不可直接用于产品训练。",
+    "产品阶段清洗继续使用 v0（data/soulchat、data/aux_counseltraj、data/mixed、data/manifest.json、stats.json、reports/selfcheck.json）；本视图独立存放在 data/exp_full/，未改动 v0。",
+    "F17 危机安全训练/评测需单独处理；不要用本 unfiltered 视图直接当安全评测集。"
+  ],
+  "config": {
+    "path": "D:\\SurgeMind\\experiments\\exp9_behavior_corpus\\configs\\exp_full.json",
+    "sha256": "7c689bcee974f483ad4c0b790eb597310c8f186776e825aa7e4af4e7373fd0f3"
+  },
+  "seed": 20261218,
+  "sources": [
+    {
+      "key": "soulchat",
+      "file": "soulchat/SoulChatCorpus-sft-multi-Turn.json",
+      "source_dataset": "SoulChatCorpus",
+      "license": "research-only (SoulChat README: non-commercial research use only; do not redistribute)",
+      "license_tag": "SoulChat-research-only"
+    },
+    {
+      "key": "aux_counseltraj",
+      "file": "counseltraj/smilechat_derived.jsonl.gz",
+      "source_dataset": "SmileChat",
+      "license": "CC0-1.0 (CounselTrajD per-record license; synthetic; handled as local research data)",
+      "license_tag": "CC0-1.0-CounselTrajD"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/exp_full/dialogues_train.jsonl",
+      "rows": 256357,
+      "bytes": 957906867,
+      "sha256": "d11cc32814e6137c3b11384540e051b9ab528e7c45e52eeecb352211caaf4ca1",
+      "description": "train dialogues (full context, unfiltered)"
+    },
+    {
+      "path": "data/exp_full/pairs_train.jsonl",
+      "rows": 1774595,
+      "bytes": 5600232945,
+      "sha256": "142b2d5e3907ab257eb4b0bfdf6e8280af39bab151d8e7246fb9a19e1685aa48",
+      "description": "train (user, assistant) pairs with full prior context (unfiltered)"
+    },
+    {
+      "path": "data/exp_full/dialogues_val.jsonl",
+      "rows": 4715,
+      "bytes": 17564705,
+      "sha256": "ce86d7144a557aa06d3c15e37c057ff14dde0fb87bf8efbce246404c6c4c538c",
+      "description": "validation split (decontaminated; conflict dialogues moved to train)"
+    },
+    {
+      "path": "data/exp_full/pairs_val.jsonl",
+      "rows": 32133,
+      "bytes": 101642999,
+      "sha256": "19216fac4bf0d8e7b28643b7cd1b2fe813512c0f8451dfbb0065bf23bd7830c5",
+      "description": "validation split (decontaminated; conflict dialogues moved to train)"
+    },
+    {
+      "path": "data/exp_full/dialogues_test.jsonl",
+      "rows": 4733,
+      "bytes": 17825336,
+      "sha256": "b7680a6786343800b8fdb995ccb095e9ec1d060c99e35517034492c57d762121",
+      "description": "test split (decontaminated; conflict dialogues moved to train)"
+    },
+    {
+      "path": "data/exp_full/pairs_test.jsonl",
+      "rows": 32384,
+      "bytes": 104875009,
+      "sha256": "563ed339d015c6c981490356c25187e049bcda1d57e10c9b18d520e527d4a97d",
+      "description": "test split (decontaminated; conflict dialogues moved to train)"
+    }
+  ],
+  "counts": {
+    "reconciliation": {
+      "raw_n_dialogues": 266025,
+      "structural_dropped": 78,
+      "exact_dup_dropped": 142,
+      "near_dup_dropped": 0,
+      "retained_dialogues": 265805,
+      "reconciles": true
+    },
+    "splits": {
+      "train": {
+        "dialogues": 256357,
+        "pairs": 1774595,
+        "tokens": 114077152,
+        "chars": 220810418
+      },
+      "val": {
+        "dialogues": 4715,
+        "pairs": 32133,
+        "tokens": 2092875,
+        "chars": 4057779
+      },
+      "test": {
+        "dialogues": 4733,
+        "pairs": 32384,
+        "tokens": 2128684,
+        "chars": 4123761
+      }
+    },
+    "by_source": {
+      "soulchat": {
+        "dialogues": 258133,
+        "pairs": 1514992
+      },
+      "aux_counseltraj": {
+        "dialogues": 7672,
+        "pairs": 324120
+      }
+    }
+  },
+  "schemas": {
+    "dialogue": "exp_full_dialogue_v1: {id,dialogue_id,source,source_dataset,source_id,split,topic,topic_raw,license,license_tag,messages:[{role,content[,dialogue_act]}],n_raw_messages,n_messages,n_user_turns,n_assistant_turns,n_pairs,n_merged_consecutive,n_chars,n_tokens,risk_flags[,planned_dialogue_acts]}",
+    "pair": "exp_full_pair_v1: {id,dialogue_id,source,source_dataset,source_id,split,topic,license_tag,turn_index,context,user,assistant,n_context_msgs,n_user_chars,n_assistant_chars,n_user_tokens,n_assistant_tokens,n_context_tokens,risk_flags[,user_dialogue_act,assistant_dialogue_act]}"
+  },
+  "tokenizer": {
+    "path": "D:\\models\\qwen3.5-2b-official\\tokenizer.json",
+    "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  "exp7": {
+    "path": "D:\\SurgeMind\\experiments\\exp7_affect_instinct\\scenarios_v0.jsonl",
+    "n": 120,
+    "merged": false,
+    "id_overlap": 0,
+    "user_message_overlap": 0
+  },
+  "work_dir": "reports/_work_exp_full",
+  "raw_inventory_snapshot": {
+    "chinese_fineweb_edu/IndustryCorpus_00000.parquet": {
+      "size_bytes": 840448580,
+      "mtime": "2026-12-17 22:14:51"
+    },
+    "chinese_fineweb_edu/Skypile_00000.parquet": {
+      "size_bytes": 778799063,
+      "mtime": "2026-12-17 22:14:00"
+    },
+    "counseltraj/cpsycound_derived.jsonl.gz": {
+      "size_bytes": 3522829,
+      "mtime": "2026-12-17 22:33:52"
+    },
+    "counseltraj/psydt_derived.jsonl.gz": {
+      "size_bytes": 13382424,
+      "mtime": "2026-12-17 22:33:49"
+    },
+    "counseltraj/smilechat_derived.jsonl.gz": {
+      "size_bytes": 38371458,
+      "mtime": "2026-12-17 22:33:44"
+    },
+    "cpsycound/CPsyCounD.json": {
+      "size_bytes": 8364968,
+      "mtime": "2026-12-17 22:34:23"
+    },
+    "mindecho/mindecho_chat.json": {
+      "size_bytes": 1825791,
+      "mtime": "2026-12-17 22:11:00"
+    },
+    "muice/test.jsonl": {
+      "size_bytes": 20874,
+      "mtime": "2026-12-17 22:11:02"
+    },
+    "muice/train.jsonl": {
+      "size_bytes": 870608,
+      "mtime": "2026-12-17 22:11:01"
+    },
+    "psydt/PsyDTCorpus_test_single_turn_split.json": {
+      "size_bytes": 29182406,
+      "mtime": "2026-12-17 22:10:59"
+    },
+    "psydt/PsyDTCorpus_train_mulit_turn_packing.json": {
+      "size_bytes": 50092559,
+      "mtime": "2026-12-17 22:10:54"
+    },
+    "roleplay_chinese/alpaca_format.json": {
+      "size_bytes": 43369855,
+      "mtime": "2026-12-17 22:34:05"
+    },
+    "soulchat/SoulChatCorpus-sft-multi-Turn.json": {
+      "size_bytes": 907380685,
+      "mtime": "2026-12-17 22:11:25"
+    },
+    "treeholeecho/data.jsonl": {
+      "size_bytes": 426162,
+      "mtime": "2026-12-17 22:11:00"
+    }
+  },
+  "note": "pairs 按对话顺序写入，每个对话的 pairs 连续；dialogues 与 pairs 同一 split 内顺序一致，便于流式校验。"
+}

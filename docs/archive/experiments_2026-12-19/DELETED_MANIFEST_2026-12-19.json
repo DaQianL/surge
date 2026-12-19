@@ -1,0 +1,205 @@
+{
+  "generated": "2026-12-19 19:17:04",
+  "archive": "D:\\SurgeMind\\docs\\archive\\experiments_2026-12-19",
+  "archived_files": 2654,
+  "archived_bytes": 83010432,
+  "deleted": [
+    {
+      "path": "exp0_field_lm",
+      "bytes": 27429080
+    },
+    {
+      "path": "exp10_v0_scenario_eval",
+      "bytes": 344758
+    },
+    {
+      "path": "exp11_field_scale",
+      "bytes": 13004279
+    },
+    {
+      "path": "exp12_sparse_integration",
+      "bytes": 7189172
+    },
+    {
+      "path": "exp13_context_string",
+      "bytes": 15137752
+    },
+    {
+      "path": "exp14_readout_selection",
+      "bytes": 5665454
+    },
+    {
+      "path": "exp15_context_string_v2",
+      "bytes": 254945607
+    },
+    {
+      "path": "exp16_safety_eval",
+      "bytes": 1212350
+    },
+    {
+      "path": "exp17_complete_mechanism",
+      "bytes": 421196408
+    },
+    {
+      "path": "exp18_behavior_head",
+      "bytes": 1819380523
+    },
+    {
+      "path": "exp19_slow_l3",
+      "bytes": 149315532
+    },
+    {
+      "path": "exp1_third_layer_blackbox",
+      "bytes": 4285730905
+    },
+    {
+      "path": "exp20_long_acceptance",
+      "bytes": 142665
+    },
+    {
+      "path": "exp21_m6_eval",
+      "bytes": 14645055
+    },
+    {
+      "path": "exp22_emergent_forgetting",
+      "bytes": 4177238
+    },
+    {
+      "path": "exp23_slow_l3_v2",
+      "bytes": 140472925
+    },
+    {
+      "path": "exp24_field_plasticity",
+      "bytes": 1496062
+    },
+    {
+      "path": "exp26_fast_scale",
+      "bytes": 46076018
+    },
+    {
+      "path": "exp27_slow_scale",
+      "bytes": 62684413
+    },
+    {
+      "path": "exp28_behavior_scale",
+      "bytes": 584539340
+    },
+    {
+      "path": "exp2_fluctuation_field",
+      "bytes": 3138888
+    },
+    {
+      "path": "exp30_fast_field_recall\\checkpoints",
+      "bytes": 1775565101
+    },
+    {
+      "path": "exp30_fast_field_recall\\data",
+      "bytes": 1775565101
+    },
+    {
+      "path": "exp30_fast_field_recall\\logs",
+      "bytes": 1775565101
+    },
+    {
+      "path": "exp30_fast_field_recall\\release",
+      "bytes": 1775565101
+    },
+    {
+      "path": "exp30_fast_field_recall\\results",
+      "bytes": 1775565101
+    },
+    {
+      "path": "exp30_fast_field_recall\\src",
+      "bytes": 1775565101
+    },
+    {
+      "path": "exp31_slow_affect",
+      "bytes": 218425
+    },
+    {
+      "path": "exp31_slow_blackbox\\data",
+      "bytes": 3209834875
+    },
+    {
+      "path": "exp31_slow_blackbox\\logs",
+      "bytes": 3209834875
+    },
+    {
+      "path": "exp31_slow_blackbox\\results",
+      "bytes": 3209834875
+    },
+    {
+      "path": "exp31_slow_blackbox\\src",
+      "bytes": 3209834875
+    },
+    {
+      "path": "exp3_fluctuation_field_v2",
+      "bytes": 2418511
+    },
+    {
+      "path": "exp4_real_tokens",
+      "bytes": 30224464
+    },
+    {
+      "path": "exp5_consolidation_field",
+      "bytes": 11061591
+    },
+    {
+      "path": "exp6_neural_field",
+      "bytes": 434451311
+    },
+    {
+      "path": "exp7_affect_instinct",
+      "bytes": 732537
+    },
+    {
+      "path": "exp8_readout_pilot",
+      "bytes": 105566905
+    },
+    {
+      "path": "exp9_behavior_corpus",
+      "bytes": 9079158079
+    }
+  ],
+  "before_bytes": {
+    "exp0_field_lm": 27429080,
+    "exp10_v0_scenario_eval": 344758,
+    "exp11_field_scale": 13004279,
+    "exp12_sparse_integration": 7189172,
+    "exp13_context_string": 15137752,
+    "exp14_readout_selection": 5665454,
+    "exp15_context_string_v2": 254945607,
+    "exp16_safety_eval": 1212350,
+    "exp17_complete_mechanism": 421196408,
+    "exp18_behavior_head": 1819380523,
+    "exp19_slow_l3": 149315532,
+    "exp1_third_layer_blackbox": 4285730905,
+    "exp20_long_acceptance": 142665,
+    "exp21_m6_eval": 14645055,
+    "exp22_emergent_forgetting": 4177238,
+    "exp23_slow_l3_v2": 140472925,
+    "exp24_field_plasticity": 1496062,
+    "exp25_corpus_plus": 411037529,
+    "exp26_fast_scale": 46076018,
+    "exp27_slow_scale": 62684413,
+    "exp28_behavior_scale": 584539340,
+    "exp29_fast_scale_v2": 879538,
+    "exp2_fluctuation_field": 3138888,
+    "exp30_fast_field_recall": 1775565101,
+    "exp31_slow_affect": 218425,
+    "exp31_slow_blackbox": 3209834875,
+    "exp3_fluctuation_field_v2": 2418511,
+    "exp4_real_tokens": 30224464,
+    "exp5_consolidation_field": 11061591,
+    "exp6_neural_field": 434451311,
+    "exp7_affect_instinct": 732537,
+    "exp8_readout_pilot": 105566905,
+    "exp9_behavior_corpus": 9079158079
+  },
+  "after_bytes": {
+    "exp25_corpus_plus": 411037529,
+    "exp29_fast_scale_v2": 879538,
+    "exp30_fast_field_recall": 652225,
+    "exp31_slow_blackbox": 606141
+  }
+}

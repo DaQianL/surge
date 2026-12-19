@@ -1,0 +1,282 @@
+﻿{
+    "schema":  "exp24_manifest_v1",
+    "generated_at":  "2026-12-18 21:48:57",
+    "agent":  "field-plasticity",
+    "root":  "D:\\SurgeMind",
+    "experiment_dir":  "experiments/exp24_field_plasticity",
+    "status":  "partial_seed0_plus_small_seeds1_10",
+    "rationale":  "Longtail stage completed 21:46:18; per lead memory-gate instruction (free virtual ~5.6GB at 21:44:55; stop after longtail, no new stages/python), full controls / regression / extra seeds / filler rerun / patch-copy tests were NOT run. Only controls_partial.json (mid_A + no_swap, 6 rows) was saved.",
+    "memory_at_manifest":  {
+                               "free_virtual_gb":  0.67,
+                               "free_phys_gb":  1.79
+                           },
+    "limits":  "CPU-only single-process OMP/OPENBLAS/MKL/NUMEXPR_NUM_THREADS=1 CUDA_VISIBLE_DEVICES=\"\"; no GPU/Qwen; no product/exp17-23/data edits; no curve formula/Ebbinghaus fit/online BP/test tuning",
+    "completed":  {
+                      "review":  "seed0 full + seed1/10 late ISI; 3 pairs; none/codrive/rebind; T480/960/1920; early/late ISI for seed0",
+                      "compete":  "seed0 full lags 0/240/480/960/1920 + seed1/10 lags 480/960; 3 pairs; additive/overwrite/inhibit; frozen task edges",
+                      "filler":  "seed0; 6 pairs; idle_med/idle_quiet/filler_unrelated/filler_strong; pair mismatch: weak Ziji-\u003eFangsong vs exp22 Ziji-\u003eHe; all mechanisms off; lag0 not probed",
+                      "longtail":  "seed0 only; 3 pairs; lags 480/960/1920/4800 (lag0 implicit initial edge=1); mid_A/edge1/edge2/s2/edge2_s2",
+                      "controls_partial":  "mid_A + no_swap x 3 pairs (6 rows); partner_edge_frozen 1 log line not saved; random_swap not run",
+                      "min_repro":  "weak pair review T480/960 late ISI none/codrive/rebind; compete pair1 all arms all lags"
+                  },
+    "not_run":  [
+                    "regression.json (bit-exact/determinism/old-state/cost/priority)",
+                    "controls.json (full; partner_edge_frozen/random_swap/mid_A_edge2)",
+                    "longtail seed1/seed10",
+                    "filler rerun with corrected pair and filler_rec",
+                    "patch_test.json / tools/test_patch_copy.py",
+                    "product unittest suite",
+                    "real Qwen / behavior M6"
+                ],
+    "known_issues":  [
+                         "longtail first run had wrong overrides; killed and rerun corrected (run_longtail0.log / longtail_seed0.json are corrected)",
+                         "filler weak pair differs from exp22 v2; not rerun; lag0 not probed",
+                         "controls_partial only mid_A+no_swap",
+                         "suggested_patch.diff generated and patched copies py_compile OK only; runtime not tested",
+                         "PlasticField.step is a copy of product step (upstream changes need sync)"
+                     ],
+    "artifacts":  [
+                      {
+                          "path":  "logs/analyze_final.log",
+                          "bytes":  33760,
+                          "sha256":  "c97e8b57ab855b5585872940149b65b82587379c346c3369bee6389440d7f8c4"
+                      },
+                      {
+                          "path":  "logs/analyze_interim.log",
+                          "bytes":  23614,
+                          "sha256":  "80e1e7cee36a3a1176161e0d2cf428db2e9dc88cd6382a09f37fb1306cfdee07"
+                      },
+                      {
+                          "path":  "logs/min_repro.log",
+                          "bytes":  3534,
+                          "sha256":  "a1df031f779f5f85168198258e9807c2a9122251acfae88bd5f1af4e9dbbc772"
+                      },
+                      {
+                          "path":  "logs/run_all.log",
+                          "bytes":  41892,
+                          "sha256":  "420d444d87221b4451d3a5fa7196fdc0ca021ecf10af06089b6b99231a0386ce"
+                      },
+                      {
+                          "path":  "logs/run_controls.log",
+                          "bytes":  1168,
+                          "sha256":  "037c3cc6664d8a4fdda965b6a23687f8cf96704015208564fce862ec5305de9c"
+                      },
+                      {
+                          "path":  "logs/run_longtail0.log",
+                          "bytes":  3082,
+                          "sha256":  "c12d2da662341cf45015011f9621c9bbf372185c89299603ed996e9cb8545e95"
+                      },
+                      {
+                          "path":  "REPORT.md",
+                          "bytes":  31666,
+                          "sha256":  "61b2d974a94407dff62ac63ba23c4556d45532058fdd2116fe0c99b8c8201ed0"
+                      },
+                      {
+                          "path":  "results/compete.json",
+                          "bytes":  146418,
+                          "sha256":  "70595eb53e4147940bf6652bc2fa6e29ab4d6de3b85ad66f3f01fb92bc94ca1b"
+                      },
+                      {
+                          "path":  "results/compete_partial.json",
+                          "bytes":  145686,
+                          "sha256":  "31e019b3aeb6f00bd25a89f2a95378c2d2cd8d7d55a284e40cce153b1db58014"
+                      },
+                      {
+                          "path":  "results/controls_partial.json",
+                          "bytes":  12666,
+                          "sha256":  "a1f95039af010639d359acde7515e5c3521eaf56261572a653def3b82374826d"
+                      },
+                      {
+                          "path":  "results/filler.json",
+                          "bytes":  65914,
+                          "sha256":  "31dceaebace022d3b318ea7cbd0a789617591bfacd02e5d393a07ff8596101ac"
+                      },
+                      {
+                          "path":  "results/filler_partial.json",
+                          "bytes":  64689,
+                          "sha256":  "990ed6aa4bbf1417b5e08f4e48bf0d68b3ed545bb3ea6bb2b529ad230ede9ada"
+                      },
+                      {
+                          "path":  "results/longtail_seed0.json",
+                          "bytes":  47951,
+                          "sha256":  "b63fbeac75a2b5d2f4bf01b06a05673468e1b638eaf8db3dd938050f8bd80863"
+                      },
+                      {
+                          "path":  "results/longtail_seed0_partial.json",
+                          "bytes":  46188,
+                          "sha256":  "eabe43f7d950adc9cdfa6c22210886d032170726ed68c8c8cb1aa243d5ac06d0"
+                      },
+                      {
+                          "path":  "results/min_repro.json",
+                          "bytes":  27754,
+                          "sha256":  "98aa820fabfd147b913da3e6486e9b4b7dcfd914abc4ea6a259b29dc98be6c09"
+                      },
+                      {
+                          "path":  "results/REPORT_TABLES.md",
+                          "bytes":  17943,
+                          "sha256":  "4cdb5f08c3b0589ddaad0eef4e4d30f4522a8b0396441ff4f9b5aec69296fd0d"
+                      },
+                      {
+                          "path":  "results/review.json",
+                          "bytes":  183043,
+                          "sha256":  "4bd425cc2a22e1588b570d279523b4ec4fa4d669ed4d977a17d3f68da142e83f"
+                      },
+                      {
+                          "path":  "results/review_partial.json",
+                          "bytes":  182365,
+                          "sha256":  "edd34932a07c5635a3bdb6be531a407e2502e0ba40798e47ccb907e0ee4a21b9"
+                      },
+                      {
+                          "path":  "src/exp24_lib.py",
+                          "bytes":  37076,
+                          "sha256":  "9f59bc63ac42e45823af1ba1482b8ed45ba7d722bbf13f8e90b3462315c99c69"
+                      },
+                      {
+                          "path":  "src/field_plasticity.py",
+                          "bytes":  31969,
+                          "sha256":  "871d36ec6287c7d4c068412fe4ace7abf79b802aecfabbfd918235f812fbed4c"
+                      },
+                      {
+                          "path":  "suggested_patch.diff",
+                          "bytes":  35780,
+                          "sha256":  "c8dd62ae62ef2ba3a7c2b4442f03802d7e9b1fe8e05bac086d02c35e7284c0f6"
+                      },
+                      {
+                          "path":  "tools/analyze_exp24.py",
+                          "bytes":  22125,
+                          "sha256":  "e892578985a8b47bc0e8e672855fb27447e697c8747a3291235499dc96fc61d6"
+                      },
+                      {
+                          "path":  "tools/make_manifest.ps1",
+                          "bytes":  5342,
+                          "sha256":  "70264ffb848cf7a705c247920e94b38ebfd0cfa16673a47c0a0f7526e6d7273e"
+                      },
+                      {
+                          "path":  "tools/make_suggested_patch.py",
+                          "bytes":  7999,
+                          "sha256":  "86e41fdd08af8db214824a0de13ef54f6167cf4a58a646b5fa94806fb79b85a7"
+                      },
+                      {
+                          "path":  "tools/run_exp24.py",
+                          "bytes":  11670,
+                          "sha256":  "e077e0bb12b4460131ec5722287c4eae1cbd7862479bafbdde05916f862caf6c"
+                      },
+                      {
+                          "path":  "tools/run_min.py",
+                          "bytes":  2067,
+                          "sha256":  "ac7d46b83dac539b2dc72a63acada37ab003ddeba126385c3c75220dd9265db8"
+                      },
+                      {
+                          "path":  "tools/test_patch_copy.py",
+                          "bytes":  8709,
+                          "sha256":  "6f701515d7ec73ac97dd0974bb42f91520b697e5918b5b819382f20ab6ce40ef"
+                      }
+                  ],
+    "referenced_hashes":  [
+                              {
+                                  "path":  "product/surge_chat_v0/surge_chat/backends/field_real.py",
+                                  "bytes":  13690,
+                                  "sha256":  "2f2b2804c6dc3ba76af1e2b964304315077a7ce1c72ebe2c8ae1722ffb98cd9d",
+                                  "last_write":  "2026-12-18 14:35:16"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/surge_chat/field_backends.py",
+                                  "bytes":  35533,
+                                  "sha256":  "3c9745a6c409edc2822c138342d7ab2c9f2a899570e5589c0cf92b3ac108ce0e",
+                                  "last_write":  "2026-12-18 19:01:59"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/surge_chat/engine.py",
+                                  "bytes":  59402,
+                                  "sha256":  "f81c5001dade5bb1d4db8b217a011f5a5d8872fe24e5c623d12e2b1182acdd59",
+                                  "last_write":  "2026-12-18 20:43:14"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/surge_chat/safety.py",
+                                  "bytes":  32649,
+                                  "sha256":  "e297b32c1441e43de6167d8fbba8d4db1e6228a7bc50ca7bfc25b5debf049f50",
+                                  "last_write":  "2026-12-18 20:26:20"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/config/default.json",
+                                  "bytes":  30304,
+                                  "sha256":  "6a493f20e2df3ab1347fbddc7c3e8ebcc9b32633833484958223563fdcdb330e",
+                                  "last_write":  "2026-12-18 21:01:40"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/TUNING.md",
+                                  "bytes":  10619,
+                                  "sha256":  "87d10a0b7c47f250d754d8abdfce5202cccc2c6585d56bccb58958bc920f65ce",
+                                  "last_write":  "2026-12-18 20:20:38"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/data/real_tokens_v0.npz",
+                                  "bytes":  498127,
+                                  "sha256":  "c6f1f16b40840f10f1b16e7fa7715a29fd62cd2a42b90ec84809a19111a827d8",
+                                  "last_write":  "2026-12-18 13:38:02"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/tests/test_field_backend.py",
+                                  "bytes":  4494,
+                                  "sha256":  "9c8ad6e31159cf1d4122227b243aba21e9e4896c45413b846b07fcae583cd39f",
+                                  "last_write":  "2026-12-18 18:14:08"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/tests/test_persistence.py",
+                                  "bytes":  5585,
+                                  "sha256":  "5c457138597786f90a1a9b00187f006c3a061f798e4191c79c78bae48a851dc5",
+                                  "last_write":  "2026-12-18 18:30:59"
+                              },
+                              {
+                                  "path":  "product/surge_chat_v0/tests/test_safety.py",
+                                  "bytes":  13359,
+                                  "sha256":  "5a31e02fac8842b2f71e355fa32ba33ce0c9518509ce17506129a5c6b21e1e37",
+                                  "last_write":  "2026-12-18 20:26:09"
+                              },
+                              {
+                                  "path":  "experiments/exp22_emergent_forgetting/v2/results/REPORT_TABLES_V2.md",
+                                  "bytes":  15088,
+                                  "sha256":  "984b5bf30ddbbf721b21e256141b9cf4d15a55211b096a2e74d0dc947fc71244",
+                                  "last_write":  "2026-12-18 21:32:27"
+                              },
+                              {
+                                  "path":  "experiments/exp22_emergent_forgetting/v2/results/summary_v2.json",
+                                  "bytes":  36838,
+                                  "sha256":  "00acad775d2fc2da98b015b01691c40157fb24bb3bbe9200064a781fe4d45c15",
+                                  "last_write":  "2026-12-18 21:32:27"
+                              },
+                              {
+                                  "path":  "experiments/exp24_field_plasticity/REPORT.md",
+                                  "bytes":  31666,
+                                  "sha256":  "61b2d974a94407dff62ac63ba23c4556d45532058fdd2116fe0c99b8c8201ed0",
+                                  "last_write":  "2026-12-18 21:48:12"
+                              },
+                              {
+                                  "path":  "experiments/exp24_field_plasticity/results/REPORT_TABLES.md",
+                                  "bytes":  17943,
+                                  "sha256":  "4cdb5f08c3b0589ddaad0eef4e4d30f4522a8b0396441ff4f9b5aec69296fd0d",
+                                  "last_write":  "2026-12-18 21:46:50"
+                              },
+                              {
+                                  "path":  "docs/design/FIELD_PLASTICITY_INTEGRATION_PLAN.md",
+                                  "bytes":  36730,
+                                  "sha256":  "eb944d7463139ce76df65e20ab9c9e6e1907a04a937b94647fd839042356d51e",
+                                  "last_write":  "2026-12-18 21:48:47"
+                              }
+                          ],
+    "patch":  {
+                  "file":  "suggested_patch.diff",
+                  "bytes":  35780,
+                  "py_compile":  "passed for patch_work/surge_chat/backends/field_plasticity.py and patch_work/surge_chat/field_backends.py",
+                  "runtime_test":  "not run"
+              },
+    "env":  {
+                "python":  "Python 3.12.10",
+                "numpy":  "1.26.4",
+                "omp":  "1",
+                "openblas":  "1",
+                "mkl":  "1",
+                "numexpr":  "1",
+                "cuda_visible_devices":  ""
+            }
+}

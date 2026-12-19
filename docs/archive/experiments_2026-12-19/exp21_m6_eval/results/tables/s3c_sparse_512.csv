@@ -1,0 +1,3 @@
+﻿backend,conflict_mode,n_runs,n_items,sched_target_a,sched_target_s,sched_target_ret_a,sched_target_ret_s,sched_target_topk,sched_old_a,sched_old_s,sched_old_topk,clean_target_a,clean_target_s,clean_target_ret_a,clean_target_ret_s,clean_target_topk
+sparse_512,polarity_flip,6,3,"0.816 [0.686, 1.014]","0.715 [0.603, 0.813]",—,—,"33.3% [9.7, 70.0]","0.816 [0.686, 1.014]","0.715 [0.603, 0.813]","33.3% [9.7, 70.0]","0.775 [0.666, 0.857]","0.647 [0.453, 0.751]",—,—,"33.3% [9.7, 70.0]"
+sparse_512,value_change,42,21,"0.751 [0.687, 0.816]","0.712 [0.680, 0.747]",—,—,"21.4% [11.7, 35.9]","0.728 [0.662, 0.795]","0.711 [0.690, 0.735]","26.5% [14.6, 43.1]","0.708 [0.657, 0.767]","0.626 [0.571, 0.681]",—,—,"23.8% [13.5, 38.5]"

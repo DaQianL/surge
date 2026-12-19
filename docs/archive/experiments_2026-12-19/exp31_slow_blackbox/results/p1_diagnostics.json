@@ -1,0 +1,728 @@
+{
+  "schema": "exp31_slow_blackbox_p1_diagnostics_v1",
+  "started_at": "2026-12-19 12:17:17",
+  "config": {
+    "n_channels": 12,
+    "channel_dim": 64,
+    "tau_turns": [
+      0.25,
+      0.441,
+      0.777,
+      1.3705,
+      2.416,
+      4.26,
+      7.5115,
+      13.244,
+      23.3515,
+      41.1735,
+      72.596,
+      128.0
+    ],
+    "tau_learnable": true,
+    "tau_min_turns": 0.125,
+    "tau_max_turns": 512.0,
+    "input_dim": 64,
+    "qwen_dim": 2048,
+    "proj_seed": 20261219,
+    "drive_gain": 0.92,
+    "relax_gain": 0.7,
+    "med_self_gain": 0.55,
+    "med_state_gain": 0.25,
+    "phase_period_turns": 8.0,
+    "phase_quiet_rate": 0.15,
+    "noise_quiet": 0.035,
+    "noise_meditation": 0.085,
+    "noise_event": 0.01,
+    "state_l2_radius": 3.0,
+    "msg_bias": -4.0,
+    "msg_gain": 6.0,
+    "msg_strength_gain": 1.5,
+    "med_bias": -3.0,
+    "med_gain": 6.0,
+    "auto_energy_k": 1.6,
+    "auto_phase_k": 1.0,
+    "gate_gain": 3.0,
+    "tone_bias": -2.8,
+    "tone_w_event": 8.0,
+    "tone_w_energy": 2.0,
+    "tone_w_change": 2.0,
+    "tone_w_self": 5.0,
+    "content_bias": -2.0,
+    "content_w_event": 5.0,
+    "content_w_energy": 1.5,
+    "content_w_change": 1.5,
+    "content_w_self": -2.0,
+    "soft_slots": 6,
+    "soft_hidden": 128,
+    "soft_head_seed": 20261220,
+    "soft_token_norm": 1.0,
+    "mod_r_scale": 1.5,
+    "mod_proj_seed": 20261221,
+    "mod_range": [
+      0.5,
+      2.0
+    ],
+    "mod_trigger_range": [
+      -1.5,
+      1.5
+    ],
+    "mod_weights": {
+      "pivot": 0.35,
+      "energy_pivot": 0.35,
+      "gain_p": 2.2,
+      "gain_e": 1.2,
+      "gain_b": 0.0,
+      "noise_p": -2.2,
+      "noise_e": -0.8,
+      "noise_b": 0.0,
+      "med_p": 2.6,
+      "med_e": 0.8,
+      "med_b": 0.0,
+      "attn_p": 1.8,
+      "attn_e": 0.8,
+      "attn_event": 0.0,
+      "attn_b": 0.0,
+      "swap_p": -2.0,
+      "swap_e": -0.5,
+      "swap_b": 0.0,
+      "trig_p": 1.8,
+      "trig_e": 0.8,
+      "trig_event": 0.4,
+      "trig_scale": 1.4,
+      "trig_b": 0.0
+    },
+    "seed": 20261219
+  },
+  "param_account": {
+    "trainable_params": 12,
+    "buffer_elems": 1868428,
+    "state_dim": 768,
+    "note": "P1: only log_tau is a Parameter (learnable when tau_learnable); drive/soft-token projections are fixed random buffers (unlearned placeholders)"
+  },
+  "note": "P1 CPU-only mechanism diagnostics; no training; no Qwen load; no handwritten tone/strategy labels; light text features are deterministic placeholders",
+  "message_events": {
+    "n": 8,
+    "raw_norm": [
+      1.39848,
+      1.49754,
+      1.51503,
+      1.51382,
+      1.49866,
+      1.61987,
+      1.53347,
+      1.54387
+    ],
+    "delta_norm": [
+      1.39848,
+      1.52972,
+      1.47003,
+      1.36696,
+      1.34707,
+      1.47592,
+      1.50231,
+      1.45793
+    ],
+    "mean_delta": 1.44355,
+    "event_strength": [
+      0.777724,
+      0.678341,
+      0.764383,
+      0.678294,
+      0.750586,
+      0.627754,
+      0.747969,
+      0.675818
+    ],
+    "w_msg": [
+      0.918083,
+      0.90615,
+      0.916566,
+      0.906144,
+      0.914969,
+      0.899496,
+      0.914664,
+      0.905828
+    ],
+    "p_med": [
+      0.047426,
+      0.047426,
+      0.047426,
+      0.047426,
+      0.047426,
+      0.047426,
+      0.047426,
+      0.047426
+    ],
+    "tone_eff": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.999999,
+      1.0,
+      1.0
+    ],
+    "content_eff": [
+      0.999969,
+      0.999889,
+      0.999968,
+      0.99987,
+      0.999954,
+      0.999777,
+      0.999961,
+      0.999882
+    ]
+  },
+  "idle_modes": {
+    "quiet_idle": {
+      "n_ticks": 24,
+      "n_messages_after": 8,
+      "tick_after": 32,
+      "raw_norm_start": 1.5439,
+      "raw_norm_mean": 0.8433,
+      "raw_norm_end": 0.8671,
+      "raw_norm_max": 0.9814,
+      "raw_norm_min": 0.7983,
+      "mean_step_delta": 0.69743,
+      "total_drift_from_start": 1.3761,
+      "phase_advance_mean_abs": 4.8315,
+      "phase_act_mean": 0.6792,
+      "phase_coh_mean": 0.346,
+      "p_med_mean": 0.0474,
+      "p_med_min": 0.0474,
+      "p_med_max": 0.0474,
+      "w_msg_mean": 0.018,
+      "tone_eff_mean": 0.0362,
+      "content_eff_mean": 0.048,
+      "inject_scale_mean": 0.0352
+    },
+    "meditation": {
+      "n_ticks": 24,
+      "n_messages_after": 8,
+      "tick_after": 32,
+      "raw_norm_start": 1.5439,
+      "raw_norm_mean": 2.0666,
+      "raw_norm_end": 1.911,
+      "raw_norm_max": 2.2527,
+      "raw_norm_min": 1.796,
+      "mean_step_delta": 3.10573,
+      "total_drift_from_start": 1.4362,
+      "phase_advance_mean_abs": 24.3639,
+      "phase_act_mean": 0.6756,
+      "phase_coh_mean": 0.2489,
+      "p_med_mean": 0.9526,
+      "p_med_min": 0.9526,
+      "p_med_max": 0.9526,
+      "w_msg_mean": 0.018,
+      "tone_eff_mean": 1.0,
+      "content_eff_mean": 0.0054,
+      "inject_scale_mean": 0.9973
+    },
+    "auto": {
+      "n_ticks": 24,
+      "n_messages_after": 8,
+      "tick_after": 32,
+      "raw_norm_start": 1.5439,
+      "raw_norm_mean": 1.764,
+      "raw_norm_end": 1.8612,
+      "raw_norm_max": 1.9591,
+      "raw_norm_min": 1.5839,
+      "mean_step_delta": 2.02354,
+      "total_drift_from_start": 1.3915,
+      "phase_advance_mean_abs": 17.3819,
+      "phase_act_mean": 0.6611,
+      "phase_coh_mean": 0.2599,
+      "p_med_mean": 0.629,
+      "p_med_min": 0.575,
+      "p_med_max": 0.6655,
+      "w_msg_mean": 0.018,
+      "tone_eff_mean": 0.9998,
+      "content_eff_mean": 0.0192,
+      "inject_scale_mean": 0.9902
+    }
+  },
+  "idle_contrasts": {
+    "meditation_minus_quiet": {
+      "raw_norm_mean": 1.2233,
+      "raw_norm_end": 1.0439,
+      "mean_step_delta": 2.4083,
+      "total_drift_from_start": 0.0601,
+      "phase_advance_mean_abs": 19.5324,
+      "phase_act_mean": -0.0036,
+      "p_med_mean": 0.9052,
+      "tone_eff_mean": 0.9638
+    },
+    "auto_minus_quiet": {
+      "raw_norm_mean": 0.9207,
+      "mean_step_delta": 1.32611,
+      "total_drift_from_start": 0.0154,
+      "p_med_mean": 0.5816,
+      "tone_eff_mean": 0.9636
+    },
+    "note": "all differences soft/quantitative; no hard mode switch; message count unchanged during ticks (no messages)"
+  },
+  "history_sensitivity": {
+    "current": "今天有点累，但还是想把事情做完。",
+    "history_order_perm": [
+      2,
+      0,
+      3,
+      1,
+      5,
+      4
+    ],
+    "variants": [
+      "A_supportive",
+      "B_conflict",
+      "C_daily_topic",
+      "A_shuffled_order",
+      "A_repeat",
+      "zero_history"
+    ],
+    "cos_matrix": [
+      [
+        1.0,
+        0.952,
+        0.9545,
+        0.9873,
+        1.0,
+        0.715
+      ],
+      [
+        0.952,
+        1.0,
+        0.9545,
+        0.9567,
+        0.952,
+        0.7263
+      ],
+      [
+        0.9545,
+        0.9545,
+        1.0,
+        0.9628,
+        0.9545,
+        0.7231
+      ],
+      [
+        0.9873,
+        0.9567,
+        0.9628,
+        1.0,
+        0.9873,
+        0.7474
+      ],
+      [
+        1.0,
+        0.952,
+        0.9545,
+        0.9873,
+        1.0,
+        0.715
+      ],
+      [
+        0.715,
+        0.7263,
+        0.7231,
+        0.7474,
+        0.715,
+        1.0
+      ]
+    ],
+    "l2_matrix": [
+      [
+        0.0,
+        0.3098,
+        0.3018,
+        0.1591,
+        0.0,
+        0.755
+      ],
+      [
+        0.3098,
+        0.0,
+        0.3015,
+        0.2944,
+        0.3098,
+        0.7399
+      ],
+      [
+        0.3018,
+        0.3015,
+        0.0,
+        0.2727,
+        0.3018,
+        0.7441
+      ],
+      [
+        0.1591,
+        0.2944,
+        0.2727,
+        0.0,
+        0.1591,
+        0.7108
+      ],
+      [
+        0.0,
+        0.3098,
+        0.3018,
+        0.1591,
+        0.0,
+        0.755
+      ],
+      [
+        0.755,
+        0.7399,
+        0.7441,
+        0.7108,
+        0.755,
+        0.0
+      ]
+    ],
+    "pairs": {
+      "A_vs_B_conflict": {
+        "cos": 0.95202,
+        "l2": 0.30978
+      },
+      "A_vs_C_topic": {
+        "cos": 0.95445,
+        "l2": 0.30183
+      },
+      "A_vs_A_shuffled_order": {
+        "cos": 0.98734,
+        "l2": 0.15915
+      },
+      "A_vs_zero_history": {
+        "cos": 0.71498,
+        "l2": 0.75501
+      },
+      "B_vs_zero_history": {
+        "cos": 0.72626,
+        "l2": 0.73991
+      },
+      "A_vs_A_repeat_determinism": {
+        "cos": 1.0,
+        "l2": 0.0
+      },
+      "A_shuffled_vs_zero": {
+        "cos": 0.74738,
+        "l2": 0.71081
+      }
+    },
+    "min_l2_among_non_repeat_pairs": 0.15915,
+    "note": "same current + same seed; only history/order differs. A_repeat vs A_supportive must be 0 (determinism); nonzero other l2 => history/order sensitive."
+  },
+  "restart": {
+    "state_file": "D:\\SurgeMind\\experiments\\exp31_slow_blackbox\\results\\_restart_state.pt",
+    "continuation_steps": 12,
+    "same_process_max_abs_diff": 0.0,
+    "same_process_allclose_1e-6": true,
+    "fresh_process_ok": true,
+    "fresh_process_max_abs_diff": 0.0,
+    "fresh_process_allclose_1e-6": true,
+    "fresh_stderr_tail": "",
+    "note": "state + torch.Generator state saved/restored; continuation = quiet/auto/message/meditation mix; RNG fixed"
+  },
+  "tau": {
+    "tau_turns": [
+      0.25,
+      0.441,
+      0.777,
+      1.3705,
+      2.416,
+      4.26,
+      7.5115,
+      13.244,
+      23.3515,
+      41.1735,
+      72.596,
+      128.0
+    ],
+    "n": 12,
+    "min": 0.25,
+    "max": 128.0,
+    "max_over_min": 512.0,
+    "log_spaced": true,
+    "learnable": true,
+    "note": "tau in turns; clamp soft? hard bounds only at config [0.125,512] turns",
+    "alpha_per_turn": [
+      0.98168,
+      0.89644,
+      0.7239,
+      0.51793,
+      0.33894,
+      0.20922,
+      0.12465,
+      0.07273,
+      0.04192,
+      0.02399,
+      0.01368,
+      0.00778
+    ],
+    "grad_check": {
+      "dummy_loss": -0.30211,
+      "log_tau_grad": [
+        0.00271592,
+        -0.00551812,
+        -0.02377924,
+        0.0095694,
+        -0.02094336,
+        -0.00601261,
+        0.00544991,
+        -0.01150963,
+        0.00725691,
+        -0.00379208,
+        -0.00243883,
+        -0.00426926
+      ],
+      "grad_abs_sum": 0.10325528,
+      "n_nonzero_grad": 12,
+      "param_unchanged_no_optimizer_step": true,
+      "note": "single dummy backward only to check tau is learnable/gradient-connected; NO optimizer/step; P1 does not train"
+    },
+    "configurable": {
+      "tau_learnable": true,
+      "tau_min_turns": 0.125,
+      "tau_max_turns": 512.0
+    },
+    "not_collapsed": {
+      "n_distinct_3dp": 12,
+      "max_over_min": 512.0,
+      "all_distinct": true
+    }
+  },
+  "soft_tokens": {
+    "shape": [
+      6,
+      2048
+    ],
+    "dtype": "torch.float32",
+    "slots": 6,
+    "qwen_dim": 2048,
+    "finite": true,
+    "slot_norms": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean": 1.9e-05,
+    "std": 0.022098,
+    "slot_pair_cos_mean": 0.0051,
+    "slot_pair_cos_min": -0.0453,
+    "slot_pair_cos_max": 0.0515,
+    "note": "soft tokens are K=6 x 2048 in Qwen input embedding space; fixed random placeholder head (untrained); not a trained prefix",
+    "deterministic_max_abs_diff": 0.0,
+    "injection_self_check": {
+      "soft_shape": [
+        6,
+        2048
+      ],
+      "text_shape": [
+        5,
+        2048
+      ],
+      "inputs_embeds_shape": [
+        11,
+        2048
+      ],
+      "attention_mask_sum": 11,
+      "prefix_len": 6,
+      "text_len": 5,
+      "dtype": "torch.float32",
+      "finite": true,
+      "batched_shape": [
+        2,
+        11,
+        2048
+      ],
+      "batched_attention_mask_shape": [
+        2,
+        11
+      ]
+    },
+    "qwen_hidden_const": 2048,
+    "hard_token_head_reserved": true,
+    "hard_token_note": "LM-head/hard token path NOT implemented in P1 (reserved); no Qwen tokenizer/weights loaded",
+    "future_2048_feature_path": {
+      "input_len": 2048,
+      "accepted": true,
+      "state_raw_norm": 1.42664,
+      "event_strength": 0.9999998738548724,
+      "note": "random 2048-d placeholder passed through fixed qwen_proj; no Qwen load"
+    }
+  },
+  "soft_gates": {
+    "n_samples": 86,
+    "gains": {
+      "1.0": {
+        "tone": {
+          "n": 86,
+          "mean": 0.7733,
+          "std": 0.3267,
+          "min": 0.2349,
+          "max": 0.9974,
+          "q10": 0.245,
+          "q50": 0.9581,
+          "q90": 0.9967,
+          "high_conf_pct": 72.09,
+          "middle_band_pct": 1.16,
+          "entropy_mean_norm": 0.3316,
+          "gain": 1.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.3325,
+          "std": 0.2821,
+          "min": 0.1384,
+          "max": 0.9711,
+          "q10": 0.1477,
+          "q50": 0.2212,
+          "q90": 0.9664,
+          "high_conf_pct": 16.28,
+          "middle_band_pct": 1.16,
+          "entropy_mean_norm": 0.6474,
+          "gain": 1.0
+        }
+      },
+      "2.0": {
+        "tone": {
+          "n": 86,
+          "mean": 0.7479,
+          "std": 0.4033,
+          "min": 0.0862,
+          "max": 1.0,
+          "q10": 0.0953,
+          "q50": 0.9981,
+          "q90": 1.0,
+          "high_conf_pct": 91.86,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.1389,
+          "gain": 2.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.223,
+          "std": 0.3437,
+          "min": 0.0251,
+          "max": 0.9991,
+          "q10": 0.0292,
+          "q50": 0.0746,
+          "q90": 0.9988,
+          "high_conf_pct": 72.09,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.3026,
+          "gain": 2.0
+        }
+      },
+      "3.0": {
+        "tone": {
+          "n": 86,
+          "mean": 0.731,
+          "std": 0.4323,
+          "min": 0.0281,
+          "max": 1.0,
+          "q10": 0.0331,
+          "q50": 0.9999,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.0627,
+          "gain": 3.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.183,
+          "std": 0.3606,
+          "min": 0.0041,
+          "max": 1.0,
+          "q10": 0.0052,
+          "q50": 0.0224,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.1288,
+          "gain": 3.0
+        }
+      },
+      "4.0": {
+        "tone": {
+          "n": 86,
+          "mean": 0.7245,
+          "std": 0.4429,
+          "min": 0.0088,
+          "max": 1.0,
+          "q10": 0.011,
+          "q50": 1.0,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.027,
+          "gain": 4.0
+        },
+        "content": {
+          "n": 86,
+          "mean": 0.1697,
+          "std": 0.3662,
+          "min": 0.0007,
+          "max": 1.0,
+          "q10": 0.0009,
+          "q50": 0.0065,
+          "q90": 1.0,
+          "high_conf_pct": 100.0,
+          "middle_band_pct": 0.0,
+          "entropy_mean_norm": 0.0531,
+          "gain": 4.0
+        }
+      }
+    },
+    "raw": {
+      "tone": {
+        "n": 86,
+        "mean": 0.7733,
+        "std": 0.3267,
+        "min": 0.2349,
+        "max": 0.9974,
+        "q10": 0.245,
+        "q50": 0.9581,
+        "q90": 0.9967,
+        "high_conf_pct": 72.09,
+        "middle_band_pct": 1.16,
+        "entropy_mean_norm": 0.3316,
+        "gain": 1.0
+      },
+      "content": {
+        "n": 86,
+        "mean": 0.3325,
+        "std": 0.2821,
+        "min": 0.1384,
+        "max": 0.9711,
+        "q10": 0.1477,
+        "q50": 0.2212,
+        "q90": 0.9664,
+        "high_conf_pct": 16.28,
+        "middle_band_pct": 1.16,
+        "entropy_mean_norm": 0.6474,
+        "gain": 1.0
+      }
+    },
+    "default_gain": 3.0,
+    "definition": "tone gate = soft probability slow condition should affect tone; content gate = soft probability content preservation should be prioritized; raw=sigmoid(logit), effective=sigmoid(gain*logit); heuristic placeholder from mechanism state, untrained; no labels; no clip/hard cut",
+    "inject_scale_default": {
+      "mean": 0.6459,
+      "std": 0.4185,
+      "min": 0.0276,
+      "max": 0.9979,
+      "q50": 0.9886
+    },
+    "target_reference": {
+      "high_conf_pct_target": 85.0,
+      "middle_band_pct_target": 10.0,
+      "note": "pilot reference from TRAINING_OBJECTIVES soft_gate_polarization; not a hard acceptance; raw is expected less polarized; report raw+effective; no clip"
+    }
+  },
+  "elapsed_s": 2.4
+}

@@ -1,0 +1,3203 @@
+{
+  "generated_at": "2026-12-18T19:05:06+08:00",
+  "product": "D:\\SurgeMind\\product\\surge_chat_v0",
+  "protocol": "idle 600 tick x 4 seeds; 8 prompts x 4 seeds; drive 20 tick ext=3.0 + settle 0/20; product _match_field_tokens with exp11 cached Qwen pieces + raw_text",
+  "backends": {
+    "field_real": {
+      "aggregate": {
+        "idle": {
+          "mean_p": 0.1315,
+          "frac_gt_0.9": 0.0037,
+          "max_a": 1.1624,
+          "ms_per_tick_median": 1.88,
+          "rows": [
+            {
+              "seed": 0,
+              "mean_p": 0.0742,
+              "frac_gt_0.9": 0.0,
+              "max_p": 0.8821,
+              "max_a": 1.1418,
+              "ms_per_tick": 1.86
+            },
+            {
+              "seed": 1,
+              "mean_p": 0.3088,
+              "frac_gt_0.9": 0.0133,
+              "max_p": 0.9486,
+              "max_a": 1.1624,
+              "ms_per_tick": 1.8
+            },
+            {
+              "seed": 2,
+              "mean_p": 0.01,
+              "frac_gt_0.9": 0.0,
+              "max_p": 0.0101,
+              "max_a": 0.904,
+              "ms_per_tick": 1.9
+            },
+            {
+              "seed": 3,
+              "mean_p": 0.1329,
+              "frac_gt_0.9": 0.0017,
+              "max_p": 0.9015,
+              "max_a": 1.1462,
+              "ms_per_tick": 1.95
+            }
+          ]
+        },
+        "prompts": {
+          "drive_hit8_settle0": 6.5,
+          "hit8_settle20": 1.0312,
+          "hit_content8_settle20": null,
+          "keyword8_settle20": 0.1562,
+          "related8_settle20": 0.0,
+          "content8_settle20": null,
+          "matched_parity_all": true,
+          "top1_unique_settle20_mean": 1.0,
+          "top8_jaccard_settle20_mean": 0.6572
+        },
+        "per_prompt_seed0": {
+          "p1": {
+            "top8_settle0": [
+              "不知道",
+              "最近",
+              "该怎么办",
+              "总是",
+              "我",
+              "焦虑",
+              "很",
+              "是"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "无法",
+              "我们",
+              "没有",
+              "寻求"
+            ],
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "不知道",
+              "该怎么办",
+              "是"
+            ]
+          },
+          "p2": {
+            "top8_settle0": [
+              "我",
+              "但",
+              "不知道",
+              "他",
+              "很",
+              "不",
+              "和",
+              "我很"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "一起",
+              "现在",
+              "了",
+              "寻求",
+              "心理",
+              "无法",
+              "可是"
+            ],
+            "matched": [
+              "我很",
+              "不知道",
+              "和",
+              "他",
+              "我",
+              "很",
+              "但",
+              "不"
+            ]
+          },
+          "p3": {
+            "top8_settle0": [
+              "觉得",
+              "总是",
+              "我",
+              "一个",
+              "很",
+              "是",
+              "我的",
+              "想"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "我们",
+              "没有",
+              "可是",
+              "无法"
+            ],
+            "matched": [
+              "我",
+              "总是",
+              "一个",
+              "觉得",
+              "是",
+              "很"
+            ]
+          },
+          "p4": {
+            "top8_settle0": [
+              "好",
+              "了",
+              "不",
+              "压力",
+              "在",
+              "感觉",
+              "现在",
+              "觉得自己"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "感觉",
+              "寻求",
+              "没有",
+              "可是"
+            ],
+            "matched": [
+              "好",
+              "压力",
+              "在",
+              "不",
+              "了"
+            ]
+          },
+          "p5": {
+            "top8_settle0": [
+              "了",
+              "觉得",
+              "我",
+              "我觉得",
+              "很",
+              "我的",
+              "可是",
+              "觉得自己"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "我们",
+              "没有",
+              "无法",
+              "可是"
+            ],
+            "matched": [
+              "我觉得",
+              "了",
+              "很",
+              "我",
+              "觉得"
+            ]
+          },
+          "p6": {
+            "top8_settle0": [
+              "了",
+              "她",
+              "我",
+              "担心",
+              "很",
+              "不",
+              "我很",
+              "我的"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "我们",
+              "没有",
+              "无法",
+              "可是"
+            ],
+            "matched": [
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "我",
+              "很",
+              "不"
+            ]
+          },
+          "p7": {
+            "top8_settle0": [
+              "最近",
+              "了",
+              "我",
+              "不知道",
+              "自己",
+              "朋友",
+              "不",
+              "是"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "寻求",
+              "自己",
+              "心理",
+              "我们"
+            ],
+            "matched": [
+              "朋友",
+              "最近",
+              "不知道",
+              "自己",
+              "我",
+              "了",
+              "不",
+              "是"
+            ]
+          },
+          "p8": {
+            "top8_settle0": [
+              "了",
+              "好",
+              "我",
+              "很",
+              "不",
+              "感觉",
+              "我的",
+              "觉得自己"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "了",
+              "一起",
+              "我们",
+              "没有",
+              "无法",
+              "可是"
+            ],
+            "matched": [
+              "了",
+              "我",
+              "很",
+              "不",
+              "好"
+            ]
+          }
+        },
+        "rows": [
+          {
+            "pid": "p1",
+            "seed": 0,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "不知道",
+              "该怎么办",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "不知道",
+              "最近",
+              "该怎么办",
+              "总是",
+              "我",
+              "焦虑",
+              "很",
+              "是"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "无法",
+              "我们",
+              "没有",
+              "寻求"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p1",
+            "seed": 1,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "不知道",
+              "该怎么办",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "该怎么办",
+              "最近",
+              "不知道",
+              "总是",
+              "我",
+              "很",
+              "焦虑",
+              "是"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "呢",
+              "帮助",
+              "该怎么办",
+              "如果你",
+              "听到",
+              "不知道",
+              "谢谢"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p1",
+            "seed": 2,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "不知道",
+              "该怎么办",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "不知道",
+              "该怎么办",
+              "总是",
+              "最近",
+              "很",
+              "焦虑",
+              "我",
+              "是"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "最近",
+              "不知道",
+              "很",
+              "无法",
+              "觉得自己",
+              "谢谢你"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 1,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p1",
+            "seed": 3,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "不知道",
+              "该怎么办",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "不知道",
+              "该怎么办",
+              "总是",
+              "最近",
+              "焦虑",
+              "我",
+              "很",
+              "是"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "觉得",
+              "很难",
+              "可是",
+              "这种",
+              "过",
+              "情绪"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 0,
+            "matched": [
+              "我很",
+              "不知道",
+              "和",
+              "他",
+              "我",
+              "很",
+              "但",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "我",
+              "但",
+              "不知道",
+              "他",
+              "很",
+              "不",
+              "和",
+              "我很"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "一起",
+              "现在",
+              "了",
+              "寻求",
+              "心理",
+              "无法",
+              "可是"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 1,
+            "matched": [
+              "我很",
+              "不知道",
+              "和",
+              "他",
+              "我",
+              "很",
+              "但",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "但",
+              "很",
+              "我",
+              "他",
+              "不知道",
+              "和",
+              "不",
+              "我很"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "不用",
+              "帮助",
+              "如果你",
+              "听到",
+              "谢谢",
+              "想法",
+              "能够"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 2,
+            "matched": [
+              "我很",
+              "不知道",
+              "和",
+              "他",
+              "我",
+              "很",
+              "但",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "但",
+              "不知道",
+              "很",
+              "我",
+              "他",
+              "不",
+              "我很",
+              "和"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "无法",
+              "谢谢你",
+              "最近",
+              "很",
+              "不知道",
+              "觉得自己"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 3,
+            "matched": [
+              "我很",
+              "不知道",
+              "和",
+              "他",
+              "我",
+              "很",
+              "但",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "不知道",
+              "他",
+              "但",
+              "我",
+              "很",
+              "不",
+              "和",
+              "我很"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不",
+              "不知道",
+              "如果你",
+              "觉得",
+              "改变",
+              "客气",
+              "很难"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p3",
+            "seed": 0,
+            "matched": [
+              "我",
+              "总是",
+              "一个",
+              "觉得",
+              "是",
+              "很"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "觉得",
+              "总是",
+              "我",
+              "一个",
+              "很",
+              "是",
+              "我的",
+              "想"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "我们",
+              "没有",
+              "可是",
+              "无法"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 6
+          },
+          {
+            "pid": "p3",
+            "seed": 1,
+            "matched": [
+              "我",
+              "总是",
+              "一个",
+              "觉得",
+              "是",
+              "很"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "觉得",
+              "总是",
+              "一个",
+              "很",
+              "我",
+              "是",
+              "这是",
+              "最近"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "帮助",
+              "如果你",
+              "呢",
+              "听到",
+              "该怎么办",
+              "谢谢",
+              "需要"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 6
+          },
+          {
+            "pid": "p3",
+            "seed": 2,
+            "matched": [
+              "我",
+              "总是",
+              "一个",
+              "觉得",
+              "是",
+              "很"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "总是",
+              "很",
+              "一个",
+              "觉得",
+              "我",
+              "是",
+              "这是",
+              "想"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "很",
+              "不知道",
+              "无法",
+              "最近",
+              "觉得自己",
+              "谢谢你"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 6
+          },
+          {
+            "pid": "p3",
+            "seed": 3,
+            "matched": [
+              "我",
+              "总是",
+              "一个",
+              "觉得",
+              "是",
+              "很"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "总是",
+              "觉得",
+              "一个",
+              "我",
+              "很",
+              "是",
+              "她",
+              "想"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "很难",
+              "觉得",
+              "可是",
+              "过",
+              "这种",
+              "情绪"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 6
+          },
+          {
+            "pid": "p4",
+            "seed": 0,
+            "matched": [
+              "好",
+              "压力",
+              "在",
+              "不",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "好",
+              "了",
+              "不",
+              "压力",
+              "在",
+              "感觉",
+              "现在",
+              "觉得自己"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "感觉",
+              "寻求",
+              "没有",
+              "可是"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p4",
+            "seed": 1,
+            "matched": [
+              "好",
+              "压力",
+              "在",
+              "不",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "好",
+              "了",
+              "不",
+              "在",
+              "压力",
+              "感觉",
+              "现在",
+              "可是"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "帮助",
+              "如果你",
+              "好",
+              "感觉",
+              "不用",
+              "需要",
+              "心理"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p4",
+            "seed": 2,
+            "matched": [
+              "好",
+              "压力",
+              "在",
+              "不",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "好",
+              "不",
+              "了",
+              "在",
+              "压力",
+              "感觉",
+              "现在",
+              "时"
+            ],
+            "top8_settle20": [
+              "这是",
+              "谢谢你",
+              "但我",
+              "无法",
+              "最近",
+              "感觉",
+              "觉得自己",
+              "好"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p4",
+            "seed": 3,
+            "matched": [
+              "好",
+              "压力",
+              "在",
+              "不",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "好",
+              "了",
+              "不",
+              "在",
+              "压力",
+              "现在",
+              "感觉",
+              "可是"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "不",
+              "如果你",
+              "客气",
+              "觉得",
+              "呢",
+              "可是"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p5",
+            "seed": 0,
+            "matched": [
+              "我觉得",
+              "了",
+              "很",
+              "我",
+              "觉得"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "了",
+              "觉得",
+              "我",
+              "我觉得",
+              "很",
+              "我的",
+              "可是",
+              "觉得自己"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "我们",
+              "没有",
+              "无法",
+              "可是"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p5",
+            "seed": 1,
+            "matched": [
+              "我觉得",
+              "了",
+              "很",
+              "我",
+              "觉得"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "我觉得",
+              "觉得",
+              "了",
+              "很",
+              "我",
+              "可是",
+              "这是",
+              "最近"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "帮助",
+              "呢",
+              "如果你",
+              "听到",
+              "可是",
+              "该怎么办",
+              "谢谢"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p5",
+            "seed": 2,
+            "matched": [
+              "我觉得",
+              "了",
+              "很",
+              "我",
+              "觉得"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "很",
+              "了",
+              "我觉得",
+              "我",
+              "觉得",
+              "这是",
+              "可是",
+              "想"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "无法",
+              "很",
+              "不知道",
+              "觉得自己",
+              "最近",
+              "谢谢你"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p5",
+            "seed": 3,
+            "matched": [
+              "我觉得",
+              "了",
+              "很",
+              "我",
+              "觉得"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "觉得",
+              "了",
+              "我",
+              "我觉得",
+              "很",
+              "她",
+              "现在",
+              "可是"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "觉得",
+              "很难",
+              "可是",
+              "过",
+              "这种",
+              "情绪"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p6",
+            "seed": 0,
+            "matched": [
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "我",
+              "很",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "了",
+              "她",
+              "我",
+              "担心",
+              "很",
+              "不",
+              "我很",
+              "我的"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "我们",
+              "没有",
+              "无法",
+              "可是"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p6",
+            "seed": 1,
+            "matched": [
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "我",
+              "很",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "她",
+              "了",
+              "很",
+              "我",
+              "担心",
+              "不",
+              "我很",
+              "这是"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "不用",
+              "帮助",
+              "如果你",
+              "客气",
+              "听到",
+              "需要",
+              "呢"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p6",
+            "seed": 2,
+            "matched": [
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "我",
+              "很",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "她",
+              "很",
+              "了",
+              "我",
+              "不",
+              "担心",
+              "我很",
+              "这是"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "无法",
+              "很",
+              "最近",
+              "觉得自己",
+              "不知道",
+              "谢谢你"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p6",
+            "seed": 3,
+            "matched": [
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "我",
+              "很",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "她",
+              "了",
+              "我",
+              "担心",
+              "不",
+              "很",
+              "我很",
+              "现在"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不",
+              "不知道",
+              "客气",
+              "不用",
+              "觉得",
+              "很难",
+              "可是"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p7",
+            "seed": 0,
+            "matched": [
+              "朋友",
+              "最近",
+              "不知道",
+              "自己",
+              "我",
+              "了",
+              "不",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "最近",
+              "了",
+              "我",
+              "不知道",
+              "自己",
+              "朋友",
+              "不",
+              "是"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "一起",
+              "了",
+              "寻求",
+              "自己",
+              "心理",
+              "我们"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 1,
+            "matched": [
+              "朋友",
+              "最近",
+              "不知道",
+              "自己",
+              "我",
+              "了",
+              "不",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "最近",
+              "了",
+              "我",
+              "不知道",
+              "自己",
+              "不",
+              "朋友",
+              "是"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "帮助",
+              "如果你",
+              "呢",
+              "不用",
+              "听到",
+              "该怎么办",
+              "需要"
+            ],
+            "hit8_settle20": 0,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 2,
+            "matched": [
+              "朋友",
+              "最近",
+              "不知道",
+              "自己",
+              "我",
+              "了",
+              "不",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "最近",
+              "不知道",
+              "了",
+              "我",
+              "不",
+              "自己",
+              "朋友",
+              "是"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "不知道",
+              "最近",
+              "该怎么办",
+              "很",
+              "觉得自己",
+              "谢谢你"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 3,
+            "matched": [
+              "朋友",
+              "最近",
+              "不知道",
+              "自己",
+              "我",
+              "了",
+              "不",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "不知道",
+              "最近",
+              "了",
+              "我",
+              "不",
+              "自己",
+              "朋友",
+              "是"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "不",
+              "觉得",
+              "很难",
+              "可是",
+              "改变",
+              "过"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p8",
+            "seed": 0,
+            "matched": [
+              "了",
+              "我",
+              "很",
+              "不",
+              "好"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "了",
+              "好",
+              "我",
+              "很",
+              "不",
+              "感觉",
+              "我的",
+              "觉得自己"
+            ],
+            "top8_settle20": [
+              "我们可以",
+              "现在",
+              "了",
+              "一起",
+              "我们",
+              "没有",
+              "无法",
+              "可是"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p8",
+            "seed": 1,
+            "matched": [
+              "了",
+              "我",
+              "很",
+              "不",
+              "好"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "了",
+              "很",
+              "我",
+              "好",
+              "不",
+              "这是",
+              "可是",
+              "感觉"
+            ],
+            "top8_settle20": [
+              "寻求",
+              "好",
+              "帮助",
+              "感觉",
+              "如果你",
+              "不用",
+              "呢",
+              "听到"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p8",
+            "seed": 2,
+            "matched": [
+              "了",
+              "我",
+              "很",
+              "不",
+              "好"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "很",
+              "了",
+              "好",
+              "我",
+              "不",
+              "这是",
+              "想",
+              "我的"
+            ],
+            "top8_settle20": [
+              "这是",
+              "但我",
+              "无法",
+              "很",
+              "不知道",
+              "觉得自己",
+              "最近",
+              "谢谢你"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          },
+          {
+            "pid": "p8",
+            "seed": 3,
+            "matched": [
+              "了",
+              "我",
+              "很",
+              "不",
+              "好"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "了",
+              "我",
+              "很",
+              "不",
+              "好",
+              "现在",
+              "她",
+              "想"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "不",
+              "觉得",
+              "很难",
+              "可是",
+              "过",
+              "客气"
+            ],
+            "hit8_settle20": 1,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": null,
+            "hit_content8_settle20": null,
+            "hit8_settle0": 5
+          }
+        ]
+      },
+      "elapsed_s": 9.2
+    },
+    "field_real_v1_512_sparse": {
+      "aggregate": {
+        "idle": {
+          "mean_p": 0.0311,
+          "frac_gt_0.9": 0.0,
+          "max_a": 1.1419,
+          "ms_per_tick_median": 2.22,
+          "rows": [
+            {
+              "seed": 0,
+              "mean_p": 0.0101,
+              "frac_gt_0.9": 0.0,
+              "max_p": 0.0198,
+              "max_a": 1.0082,
+              "ms_per_tick": 2.29
+            },
+            {
+              "seed": 1,
+              "mean_p": 0.0172,
+              "frac_gt_0.9": 0.0,
+              "max_p": 0.5757,
+              "max_a": 1.1062,
+              "ms_per_tick": 2.22
+            },
+            {
+              "seed": 2,
+              "mean_p": 0.01,
+              "frac_gt_0.9": 0.0,
+              "max_p": 0.01,
+              "max_a": 0.8879,
+              "ms_per_tick": 2.17
+            },
+            {
+              "seed": 3,
+              "mean_p": 0.0869,
+              "frac_gt_0.9": 0.0,
+              "max_p": 0.8827,
+              "max_a": 1.1419,
+              "ms_per_tick": 2.21
+            }
+          ]
+        },
+        "prompts": {
+          "drive_hit8_settle0": 7.9062,
+          "hit8_settle20": 3.375,
+          "hit_content8_settle20": 2.0,
+          "keyword8_settle20": 2.2188,
+          "related8_settle20": 2.5,
+          "content8_settle20": 5.4375,
+          "matched_parity_all": true,
+          "top1_unique_settle20_mean": 7.0,
+          "top8_jaccard_settle20_mean": 0.0573
+        },
+        "per_prompt_seed0": {
+          "p1": {
+            "top8_settle0": [
+              "睡",
+              "晚上",
+              "总是",
+              "最近",
+              "不知道",
+              "我",
+              "很",
+              "焦虑"
+            ],
+            "top8_settle20": [
+              "不知道",
+              "该怎么办",
+              "睡",
+              "但我",
+              "晚上",
+              "迷茫",
+              "说话",
+              "呢"
+            ],
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "晚上",
+              "睡",
+              "不知道"
+            ]
+          },
+          "p2": {
+            "top8_settle0": [
+              "开口",
+              "不知道",
+              "我",
+              "他",
+              "我很",
+              "吵架",
+              "后悔",
+              "说话"
+            ],
+            "top8_settle20": [
+              "说话",
+              "开口",
+              "不知道",
+              "该怎么办",
+              "不好意思",
+              "但我",
+              "迷茫",
+              "呢"
+            ],
+            "matched": [
+              "吵架",
+              "我很",
+              "后悔",
+              "开口",
+              "不知道",
+              "和",
+              "他",
+              "我"
+            ]
+          },
+          "p3": {
+            "top8_settle0": [
+              "觉得",
+              "分手",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "我",
+              "是"
+            ],
+            "top8_settle20": [
+              "复合",
+              "计划",
+              "分手",
+              "说话",
+              "男友",
+              "一个",
+              "一个人",
+              "孤独"
+            ],
+            "matched": [
+              "分手",
+              "我",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "觉得",
+              "是"
+            ]
+          },
+          "p4": {
+            "top8_settle0": [
+              "加班",
+              "工作压力",
+              "压力",
+              "撑",
+              "工作",
+              "好",
+              "在",
+              "不"
+            ],
+            "top8_settle20": [
+              "忍",
+              "缓解",
+              "减轻",
+              "拥抱",
+              "说话",
+              "撑",
+              "心",
+              "加班"
+            ],
+            "matched": [
+              "工作压力",
+              "好",
+              "加班",
+              "撑",
+              "工作",
+              "压力",
+              "在",
+              "不"
+            ]
+          },
+          "p5": {
+            "top8_settle0": [
+              "委屈",
+              "心里",
+              "我觉得",
+              "了",
+              "很",
+              "听",
+              "我",
+              "误解"
+            ],
+            "top8_settle20": [
+              "说话",
+              "开口",
+              "难受",
+              "心里",
+              "委屈",
+              "舒服",
+              "了",
+              "生气"
+            ],
+            "matched": [
+              "我觉得",
+              "误解",
+              "了",
+              "心里",
+              "很",
+              "委屈",
+              "听",
+              "我"
+            ]
+          },
+          "p6": {
+            "top8_settle0": [
+              "生病",
+              "住院",
+              "帮",
+              "妈妈",
+              "我很",
+              "她",
+              "了",
+              "担心"
+            ],
+            "top8_settle20": [
+              "发烧",
+              "生病",
+              "住院",
+              "手术",
+              "帮",
+              "我很",
+              "能够",
+              "高兴"
+            ],
+            "matched": [
+              "妈妈",
+              "生病",
+              "住院",
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "帮"
+            ]
+          },
+          "p7": {
+            "top8_settle0": [
+              "疏",
+              "远",
+              "不知道",
+              "我",
+              "最近",
+              "朋友",
+              "了",
+              "自己"
+            ],
+            "top8_settle20": [
+              "远",
+              "走",
+              "疏",
+              "不知道",
+              "该怎么办",
+              "但我",
+              "迷茫",
+              "说话"
+            ],
+            "matched": [
+              "朋友",
+              "最近",
+              "疏",
+              "远",
+              "不知道",
+              "自己",
+              "我",
+              "了"
+            ]
+          },
+          "p8": {
+            "top8_settle0": [
+              "考",
+              "考试",
+              "晚上",
+              "失眠",
+              "紧张",
+              "爸妈",
+              "了",
+              "怕"
+            ],
+            "top8_settle20": [
+              "考",
+              "成绩",
+              "大学",
+              "毕业",
+              "考研",
+              "分数",
+              "考试",
+              "晚上"
+            ],
+            "matched": [
+              "考试",
+              "了",
+              "紧张",
+              "晚上",
+              "失眠",
+              "怕",
+              "考",
+              "爸妈"
+            ]
+          }
+        },
+        "rows": [
+          {
+            "pid": "p1",
+            "seed": 0,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "晚上",
+              "睡",
+              "不知道"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "睡",
+              "晚上",
+              "总是",
+              "最近",
+              "不知道",
+              "我",
+              "很",
+              "焦虑"
+            ],
+            "top8_settle20": [
+              "不知道",
+              "该怎么办",
+              "睡",
+              "但我",
+              "晚上",
+              "迷茫",
+              "说话",
+              "呢"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 3,
+            "related8_settle20": 1,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p1",
+            "seed": 1,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "晚上",
+              "睡",
+              "不知道"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "总是",
+              "最近",
+              "睡",
+              "晚上",
+              "不知道",
+              "我",
+              "很",
+              "焦虑"
+            ],
+            "top8_settle20": [
+              "不知道",
+              "晚上",
+              "总是",
+              "睡",
+              "该怎么办",
+              "最近",
+              "失眠",
+              "睡不着"
+            ],
+            "hit8_settle20": 5,
+            "keyword8_settle20": 3,
+            "related8_settle20": 2,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p1",
+            "seed": 2,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "晚上",
+              "睡",
+              "不知道"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "睡",
+              "总是",
+              "最近",
+              "晚上",
+              "不知道",
+              "我",
+              "很",
+              "焦虑"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "不知道",
+              "我",
+              "睡",
+              "晚上",
+              "呢",
+              "睡不着",
+              "失眠"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 3,
+            "related8_settle20": 2,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p1",
+            "seed": 3,
+            "matched": [
+              "我",
+              "最近",
+              "总是",
+              "很",
+              "焦虑",
+              "晚上",
+              "睡",
+              "不知道"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "睡",
+              "最近",
+              "总是",
+              "晚上",
+              "不知道",
+              "我",
+              "很",
+              "焦虑"
+            ],
+            "top8_settle20": [
+              "最近",
+              "晚上",
+              "总是",
+              "睡",
+              "睡不着",
+              "失眠",
+              "迷茫",
+              "心情"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 6,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 0,
+            "matched": [
+              "吵架",
+              "我很",
+              "后悔",
+              "开口",
+              "不知道",
+              "和",
+              "他",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "开口",
+              "不知道",
+              "我",
+              "他",
+              "我很",
+              "吵架",
+              "后悔",
+              "说话"
+            ],
+            "top8_settle20": [
+              "说话",
+              "开口",
+              "不知道",
+              "该怎么办",
+              "不好意思",
+              "但我",
+              "迷茫",
+              "呢"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p2",
+            "seed": 1,
+            "matched": [
+              "吵架",
+              "我很",
+              "后悔",
+              "开口",
+              "不知道",
+              "和",
+              "他",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "开口",
+              "不知道",
+              "我很",
+              "吵架",
+              "我",
+              "他",
+              "后悔",
+              "和"
+            ],
+            "top8_settle20": [
+              "不知道",
+              "该怎么办",
+              "呢",
+              "我很",
+              "我",
+              "但我",
+              "开口",
+              "迷茫"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 2,
+            "related8_settle20": 1,
+            "content8_settle20": 2,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 2,
+            "matched": [
+              "吵架",
+              "我很",
+              "后悔",
+              "开口",
+              "不知道",
+              "和",
+              "他",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "开口",
+              "不知道",
+              "吵架",
+              "我",
+              "我很",
+              "他",
+              "后悔",
+              "和"
+            ],
+            "top8_settle20": [
+              "该怎么办",
+              "说话",
+              "不知道",
+              "我",
+              "开口",
+              "呢",
+              "不好意思",
+              "迷茫"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p2",
+            "seed": 3,
+            "matched": [
+              "吵架",
+              "我很",
+              "后悔",
+              "开口",
+              "不知道",
+              "和",
+              "他",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "开口",
+              "不知道",
+              "吵架",
+              "我",
+              "他",
+              "我很",
+              "后悔",
+              "和"
+            ],
+            "top8_settle20": [
+              "开口",
+              "说话",
+              "不好意思",
+              "迷茫",
+              "不知道",
+              "我",
+              "该怎么办",
+              "有"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p3",
+            "seed": 0,
+            "matched": [
+              "分手",
+              "我",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "觉得",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "觉得",
+              "分手",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "我",
+              "是"
+            ],
+            "top8_settle20": [
+              "复合",
+              "计划",
+              "分手",
+              "说话",
+              "男友",
+              "一个",
+              "一个人",
+              "孤独"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 3,
+            "related8_settle20": 1,
+            "content8_settle20": 7,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p3",
+            "seed": 1,
+            "matched": [
+              "分手",
+              "我",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "觉得",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "分手",
+              "总是",
+              "觉得",
+              "一个",
+              "一个人",
+              "孤独",
+              "我",
+              "是"
+            ],
+            "top8_settle20": [
+              "复合",
+              "男友",
+              "女友",
+              "分手",
+              "男朋友",
+              "觉得",
+              "了",
+              "很难"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 3,
+            "content8_settle20": 5,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p3",
+            "seed": 2,
+            "matched": [
+              "分手",
+              "我",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "觉得",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "分手",
+              "总是",
+              "觉得",
+              "一个",
+              "一个人",
+              "孤独",
+              "我",
+              "是"
+            ],
+            "top8_settle20": [
+              "分手",
+              "女友",
+              "女朋友",
+              "了",
+              "男友",
+              "复合",
+              "想",
+              "我"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 3,
+            "content8_settle20": 5,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p3",
+            "seed": 3,
+            "matched": [
+              "分手",
+              "我",
+              "孤独",
+              "一个人",
+              "总是",
+              "一个",
+              "觉得",
+              "是"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "觉得",
+              "分手",
+              "总是",
+              "一个人",
+              "孤独",
+              "一个",
+              "我",
+              "是"
+            ],
+            "top8_settle20": [
+              "一个人",
+              "分手",
+              "独处",
+              "男友",
+              "孤独",
+              "男朋友",
+              "一个",
+              "了"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 3,
+            "related8_settle20": 3,
+            "content8_settle20": 6,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p4",
+            "seed": 0,
+            "matched": [
+              "工作压力",
+              "好",
+              "加班",
+              "撑",
+              "工作",
+              "压力",
+              "在",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "加班",
+              "工作压力",
+              "压力",
+              "撑",
+              "工作",
+              "好",
+              "在",
+              "不"
+            ],
+            "top8_settle20": [
+              "忍",
+              "缓解",
+              "减轻",
+              "拥抱",
+              "说话",
+              "撑",
+              "心",
+              "加班"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 8,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p4",
+            "seed": 1,
+            "matched": [
+              "工作压力",
+              "好",
+              "加班",
+              "撑",
+              "工作",
+              "压力",
+              "在",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "加班",
+              "工作压力",
+              "压力",
+              "撑",
+              "工作",
+              "好",
+              "在",
+              "不"
+            ],
+            "top8_settle20": [
+              "撑",
+              "疼",
+              "压力",
+              "迟到",
+              "减轻",
+              "忍",
+              "累",
+              "拥抱"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 1,
+            "related8_settle20": 4,
+            "content8_settle20": 7,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p4",
+            "seed": 2,
+            "matched": [
+              "工作压力",
+              "好",
+              "加班",
+              "撑",
+              "工作",
+              "压力",
+              "在",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "工作压力",
+              "压力",
+              "加班",
+              "撑",
+              "好",
+              "工作",
+              "在",
+              "减轻"
+            ],
+            "top8_settle20": [
+              "减轻",
+              "好",
+              "压力",
+              "感觉",
+              "累",
+              "撑",
+              "释放",
+              "忍"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 1,
+            "related8_settle20": 2,
+            "content8_settle20": 5,
+            "hit_content8_settle20": 1,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p4",
+            "seed": 3,
+            "matched": [
+              "工作压力",
+              "好",
+              "加班",
+              "撑",
+              "工作",
+              "压力",
+              "在",
+              "不"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "加班",
+              "工作压力",
+              "压力",
+              "工作",
+              "撑",
+              "好",
+              "在",
+              "不"
+            ],
+            "top8_settle20": [
+              "压力",
+              "减轻",
+              "加班",
+              "拥抱",
+              "释放",
+              "撑",
+              "工作压力",
+              "疼"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 3,
+            "related8_settle20": 3,
+            "content8_settle20": 7,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p5",
+            "seed": 0,
+            "matched": [
+              "我觉得",
+              "误解",
+              "了",
+              "心里",
+              "很",
+              "委屈",
+              "听",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "委屈",
+              "心里",
+              "我觉得",
+              "了",
+              "很",
+              "听",
+              "我",
+              "误解"
+            ],
+            "top8_settle20": [
+              "说话",
+              "开口",
+              "难受",
+              "心里",
+              "委屈",
+              "舒服",
+              "了",
+              "生气"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 7,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p5",
+            "seed": 1,
+            "matched": [
+              "我觉得",
+              "误解",
+              "了",
+              "心里",
+              "很",
+              "委屈",
+              "听",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "委屈",
+              "心里",
+              "了",
+              "我觉得",
+              "很",
+              "听",
+              "我",
+              "误解"
+            ],
+            "top8_settle20": [
+              "复合",
+              "很难",
+              "难受",
+              "很",
+              "听起来",
+              "我觉得",
+              "失恋",
+              "觉得"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 0,
+            "related8_settle20": 1,
+            "content8_settle20": 3,
+            "hit_content8_settle20": 0,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p5",
+            "seed": 2,
+            "matched": [
+              "我觉得",
+              "误解",
+              "了",
+              "心里",
+              "很",
+              "委屈",
+              "听",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "委屈",
+              "心里",
+              "很",
+              "了",
+              "我觉得",
+              "听",
+              "我",
+              "误解"
+            ],
+            "top8_settle20": [
+              "很",
+              "这是",
+              "了",
+              "好",
+              "感觉",
+              "我",
+              "痛苦",
+              "分手"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 0,
+            "related8_settle20": 0,
+            "content8_settle20": 2,
+            "hit_content8_settle20": 0,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p5",
+            "seed": 3,
+            "matched": [
+              "我觉得",
+              "误解",
+              "了",
+              "心里",
+              "很",
+              "委屈",
+              "听",
+              "我"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "委屈",
+              "心里",
+              "了",
+              "我觉得",
+              "很",
+              "听",
+              "我",
+              "误解"
+            ],
+            "top8_settle20": [
+              "难受",
+              "委屈",
+              "心里",
+              "舒服",
+              "我觉得",
+              "有",
+              "很",
+              "自己"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 2,
+            "related8_settle20": 2,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p6",
+            "seed": 0,
+            "matched": [
+              "妈妈",
+              "生病",
+              "住院",
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "帮"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "生病",
+              "住院",
+              "帮",
+              "妈妈",
+              "我很",
+              "她",
+              "了",
+              "担心"
+            ],
+            "top8_settle20": [
+              "发烧",
+              "生病",
+              "住院",
+              "手术",
+              "帮",
+              "我很",
+              "能够",
+              "高兴"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 3,
+            "related8_settle20": 3,
+            "content8_settle20": 6,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p6",
+            "seed": 1,
+            "matched": [
+              "妈妈",
+              "生病",
+              "住院",
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "帮"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "生病",
+              "住院",
+              "帮",
+              "妈妈",
+              "我很",
+              "她",
+              "了",
+              "手术"
+            ],
+            "top8_settle20": [
+              "生病",
+              "住院",
+              "发烧",
+              "手术",
+              "我很",
+              "高兴",
+              "帮",
+              "药物"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 3,
+            "related8_settle20": 3,
+            "content8_settle20": 7,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 7
+          },
+          {
+            "pid": "p6",
+            "seed": 2,
+            "matched": [
+              "妈妈",
+              "生病",
+              "住院",
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "帮"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "住院",
+              "生病",
+              "妈妈",
+              "我很",
+              "帮",
+              "了",
+              "她",
+              "担心"
+            ],
+            "top8_settle20": [
+              "生病",
+              "住院",
+              "手术",
+              "发烧",
+              "我很",
+              "高兴",
+              "帮",
+              "了"
+            ],
+            "hit8_settle20": 5,
+            "keyword8_settle20": 3,
+            "related8_settle20": 3,
+            "content8_settle20": 6,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p6",
+            "seed": 3,
+            "matched": [
+              "妈妈",
+              "生病",
+              "住院",
+              "了",
+              "我很",
+              "担心",
+              "她",
+              "帮"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "住院",
+              "生病",
+              "帮",
+              "我很",
+              "妈妈",
+              "她",
+              "了",
+              "担心"
+            ],
+            "top8_settle20": [
+              "住院",
+              "手术",
+              "发烧",
+              "生病",
+              "通宵",
+              "高兴",
+              "搬家",
+              "害怕"
+            ],
+            "hit8_settle20": 2,
+            "keyword8_settle20": 2,
+            "related8_settle20": 3,
+            "content8_settle20": 7,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 0,
+            "matched": [
+              "朋友",
+              "最近",
+              "疏",
+              "远",
+              "不知道",
+              "自己",
+              "我",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "疏",
+              "远",
+              "不知道",
+              "我",
+              "最近",
+              "朋友",
+              "了",
+              "自己"
+            ],
+            "top8_settle20": [
+              "远",
+              "走",
+              "疏",
+              "不知道",
+              "该怎么办",
+              "但我",
+              "迷茫",
+              "说话"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 2,
+            "related8_settle20": 1,
+            "content8_settle20": 5,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 1,
+            "matched": [
+              "朋友",
+              "最近",
+              "疏",
+              "远",
+              "不知道",
+              "自己",
+              "我",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "疏",
+              "远",
+              "最近",
+              "不知道",
+              "我",
+              "了",
+              "朋友",
+              "自己"
+            ],
+            "top8_settle20": [
+              "远",
+              "疏",
+              "走",
+              "不知道",
+              "该怎么办",
+              "呢",
+              "月经",
+              "我"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 2,
+            "related8_settle20": 2,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 2,
+            "matched": [
+              "朋友",
+              "最近",
+              "疏",
+              "远",
+              "不知道",
+              "自己",
+              "我",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "远",
+              "疏",
+              "最近",
+              "我",
+              "不知道",
+              "了",
+              "朋友",
+              "自己"
+            ],
+            "top8_settle20": [
+              "疏",
+              "该怎么办",
+              "远",
+              "不知道",
+              "我",
+              "走",
+              "呢",
+              "亲人"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 2,
+            "related8_settle20": 2,
+            "content8_settle20": 4,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p7",
+            "seed": 3,
+            "matched": [
+              "朋友",
+              "最近",
+              "疏",
+              "远",
+              "不知道",
+              "自己",
+              "我",
+              "了"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "远",
+              "疏",
+              "最近",
+              "不知道",
+              "我",
+              "了",
+              "朋友",
+              "自己"
+            ],
+            "top8_settle20": [
+              "走",
+              "远",
+              "疏",
+              "月经",
+              "最近",
+              "我",
+              "不知道",
+              "迷茫"
+            ],
+            "hit8_settle20": 5,
+            "keyword8_settle20": 2,
+            "related8_settle20": 2,
+            "content8_settle20": 5,
+            "hit_content8_settle20": 2,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p8",
+            "seed": 0,
+            "matched": [
+              "考试",
+              "了",
+              "紧张",
+              "晚上",
+              "失眠",
+              "怕",
+              "考",
+              "爸妈"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "考",
+              "考试",
+              "晚上",
+              "失眠",
+              "紧张",
+              "爸妈",
+              "了",
+              "怕"
+            ],
+            "top8_settle20": [
+              "考",
+              "成绩",
+              "大学",
+              "毕业",
+              "考研",
+              "分数",
+              "考试",
+              "晚上"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 3,
+            "related8_settle20": 4,
+            "content8_settle20": 8,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p8",
+            "seed": 1,
+            "matched": [
+              "考试",
+              "了",
+              "紧张",
+              "晚上",
+              "失眠",
+              "怕",
+              "考",
+              "爸妈"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "考试",
+              "失眠",
+              "考",
+              "晚上",
+              "紧张",
+              "爸妈",
+              "了",
+              "怕"
+            ],
+            "top8_settle20": [
+              "失眠",
+              "考试",
+              "晚上",
+              "睡着",
+              "毕业",
+              "考",
+              "睡不着",
+              "大学"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 4,
+            "related8_settle20": 3,
+            "content8_settle20": 8,
+            "hit_content8_settle20": 4,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p8",
+            "seed": 2,
+            "matched": [
+              "考试",
+              "了",
+              "紧张",
+              "晚上",
+              "失眠",
+              "怕",
+              "考",
+              "爸妈"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "考试",
+              "考",
+              "失眠",
+              "晚上",
+              "紧张",
+              "了",
+              "爸妈",
+              "怕"
+            ],
+            "top8_settle20": [
+              "失眠",
+              "考",
+              "备考",
+              "晚上",
+              "睡",
+              "考试",
+              "睡不着",
+              "毕业"
+            ],
+            "hit8_settle20": 4,
+            "keyword8_settle20": 4,
+            "related8_settle20": 3,
+            "content8_settle20": 8,
+            "hit_content8_settle20": 4,
+            "hit8_settle0": 8
+          },
+          {
+            "pid": "p8",
+            "seed": 3,
+            "matched": [
+              "考试",
+              "了",
+              "紧张",
+              "晚上",
+              "失眠",
+              "怕",
+              "考",
+              "爸妈"
+            ],
+            "matched_parity": true,
+            "top8_settle0": [
+              "考试",
+              "失眠",
+              "晚上",
+              "考",
+              "紧张",
+              "爸妈",
+              "了",
+              "怕"
+            ],
+            "top8_settle20": [
+              "复习",
+              "考",
+              "考试",
+              "大学",
+              "分数",
+              "考研",
+              "失眠",
+              "备考"
+            ],
+            "hit8_settle20": 3,
+            "keyword8_settle20": 3,
+            "related8_settle20": 5,
+            "content8_settle20": 8,
+            "hit_content8_settle20": 3,
+            "hit8_settle0": 8
+          }
+        ]
+      },
+      "elapsed_s": 14.5
+    }
+  }
+}

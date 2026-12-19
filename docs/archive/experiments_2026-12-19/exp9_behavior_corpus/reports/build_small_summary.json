@@ -1,0 +1,209 @@
+{
+  "profile": "small",
+  "elapsed_sec": 146.36,
+  "timings_sec": {
+    "inventory": 0.01,
+    "prepare_exact": 2.86,
+    "near_dup": 1.01,
+    "shared_diag": 0.11,
+    "components": 0.01,
+    "rows_and_tokenize": 1.58,
+    "write_jsonl": 0.95,
+    "stats_and_diag": 0.99
+  },
+  "splits": {
+    "soulchat": {
+      "train": {
+        "dialogues": 1200,
+        "pairs": 7108,
+        "tokens": 464863
+      },
+      "val": {
+        "dialogues": 90,
+        "pairs": 551,
+        "tokens": 36212
+      },
+      "test": {
+        "dialogues": 90,
+        "pairs": 532,
+        "tokens": 33253
+      }
+    },
+    "aux_counseltraj": {
+      "train": {
+        "dialogues": 40,
+        "pairs": 1645,
+        "tokens": 86390
+      },
+      "val": {
+        "dialogues": 12,
+        "pairs": 499,
+        "tokens": 25689
+      },
+      "test": {
+        "dialogues": 12,
+        "pairs": 493,
+        "tokens": 25907
+      }
+    },
+    "mixed": {
+      "train": {
+        "dialogues": 1240,
+        "pairs": 8753,
+        "tokens": 551253
+      },
+      "val": {
+        "dialogues": 102,
+        "pairs": 1050,
+        "tokens": 61901
+      },
+      "test": {
+        "dialogues": 102,
+        "pairs": 1025,
+        "tokens": 59160
+      }
+    }
+  },
+  "leakage": {
+    "soulchat": {
+      "train__vs__val": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 8,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "train__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "val__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 1,
+        "assistant_text_norm_ge24_overlap": 0
+      }
+    },
+    "aux_counseltraj": {
+      "train__vs__val": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "train__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 1,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "val__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 0,
+        "assistant_text_norm_ge24_overlap": 0
+      }
+    },
+    "mixed": {
+      "train__vs__val": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 8,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "train__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 1,
+        "assistant_text_norm_ge24_overlap": 0
+      },
+      "val__vs__test": {
+        "dialogue_id_overlap": 0,
+        "dialogue_exact_hash_overlap": 0,
+        "pair_hash_overlap_all": 0,
+        "pair_hash_overlap_substantive": 0,
+        "user_text_norm_ge12_overlap": 1,
+        "assistant_text_norm_ge24_overlap": 0
+      }
+    }
+  },
+  "shared_text_diag": {
+    "user_norm_ge12": {
+      "threshold_norm_chars": 12,
+      "distinct_texts": 30090,
+      "texts_shared_by_multiple_dialogues": 105,
+      "dialogues_in_shared_texts": 340,
+      "max_dialogues_sharing_one_text": 27,
+      "extra_edges_if_union": 241,
+      "top_shared_text_counts": [
+        27,
+        17,
+        15,
+        13,
+        9,
+        8,
+        6,
+        6,
+        5,
+        5
+      ]
+    },
+    "assistant_norm_ge24": {
+      "threshold_norm_chars": 24,
+      "distinct_texts": 31576,
+      "texts_shared_by_multiple_dialogues": 0,
+      "dialogues_in_shared_texts": 0,
+      "max_dialogues_sharing_one_text": 0,
+      "extra_edges_if_union": 0,
+      "top_shared_text_counts": []
+    },
+    "pair_hash_substantive": {
+      "distinct_pair_hashes": 32346,
+      "hashes_shared_by_multiple_dialogues": 0,
+      "dialogues_in_shared_hashes": 0,
+      "max_dialogues_sharing_one_pair": 0,
+      "extra_edges_if_union": 0,
+      "top_shared_pair_counts": []
+    },
+    "pair_hash_all": {
+      "distinct_pair_hashes": 33012,
+      "hashes_shared_by_multiple_dialogues": 0,
+      "dialogues_in_shared_hashes": 0,
+      "max_dialogues_sharing_one_pair": 0,
+      "extra_edges_if_union": 0,
+      "top_shared_pair_counts": []
+    }
+  },
+  "near_dup": {
+    "near_dup_edges_total": 0,
+    "near_dup_edges_within_source": 0,
+    "near_dup_edges_cross_source": 0,
+    "near_dup_dropped_within_source_total": 0,
+    "aux_dropped_total_cross_source": 0,
+    "edges_at_threshold": {
+      "0.5": 0,
+      "0.6": 0,
+      "0.7": 0,
+      "0.8": 0,
+      "0.85": 0,
+      "0.9": 0
+    }
+  }
+}

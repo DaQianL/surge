@@ -1,0 +1,52 @@
+{
+  "experiment": "SurgeMind exp0_field_lm",
+  "run_name": "smoke1_field_resonance_s0",
+  "arm": "field_resonance",
+  "seed": 0,
+  "status": "completed",
+  "steps_completed": 10,
+  "param_count_trainable": 7457,
+  "wall_s": 9.685260199999902,
+  "final_train_batch": {
+    "loss_batch_last": 3.7498631117836156,
+    "batch_loss_last100_mean": 4.1352071226008515
+  },
+  "final_val": {
+    "val_loss_nats": 237.6826987598865,
+    "val_ppl": 5.184705528587072e+21,
+    "val_bits_per_char": 342.90365080599366,
+    "val_tokens": 1742,
+    "val_windows": 1742,
+    "val_window_len": 64
+  },
+  "val_history": [
+    {
+      "step": 1,
+      "val_loss_nats": 289.519237807022,
+      "val_ppl": 5.184705528587072e+21,
+      "val_bits_per_char": 417.6879686261432,
+      "val_tokens": 1742,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 5,
+      "val_loss_nats": 258.1196185727255,
+      "val_ppl": 5.184705528587072e+21,
+      "val_bits_per_char": 372.3878936710219,
+      "val_tokens": 1742,
+      "val_windows": 1742,
+      "val_window_len": 64
+    },
+    {
+      "step": 10,
+      "val_loss_nats": 237.6826987598865,
+      "val_ppl": 5.184705528587072e+21,
+      "val_bits_per_char": 342.90365080599366,
+      "val_tokens": 1742,
+      "val_windows": 1742,
+      "val_window_len": 64
+    }
+  ],
+  "finished_at": "2026-12-17T21:44:28+08:00"
+}

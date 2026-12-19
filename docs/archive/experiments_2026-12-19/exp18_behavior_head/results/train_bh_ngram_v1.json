@@ -1,0 +1,959 @@
+{
+  "tag": "bh_ngram_v1",
+  "args": {
+    "tag": "bh_ngram_v1",
+    "train_file": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\data\\labeled_train.jsonl",
+    "val_file": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\data\\labeled_val.jsonl",
+    "out_dir": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints",
+    "res_dir": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\results",
+    "limit_train": 48000,
+    "seeds": "1,2,3",
+    "data_seed": 20261218,
+    "epochs": 2,
+    "batch_size": 256,
+    "lr": 0.002,
+    "emb_dim": 24,
+    "hash_dim": 131072,
+    "hidden_dim": 96,
+    "dropout": 0.3,
+    "emb_dropout": 0.1,
+    "feat_dropout": 0.2,
+    "weight_decay": 0.001,
+    "class_weight": "sqrt",
+    "strategy_weight": 0.5,
+    "user_act_weight": 0.3,
+    "qwen_emb_dir": "",
+    "qwen_proj_dim": 64,
+    "qwen_bags": "cur,prev_asst,prev_user",
+    "label_smoothing": 0.02,
+    "no_context": false,
+    "no_state": false,
+    "threads": 2,
+    "val_limit": 0,
+    "eval_every": 1,
+    "overwrite": false,
+    "save_seeds": true
+  },
+  "params": 3161307,
+  "selected_seed": 3,
+  "selected_ckpt": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\bh_ngram_v1.pt",
+  "seeds": [
+    {
+      "seed": 1,
+      "ckpt": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\bh_ngram_v1_seed1.pt",
+      "best_epoch": 2,
+      "params": 3161307,
+      "val": {
+        "act11": {
+          "n": 5730,
+          "n_classes_with_support": 11,
+          "accuracy": 0.3185,
+          "macro_f1": 0.3012,
+          "weighted_f1": 0.3097,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 1199,
+              "tp": 530,
+              "fp": 791,
+              "fn": 669,
+              "precision": 0.4012,
+              "recall": 0.442,
+              "f1": 0.4206,
+              "name": "Affirm"
+            },
+            {
+              "class": 1,
+              "support": 447,
+              "tp": 62,
+              "fp": 278,
+              "fn": 385,
+              "precision": 0.1824,
+              "recall": 0.1387,
+              "f1": 0.1576,
+              "name": "Backchannel"
+            },
+            {
+              "class": 2,
+              "support": 524,
+              "tp": 124,
+              "fp": 487,
+              "fn": 400,
+              "precision": 0.2029,
+              "recall": 0.2366,
+              "f1": 0.2185,
+              "name": "ClosedQuestion"
+            },
+            {
+              "class": 3,
+              "support": 136,
+              "tp": 133,
+              "fp": 32,
+              "fn": 3,
+              "precision": 0.8061,
+              "recall": 0.9779,
+              "f1": 0.8837,
+              "name": "Greeting"
+            },
+            {
+              "class": 4,
+              "support": 424,
+              "tp": 60,
+              "fp": 287,
+              "fn": 364,
+              "precision": 0.1729,
+              "recall": 0.1415,
+              "f1": 0.1556,
+              "name": "Inform"
+            },
+            {
+              "class": 5,
+              "support": 603,
+              "tp": 182,
+              "fp": 376,
+              "fn": 421,
+              "precision": 0.3262,
+              "recall": 0.3018,
+              "f1": 0.3135,
+              "name": "OpenQuestion"
+            },
+            {
+              "class": 6,
+              "support": 296,
+              "tp": 16,
+              "fp": 93,
+              "fn": 280,
+              "precision": 0.1468,
+              "recall": 0.0541,
+              "f1": 0.079,
+              "name": "Other"
+            },
+            {
+              "class": 7,
+              "support": 1061,
+              "tp": 327,
+              "fp": 638,
+              "fn": 734,
+              "precision": 0.3389,
+              "recall": 0.3082,
+              "f1": 0.3228,
+              "name": "Paraphrase"
+            },
+            {
+              "class": 8,
+              "support": 98,
+              "tp": 7,
+              "fp": 105,
+              "fn": 91,
+              "precision": 0.0625,
+              "recall": 0.0714,
+              "f1": 0.0667,
+              "name": "Reflection"
+            },
+            {
+              "class": 9,
+              "support": 841,
+              "tp": 342,
+              "fp": 709,
+              "fn": 499,
+              "precision": 0.3254,
+              "recall": 0.4067,
+              "f1": 0.3615,
+              "name": "Suggest"
+            },
+            {
+              "class": 10,
+              "support": 101,
+              "tp": 42,
+              "fp": 109,
+              "fn": 59,
+              "precision": 0.2781,
+              "recall": 0.4158,
+              "f1": 0.3333,
+              "name": "Thanking"
+            }
+          ]
+        },
+        "strategy5": {
+          "n": 5730,
+          "n_classes_with_support": 5,
+          "accuracy": 0.4368,
+          "macro_f1": 0.3735,
+          "weighted_f1": 0.4318,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 2358,
+              "tp": 1395,
+              "fp": 1083,
+              "fn": 963,
+              "precision": 0.563,
+              "recall": 0.5916,
+              "f1": 0.5769,
+              "name": "empathic_affirm"
+            },
+            {
+              "class": 1,
+              "support": 841,
+              "tp": 335,
+              "fp": 654,
+              "fn": 506,
+              "precision": 0.3387,
+              "recall": 0.3983,
+              "f1": 0.3661,
+              "name": "suggest_guide"
+            },
+            {
+              "class": 2,
+              "support": 1127,
+              "tp": 447,
+              "fp": 795,
+              "fn": 680,
+              "precision": 0.3599,
+              "recall": 0.3966,
+              "f1": 0.3774,
+              "name": "question_explore"
+            },
+            {
+              "class": 3,
+              "support": 684,
+              "tp": 209,
+              "fp": 257,
+              "fn": 475,
+              "precision": 0.4485,
+              "recall": 0.3056,
+              "f1": 0.3635,
+              "name": "companion_backchannel"
+            },
+            {
+              "class": 4,
+              "support": 720,
+              "tp": 117,
+              "fp": 438,
+              "fn": 603,
+              "precision": 0.2108,
+              "recall": 0.1625,
+              "f1": 0.1835,
+              "name": "inform_provide"
+            }
+          ]
+        },
+        "strategy5_from_acts": {
+          "n": 5730,
+          "n_classes_with_support": 5,
+          "accuracy": 0.4483,
+          "macro_f1": 0.3692,
+          "weighted_f1": 0.4337,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 2358,
+              "tp": 1566,
+              "fp": 1339,
+              "fn": 792,
+              "precision": 0.5391,
+              "recall": 0.6641,
+              "f1": 0.5951,
+              "name": "empathic_affirm"
+            },
+            {
+              "class": 1,
+              "support": 841,
+              "tp": 239,
+              "fp": 435,
+              "fn": 602,
+              "precision": 0.3546,
+              "recall": 0.2842,
+              "f1": 0.3155,
+              "name": "suggest_guide"
+            },
+            {
+              "class": 2,
+              "support": 1127,
+              "tp": 441,
+              "fp": 722,
+              "fn": 686,
+              "precision": 0.3792,
+              "recall": 0.3913,
+              "f1": 0.3852,
+              "name": "question_explore"
+            },
+            {
+              "class": 3,
+              "support": 684,
+              "tp": 211,
+              "fp": 240,
+              "fn": 473,
+              "precision": 0.4678,
+              "recall": 0.3085,
+              "f1": 0.3718,
+              "name": "companion_backchannel"
+            },
+            {
+              "class": 4,
+              "support": 720,
+              "tp": 112,
+              "fp": 425,
+              "fn": 608,
+              "precision": 0.2086,
+              "recall": 0.1556,
+              "f1": 0.1782,
+              "name": "inform_provide"
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 3.3347,
+          "val": {
+            "act11_acc": 0.3195,
+            "act11_macro_f1": 0.2829,
+            "strategy5_acc": 0.4508,
+            "strategy5_macro_f1": 0.3668,
+            "strategy5_from_acts_macro_f1": 0.3447
+          },
+          "lr": 0.00105
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.5985,
+          "val": {
+            "act11_acc": 0.3185,
+            "act11_macro_f1": 0.3012,
+            "strategy5_acc": 0.4368,
+            "strategy5_macro_f1": 0.3735,
+            "strategy5_from_acts_macro_f1": 0.3692
+          },
+          "lr": 0.0001
+        }
+      ],
+      "train_seconds": 77.9
+    },
+    {
+      "seed": 2,
+      "ckpt": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\bh_ngram_v1_seed2.pt",
+      "best_epoch": 2,
+      "params": 3161307,
+      "val": {
+        "act11": {
+          "n": 5730,
+          "n_classes_with_support": 11,
+          "accuracy": 0.318,
+          "macro_f1": 0.2986,
+          "weighted_f1": 0.3079,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 1199,
+              "tp": 463,
+              "fp": 722,
+              "fn": 736,
+              "precision": 0.3907,
+              "recall": 0.3862,
+              "f1": 0.3884,
+              "name": "Affirm"
+            },
+            {
+              "class": 1,
+              "support": 447,
+              "tp": 70,
+              "fp": 284,
+              "fn": 377,
+              "precision": 0.1977,
+              "recall": 0.1566,
+              "f1": 0.1748,
+              "name": "Backchannel"
+            },
+            {
+              "class": 2,
+              "support": 524,
+              "tp": 136,
+              "fp": 513,
+              "fn": 388,
+              "precision": 0.2096,
+              "recall": 0.2595,
+              "f1": 0.2319,
+              "name": "ClosedQuestion"
+            },
+            {
+              "class": 3,
+              "support": 136,
+              "tp": 134,
+              "fp": 32,
+              "fn": 2,
+              "precision": 0.8072,
+              "recall": 0.9853,
+              "f1": 0.8874,
+              "name": "Greeting"
+            },
+            {
+              "class": 4,
+              "support": 424,
+              "tp": 56,
+              "fp": 279,
+              "fn": 368,
+              "precision": 0.1672,
+              "recall": 0.1321,
+              "f1": 0.1476,
+              "name": "Inform"
+            },
+            {
+              "class": 5,
+              "support": 603,
+              "tp": 183,
+              "fp": 373,
+              "fn": 420,
+              "precision": 0.3291,
+              "recall": 0.3035,
+              "f1": 0.3158,
+              "name": "OpenQuestion"
+            },
+            {
+              "class": 6,
+              "support": 296,
+              "tp": 6,
+              "fp": 53,
+              "fn": 290,
+              "precision": 0.1017,
+              "recall": 0.0203,
+              "f1": 0.0338,
+              "name": "Other"
+            },
+            {
+              "class": 7,
+              "support": 1061,
+              "tp": 348,
+              "fp": 621,
+              "fn": 713,
+              "precision": 0.3591,
+              "recall": 0.328,
+              "f1": 0.3429,
+              "name": "Paraphrase"
+            },
+            {
+              "class": 8,
+              "support": 98,
+              "tp": 7,
+              "fp": 102,
+              "fn": 91,
+              "precision": 0.0642,
+              "recall": 0.0714,
+              "f1": 0.0676,
+              "name": "Reflection"
+            },
+            {
+              "class": 9,
+              "support": 841,
+              "tp": 381,
+              "fp": 833,
+              "fn": 460,
+              "precision": 0.3138,
+              "recall": 0.453,
+              "f1": 0.3708,
+              "name": "Suggest"
+            },
+            {
+              "class": 10,
+              "support": 101,
+              "tp": 38,
+              "fp": 96,
+              "fn": 63,
+              "precision": 0.2836,
+              "recall": 0.3762,
+              "f1": 0.3234,
+              "name": "Thanking"
+            }
+          ]
+        },
+        "strategy5": {
+          "n": 5730,
+          "n_classes_with_support": 5,
+          "accuracy": 0.4379,
+          "macro_f1": 0.3827,
+          "weighted_f1": 0.4362,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 2358,
+              "tp": 1321,
+              "fp": 990,
+              "fn": 1037,
+              "precision": 0.5716,
+              "recall": 0.5602,
+              "f1": 0.5659,
+              "name": "empathic_affirm"
+            },
+            {
+              "class": 1,
+              "support": 841,
+              "tp": 350,
+              "fp": 723,
+              "fn": 491,
+              "precision": 0.3262,
+              "recall": 0.4162,
+              "f1": 0.3657,
+              "name": "suggest_guide"
+            },
+            {
+              "class": 2,
+              "support": 1127,
+              "tp": 486,
+              "fp": 796,
+              "fn": 641,
+              "precision": 0.3791,
+              "recall": 0.4312,
+              "f1": 0.4035,
+              "name": "question_explore"
+            },
+            {
+              "class": 3,
+              "support": 684,
+              "tp": 221,
+              "fp": 273,
+              "fn": 463,
+              "precision": 0.4474,
+              "recall": 0.3231,
+              "f1": 0.3752,
+              "name": "companion_backchannel"
+            },
+            {
+              "class": 4,
+              "support": 720,
+              "tp": 131,
+              "fp": 439,
+              "fn": 589,
+              "precision": 0.2298,
+              "recall": 0.1819,
+              "f1": 0.2031,
+              "name": "inform_provide"
+            }
+          ]
+        },
+        "strategy5_from_acts": {
+          "n": 5730,
+          "n_classes_with_support": 5,
+          "accuracy": 0.4482,
+          "macro_f1": 0.376,
+          "weighted_f1": 0.4366,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 2358,
+              "tp": 1511,
+              "fp": 1273,
+              "fn": 847,
+              "precision": 0.5427,
+              "recall": 0.6408,
+              "f1": 0.5877,
+              "name": "empathic_affirm"
+            },
+            {
+              "class": 1,
+              "support": 841,
+              "tp": 246,
+              "fp": 485,
+              "fn": 595,
+              "precision": 0.3365,
+              "recall": 0.2925,
+              "f1": 0.313,
+              "name": "suggest_guide"
+            },
+            {
+              "class": 2,
+              "support": 1127,
+              "tp": 468,
+              "fp": 761,
+              "fn": 659,
+              "precision": 0.3808,
+              "recall": 0.4153,
+              "f1": 0.3973,
+              "name": "question_explore"
+            },
+            {
+              "class": 3,
+              "support": 684,
+              "tp": 224,
+              "fp": 239,
+              "fn": 460,
+              "precision": 0.4838,
+              "recall": 0.3275,
+              "f1": 0.3906,
+              "name": "companion_backchannel"
+            },
+            {
+              "class": 4,
+              "support": 720,
+              "tp": 119,
+              "fp": 404,
+              "fn": 601,
+              "precision": 0.2275,
+              "recall": 0.1653,
+              "f1": 0.1915,
+              "name": "inform_provide"
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 3.3403,
+          "val": {
+            "act11_acc": 0.3202,
+            "act11_macro_f1": 0.2825,
+            "strategy5_acc": 0.4632,
+            "strategy5_macro_f1": 0.3672,
+            "strategy5_from_acts_macro_f1": 0.3269
+          },
+          "lr": 0.00105
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.6268,
+          "val": {
+            "act11_acc": 0.318,
+            "act11_macro_f1": 0.2986,
+            "strategy5_acc": 0.4379,
+            "strategy5_macro_f1": 0.3827,
+            "strategy5_from_acts_macro_f1": 0.376
+          },
+          "lr": 0.0001
+        }
+      ],
+      "train_seconds": 83.4
+    },
+    {
+      "seed": 3,
+      "ckpt": "D:\\SurgeMind\\experiments\\exp18_behavior_head\\checkpoints\\bh_ngram_v1_seed3.pt",
+      "best_epoch": 2,
+      "params": 3161307,
+      "val": {
+        "act11": {
+          "n": 5730,
+          "n_classes_with_support": 11,
+          "accuracy": 0.3169,
+          "macro_f1": 0.2999,
+          "weighted_f1": 0.308,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 1199,
+              "tp": 490,
+              "fp": 771,
+              "fn": 709,
+              "precision": 0.3886,
+              "recall": 0.4087,
+              "f1": 0.3984,
+              "name": "Affirm"
+            },
+            {
+              "class": 1,
+              "support": 447,
+              "tp": 54,
+              "fp": 281,
+              "fn": 393,
+              "precision": 0.1612,
+              "recall": 0.1208,
+              "f1": 0.1381,
+              "name": "Backchannel"
+            },
+            {
+              "class": 2,
+              "support": 524,
+              "tp": 134,
+              "fp": 427,
+              "fn": 390,
+              "precision": 0.2389,
+              "recall": 0.2557,
+              "f1": 0.247,
+              "name": "ClosedQuestion"
+            },
+            {
+              "class": 3,
+              "support": 136,
+              "tp": 134,
+              "fp": 33,
+              "fn": 2,
+              "precision": 0.8024,
+              "recall": 0.9853,
+              "f1": 0.8845,
+              "name": "Greeting"
+            },
+            {
+              "class": 4,
+              "support": 424,
+              "tp": 86,
+              "fp": 429,
+              "fn": 338,
+              "precision": 0.167,
+              "recall": 0.2028,
+              "f1": 0.1832,
+              "name": "Inform"
+            },
+            {
+              "class": 5,
+              "support": 603,
+              "tp": 160,
+              "fp": 329,
+              "fn": 443,
+              "precision": 0.3272,
+              "recall": 0.2653,
+              "f1": 0.293,
+              "name": "OpenQuestion"
+            },
+            {
+              "class": 6,
+              "support": 296,
+              "tp": 16,
+              "fp": 74,
+              "fn": 280,
+              "precision": 0.1778,
+              "recall": 0.0541,
+              "f1": 0.0829,
+              "name": "Other"
+            },
+            {
+              "class": 7,
+              "support": 1061,
+              "tp": 315,
+              "fp": 624,
+              "fn": 746,
+              "precision": 0.3355,
+              "recall": 0.2969,
+              "f1": 0.315,
+              "name": "Paraphrase"
+            },
+            {
+              "class": 8,
+              "support": 98,
+              "tp": 5,
+              "fp": 83,
+              "fn": 93,
+              "precision": 0.0568,
+              "recall": 0.051,
+              "f1": 0.0538,
+              "name": "Reflection"
+            },
+            {
+              "class": 9,
+              "support": 841,
+              "tp": 382,
+              "fp": 751,
+              "fn": 459,
+              "precision": 0.3372,
+              "recall": 0.4542,
+              "f1": 0.387,
+              "name": "Suggest"
+            },
+            {
+              "class": 10,
+              "support": 101,
+              "tp": 40,
+              "fp": 112,
+              "fn": 61,
+              "precision": 0.2632,
+              "recall": 0.396,
+              "f1": 0.3162,
+              "name": "Thanking"
+            }
+          ]
+        },
+        "strategy5": {
+          "n": 5730,
+          "n_classes_with_support": 5,
+          "accuracy": 0.4382,
+          "macro_f1": 0.3852,
+          "weighted_f1": 0.4373,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 2358,
+              "tp": 1344,
+              "fp": 1027,
+              "fn": 1014,
+              "precision": 0.5668,
+              "recall": 0.57,
+              "f1": 0.5684,
+              "name": "empathic_affirm"
+            },
+            {
+              "class": 1,
+              "support": 841,
+              "tp": 351,
+              "fp": 703,
+              "fn": 490,
+              "precision": 0.333,
+              "recall": 0.4174,
+              "f1": 0.3704,
+              "name": "suggest_guide"
+            },
+            {
+              "class": 2,
+              "support": 1127,
+              "tp": 450,
+              "fp": 765,
+              "fn": 677,
+              "precision": 0.3704,
+              "recall": 0.3993,
+              "f1": 0.3843,
+              "name": "question_explore"
+            },
+            {
+              "class": 3,
+              "support": 684,
+              "tp": 196,
+              "fp": 204,
+              "fn": 488,
+              "precision": 0.49,
+              "recall": 0.2865,
+              "f1": 0.3616,
+              "name": "companion_backchannel"
+            },
+            {
+              "class": 4,
+              "support": 720,
+              "tp": 170,
+              "fp": 520,
+              "fn": 550,
+              "precision": 0.2464,
+              "recall": 0.2361,
+              "f1": 0.2411,
+              "name": "inform_provide"
+            }
+          ]
+        },
+        "strategy5_from_acts": {
+          "n": 5730,
+          "n_classes_with_support": 5,
+          "accuracy": 0.4464,
+          "macro_f1": 0.3779,
+          "weighted_f1": 0.4359,
+          "per_class": [
+            {
+              "class": 0,
+              "support": 2358,
+              "tp": 1522,
+              "fp": 1323,
+              "fn": 836,
+              "precision": 0.535,
+              "recall": 0.6455,
+              "f1": 0.585,
+              "name": "empathic_affirm"
+            },
+            {
+              "class": 1,
+              "support": 841,
+              "tp": 259,
+              "fp": 475,
+              "fn": 582,
+              "precision": 0.3529,
+              "recall": 0.308,
+              "f1": 0.3289,
+              "name": "suggest_guide"
+            },
+            {
+              "class": 2,
+              "support": 1127,
+              "tp": 418,
+              "fp": 685,
+              "fn": 709,
+              "precision": 0.379,
+              "recall": 0.3709,
+              "f1": 0.3749,
+              "name": "question_explore"
+            },
+            {
+              "class": 3,
+              "support": 684,
+              "tp": 195,
+              "fp": 199,
+              "fn": 489,
+              "precision": 0.4949,
+              "recall": 0.2851,
+              "f1": 0.3618,
+              "name": "companion_backchannel"
+            },
+            {
+              "class": 4,
+              "support": 720,
+              "tp": 164,
+              "fp": 490,
+              "fn": 556,
+              "precision": 0.2508,
+              "recall": 0.2278,
+              "f1": 0.2387,
+              "name": "inform_provide"
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 3.3314,
+          "val": {
+            "act11_acc": 0.3318,
+            "act11_macro_f1": 0.2801,
+            "strategy5_acc": 0.4569,
+            "strategy5_macro_f1": 0.3569,
+            "strategy5_from_acts_macro_f1": 0.3401
+          },
+          "lr": 0.00105
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.6116,
+          "val": {
+            "act11_acc": 0.3169,
+            "act11_macro_f1": 0.2999,
+            "strategy5_acc": 0.4382,
+            "strategy5_macro_f1": 0.3852,
+            "strategy5_from_acts_macro_f1": 0.3779
+          },
+          "lr": 0.0001
+        }
+      ],
+      "train_seconds": 81.8
+    }
+  ],
+  "val_multi_seed": {
+    "act11_macro_f1": {
+      "mean": 0.2999,
+      "std": 0.0011,
+      "values": [
+        0.3012,
+        0.2986,
+        0.2999
+      ]
+    },
+    "strategy5_macro_f1": {
+      "mean": 0.3805,
+      "std": 0.005,
+      "values": [
+        0.3735,
+        0.3827,
+        0.3852
+      ]
+    },
+    "strategy5_from_acts_macro_f1": {
+      "mean": 0.3744,
+      "std": 0.0037,
+      "values": [
+        0.3692,
+        0.376,
+        0.3779
+      ]
+    },
+    "act11_acc": {
+      "mean": 0.3178,
+      "std": 0.0007
+    },
+    "strategy5_acc": {
+      "mean": 0.4376,
+      "std": 0.0006
+    }
+  },
+  "train_seconds_total": 245.1
+}

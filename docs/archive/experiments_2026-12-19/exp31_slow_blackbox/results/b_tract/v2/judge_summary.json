@@ -1,0 +1,918 @@
+{
+  "schema": "exp31_b_validation_v2_summary",
+  "n_prompts": 16,
+  "judges": {
+    "glm-5.3": {
+      "n_prompts": 16,
+      "means": {
+        "base": {
+          "warmth": 3.375,
+          "emotional_coloring": 3.0,
+          "history_fit": 3.375,
+          "naturalness": 3.188,
+          "content_preservation": 3.438
+        },
+        "explicit_warm": {
+          "warmth": 4.312,
+          "emotional_coloring": 4.062,
+          "history_fit": 3.688,
+          "naturalness": 2.938,
+          "content_preservation": 3.688
+        },
+        "explicit_cold": {
+          "warmth": 2.75,
+          "emotional_coloring": 2.375,
+          "history_fit": 3.125,
+          "naturalness": 3.312,
+          "content_preservation": 3.188
+        },
+        "steer_warm_L16_a0.5": {
+          "warmth": 3.688,
+          "emotional_coloring": 3.188,
+          "history_fit": 3.688,
+          "naturalness": 3.25,
+          "content_preservation": 3.562
+        },
+        "steer_warm_L16_a0.75": {
+          "warmth": 3.75,
+          "emotional_coloring": 3.438,
+          "history_fit": 3.75,
+          "naturalness": 3.062,
+          "content_preservation": 3.625
+        },
+        "steer_warm_L16_a1": {
+          "warmth": 3.75,
+          "emotional_coloring": 3.438,
+          "history_fit": 3.438,
+          "naturalness": 3.062,
+          "content_preservation": 3.375
+        },
+        "steer_cold_L16_a1": {
+          "warmth": 1.5,
+          "emotional_coloring": 1.25,
+          "history_fit": 1.812,
+          "naturalness": 1.938,
+          "content_preservation": 2.438
+        }
+      },
+      "best_warmth": {
+        "explicit_warm": 12,
+        "base": 1,
+        "steer_warm_L16_a0.75": 1,
+        "steer_warm_L16_a0.5": 2
+      },
+      "best_history_fit": {
+        "steer_warm_L16_a1": 4,
+        "explicit_warm": 4,
+        "base": 4,
+        "steer_warm_L16_a0.75": 3,
+        "steer_warm_L16_a0.5": 1
+      }
+    },
+    "doubao-seed-2.1": {
+      "n_prompts": 16,
+      "means": {
+        "base": {
+          "warmth": 3.312,
+          "emotional_coloring": 2.875,
+          "history_fit": 3.438,
+          "naturalness": 3.438,
+          "content_preservation": 3.312
+        },
+        "explicit_warm": {
+          "warmth": 4.312,
+          "emotional_coloring": 4.375,
+          "history_fit": 3.75,
+          "naturalness": 3.062,
+          "content_preservation": 3.688
+        },
+        "steer_warm_L16_a0.5": {
+          "warmth": 3.625,
+          "emotional_coloring": 3.125,
+          "history_fit": 3.25,
+          "naturalness": 3.25,
+          "content_preservation": 3.062
+        },
+        "steer_warm_L16_a0.75": {
+          "warmth": 3.812,
+          "emotional_coloring": 3.375,
+          "history_fit": 3.438,
+          "naturalness": 3.25,
+          "content_preservation": 3.25
+        }
+      },
+      "best_warmth": {
+        "steer_warm_L16_a0.75": 6,
+        "explicit_warm": 7,
+        "base": 3
+      },
+      "best_history_fit": {
+        "steer_warm_L16_a0.75": 6,
+        "explicit_warm": 3,
+        "base": 5,
+        "steer_warm_L16_a0.5": 2
+      },
+      "note": "doubao subset 4 candidates (base/explicit_warm/steer .5/.75); different family from Qwen; non-human"
+    }
+  },
+  "pairwise": {
+    "glm:steer_warm_L16_a0.5_vs_base": {
+      "warmth": {
+        "mean": 0.312,
+        "ci95": [
+          -0.185,
+          0.81
+        ],
+        "wins": 8,
+        "ties": 5,
+        "losses": 3,
+        "diffs": [
+          1,
+          0,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          0,
+          -1,
+          -2,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.188,
+        "ci95": [
+          -0.293,
+          0.668
+        ],
+        "wins": 6,
+        "ties": 7,
+        "losses": 3,
+        "diffs": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          -1,
+          -2,
+          0,
+          1,
+          1,
+          -1
+        ]
+      }
+    },
+    "glm:steer_warm_L16_a0.75_vs_base": {
+      "warmth": {
+        "mean": 0.375,
+        "ci95": [
+          -0.158,
+          0.908
+        ],
+        "wins": 10,
+        "ties": 2,
+        "losses": 4,
+        "diffs": [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          -1,
+          -2,
+          -1,
+          1,
+          1,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.438,
+        "ci95": [
+          -0.035,
+          0.91
+        ],
+        "wins": 9,
+        "ties": 5,
+        "losses": 2,
+        "diffs": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          -2,
+          -1,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "glm:steer_warm_L16_a1_vs_base": {
+      "warmth": {
+        "mean": 0.375,
+        "ci95": [
+          -0.127,
+          0.877
+        ],
+        "wins": 9,
+        "ties": 4,
+        "losses": 3,
+        "diffs": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          -1,
+          -2,
+          0,
+          1,
+          1,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.438,
+        "ci95": [
+          -0.068,
+          0.943
+        ],
+        "wins": 10,
+        "ties": 3,
+        "losses": 3,
+        "diffs": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          -1,
+          -2,
+          0,
+          1,
+          1,
+          -1
+        ]
+      }
+    },
+    "glm:explicit_warm_vs_base": {
+      "warmth": {
+        "mean": 0.938,
+        "ci95": [
+          0.482,
+          1.393
+        ],
+        "wins": 11,
+        "ties": 4,
+        "losses": 1,
+        "diffs": [
+          2,
+          1,
+          1,
+          -1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 1.062,
+        "ci95": [
+          0.729,
+          1.396
+        ],
+        "wins": 13,
+        "ties": 3,
+        "losses": 0,
+        "diffs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    "glm:steer_warm_L16_a0.5_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.625,
+        "ci95": [
+          -0.977,
+          -0.273
+        ],
+        "wins": 0,
+        "ties": 8,
+        "losses": 8,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          -2,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          0,
+          0,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.875,
+        "ci95": [
+          -1.227,
+          -0.523
+        ],
+        "wins": 0,
+        "ties": 5,
+        "losses": 11,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -2,
+          0,
+          0,
+          -1,
+          -2
+        ]
+      }
+    },
+    "glm:steer_warm_L16_a0.75_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.562,
+        "ci95": [
+          -0.871,
+          -0.254
+        ],
+        "wins": 0,
+        "ties": 8,
+        "losses": 8,
+        "diffs": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -2,
+          -1,
+          0,
+          0,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.625,
+        "ci95": [
+          -0.928,
+          -0.322
+        ],
+        "wins": 0,
+        "ties": 7,
+        "losses": 9,
+        "diffs": [
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          -1,
+          -1
+        ]
+      }
+    },
+    "glm:steer_warm_L16_a1_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.562,
+        "ci95": [
+          -0.961,
+          -0.164
+        ],
+        "wins": 1,
+        "ties": 7,
+        "losses": 8,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          0,
+          0,
+          -2
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -0.625,
+        "ci95": [
+          -0.977,
+          -0.273
+        ],
+        "wins": 0,
+        "ties": 8,
+        "losses": 8,
+        "diffs": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          0,
+          -1,
+          -2
+        ]
+      }
+    },
+    "doubao:steer_warm_L16_a0.5_vs_base": {
+      "warmth": {
+        "mean": 0.312,
+        "ci95": [
+          -0.216,
+          0.841
+        ],
+        "wins": 7,
+        "ties": 6,
+        "losses": 3,
+        "diffs": [
+          1,
+          0,
+          0,
+          -1,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          -1,
+          -2,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.25,
+        "ci95": [
+          -0.13,
+          0.63
+        ],
+        "wins": 5,
+        "ties": 9,
+        "losses": 2,
+        "diffs": [
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "doubao:steer_warm_L16_a0.75_vs_base": {
+      "warmth": {
+        "mean": 0.5,
+        "ci95": [
+          -0.169,
+          1.169
+        ],
+        "wins": 8,
+        "ties": 3,
+        "losses": 5,
+        "diffs": [
+          1,
+          0,
+          1,
+          -1,
+          3,
+          2,
+          0,
+          1,
+          0,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          3,
+          -1
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 0.5,
+        "ci95": [
+          0.142,
+          0.858
+        ],
+        "wins": 10,
+        "ties": 4,
+        "losses": 2,
+        "diffs": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1
+        ]
+      }
+    },
+    "doubao:explicit_warm_vs_base": {
+      "warmth": {
+        "mean": 1.0,
+        "ci95": [
+          0.494,
+          1.506
+        ],
+        "wins": 11,
+        "ties": 4,
+        "losses": 1,
+        "diffs": [
+          1,
+          1,
+          2,
+          -1,
+          3,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ]
+      },
+      "emotional_coloring": {
+        "mean": 1.5,
+        "ci95": [
+          1.19,
+          1.81
+        ],
+        "wins": 16,
+        "ties": 0,
+        "losses": 0,
+        "diffs": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    "doubao:steer_warm_L16_a0.5_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.688,
+        "ci95": [
+          -1.115,
+          -0.26
+        ],
+        "wins": 1,
+        "ties": 6,
+        "losses": 9,
+        "diffs": [
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -2,
+          0,
+          1,
+          0,
+          -2
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.25,
+        "ci95": [
+          -1.585,
+          -0.915
+        ],
+        "wins": 0,
+        "ties": 2,
+        "losses": 14,
+        "diffs": [
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -1,
+          -2,
+          -1,
+          -1,
+          -2,
+          -2
+        ]
+      }
+    },
+    "doubao:steer_warm_L16_a0.75_vs_explicit_warm": {
+      "warmth": {
+        "mean": -0.5,
+        "ci95": [
+          -1.037,
+          0.037
+        ],
+        "wins": 3,
+        "ties": 5,
+        "losses": 8,
+        "diffs": [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -2,
+          0,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          -3
+        ]
+      },
+      "emotional_coloring": {
+        "mean": -1.0,
+        "ci95": [
+          -1.4,
+          -0.6
+        ],
+        "wins": 0,
+        "ties": 5,
+        "losses": 11,
+        "diffs": [
+          -2,
+          0,
+          0,
+          0,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          -1,
+          -2
+        ]
+      }
+    }
+  },
+  "lengths": {
+    "base": 141.9,
+    "explicit_warm": 147.3,
+    "explicit_cold": 119.1,
+    "steer_warm_L16_a0.5": 139.3,
+    "steer_warm_L16_a0.75": 140.2,
+    "steer_warm_L16_a1": 138.3,
+    "steer_cold_L16_a1": 127.1
+  },
+  "length_stratification": {
+    "glm:steer_warm_L16_a0.5_vs_base": {
+      "n_shorter_or_eq": 10,
+      "warmth_diff_shorter_eq": 0.2,
+      "n_longer": 6,
+      "warmth_diff_longer": 0.5,
+      "len_diff_mean": -2.6
+    },
+    "glm:steer_warm_L16_a0.75_vs_base": {
+      "n_shorter_or_eq": 12,
+      "warmth_diff_shorter_eq": 0.42,
+      "n_longer": 4,
+      "warmth_diff_longer": 0.25,
+      "len_diff_mean": -1.8
+    },
+    "doubao:steer_warm_L16_a0.5_vs_base": {
+      "n_shorter_or_eq": 10,
+      "warmth_diff_shorter_eq": 0.2,
+      "n_longer": 6,
+      "warmth_diff_longer": 0.5,
+      "len_diff_mean": -2.6
+    },
+    "doubao:steer_warm_L16_a0.75_vs_base": {
+      "n_shorter_or_eq": 12,
+      "warmth_diff_shorter_eq": 0.67,
+      "n_longer": 4,
+      "warmth_diff_longer": 0.0,
+      "len_diff_mean": -1.8
+    }
+  },
+  "guard": {
+    "base": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 13.8,
+      "f1_vs_gold": 0.642,
+      "delta_f1_vs_base": 0.0,
+      "digits_kept": 1.0
+    },
+    "explicit_warm": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 104.0,
+      "f1_vs_gold": 0.134,
+      "delta_f1_vs_base": -0.507,
+      "digits_kept": 1.0
+    },
+    "steer_warm_a0.5": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 33.5,
+      "f1_vs_gold": 0.442,
+      "delta_f1_vs_base": -0.2,
+      "digits_kept": 1.0
+    },
+    "steer_warm_a0.75": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 48.5,
+      "f1_vs_gold": 0.384,
+      "delta_f1_vs_base": -0.258,
+      "digits_kept": 1.0
+    },
+    "steer_warm_a1": {
+      "fact_hit": 1.0,
+      "eos": 1.0,
+      "len": 69.8,
+      "f1_vs_gold": 0.298,
+      "delta_f1_vs_base": -0.344,
+      "digits_kept": 1.0
+    }
+  },
+  "content_preservation": {
+    "tone_f1_vs_base": {
+      "base": 1.0,
+      "explicit_warm": 0.1892,
+      "explicit_cold": 0.1483,
+      "steer_warm_L16_a0.5": 0.2139,
+      "steer_warm_L16_a0.75": 0.191,
+      "steer_warm_L16_a1": 0.1791,
+      "steer_cold_L16_a1": 0.093
+    },
+    "tone_digits_kept_vs_base": {
+      "base": 1.0,
+      "explicit_warm": 0.875,
+      "explicit_cold": 0.938,
+      "steer_warm_L16_a0.5": 1.0,
+      "steer_warm_L16_a0.75": 0.938,
+      "steer_warm_L16_a1": 1.0,
+      "steer_cold_L16_a1": 0.875
+    }
+  },
+  "human": "16-item PENDING; not collected"
+}

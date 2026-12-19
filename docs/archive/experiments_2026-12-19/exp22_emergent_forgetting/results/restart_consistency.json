@@ -1,0 +1,59 @@
+{
+ "schema": "exp22_restart_v1",
+ "best": "mid_A",
+ "runs": [
+  {
+   "cue": "自己",
+   "partner": "我觉得",
+   "load_return": "{'restored': True, 'state_sha256': '0b56e4e8ff8c3089dbf89a3ba360120abe556315be0e12a3ce375675503cdf3c', 't': 220, 'swap_count': 163, 'state_bytes': 138240}",
+   "max_abs_diff_after_60ticks": {
+    "a": 0.0,
+    "s": 0.0,
+    "phi": 0.0,
+    "psi": 0.0,
+    "ou": 0.0,
+    "ou_s": 0.0,
+    "C": 0.0
+   },
+   "swap_count_uninterrupted": 225,
+   "swap_count_reloaded": 225,
+   "t_uninterrupted": 292,
+   "t_reloaded": 292,
+   "probe_diff": {},
+   "probe": {
+    "edge_before": 1.0,
+    "partner_peak_a": 1.1978,
+    "best_rank": 2,
+    "soft_peak": 0.9898,
+    "relearn_ticks_to_085": 1
+   }
+  },
+  {
+   "cue": "焦虑",
+   "partner": "不知道",
+   "load_return": "{'restored': True, 'state_sha256': '1e4cc89b318e0b3d7f464a6e93eecce2af0ade91f62ac3b47e7fd43bfe3a64c3', 't': 220, 'swap_count': 206, 'state_bytes': 138240}",
+   "max_abs_diff_after_60ticks": {
+    "a": 0.0,
+    "s": 0.0,
+    "phi": 0.0,
+    "psi": 0.0,
+    "ou": 0.0,
+    "ou_s": 0.0,
+    "C": 0.0
+   },
+   "swap_count_uninterrupted": 260,
+   "swap_count_reloaded": 260,
+   "t_uninterrupted": 292,
+   "t_reloaded": 292,
+   "probe_diff": {},
+   "probe": {
+    "edge_before": 0.0,
+    "partner_peak_a": 0.6778,
+    "best_rank": 27,
+    "soft_peak": 0.023,
+    "relearn_ticks_to_085": 1
+   }
+  }
+ ],
+ "all_identical": true
+}

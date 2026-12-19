@@ -1,0 +1,122 @@
+{
+  "schema": "exp19_slow_l3_v2_ckpt_v1",
+  "mode": "slow_v2_state_specific",
+  "best": {
+    "score": 2.81333178824064,
+    "step": 240,
+    "nat": {
+      "nll_reply_own": 2.8600130138388415,
+      "nll_reply_shuf": 2.858554342786563,
+      "gap_shuf_minus_own": -0.0014586710522785928,
+      "reply_tokens": 2167,
+      "n": 64
+    },
+    "synth": {
+      "nll_reply_own": 2.5701630000884714,
+      "nll_reply_shuf": 2.556318087073473,
+      "gap_shuf_minus_own": -0.013844913014998461,
+      "reply_tokens": 416,
+      "n": 64
+    },
+    "gap_score": -0.0034535129634249984
+  },
+  "step": 240,
+  "stop_reason": "max_steps",
+  "deployable_params": 2445352,
+  "aux_probe_params": 157760,
+  "args": {
+    "out": "checkpoints\\slow_l3_v2_seed20261218.pt",
+    "data_dir": "D:\\SurgeMind\\experiments\\exp23_slow_l3_v2\\data",
+    "batch": 2,
+    "max_steps": 240,
+    "lr": 0.0015,
+    "wd": 0.01,
+    "eval_every": 40,
+    "patience": 10,
+    "seed": 20261218,
+    "device": "cuda",
+    "deadline": "21:31",
+    "q_dropout": 0.2,
+    "lambda_state": 0.5,
+    "lambda_fo": 0.0,
+    "lambda_shuf": 1.0,
+    "margin_state": 0.1,
+    "margin_fo": 0.15,
+    "margin_shuf": 0.2,
+    "shuf_nll_every": 4,
+    "probe_dim": 64,
+    "save_every": 20,
+    "resume": "",
+    "fake": false,
+    "fake_hidden": 64,
+    "smoke": false,
+    "limit_train": 0,
+    "limit_dev": 0,
+    "_n_train_nat": 9000,
+    "_n_train_synth": 1600
+  },
+  "train_rows": 10600,
+  "epochs_completed": 0,
+  "elapsed_s": 136.4,
+  "out": "checkpoints\\slow_l3_v2_seed20261218.pt",
+  "last_dev": {
+    "nat": {
+      "nll_reply_own": 2.8600130138388415,
+      "nll_reply_shuf": 2.858554342786563,
+      "gap_shuf_minus_own": -0.0014586710522785928,
+      "reply_tokens": 2167,
+      "n": 64
+    },
+    "synth": {
+      "nll_reply_own": 2.5701630000884714,
+      "nll_reply_shuf": 2.556318087073473,
+      "gap_shuf_minus_own": -0.013844913014998461,
+      "reply_tokens": 416,
+      "n": 64
+    },
+    "score": 2.81333178824064,
+    "score_ppl": 16.66535124325629,
+    "gap_score": -0.0034535129634249984
+  },
+  "slow_describe": {
+    "params": 2445352,
+    "state_dim": 384,
+    "n_channels": 8,
+    "channel_dim": 48,
+    "tau_messages": [
+      0.7533,
+      1.5049,
+      2.9764,
+      5.9607,
+      11.9815,
+      23.6441,
+      47.9865,
+      95.7264
+    ],
+    "tau_turns": [
+      0.3766,
+      0.7524,
+      1.4882,
+      2.9803,
+      5.9907,
+      11.8221,
+      23.9932,
+      47.8632
+    ],
+    "alpha_per_message": [
+      0.73487,
+      0.48547,
+      0.28536,
+      0.15445,
+      0.08007,
+      0.04141,
+      0.02062,
+      0.01039
+    ],
+    "prefix_shape": [
+      6,
+      2048
+    ],
+    "note": "tau in messages (2 messages per turn); learnable continuous, init log-spaced"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "checks": [
+    {
+      "name": "state_dim_768_12x64",
+      "pass": true,
+      "detail": "12x64=768"
+    },
+    {
+      "name": "tau_12_logspaced_0.25_128",
+      "pass": true,
+      "detail": "min=0.25 max=128.0 ratio=512"
+    },
+    {
+      "name": "only_tau_trainable",
+      "pass": true,
+      "detail": "{'trainable_params': 12, 'buffer_elems': 1868428, 'state_dim': 768, 'note': 'P1: only log_tau is a Parameter (learnable when tau_learnable); drive/soft-token projections are fixed random buffers (unlearned placeholders)'}"
+    },
+    {
+      "name": "buffers_placeholder_not_parameters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "message_state_shape_norm_bounded",
+      "pass": true,
+      "detail": "norm=1.5138 < R=3.0"
+    },
+    {
+      "name": "soft_mode_weights_strictly_between_0_1",
+      "pass": true,
+      "detail": "{'w_msg': 0.906144, 'p_med': 0.047426, 'w_quiet': 0.089404, 'msg_control': 1.0, 'med_control': 0.0, 'event_strength': 0.678294, 'kind': 'message'}"
+    },
+    {
+      "name": "event_strength_in_0_1",
+      "pass": true,
+      "detail": "0.6783"
+    },
+    {
+      "name": "idle_ticks_no_messages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "meditation_energy_gt_quiet",
+      "pass": true,
+      "detail": "med=1.905 quiet=0.820"
+    },
+    {
+      "name": "quiet_decays_from_start",
+      "pass": true,
+      "detail": "start=1.514 quiet_end=0.820"
+    },
+    {
+      "name": "meditation_phase_faster",
+      "pass": true,
+      "detail": "med=10.15 quiet=2.01"
+    },
+    {
+      "name": "autonomous_tick_soft_mixture",
+      "pass": true,
+      "detail": "p_med=0.657 norm=1.660"
+    },
+    {
+      "name": "history_diff_nonzero",
+      "pass": true,
+      "detail": "A-B=0.2866 A-zero=0.7163"
+    },
+    {
+      "name": "order_sensitivity_nonzero",
+      "pass": true,
+      "detail": "A-shuffled=0.1969"
+    },
+    {
+      "name": "determinism_same_seed_repeat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "save_load_continue_identical",
+      "pass": true,
+      "detail": "maxdiff=0.00e+00"
+    },
+    {
+      "name": "soft_tokens_6x2048_float32_finite",
+      "pass": true,
+      "detail": "shape=(6, 2048) dtype=torch.float32"
+    },
+    {
+      "name": "soft_token_norms_and_distinct_slots",
+      "pass": true,
+      "detail": "norms=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0] pair_cos_max=0.0407"
+    },
+    {
+      "name": "soft_tokens_deterministic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "injection_protocol_shape_mask",
+      "pass": true,
+      "detail": "inputs_embeds=(11, 2048) mask_sum=11"
+    },
+    {
+      "name": "injection_batched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "future_2048_feature_path",
+      "pass": true,
+      "detail": "raw_norm=1.448"
+    },
+    {
+      "name": "hard_token_head_reserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gates_in_0_1_and_eff_formula",
+      "pass": true,
+      "detail": "tone raw=0.9940 eff=1.0000 content raw=0.9518 eff=0.9999"
+    },
+    {
+      "name": "gates_no_hard_cut",
+      "pass": true,
+      "detail": "inject_scale=0.5001"
+    },
+    {
+      "name": "slow_mod_6_keys",
+      "pass": true,
+      "detail": "['gain_a', 'noise_amp', 'med_I', 'attention_temp', 'swap_rate', 'trigger_bias']"
+    },
+    {
+      "name": "slow_mod_within_ranges",
+      "pass": true,
+      "detail": "gain=1.010 trigger=-0.217"
+    },
+    {
+      "name": "slow_mod_quiet_vs_meditation_directions",
+      "pass": true,
+      "detail": "med-quiet gain=+0.729 noise=-0.710 med_I=+0.810 swap=-0.659 trig=+1.693"
+    },
+    {
+      "name": "slow_mod_history_sensitive_nonzero",
+      "pass": true,
+      "detail": "L2=0.0142"
+    },
+    {
+      "name": "slow_mod_deterministic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "slow_mod_not_constant",
+      "pass": true,
+      "detail": "quiet={'gain_a': 0.988, 'noise_amp': 1.508, 'med_I': 0.958, 'attention_temp': 1.018, 'swap_rate': 1.485, 'trigger_bias': -0.696}"
+    }
+  ],
+  "n_checks": 31,
+  "n_pass": 31,
+  "all_pass": true,
+  "elapsed_s": 0.11,
+  "param_account": {
+    "trainable_params": 12,
+    "buffer_elems": 1868428,
+    "state_dim": 768,
+    "note": "P1: only log_tau is a Parameter (learnable when tau_learnable); drive/soft-token projections are fixed random buffers (unlearned placeholders)"
+  },
+  "tau_turns": [
+    0.25,
+    0.4410000145435333,
+    0.7770000100135803,
+    1.3704999685287476,
+    2.4159998893737793,
+    4.260000228881836,
+    7.511499881744385,
+    13.244001388549805,
+    23.351499557495117,
+    41.17350387573242,
+    72.59599304199219,
+    128.0
+  ],
+  "note": "P1 unit checks (CPU; no training; no Qwen; no labels)"
+}
