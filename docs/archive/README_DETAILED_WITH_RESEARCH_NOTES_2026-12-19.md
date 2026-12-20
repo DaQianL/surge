@@ -108,113 +108,155 @@
 
 ## 4. 数学与算法
 
-> 以下是**当前实时档实际使用**的模型/规则；研究性变体、失败路线与完整参数表在 `docs/design/` 与 `docs/archive/experiments_2026-12-19/`。记号用简写，完整实现见 `product/surge_chat_v0/surge_string_v2/` 与 `assets/{fast,tone,coupled}/vendor/`。
+> 为避免不同 Markdown 渲染器对 LaTeX 的支持不一致，本节公式统一用**纯文本 / Unicode + 代码块**排版（不再使用 dollar-LaTeX 语法）；实现见 `product/surge_chat_v0/surge_string_v2/` 与 `assets/{fast,tone,coupled}/vendor/`。
 
 ### 4.1 快弦：FastFieldP1（快涨落场）
-**节点与输入**
-- 每个对话的节点集合 = 历史里的唯一内容 token 类型 + 当前 cue token 类型（开放词表，每个对话单独建）。节点 $i$ 有冻结 Qwen 输入 embedding $e_i\in\mathbb{R}^{2048}$（运行时用 int8 量化子表，35,759×2048，cos≈0.99995，仅查表，不训练）。
-- cue→节点匹配：$m_{ij} = \cos(e_i,e_j) + \text{exact-id boost}$（再叠 age/role 偏置）；外部驱动（消息事件）$ext_i = \text{cue\_strength}\cdot m_i$；历史事件按 recency 权重 $\propto (0.5+0.5\,role)\exp(-age/2)$。
-- 节点状态：快振幅 $a_i$、慢迹 $s_i$、相位 $\phi_i,\psi_i$、注意矩阵 $\alpha_{ij}$、关联矩阵 $C_{ij}$、语义相似 $S_{ij}$、输入记忆 $u_j$、随机 OU 项。
 
-**注意与动力学（每 tick，dt=0.1 默认）**
-- 关联门：$g_{ij} = \text{assoc\_floor} + (1-\text{assoc\_floor})\,\sigma\big((C_{ij}-\theta_a)/w_a\big)$。
-- 注意 logits：$\ell_{ij} = \log g_{ij} + \beta_C C_{ij} + \beta_{sem} S_{ij} + \beta_a u_j$（对角屏蔽），$\alpha_{ij}=\mathrm{softmax}_j(\ell_{ij})$（实现先减 max 再 exp，数值稳定；温度/锐度折进 $\beta$ 与配置）。
-- 耦合输入：$c_i = \sum_j \alpha_{ij} a_j$；点火 sigmoid：$H_i=\sigma((a_i-a_{ign})/w_{ign})$；驱动 $drive_i = \kappa c_i\,(g_0+(1-g_0)H_i)$。
-- 冥想/相位重叠：$ov_{ij}=\sigma((\cos(\phi_i-\phi_j)-\theta_{med})/w_{med})$；$med_i = I_{med}\sum_j \alpha_{ij} ov_{ij}\cdot(\text{selective})$。
-- 快振幅更新：
-  $$\Delta a_i = -\lambda(a_i-a_{rest}) + drive_i + med_i + ext_i - \mu\,\max(0,a_i-a_{soft})^2 + extra_i$$
-  $$ou_i \leftarrow \rho\,ou_i + \sqrt{1-\rho^2}\,\varepsilon_i,\qquad a_i \leftarrow \max\!\big(0,\; a_i + dt\cdot\Delta a_i + \sqrt{dt}\,\sigma_a\,ou_i\big)\ \text{clip}(6)$$
-- 慢迹/相位：
-  $$\Delta s_i = -\lambda_s(s_i-s_{rest}) + \eta_{fs}(H_s(a_i)-H_{s0}) - \mu_s\max(0,s_i-s_{soft})^2$$
-  $$\phi_i \leftarrow \phi_i + dt(\omega_0+\omega_a a_i) + \sqrt{dt}\sigma_\phi\varepsilon,\qquad \psi_i \leftarrow \psi_i + dt(\nu_0+\nu_a s_i)+\sqrt{dt}\sigma_\psi\varepsilon$$
-- 关键默认：$dt=.1,\lambda=3,a_{rest}=.05,\kappa=2.56/.65\approx3.938,g_0=.65,a_{ign}=1.2,w_{ign}=.12,a_{soft}=.9,\mu=12,\sigma_a=.05,\rho=.9,\sigma_\phi=.08,\omega_0=.04,\omega_a=.20,\beta_C=3,\beta_{sem}=1.5,\beta_a=1.5$；产品实时档 `cue_strength=3.0, hist_strength=3.0, hist_ticks=10, med_I=0.6, sigma_a=0.05, swap_p0=0.0, fast_swap_p0=0.35, kappa≈3.938` 等（`config/default.json` → `humanlike.realtime.fast_p1`；部分运行期可调）。
-- **联想可塑性**（软规则，非硬阈值）：共驱动对 Hebbian $C_{ij}\leftarrow C_{ij}+\eta\,co\,q$；cue-only 驱动旧伙伴幅度侧抑制；新伙伴覆盖旧边 $C_{ij}\leftarrow C_{ij}(1-\eta\,co)$；异质耐久度/键交换（`bond swap`，`swap_p0`）；全部连续软门，无硬 clip/top-k。
+**节点与驱动**
+- 节点 = 历史里的唯一内容 token 类型 + 当前 cue token（开放词表，每对话单独建）。节点有冻结 Qwen 输入 embedding（int8 查表，35,759×2048，不训练）。
+- cue→节点匹配 `m_ij = cos(e_i, e_j) + exact-id boost`（再叠 age/role 偏置）；消息驱动 `ext_i = cue_strength · m_i`；历史驱动按 recency 权重 `∝ (0.5 + 0.5·role)·exp(−age/2)`。
 
-**运行期由慢弦调制的 6 个量（`slow_mod`）**
-- `gain_a`：乘 $\kappa$（幅度增益）；`noise_amp`：乘 $\sigma_a$；`med_I`：乘冥想增益；`attention_temp`：乘 $\beta_C/\beta_{sem}/\beta_a$；`swap_rate`：乘 `swap_p0`；`trigger_bias`：加到触发 logit，并按规则增强 cue/history 驱动（见 §4.3）。每 tick `_apply_mods()` 应用，tick 后恢复基线；不是改权重，只是软参数。
+**注意与动力学（每 tick，默认 dt=0.1）**
+- 关联门：`g_ij = assoc_floor + (1 − assoc_floor) · σ((C_ij − θ_a) / w_a)`
+- 注意：`ℓ_ij = log(g_ij) + β_C·C_ij + β_sem·S_ij + β_a·u_j`（对角屏蔽）；`α_ij = softmax_j(ℓ_ij)`（实现先减 max 再 exp）。
+- 耦合：`c_i = Σ_j α_ij·a_j`；点火：`H_i = σ((a_i − a_ign) / w_ign)`；驱动：`drive_i = κ·c_i·(g_0 + (1 − g_0)·H_i)`。
+- 冥想相位重叠：`ov_ij = σ((cos(φ_i − φ_j) − θ_med) / w_med)`；`med_i = I_med · Σ_j α_ij·ov_ij·selective`。
+
+**振幅更新**
+```text
+Δa_i = −λ(a_i − a_rest) + drive_i + med_i + ext_i − μ·max(0, a_i − a_soft)²
+ou_i ← ρ·ou_i + sqrt(1 − ρ²)·ε_i
+a_i  ← max(0, a_i + dt·Δa_i + sqrt(dt)·σ_a·ou_i)，再 clip 到 6
+```
+
+**慢迹 / 相位**
+```text
+Δs_i = −λ_s(s_i − s_rest) + η_fs(H_s(a_i) − H_s0) − μ_s·max(0, s_i − s_soft)²
+φ_i ← φ_i + dt·(ω_0 + ω_a·a_i) + sqrt(dt)·σ_φ·ε
+ψ_i ← ψ_i + dt·(ν_0 + ν_a·s_i) + sqrt(dt)·σ_ψ·ε
+```
+
+**默认参数**
+```text
+dt=.1   λ=3   a_rest=.05   κ≈3.938   g_0=.65   a_ign=1.2   w_ign=.12
+a_soft=.9   μ=12   σ_a=.05   ρ=.9   ω_0=.04   ω_a=.20
+β_C=3   β_sem=1.5   β_a=1.5
+```
+实时档：`cue_strength=3.0, hist_strength=3.0, hist_ticks=10, med_I=0.6, sigma_a=0.05, swap_p0=0.0, fast_swap_p0=0.35`（`config/default.json` → `humanlike.realtime.fast_p1`）。
+
+- **联想可塑性（软规则）**：共驱动对 Hebbian 重绑 `C_ij ← C_ij + η·co·q`；cue-only 驱动旧伙伴幅度侧抑制；新伙伴覆盖旧边；异质耐久度与键交换（`swap_p0`）；全部连续软门，无硬 clip/top-k。
 
 ### 4.2 慢弦：SlowBlackbox（黑盒慢状态）
-- 状态 $h\in\mathbb{R}^{12\times64}$（768 维）；12 个通道的 $\tau$ 从 0.25 到 128 轮对数间隔（可学习的 $\log\tau$，本实现仅 12 个训练参数；其余投影是固定随机缓冲，不计入已训练权重）。
-- 输入：消息事件用 64 维轻量文本特征（或未来 2048 维冻结 Qwen 特征经固定投影）；静默/冥想无文本输入，靠内部自驱动。
-- 软模式权重（都不是硬 0/1）：
-  $$w_{msg}=\sigma(b_{msg}+g_{msg}m+g_{str}(e-0.5)m),\quad p_{med}=\sigma(b_{med}+g_{med} c_{med})$$
-  $$w_m=w_{msg}g_{drive},\quad w_q=(1-w_{msg})(1-p_{med})g_{relax},\quad w_{md}=(1-w_{msg})p_{med}g_{medself}$$
-  $$\alpha_k=1-e^{-dt/\tau_k},\quad \alpha_{eff,k}=\alpha_k(w_m+w_q+w_{md})$$
-- 目标与更新：
-  $$drive=\tanh(W_d x),\quad self=\text{med\_self}\cdot\sin(\text{phase})+\text{med\_state}\cdot\tanh(h)$$
-  $$target=\frac{w_m\cdot drive+w_{md}\cdot self}{w_m+w_q+w_{md}},\quad phase\leftarrow phase+dt\cdot\omega(\text{quiet\_rate}+(1-\text{quiet\_rate})p_{med})$$
-  $$h \leftarrow (1-\alpha_{eff})\,h + \alpha_{eff}\,target + \text{noise}_{quiet/med/event};\quad \|h\|\text{ 由软饱和半径 }3.0\text{ 约束（不是硬 clip）}$$
-- 静默/冥想差异：quiet 的 target 基线≈0、相位慢、噪声低；meditation 的自驱动 $\sin$ 项/相位快/噪声高；`med_self_gain=.55, med_state_gain=.25, drive_gain=.92, relax_gain=.70, noise_quiet=.035, noise_meditation=.085, state_l2_radius=3.0` 等。
-- **`slow_mod(state)`**：从慢状态摘要/投影得到 6 个软乘子；默认权重体现：冥想/高能量→提高 `gain_a/med_I/attention_temp/trigger_bias`；静默→提高 `noise_amp/swap_rate`；不是手写 tone 标签，不含事实/内容注入；权重见 `slow_blackbox.py` 的 `DEFAULT_MOD_WEIGHTS`。
-- 旧研究里还有 $h\to K\times2048$ 软 token 头（固定随机占位，未训练）；实时档**不用**软前缀，采用 slow+FiLM 与 slow_mod。
+
+- 状态 `h ∈ ℝ^(12×64)`（768 维）；12 通道时间常数 `τ` 从 0.25 到 128 轮对数间隔（可学习 `log τ`；仅 12 个可训练参数，其余固定随机投影作为保守预算计入）。
+- 输入：消息用 64 维轻量文本特征（或 2048 维冻结 Qwen 特征经固定投影）；静默/冥想无文本，靠自驱动。
+
+**软模式权重**
+```text
+w_msg = σ(b_msg + g_msg·m + g_str·(e − 0.5)·m)
+p_med = σ(b_med + g_med·c_med)
+w_m   = w_msg·g_drive
+w_q   = (1 − w_msg)(1 − p_med)·g_relax
+w_md  = (1 − w_msg)·p_med·g_medself
+α_k   = 1 − exp(−dt / τ_k)
+α_eff,k = α_k·(w_m + w_q + w_md)
+```
+
+**目标 / 更新**
+```text
+drive = tanh(W_d·x)
+self  = med_self·sin(phase) + med_state·tanh(h)
+target = (w_m·drive + w_md·self) / (w_m + w_q + w_md)
+phase ← phase + dt·ω·(quiet_rate + (1 − quiet_rate)·p_med)
+h ← (1 − α_eff)·h + α_eff·target + noise_{quiet/med/event}
+```
+`‖h‖` 由软饱和半径 3.0 约束（不是硬 clip）。
+
+- 静默基线≈0、相位慢、噪声低；冥想自驱动/相位/噪声高；`med_self_gain=.55, med_state_gain=.25, drive_gain=.92, relax_gain=.70, noise_quiet=.035, noise_meditation=.085` 等。
+- `slow_mod(state)`：从慢状态得到 6 个软乘子——冥想/高能量抬 `gain_a/med_I/attention_temp/trigger_bias`；静默抬 `noise_amp/swap_rate`；不含事实/内容注入，不是手写 tone 标签。
 
 ### 4.3 慢→快 / 快→慢 闭环
-- **慢→快**：每个 tick 前 `slow_mod` 作用到快弦参数（上节 6 量）；慢状态也经 `signal` 调 FiLM 强度 `β_eff`。
-- **快→慢反馈**（`CoupledStringRuntime._feedback_step`）：每个消息/独白/空闲 tick 后，把快弦事件压成 64 维向量：
-  - `[raw, eff, energy, a_top/2, a_mean, attn_peak, swaps_delta/6, phase_coh, med_mean, p_msg, cue_match, role±, swaps_delta/12, a_std, energy/2, 1, top-6 节点 token-id 折叠签名(16..63)]`；
-  - 权重 `weight=0.85 × role`（user 1.0 / assistant .85 / self .70 / idle .55），然后作为 `kind="message"` 事件注入 `SlowBlackbox._step`；更新慢状态后刷新 `slow_mod`，下一 tick 再作用回快弦。这是“快弦自己的动静真的改变慢弦”，不是只让慢弦读文本。
-- **回写**：用户消息、助手回复、独白文本分别驱动快/慢弦（`on_message` role = user/assistant/self）；`self` 权重 0.70，并计入 `self_msgs_fed`；`assistant`/`self` 的历史记录分别持久化；`history.jsonl` 里独白为 assistant-only (`proactive=true, kind=self_talk, user=""`)，避免污染用户事实。
+
+- **慢→快**：每 tick 前 `slow_mod` 作用于快弦：`gain_a` 乘 `κ`；`noise_amp` 乘 `σ_a`；`med_I` 乘冥想增益；`attention_temp` 乘 `β_C/β_sem/β_a`；`swap_rate` 乘 `swap_p0`；`trigger_bias` 加触发 logit 并按规则影响 cue/history 驱动。tick 后恢复基线，只是软调参、不改权重。
+- **快→慢反馈**：每个消息/独白/空闲 tick 后，把快弦事件压成 64 维向量：`trigger_raw/eff、energy、a_top、a_mean、attn_peak、swaps_delta、phase_coh、med、p_msg、cue_match、role、a_std、top-node 签名（16..63）`等；`weight=0.85×role`（user 1.0 / assistant .85 / self .70 / idle .55）→ `SlowBlackbox._step(kind="message", features=fb)` → 刷新 `slow_mod` → 下一 tick 作用回快弦。
+- **回写**：user/assistant/self 都写回；self 权重 .70；`history.jsonl` 里独白是 assistant-only（`proactive=true, kind=self_talk, user=""`），不污染用户事实；`assistant_msgs_fed/self_msgs_fed/feedback_events/f2s_applied/s2f_applied` 记录在状态里。
 
 ### 4.4 快速召回：F1d 头 + 场门控 + gold-free 事实
-**F1d（冻结召回头，2,313,469 参数）**
-- 每个节点输入 12 维旧场特征：`[a, s, match, assoc, attn, recency, age, role, count_log, med_gain, first_pos, match_logit]`，并查冻结 Qwen token embedding（int8 子表）。
-- 头部用 cue-mean + 低秩 bilinear（r=32）做内容-查询匹配；训练目标包括 listwise 正例锚、pair margin、覆盖/关联、Brier/中段校准（raw 与 effective 两套都报，不靠 gain 冒充 raw）；输出逐节点 `raw_p`（校准概率）、`effective_gate`（软锐化）、bundle 槽位权重（无硬 top-k）。
-- 状态：2.313M 参数；训练数据由合成短事实/长历史/冲突/否定/多事实 + 自然对话场 item 构成（约 3600 items，去泄漏后训练；封存 test 从未读）；训练/评测记录在 `docs/archive/.../exp30_fast_field_recall/`（`P2_REPORT`、`P2_DIRECT`、`F1_REPORT` 等）。
-- **运行时不是拿它直接生成文本**：`fast_recall.py` 先由**自己的历史**（当前会话）构建场 item → P1 场特征 + F1d 节点显著度；事实文本来自 **gold-free 规则/模板**（名字/年龄/城市/偏好/计划/话题/关系/宠物等显式陈述），用 F1d 显著度做候选排序；只返回 1–3 条短事实，不拼原始句子/token；无事实/无关问题返回空块；缺资产降级 lexical；不读任何 test/eval gold。
-- 取舍：模板+排序对显式表达好；复杂/隐式/跨多轮话题不保证，可能漏/错（见 §7）。
 
-**场门控（实时弦状态决定“这次想不想得起”）**
-令快弦当前场特征：`trigger_eff`、$a_{top}$、`attn_peak`、`energy`，慢弦 6 量中取 `gain_a/attention_temp/trigger_bias`：
-$$s_{field}=0.35\,trigger_{eff}+0.30\,\min(1,a_{top}/a_{ref})+0.20\,attn_{peak}+0.15\,\min(1,energy/e_{ref})$$
-$$slow_{factor}=1+0.5(gain_a-1)+0.5(attention\_temp-1)+0.4\cdot trigger\_bias$$
-$$gate=\sigma\!\left(field\_weight\cdot\frac{s_{field}\cdot slow_{factor}-gate\_center}{gate\_temp}\right)$$
-每条 fact 分数：
-$$score_f=0.6\cdot F1d\_salience_f+0.25\cdot field\_rel_f+0.4\cdot gate\cdot field\_rel_f\cdot \max(0,slow_{factor})$$
-- 默认：`top_k=2`，`field_weight=3.0`，`gate_center≈0.42`，`gate_temp≈0.22`，`min_gate≈0.20`，`fact_threshold≈0.12–0.22`（配置为准）；`k_eff=ceil(top_k·gate)`（自适应）；`gate<min_gate` 或分数不足→不注入（`gate_suppressed` / `no_facts`）。
-- 结果：同一问题在不同 tick/quiet/meditation/slow_mod 下 `facts/顺序/是否注入` 可以不同；连续 quiet 太久可能压住记忆（实测 quiet 60 tick→block 空；med 40 tick→恢复 2 facts）——这是场门控直接效果，也是“会忘事”的来源之一。
-- 返回值：`block`（`【记忆】- …`）、`facts`、`gate{gate,field_signal,slow_factor,selected,dropped,top_k_eff,...}`、`field`、`slow`、`feedback`、`loop`；纯弦 prompt 只用 `block`，不拼 raw history。
+- **F1d 召回头（2,313,469 参数，冻结）**：每节点 12 维场特征 `[a,s,match,assoc,attn,recency,age,role,count_log,med_gain,first_pos,match_logit]` + 冻结 Qwen token embedding；cue-mean + 低秩 bilinear（r=32）匹配；训练含 listwise 正例锚、pair margin、覆盖/关联、Brier/中段校准；输出逐个节点 `raw_p`、`effective_gate`、bundle 槽权重，无硬 top-k。训练/评测只作研究记录，不读封存 test。
+- **运行时事实文本**由 gold-free 规则/模板从**自己的历史**抽取（名字/年龄/城市/偏好/计划/话题/关系/宠物等显式陈述），用 F1d 节点显著度排序；只返回 1–3 条短事实，不拼原始句子/token；无事实/无关问题返回空；缺资产降级 lexical；不读 eval-gold 冲突词表。
 
-### 4.5 慢 + FiLM v3a：语气/关系状态调制
-- **慢语气读出（run6）**：`P2SlowNet` 在 extractor prompt（固定 `SYS_HARNESS` + ≤8 轮 history pairs + current，cap 256）上取 Qwen final hidden → `z_cur=h[P-1]`、`z_ctx=mean(h[:P-1])`、light features → run6 慢编码器 → `h_slow∈R^{768}` → 岭回归 `c_slow=w·h_slow+b`（1 维暖度标定）→ 标准化/clamp 得 `z`。
-- **FiLM v3a**：L12（bottleneck 64）+ L16（bottleneck 128）两层条件 FiLM，共 **942,464 参数**；条件为 `[z, h_slow]`，输出每层 $\gamma,\delta$；生成时对隐藏态施加残差：
-  $$h^{(\ell)}\leftarrow h^{(\ell)}+\beta_{eff}\cdot\big(h^{(\ell)}\odot\gamma^{(\ell)}+\delta^{(\ell)}\big)$$
-  仅生成时挂钩（L12/L16），生成完 `end()` 摘掉；不训 Qwen、不改权重、无 CFG、无 c-dropout；Qwen 权重冻结。
-- **训练（v3a）**：900 条 cached-train 原回复（c 四分位分层）、slow-c 单目标、原回复 CE + KL 1.5 + style 0.3 + 长度正则；320 步；β 评测取 .25（.5/1 也测过，长度仍接近 base）；`len_hat` 长度预测无效，如实记录。
-- **β_eff 小耦合**：持久慢弦状态给标量 `slow_tone_signal`，产品计算
-  $$\beta_{eff}=\beta_{base}\cdot\mathrm{clip}(1+slow\_tone\_gain\cdot signal,\;0.75,\;1.25)$$
-  `β_base=.25`，`slow_tone_gain=.2`（0=严格还原 v3a 的 .25）；只调残差强度，不改 `c/z` 方向与权重。
-- **慢弦两路/三路读出不混用**：run6 的 `c/z` 只喂 FiLM 方向；P1 SlowBlackbox 的持久状态负责 `slow_mod→快弦` 与 `β_eff`；P1 slow **不直接**喂 FiLM c（未训练/OOD），也不宣称“同一个 c/h”。`prepare(history=完整历史)` 与生成 prompt 解耦；独立生成纯弦 prompt 里没有历史原文。
+**场门控（弦状态决定“这次想不想得起”）**
+设快弦 `trigger_eff, a_top, attn_peak, energy`，慢弦 `gain_a, attention_temp, trigger_bias`：
 
-**证据（仅 16 题、双 LLM judge、非人评；PENDING 人评）**
-- film_slow−base：暖度 GLM +.25 [−.17,.67] / Doubao +.25 [−.272,.772]（6/7/3）、emo 0/+.188、自然度 +.312/+ .312、内容 +.375/+ .375；长度 +2.7%；套话 .25≤.375；major 1–2/16；guard film_slow fact/digits 1.0、eos .75（3/4 caveat）。
-- slow 参与仅**边界信号**：film_slow−zero GLM +.188 [−.010,.385]（3/13/0）、Doubao +.062；film_slow−low +.375/+ .188；high−low GLM +.375 [.072,.678]/Doubao +.125；slow≈high，**不满足严格 CI>0、非稳定净增益**。
-- v2（slow≈zero/甚至 content −.375）封存；v3b（c-dropout+CFG w=1.0）更弱（slow≈zero/low<high；仅 high 偏暖/自然）不采纳；更早的软前缀、teacher steering、hard token、slow→α、FiLM v1 等均无 slow 净增量，保留失败记录、不默认启用。详见 `F_V3_REPORT`、`TONE_BAKEOFF_REPORT`、`OPEN_SOURCE_HANDOFF_SLOW`、`docs/archive/`。
+```text
+s_field     = 0.35·trigger_eff + 0.30·min(1, a_top / a_ref) + 0.20·attn_peak + 0.15·min(1, energy / e_ref)
+slow_factor = 1 + 0.5·(gain_a − 1) + 0.5·(attention_temp − 1) + 0.4·trigger_bias
+gate        = σ( field_weight · (s_field · slow_factor − gate_center) / gate_temp )
+score_f     = 0.6·salience_f + 0.25·field_rel_f + 0.4·gate·field_rel_f·max(0, slow_factor)
+```
 
-### 4.6 独白/主动开口：P1 概率采样 → Qwen 独白
-- 快弦/慢弦每 tick 计算显著度 $s$（a_top、attn、med、phase coherence、turnover、event strength、message echo 等）和触发 logit：
-  $$\text{logit}=b_0+w_a\frac{a_{top}-a_{mid}}{s_a}+w_{tb}\frac{trigger\_bias}{s_{tb}}+w_{attn}\frac{attn_{peak}-a^{attn}_{mid}}{s_{attn}}+w_{med}\frac{med_{mean}}{s_{med}}+w_{coh}\frac{phase\_coh-c_{mid}}{s_{coh}}+w_{echo}\frac{echo}{s_{echo}}+w_{event}\cdot event+w_{turn}\cdot turnover$$
-  $$p_{raw}=\sigma(\text{logit}),\qquad p_{eff}=\sigma(g_{trig\_gain}\cdot \text{logit})$$
-  默认 $b_0=-1.5, w_a=1.8, w_{tb}=1.0, w_{attn}=0.3, w_{med}=0.5, w_{coh}=0.3$ 等；`trigger_boost` 只加到 `trigger_bias`（不改采样/不应期/链预算）。
-- 候选采样：$p_{cand}=p_{raw}\cdot r_{refractory}\cdot b_{chain}$，
-  $$r_{refractory}=r_0+(1-r_0)(1-e^{-\Delta t/\tau_{ref}}),\qquad b_{chain}=\frac{1}{1+e^{(chain\_len-chain\_max)/slope}}$$
-  `draw~U(0,1)`，`draw<p_cand` 即候选；候选链/不应期自然节流；**不是定时器，也不是每个 tick 必说**。
-- **门控/默认**：`require_user_message=true`（**新会话/清空后、用户第一句话前不生成独白、不主动开口**）；之后 `warmup_s=0, min_interval_s=0, max_per_minute=0(不限), proactive_prob=1.0, trigger_boost=1.5, mode=both, randomize_seed=true`；只有 `due` 时 APP worker 才调 `generate_self_talk`；tick 本身绝不调 Qwen。想收紧可改 `self_talk` 配置/CLI（`inner/chat/off`、`min_interval`、`proactive_prob`、`trigger_boost`）；旧版曾默认冷启动也触发，已废弃。
-- 生成：纯弦独白 prompt（静态“内心独白”system + `【此刻】` 弦状态的自然语言提示 + 可选 `【记忆】` + 固定指令；**无 raw history**）；单 Qwen；可走 FiLM `β_eff`；`max_new_tokens=48`、`max_chars=48`、seed 混时间熵；文本清理后 `on_message("self", text)` 回写快慢弦；`inner` 只记独白/展示，`chat`/`both` 追加 assistant-only 主动气泡并写历史；`self_talk.jsonl` 留档。
-- 没有独白文本时 P1 只提供“要不要说”的采样，**独白文字完全由 Qwen 生成**；实现不伪造独白。
+默认 `top_k=2, field_weight=3.0, gate_center≈0.42, gate_temp≈0.22, min_gate≈0.20, fact_threshold≈0.12–0.22`（以配置为准）；`k_eff = ceil(top_k·gate)`；gate 过低/分数不足→不注入；所以同一问题在不同 tick/静默/冥想下 `facts`、顺序、是否注入都会变。
+
+### 4.5 慢 + FiLM v3a：语气调制
+
+- **语气读出（run6）**：extractor prompt（固定 system + ≤8 轮历史 + 当前句，cap 256）→ Qwen final hidden → `z_cur = h[P−1]`、`z_ctx = mean(h[:P−1])` + light → run6 慢编码器 → `h_slow ∈ ℝ^768` → 岭回归 `c_slow = w·h_slow + b` → 标准化/clamp → `z`。
+- **FiLM v3a**：L12（bottleneck 64）+ L16（bottleneck 128），共 **942,464 参数**；条件 `[z, h_slow]` 输出 `γ, δ`；生成时残差：
+
+```text
+h^(ℓ) ← h^(ℓ) + β_eff · ( h^(ℓ) ⊙ γ^(ℓ) + δ^(ℓ) )
+```
+
+只生成时挂钩、生成完摘除；不训 Qwen、不改权重、无 CFG/c-dropout。
+
+- **β_eff**：持久慢弦状态 → 标量 `signal` →
+
+```text
+β_eff = β_base · clip(1 + slow_tone_gain · signal, 0.75, 1.25)
+```
+
+`β_base=.25`，`slow_tone_gain=.2`（0=严格 .25）；只调强度，不改 `c/z` 方向。
+- 训练：900 条缓存的原始回复（c 四分位分层）、原回复 CE + KL 1.5 + style 0.3 + 长度正则、320 步；v3a β=.25；仅用于生成时语气调制，不碰快弦/召回/内容；失败/弱于预期时不启用（当前按用户口径保留为**边界候选**，不是稳定净增益）。
+- run6 `c/z` 方向、P1 持久慢弦 `slow_mod/β_eff`、FastRecall 内容三条读出各司其职；不混称同一 c/h。
+
+### 4.6 独白 / 主动开口
+
+- 每 tick 由显著度 `s`（`a_top、attn、med、phase coherence、turnover、event strength、message echo` 等）算触发 logit：
+
+```text
+logit = b_0 + w_a·(a_top − a_mid)/s_a + w_tb·trigger_bias/s_tb
+      + w_attn·(attn_peak − a_attn_mid)/s_attn + w_med·med_mean/s_med
+      + w_coh·(phase_coh − c_mid)/s_coh + w_echo·echo/s_echo
+      + w_event·event + w_turn·turnover
+
+p_raw = σ(logit)
+p_eff = σ(g_trig_gain · logit)
+```
+默认 `b_0=-1.5, w_a=1.8, w_tb=1.0, w_attn=0.3, w_med=0.5, w_coh=0.3`；`trigger_boost` 只加在 `trigger_bias`。
+
+- 候选概率：
+
+```text
+p_cand = p_raw · r_refractory · b_chain
+r_refractory = r_0 + (1 − r_0) · (1 − exp(−Δt / τ_ref))
+b_chain = 1 / (1 + exp((chain_len − chain_max) / slope))
+```
+
+`draw ~ U(0,1)`，`draw < p_cand` 命中；候选链/不应期自然节流，**不是定时器**。
+- **门控**：`require_user_message=true`（新会话/清空后第一句话前不生成独白、不主动开口）；之后 `warmup_s=0, min_interval_s=0, max_per_minute=0(不限), proactive_prob=1.0, trigger_boost=1.5, mode=both, randomize_seed=true`；仅 `due` 才调 `generate_self_talk`，tick 本身绝不调 Qwen。
+- 生成：纯弦独白 prompt（静态“内心独白”system + `【此刻】` 状态提示 + 可选 `【记忆】` + 固定指令；无 raw history）→ 单 Qwen（可走 FiLM `β_eff`）→ `max_new_tokens=48, max_chars=48`、seed 混时间熵 → 清理文本 → `on_message("self", text)` 回写；`inner` 只独白区，`chat`/`both` 主动气泡写 assistant-only 历史 + `self_talk.jsonl`。P1 只给“要不要说”的采样，文字由 Qwen 生成，不伪造。
 
 ### 4.7 参数预算（保守口径）
 
 | 模块 | 参数/预算 | 说明 |
 |---|---:|---|
-| Qwen3.5-2B（冻结） | 2,274,069,824 保守预算 | 实际加载文本解码器约 1.882B；视觉/MTP 塔不加载；不训练 |
-| FastRecall F1d | 2,313,469 | 冻召回头；int8 token embedding 表为查表、非训练权重 |
+| Qwen3.5-2B（冻结） | 2,274,069,824 保守预算 | 实际文本解码器约 1.882B；视觉/MTP 不加载；不训练 |
+| FastRecall F1d | 2,313,469 | 冻结召回头；int8 token embedding 是查表不是训练权重 |
 | slow+FiLM v3a | 942,464 | L12+L16 双层 FiLM |
-| run6 慢编码器 | 8,400,640 保守（运行时子集约 604,940） | 只做 c/z 读出，冻结 |
-| P1 SlowBlackbox | 1,868,440 保守（仅 12 个可训练 log_tau；其余固定随机缓冲） | 持久慢弦；CPU |
-| 实时档外挂合计 | **13,525,013** | 2,313,469 + 942,464 + 8,400,640 + 1,868,440 |
-| 总计（实时档） | **2,287,594,837 < 3B** | 余量 712,405,163；旧混合档外挂 11,656,573 更小 |
-
-> 预算数按“保守完整 checkpoint/固定缓冲”口径统计，不把冻结查表 embedding 或旧未用模块算成可训练参数；所有 Qwen 权重冻结。
+| run6 慢编码器 | 8,400,640 保守（运行时子集约 604,940） | 冻结，只做 c/z 读出 |
+| P1 SlowBlackbox | 1,868,440 保守（仅 12 个可训练 log_tau，其余固定缓冲） | 持久慢弦，CPU |
+| 实时档外挂合计 | **13,525,013** | 上述外挂 + 慢黑盒 |
+| 总计 | **2,287,594,837 < 3B** | 余量 712,405,163 |
 
 ---
 
